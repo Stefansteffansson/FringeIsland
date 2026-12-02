@@ -357,4 +357,110 @@ The six specific contributions:
 
 New findings, newest last, each dated and with its source: the thinker, the work, the link. The report above is never rewritten. A finding that bears on the universe also gets a candidate in Part 2 of `discovery--the-universe-in-the-making.md`, and the bible changes only through a session; where the bible cites this report for an idea an addendum changes, the citation is refreshed at the next carry-over.
 
-*None yet.*
+### 2026-10-12 — Peter Crone: subconscious constraints, and how they map onto Immunity to Change
+
+**Given by:** Stefan, 2026-10-12: "do you have any record of Peter Crone and he's teaching and reasoning?" There was none in the folder, the bible, the discovery file or the project documents. On being told what he teaches and where it touches FringeIsland, Stefan asked for it to be put here, "and make sure we capture what he offers and what relates to the immunity to change framework."
+
+**Who he is.** Peter Crone is a British-born coach based in Los Angeles who calls himself "the Mind Architect". He grew up in Kent; his mother died of cancer when he was seven, and his father was lost in the Zeebrugge ferry disaster of 1987 when Crone was seventeen. He studied at Loughborough, worked for some years as a personal trainer (to Tom Cruise and Nicole Kidman among others), and moved from there into what he calls transformation coaching. He also describes himself as an Ayurvedic practitioner. He works with athletes, executives and the public, speaks widely on podcasts and at conferences, and runs an online membership, the Freedom Community. His work is known mainly through talks, interviews and testimonials; no published research base was found.
+
+**What he offers.**
+
+1. *Subconscious constraints.* Every person carries a few early, unseen beliefs about themselves, such as "I'm not enough" or "I'm not safe". They form in childhood and run beneath awareness.
+2. *Symptoms, not problems.* What a person comes with (anxiety, stuckness, conflict, a pattern that repeats) is a symptom of a constraint. Working on the symptom alone leaves the constraint in place.
+3. *The method.* He asks about the person's past to find when and how the constraint formed, then has them test whether the belief is valid. In his account it is "never a truth", and when that is seen the problem falls away.
+4. *Freedom as the aim.* The point of a life is freedom from suffering, not money or status.
+5. *Desires as reactions.* Many of the things people chase are reactions to deeper fears: the wish to be admired answering a fear of not being enough.
+6. *"What triggers you is a gift."* A strong reaction points at a hidden constraint; it is information, not a fault.
+7. *"There are no real problems, only perspective."* Suffering lies in the interpretation more than the event.
+8. *Probability and possibility.* In his words, the mind works in probability (what has happened before) while the deeper self works from possibility.
+9. *Accepting failure.* Accepting that the feared outcome may happen makes it less likely, because the fear stops driving the behaviour that brings it about.
+
+**How it maps onto Immunity to Change.** The four-column map and the testing phase are in §2.2 and §2.3 above.
+
+| Crone | Immunity to Change | Same, or different |
+|---|---|---|
+| The subconscious constraint ("I'm not enough", "I'm not safe") | Column 4, the Big Assumption: "experienced as facts rather than assumptions" | The same layer. Crone names a few common root forms; ITC leaves each person's assumption in their own words |
+| The symptom (anxiety, the repeating pattern) | Column 2, the behaviours working against the goal, and the anxiety the immune system manages | Close. ITC reads the behaviours as the competing commitment "doing its job", not as faults; Crone's "symptom" carries the same meaning |
+| Desires as reactions to fears | Column 3, the hidden competing commitment: the fear reframed as a commitment | Different in an important way. ITC holds *both* commitments as real: the goal in Column 1 is a genuine want, and the fear-driven commitment sits beside it. Crone treats the desire as derived from the fear |
+| Starting point | Column 1, an improvement goal the person genuinely wants | Different. ITC starts from what the person wants to change; Crone starts from what hurts |
+| Looking back for where the constraint formed | Not required. ITC may ask where an assumption came from, and its leverage is testing it forward | Different. Crone looks backward for an origin; ITC looks forward for evidence |
+| "Is it valid?" asked in conversation; "never a truth" | §2.3, safe, modest, actionable tests in real life, followed by reflection; assumptions "often turn out to be false, or at least far less absolute than they felt" | Different in two ways. ITC tests in *action*, not only in reasoning; and it does not presume the answer: some assumptions turn out partly true |
+| The constraint falls away when seen | The four stages: unconsciously immune, consciously immune, consciously released, unconsciously released; over months to years | Different in pace. Seeing is the step from the first stage to the second, which both share; ITC holds that release takes repeated tests over time |
+| Awareness as the turning point | Subject becomes object (§1.1, §2.4): what had the person becomes something they can see and hold | The same move, in plainer words |
+| "What triggers you is a gift" | The anxiety felt when the immunity is first seen | Close: a reaction points at the immune system. ITC uses the felt anxiety in Column 3 to find the commitment |
+| Freedom | Release of the immunity; the bible's "the adult is free again as the child was, but knowingly" (§3.2) | Close in spirit. In the bible, freedom keeps "the knowledge of one's limits" |
+| Accepting failure lowers the feared outcome | The test that acts as the Big Assumption predicts would be catastrophic, and watches what happens | Close: both ask the person to let the feared thing be possible |
+
+**What he adds to Immunity to Change.**
+
+- *Root forms.* A short list of the deepest assumptions (about being enough, being safe) gives a way to ask toward Column 4 when a person cannot find it. ITC's own examples cluster around the same themes of identity, belonging and self-worth (§2.4 above).
+- *Plain language and warmth.* The same mechanism, said simply, reaches people who would never fill in a four-column map.
+- *The trigger as a pointer.* A memorable reframe of a strong reaction as information, which the Whisp could use in the fear zone.
+- *Accepting the feared outcome.* A way to lower the stakes of a test before it is run.
+
+**Where it does not fit, or needs a fence.**
+
+1. *Pace.* Release within a conversation contradicts the bible's "a move between orders takes years and cannot be willed into being" (§4.5) and "deep change takes months to years" (§4.6). Seeing can be quick; emptying is not.
+2. *"Never a truth".* The bible keeps "the knowledge of one's limits" when Mara empties (§3.2). Assumptions are tested, not presumed false.
+3. *Desire as fear.* The bible's Grow is "explicitly not from deficiency", and wanting is the engine. Some desires do answer fears, and the sorting question (the thinkers report, 2026-10-10) can find them; the rest are genuine.
+4. *"No real problems, only perspective".* Said to someone in real hardship it dismisses them. The bible's Matter warns that the inner pole "holds in a world that is rather free, which not everyone has" (§4.3).
+5. *Looking back to childhood.* Excavating origins edges toward therapy. The platform is a philosophical companion, not a therapeutic tool; the Whisp looks forward through tests.
+6. *Evidence.* Testimonials and his own account; no studies. ITC itself has practitioner evidence and a strong theoretical base (§2.5). Better-evidenced relatives of "is it true?": cognitive therapy's testing of beliefs, which is well evidenced; and, nearer to Crone in manner, Byron Katie's four questions (*Loving What Is*, 2002), whose evidence base was not checked here.
+7. *A living person with a brand.* Neither his name nor his phrases appear in the universe; the ideas are used in FringeIsland's own words, under H-6 and H-7 (the Whisp works as a good coach works).
+
+**Sources.**
+
+- "Could a celebrity 'mind architect' change your life?", [Yahoo News](https://ca.news.yahoo.com/mind-architect-change-life-111457803.html), for biography, method and clients.
+- [Peter Crone, Harry Walker Agency](https://www.harrywalker.com/speakers/peter-crone), for his description of his work and talk titles ("There are no Real Problems, Only Perspective"; "What Triggers You Is a Gift").
+- Robert Kegan and Lisa Laskow Lahey, *Immunity to Change* (2009), as cited throughout this report.
+- Byron Katie with Stephen Mitchell, *Loving What Is* (2002).
+
+**Bears on the universe:** yes. Candidate M in Part 2 of [`discovery--the-universe-in-the-making.md`](discovery--the-universe-in-the-making.md) points here.
+
+---
+
+### 2026-10-15 — Overfunctioning and underfunctioning: Bowen's reciprocal pattern, across the three perspectives
+
+**Given by:** Stefan, 2026-10-15: "Do you know about 'overfunctioning'?", then "Would this be something to be aware of when going from 1 to 1-1 and before 1-many ie in relationships?", then "Great we need to log this." (Logged on 2026-10-21; the link to Stefan's computer was down in between.)
+
+**The pattern.** Murray Bowen (family systems theory, from the 1950s) observed that in families, couples and teams roles often pair up: one person *overfunctions* and another *underfunctions*. Harriet Lerner made the terms widely known (*The Dance of Anger*, 1985; *The Dance of Intimacy*, 1989).
+
+- *The overfunctioner* does for others what they could do themselves: advises, fixes, rescues, takes over, worries on others' behalf, knows what is best, and finds it hard to show their own vulnerability.
+- *The underfunctioner* becomes less competent, less responsible and more often the one with "the problem".
+- *The two reinforce each other.* The more one does, the less the other does, and each sees the other as the cause. Lerner's point: both are ways of managing anxiety, the overfunctioner by doing, the underfunctioner by getting others to do.
+- *The way out* is what Bowen calls differentiation of self: staying connected while staying clear about what is mine to carry and what is yours. The overfunctioner steps back calmly and lets the other struggle a little; the relationship then usually shifts, often after a period of protest.
+
+**How it relates to Immunity to Change.** Beneath overfunctioning there is usually a Big Assumption: "if I stop, everything falls apart", "my worth is in being needed". It is what §3.3 of this report describes at order 3: care for others "entangled with needing to be needed". Overfunctioning is Column 2 behaviour; the fear of stopping is Column 3; the assumption is Column 4.
+
+**Across the three perspectives.** Overfunctioning only exists between people, so it appears exactly at the move from 1 to 1+1 and changes shape again at 1+many.
+
+| Perspective | How it shows | What can be seen there |
+|---|---|---|
+| 1 (alone) | Invisible as a pattern, present as an inner stance: the Big Assumption beneath it | One's own side. A question: "What do you do for others that they could do for themselves, and what would you feel if you stopped?" |
+| 1+1 (a pair) | A reciprocal dance: one partner's overfunctioning keeps the other underfunctioning, and the reverse | The pair's shared hidden rule, which is the bible's pair-level Mara (§3.2: "we never argue, so we never say what matters"). Only one's own step can be changed |
+| 1+many (a group) | Roles (the one who always organises, remembers, rescues) and *triangles*: when tension between two rises, they pull in a third, to complain to, to rescue or to blame | The overfunctioner is often the one pulled in. Triangles are Bowen's bridge from two to many |
+
+The order matters: seeing one's own stance at 1 makes the dance visible at 1+1, and noticing pairs makes the triangles visible at 1+many. It is the same differentiation of self practised at three scales.
+
+**Bearing on the Whisp and the universe.**
+
+- *The Whisp itself.* A Whisp that advises, rescues and solves is an overfunctioner, and its FIM would underfunction: dependent, less capable, handing their growth to the Whisp. The bible already guards against this ("never steers"; "mirror, never engine"; it "models … rather than instructing"). Bowen gives the reason, and a test for every Whisp behaviour: *is the Whisp doing something the FIM could do themselves?*
+- *Cord healing.* The bible lets FIMs heal one another's cords along shared lines, and cord health mirrors self-care (§2.7, §2.12). That is exactly where one FIM could carry another indefinitely. Healing should strengthen the other's own care, not replace it. For row 11 of the discovery queue (community formation).
+- *Stewards and Guides* carry the 1+many risk: the role invites overfunctioning for the group.
+- *Stefan's leadership work:* an overfunctioning leader tends to create an underfunctioning team.
+
+**Fences.**
+
+1. *A pattern in a relationship, not a label for a person.* The Whisp never calls a FIM, or anyone, "an overfunctioner" (Candidate H, H-7).
+2. *The Whisp hears one side.* In pair and group matters it knows its own FIM, not the partner, and never casts the other person as "the underfunctioner"; it helps its FIM see their own step.
+3. *Sometimes doing more is simply right:* caring for a sick child, or someone in real crisis.
+4. *Evidence.* Bowen theory is a clinical framework with modest research support; Elizabeth Skowron's measure of differentiation of self has reasonable evidence, while the over- and underfunctioning pattern itself rests mostly on clinical observation.
+
+**Sources.**
+
+- Murray Bowen, *Family Therapy in Clinical Practice* (1978).
+- Michael E. Kerr and Murray Bowen, *Family Evaluation: An Approach Based on Bowen Theory* (1988).
+- Harriet Lerner, *The Dance of Anger* (1985); *The Dance of Intimacy* (1989).
+- Elizabeth A. Skowron and Myrna L. Friedlander, "The Differentiation of Self Inventory: development and initial validation", *Journal of Counseling Psychology* 45(3), 1998, 235–246.
+
+**Bears on the universe:** yes. Candidate T in Part 2 of [`discovery--the-universe-in-the-making.md`](discovery--the-universe-in-the-making.md) points here, together with the drama triangle (the addendum of the same date in `research--growth--thinkers-and-models-behind-the-whisp.md`).

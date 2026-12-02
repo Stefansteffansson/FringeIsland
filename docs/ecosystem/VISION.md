@@ -59,7 +59,7 @@ An immersive edutainment platform where personal development happens through liv
 3. **Developmental interdependence** — growth is structurally social. The Three Perspectives make collective participation necessary, not optional.
 4. **Privacy over commercial opportunity** — member data serves the member, not the platform.
 5. **Direction over destination** — the ecosystem orients. It does not prescribe.
-6. **Growth is delight, not deficiency** — FringeIsland never runs on "you are not good enough." Guard this.
+6. **Growth, not deficiency** — FringeIsland never runs on "you are not good enough." Growth is often a delight and sometimes it hurts; both belong. Guard this.
 7. **Built to graduate** — the platform succeeds when members outgrow it.
 8. **Humans first in an AI-first practice** — AI extends human capability; authorship, integrity, privacy, and the first thought remain human. → *See [AI Principles](./PRINCIPLES-AI.md).*
 
