@@ -829,4 +829,124 @@ A flat digest of every entry, for programmatic review. Each object mirrors the p
 
 New findings, newest last, each dated and with its source: the thinker, the work, the link. The report above is never rewritten. A finding that bears on the universe also gets a candidate in Part 2 of `discovery--the-universe-in-the-making.md`, and the bible changes only through a session; where the bible cites this report for an idea an addendum changes, the citation is refreshed at the next carry-over.
 
-*None yet.*
+### 2026-10-07 — The Bardo Thödol ("the Tibetan Book of the Dead") and the 49 days
+
+**Given by:** Stefan, in a project conversation on 2026-10-07 (he asked about the book and the days of reading after a death; the figure is 49, seven weeks of seven days, not 48).
+**Why it is here:** it is a guide to an in-between world, read aloud to someone travelling through it. That makes it a parallel-world source in the sense of this report's Part IV (Folklore & Myth), and the oldest worked example we have of a voice guiding a traveller who cannot answer back.
+
+**What it is**
+
+- The Tibetan title is *Bardo Thödol*, "liberation through hearing in the in-between state". *Bardo* means the gap between two states. "The Tibetan Book of the Dead" is a Western title, given by Walter Evans-Wentz to his 1927 edition by analogy with the Egyptian Book of the Dead.
+- Tradition holds that Padmasambhava composed it in the 8th century and had it hidden, and that Karma Lingpa found it in the 14th. A text hidden to be found when it is needed is called a *terma*, a treasure; the finder is a *tertön*. It belongs to the Nyingma school, and is one part of a larger cycle on the peaceful and wrathful deities.
+- It is read aloud beside the dying and then the dead, by a teacher or a friend, on the belief that consciousness still hears after the body has stopped. The reader does nothing for the traveller except remind them what they are looking at.
+
+**The three stages after death**
+
+| Stage | Tibetan name | What happens | The instruction |
+|---|---|---|---|
+| The moment of death | *chikhai bardo* | The "clear light" of reality dawns, bare and without form. | Recognise it as your own nature; recognition here is liberation at once. |
+| The visions | *chönyid bardo* | The peaceful deities appear, then the wrathful ones: the tradition counts forty-two peaceful and fifty-eight wrathful. Lights, sounds and forms, first luminous and then terrifying. | These are projections of your own mind. Do not flee the bright and fierce; do not follow the soft, dull lights. |
+| Becoming | *sidpa bardo* | The traveller has a body of mind only: it goes anywhere at the speed of a thought, passes through walls, sees the living and cannot be heard by them. The Lord of Death holds up the mirror of deeds. The pull toward a new birth grows. | Even now, recognise. Failing that, close the door to a poor birth and choose a good one. |
+
+- **Each stage is the same chance again, in a harder form.** Nothing in the text is a verdict; even the judgement scene is said to be the traveller's own mind.
+- **The wrathful deities are the peaceful ones, seen in fear.** They are not a second set of beings.
+- The tradition counts six bardos in all, and three of them are in life: this life, the dream state, and meditation. The dream bardo has its own discipline, dream yoga, which is the practice of staying aware inside a dream. The text is therefore taught as a manual for living as much as for dying.
+
+**The 49 days**
+
+- Forty-nine days is the longest the in-between is said to last; a new birth can come sooner.
+- The reading and the rites run through the period, and every seventh day is marked.
+- The figure is older than the text. It comes from Indian Buddhist scholastic writing (Vasubandhu's *Abhidharmakosha*), which is why Chinese and Japanese Buddhism keep a 49-day memorial too.
+- Many teachers say the "days" of the text are not ordinary days.
+
+**How the West has read it**
+
+- Carl Jung wrote a psychological commentary for the 1935 German edition and read the text as a map of the psyche. He suggested reading it backwards, from rebirth toward the clear light, as the path of an inner journey.
+- Timothy Leary, Ralph Metzner and Richard Alpert rewrote it in 1964 as *The Psychedelic Experience*, a guide to be read aloud to someone in an altered state.
+- Donald Lopez has shown how much of the "Book of the Dead" the West knows is Evans-Wentz's own Theosophical framing. The tradition's own terms are the safer ones to work from.
+
+**FringeIsland resonance**
+
+| In the Bardo Thödol | In FringeIsland |
+|---|---|
+| A voice read aloud to a traveller who hears and cannot answer | The Whisp as the voice in the in-between; and a possible forerunner of the cord in the older mythology, where the old travellers had neither Whisp nor cord (bible §5.10) |
+| "It is your own mind; do not flee" | Mara and the Shadow: seeing is what empties Mara (§3.2, §3.3) |
+| The wrathful deities are the peaceful ones seen in fear | A reading of Nalome and Marath as one thing seen twice; in tension with the two worlds as the two poles of the future (§5.7) |
+| A treasure text, hidden to be found when it is needed | The sealed facilities, the fragments and the found device (§5.10); the myth discovered, not told (§5.8) |
+| The dream bardo and dream yoga | Lucid dreaming and out-of-body travel as what the first opening harnessed (§5.10) |
+| The body of mind that sees the living and cannot act | The Whisp travels while the body stays (§2.9); the Mist on the threshold, seeing both sides and acting in none; sleep paralysis in the older mythology |
+| Seven weeks, every seventh day marked | A shape for a season, an episode or a journey (Open S-07); how time runs on the far sides (Open W-10) |
+| Death, the in-between, a new birth; each stage the same chance again | Respawn, where the Whisp dies and re-enters (§5.4, Open S-05); the birth |
+
+**Cautions**
+
+- This is a living tradition and, for the bereaved, a liturgy. Take the structure, never the deities, the names or the rites. The bible's rule for the older mythology applies: no real country or people named, always fiction, never presented as a real practice (§5.10, "How it is told").
+- Mara's name already comes from this tradition (§3.2). A second borrowing makes the debt heavier and wants the same care.
+- The universe is about growth in life. The tradition's own reading of the text as a manual for living is the one that fits; a death-and-afterlife reading does not.
+- Written from general knowledge on 2026-10-07 and not yet checked line by line against a translation. Check it against the 2005 translation before any of it is relied on.
+
+**Sources**
+
+- *The Tibetan Book of the Dead: First Complete Translation*, trans. Gyurme Dorje, ed. Graham Coleman with Thupten Jinpa (Penguin, 2005).
+- *The Tibetan Book of the Dead: The Great Liberation through Hearing in the Bardo*, trans. Francesca Fremantle and Chögyam Trungpa (Shambhala, 1975).
+- W. Y. Evans-Wentz (ed.), *The Tibetan Book of the Dead* (Oxford University Press, 1927), with C. G. Jung's "Psychological Commentary" in the later editions.
+- Bryan J. Cuevas, *The Hidden History of the Tibetan Book of the Dead* (Oxford University Press, 2003).
+- Donald S. Lopez Jr., *The Tibetan Book of the Dead: A Biography* (Princeton University Press, 2011).
+- Timothy Leary, Ralph Metzner and Richard Alpert, *The Psychedelic Experience* (1964).
+- Overviews: <https://en.wikipedia.org/wiki/Bardo_Thodol>, <https://en.wikipedia.org/wiki/Bardo>.
+
+Candidate E in Part 2 of `discovery--the-universe-in-the-making.md` carries the ideas this raises for the universe.
+
+---
+
+### 2026-10-21 — Keith Hearne and the first signal sent from inside a dream
+
+**Given by:** Stefan, 2026-10-16: "Lucid dreaming and researcher keath hearne?" (Logged on 2026-10-21.)
+
+**The first proof.** Keith Hearne, a British psychologist, gave the first laboratory proof that lucid dreaming is real. At the University of Hull's psychology department, on the morning of 12 April 1975, his subject Alan Worsley, an experienced lucid dreamer asleep and wired to a polygraph, became lucid in REM sleep and moved his eyes left and right in a pre-agreed pattern. The eyes are among the few muscles not paralysed in REM sleep, so the signal showed on the recording: a message sent from inside the dream to the waking world. Hearne completed the work as a doctorate at the University of Liverpool (thesis lodged 1978). It was not published in a major journal at the time; Stephen LaBerge at Stanford independently ran the same kind of experiment a few years later, published it in 1981 and is usually credited. Hearne's priority is now generally acknowledged.
+
+**The Dream Machine.** Hearne later built a device that detected the change in breathing during REM sleep and gave a mild cue on the wrist, to help the sleeper realise they were dreaming; he described it in *The Dream Machine* (1990).
+
+**Where it has led.** In 2021 four research teams reported real-time two-way communication with people in lucid dreams: experimenters put questions, including simple sums, and dreamers answered with eye signals from inside the dream (Konkoly and colleagues, *Current Biology*).
+
+**Bearing on FringeIsland.**
+
+- *A message across the boundary.* Hearne's eye signal is a real-world version of the universe's central image: someone in another world sending a sign back to the Ordinary World. It is close to the cord, and to the Whisp travelling while the body stays.
+- *The cue device.* The Dream Machine is a modern instrument that helps a person realise where they are; it rhymes with the Gimbal, old knowledge made workable by technology.
+- *The older mythology.* The bible's Gimbal culminates ancient practice formalised by classified programmes (§5.10). The 1970s of dream laboratories, signals and devices are that soil.
+- *Dialogue across the boundary.* The 2021 two-way conversations sit very close to what the Whisp is. Lucid dreaming is the altered state the cosmology ties to Nalome.
+
+**Fences.**
+
+1. *Real people stay real.* Hearne, Worsley and LaBerge are real people, and the older mythology is always framed as fiction (§5.10). The universe uses the mechanism (a signal from inside the dream, a cue device), never the people as characters.
+2. *Not a technique the Whisp offers.* Lucid-dream induction often involves interrupting sleep, which carries real costs. It belongs in the lore and the research, not among the Whisp's exercises (as with intensive breathwork, Candidate N, N-5).
+
+**Sources.**
+
+- "Keith Hearne's Work on Lucid Dreaming", *Lucidity* (MacEwan University), [journals.macewan.ca/lucidity/article/view/567](https://journals.macewan.ca/lucidity/article/view/567).
+- Keith Hearne, *The Dream Machine: Lucid Dreams and How to Control Them* (1990).
+- Stephen P. LaBerge and colleagues, "Lucid dreaming verified by volitional communication during REM sleep", *Perceptual and Motor Skills* 52, 1981, 727–732.
+- Karen R. Konkoly and colleagues, "Real-time dialogue between experimenters and dreamers during REM sleep", *Current Biology* 31(7), 2021, 1417–1427. [hal.sorbonne-universite.fr/hal-03154112](https://hal.sorbonne-universite.fr/hal-03154112)
+
+**Bears on the universe:** yes. Candidate U in Part 2 of [`discovery--the-universe-in-the-making.md`](discovery--the-universe-in-the-making.md) points here.
+
+---
+
+### 2026-10-21 — Matt Haig, *The Midnight Train* (2026): a companion to the Midnight Library entry above
+
+**Given by:** Stefan, 2026-10-21: "matt haig and his book the midnight train about all the choises you have maid in life", and "Yes" to logging it.
+
+**What is known, from the publisher's and reviewers' descriptions only; not yet read.** *The Midnight Train* (Canongate, May 2026) is a new novel set in the same "Midnight World" as *The Midnight Library* (see "The Many Lives of the Midnight Library" above). Wilbur wishes he could go back and live his life differently; the Midnight Train can take him to moments in his past, among them his honeymoon in Venice with Maggie, the love of his life, and changing the past risks everything, including what he has. Where the Library asks "what if I had chosen differently?" by showing other lives, the Train seems to ask it by returning to the moments where the choices were made. How it ends, and so what it finally says about choices, is not known here.
+
+**Bearing on FringeIsland.**
+
+- *Choices and regret,* beside the Library entry, Covey's view from the end (the thinkers report, 2026-10-10) and "your choices show who you are becoming" (Candidate Q).
+- *Time as something travelled.* The bible holds time as an axis, past, present and future overlaid, with time portals possible (§2.6).
+- *"Changing the past risks everything"* echoes the ship of Theseus (Candidate K): replace the planks of one's past, and is one still oneself, with the people one has now?
+- *The Whisp is the reverse journey.* Wilbur goes back to change what he did; the Whisp comes back from the future not to change the past but to help the FIM live the present.
+
+**Fences.** A copyrighted novel: the Whisp may recommend it, as a coach recommends a book, and never retells it. The same holds for *The Midnight Library*, which also opens with a suicide attempt and is therefore never brought up with a FIM in distress; the bible's crisis rules apply. The ending should be read before anything more is drawn from it.
+
+**Sources.** [The Midnight Train, Canongate](https://canongate.co.uk/books/5232-the-midnight-train); [The Midnight Train, BookBrowse](https://www.bookbrowse.com/bb_briefs/detail/index.cfm/ezine_preview_number/24437/the-midnight-train).
+
+**Bears on the universe:** lightly; no candidate. It is listed in `stories--collection.md` among the works the Whisp may recommend and never retell.

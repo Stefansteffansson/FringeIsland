@@ -1,6 +1,6 @@
 # Ecosystem — Open Questions
 
-**Last Updated:** 2026-09-28 (CQ-022, from Session 06's open threads; the day before, the Session 06 notes on CQ-009 and CQ-021, and CQ-021 itself)
+**Last Updated:** 2026-10-14 (CQ-023, rewards and the internal good, from discovery work on MacIntyre); 2026-09-28 (CQ-022, from Session 06's open threads; the day before, the Session 06 notes on CQ-009 and CQ-021, and CQ-021 itself)
 
 ---
 
@@ -129,6 +129,14 @@ Article 50(1) of the EU AI Act (Regulation (EU) 2024/1689) requires that people 
 **In the bible:** B-11's answer (§3.1) sets the Whisp's crisis rules and the gate before any prototype meets a person; what the platform records about a distress event is a privacy question, so it lives here and the answer points at it.
 
 When the Whisp sees signs of a real crisis, the game stops and the person is shown a crisis line and the emergency number. Open: whether anything about that moment is recorded at all; if so what (the fact, the signals that triggered it, the words shown), for how long, who can see it, and whether the person can see and erase it — for FIMs and for Mists, whose sessions are otherwise unrecorded beyond the session (ADR-U031). The answer sits with the privacy vertical and the Whisp's specification, and the clinical adviser that B-11's gate requires should see it.
+
+### CQ-023: Rewards and the Internal Good — Does Every Game Mechanic Point Toward the Good, or Replace It?
+**Status:** Open — Active (owed before game mechanics are specified for any product)
+**Scope:** Product / game design; every product with progress, rewards or recognition
+**Raised:** 2026-10-14 (discovery work on Alasdair MacIntyre's goods internal and external to a practice; Candidate O, row O-3)
+**In the bible:** §3.1 holds that channel 2 is "never shown as a score"; maturity shows "as stage, never as worth"; §6.1 holds that "there is no role ladder". These guard the inner work. The question is how far the same guard reaches across the rest of the platform.
+
+FringeIsland is a gamified platform, and points, badges, levels, streaks and ranks are what MacIntyre calls external goods. The overjustification research (Deci, 1971; Lepper, Greene and Nisbett, 1973; the meta-analysis of Deci, Koestner and Ryan, 1999) shows that expected, tangible rewards tied to doing a task undermine intrinsic motivation, while informational feedback and unexpected recognition generally do not. Open: a design rule that every reward, progress marker and recognition must pass ("does it point toward the good inside the activity, or replace it? does it inform, or control?"); which existing or planned mechanics fail it; and how journeys, seasons and the Hub show progress without turning it into the reason to come. The research and the full description are the addendum of 2026-10-14 in `research--growth--thinkers-and-models-behind-the-whisp.md`.
 
 ## Open — Parked
 

@@ -6,7 +6,7 @@
 2. **Ideas on the table** — candidate material generated between sessions. Not locked; nothing in it is a decision.
 3. **The sessions** — Stefan's statements verbatim, numbered S001 onward across all sessions, each with Claude's held interpretation kept separate so drift stays visible. This is the record the Universe Bible was written from.
 
-**How it grows.** A new session is appended at the end of Part 3 under its own `### Session NN — <date> — <topic>` heading and continues the statement numbering (S120 is next). The session log in Part 1 gets its row. A new candidate note is appended under Part 2 as `### Candidate X — <topic> (<date>)`. Statements are never renumbered or edited after a session closes; a superseding statement is added, and the bible is corrected when the session is baked in. Divergence from the bible is permitted and expected here — it is how the bible changes.
+**How it grows.** A new session is appended at the end of Part 3 under its own `### Session NN — <date> — <topic>` heading and continues the statement numbering (S124 is next). The session log in Part 1 gets its row. A new candidate note is appended under Part 2 as `### Candidate X — <topic> (<date>)`. Statements are never renumbered or edited after a session closes; a superseding statement is added, and the bible is corrected when the session is baked in. Divergence from the bible is permitted and expected here — it is how the bible changes.
 
 **How to cite.** By statement number — `S12`, `S19-21` — unique across the whole file. The ADRs and the reconciliation registers cite this way; the bible does not, since it carries no history in its body.
 
@@ -30,6 +30,7 @@
 | Session 04 (Part 3) | 2026-09-25 | The Mist, the Gimbal and the ball; portals and seeds: rulings R-01, R-02, R-05, R-08; loading the Gimbal clears the static; the transcendence portal and the birth; the Gimbal locked to the ball; the glass drip; optional seeds; portals in sequence; near-side journeys and location play; the Tree's limbs and glowing lines; the Whisp's face morphing into the FIM's older self; portals never keyed to traits | Closed at S102 on 2026-09-25 |
 | Session 05 (Part 3) | 2026-09-25 | Phase 3 rulings in plain English: R-11 (the Whisp's two channels — who I am, what has had me); R-40 (becoming a FIM is consent, transcendence is the birth); the worlds rulings R-03, R-04, R-06, R-07, R-09, R-10; the beings rulings R-12 to R-19 (the Whisp as newborn: wise and without judgement); the growth rulings R-20 to R-30; the story rulings R-31 to R-39; roles, community and cross-cutting rulings R-41 to R-50; place 2 named **Nalome** (S111–S112, from the unalome, said na-LOME); Part 3 candidate rulings (S113); shared Shadows at pair and community level; research never deleted (S114) | Closed at S114 on 2026-09-25 — the rulings list is complete |
 | Session 06 (Part 3) | 2026-09-27 | Stefan's rulings on the nine boxes of the Session 06 brief (W-02, W-07, W-09, W-15, W-18, B-11, B-12, R-10, S-16); opened by the older mythology told in full (S115: the classified project, the sealed facilities, the found device; S116–S118 the finder, the dead ball, no Whisp and no cord before the modern Gimbal); W-02 (Marath and Nalome the two futures as places in time), W-07, W-09, W-15, W-18, B-11, R-10, S-16 ruled; B-12 ruled in principle, its form held back | Closed at S119 on 2026-09-27 |
+| Session 07 (Part 3) | 2026-12-02 | Three corrections from Stefan's change brief, after the inspiration library's pilot run: rankings and counts (FringeIsland never compares FIMs; a FIM may count for themselves, S120); the Whisp's tough love (it tells the truth, never steers, never judges the person, S121); growth, not deficiency (growth is often a delight and sometimes hurts; a story may put the Whisp in a hard place, S122) | Closed at S123 on 2026-12-02 |
 ---
 
 ### Discovery backlog (open topics awaiting sessions)
@@ -56,6 +57,22 @@ Exploratory outputs from non-session conversations. Not decisions; not statement
 | The Gimbal's origin, the ball as key, the three altered states (Part 2, Candidate B) | 2026-07-24 | The Gimbal as ancient knowledge with a modern implementation, the key/instrument split, ball resonance as a third connection channel, the three altered states as modes of the threshold, the first opening and its shutdown, the physical glass ball (paused) | ruled in Session 05 (S113): the altered states and the first opening are the older mythology (bible chapter 5); the ball opens portals and the Gimbal sees; the physical ball is settled as optional; since Session 06 (2026-09-27) the ball does not mature, the Gimbal's origin is the classified project and the finder, and the first opening, the unclosed door and the fragments are kept (bible §5.10) |
 | Naming the warm world (Part 2, Candidate C) | 2026-09-17 | Buddhist and Taoist terms for the Whisp's voice, as candidate names for the warm world | ruled in Session 05 (S111–S112): the warm world is named Nalome |
 | Research candidates from the research audit (Part 2, Candidate D) | 2026-10-01 | Fourteen research-fed ideas with a place in the universe, from four audits of the six universe research reports against the bible | not ruled; each rides with its row of the discovery queue and is ruled when that session runs |
+| The Bardo Thödol: a guide read to a traveller in the in-between (Part 2, Candidate E) | 2026-10-07 | Seven candidates from the Tibetan "Book of the Dead" and its 49 days, given by Stefan for the legend: the hidden guide and the reader in the older mythology, the Whisp as the voice that reminds, an in-between in respawn, seven sevens as a season's shape, the two worlds as one thing seen twice. The finding is the 2026-10-07 addendum in `research--worlds--parallel-worlds.md` | not ruled; each row rides with its row of the discovery queue and is ruled when that session runs |
+| Three wisdoms for the Whisp (Part 2, Candidates F, G and H) | 2026-10-10 | Three findings given by Stefan in conversation: the law of reversed effort (Huxley; Elster's by-product states), the negative way (Plotinus; a sorting question for money, praise and "have to"), and the view from the end (Covey's funeral exercise). Each is an addendum of 2026-10-10 in `research--growth--thinkers-and-models-behind-the-whisp.md` | not ruled row by row. **Stefan's direction, 2026-10-10:** the Whisp keeps all three as wisdom (row H-5), the funeral exercise is kept as it is known, and the Whisp has practical, well-known exercises ready for the FIM, drawn from any finding in the research or idea in the bible (row H-6). **Ruled the same day:** the Whisp works as a good coach works: exercises shown openly and offered with permission, theory explained briefly when it helps or when the FIM asks, never a label (rows H-6 and H-7; this changes §4.12's "never surfaced"). Not ruled: licensing of named exercises, the Immunity to Change map as an exercise, and whether questionnaires may be given openly (B-02). To be carried into the bible by the next session's "Baked into the bible" list, with row 5 of the discovery queue (Whisp I). G-3 (motives are taken away, never activities) is a correction to Stefan's wording and waits for his ruling |
+| The lost key: looking where the light is (Part 2, Candidate I) | 2026-10-10 | Five candidates from the Nasreddin story given by Stefan: teaching stories as a third kind of thing the Whisp carries, the comfort zone as the place where the light is good, "there is more light here" as Mara's voice, the Whisp in the neighbour's part, and the platform not searching under its own lamp. The story and its mapping onto the five zones of §4.6 are an addendum of 2026-10-10 in `research--growth--thinkers-and-models-behind-the-whisp.md` | not ruled; logged at Stefan's word. Rides with rows 3, 5 and 6 of the discovery queue |
+| The Sufi teaching tradition (Part 2, Candidate J) | 2026-10-10 | Nine candidates from the Sufi tradition and Idries Shah, given by Stefan ("Log all"): stories told and not explained, the Whisp's humour, a story for the moment, the Conference of the Birds (the seeker is the sought), the birds' excuses as Mara's voices, the commanding self, polishing the mirror, "die before you die", the elephant in the dark; the Tale of the Sands (J-9) was withdrawn by Stefan the same day. Set aside: annihilation of the self, the obeyed master, ranked stations. The material is an addendum of 2026-10-10 in `research--growth--thinkers-and-models-behind-the-whisp.md` | not ruled; logged at Stefan's word. Rides with rows 3, 5, 10 and 12 of the discovery queue |
+| The ship of Theseus (Part 2, Candidate K) | 2026-10-11 | Three candidates from the ship of Theseus and Hobbes's second ship, given by Stefan: the Whisp as the FIM with every plank changed, the transfer as the old planks kept on board, and respawn as the same puzzle on a small scale. The description Stefan asked to have kept for reference is the addendum of 2026-10-11 in `research--growth--thinkers-and-models-behind-the-whisp.md` | not ruled; logged at Stefan's word, who has not yet said where he wants to take it. Rides with rows 7 and 8 of the discovery queue |
+| Giving and forgiving (Part 2, Candidate L) | 2026-10-12 | Six candidates from Stefan's question on giving that is not recognised or is taken advantage of, after Q003: forgiving as giving up the claim, forgiving as not going back, the otherish giver, the gift given from fear as Mara's, forgiveness exercises offered and never pressed, and Nalome's forgiveness and the story's betrayer. The research is the first addendum, of 2026-10-12, in `research--growth--what-fills-a-life.md` | not ruled; written at Stefan's word. Rides with rows 3, 5, 7 and 10 of the discovery queue |
+| Peter Crone and Immunity to Change (Part 2, Candidate M) | 2026-10-12 | Six candidates from the coach Peter Crone, mapped onto Immunity to Change at Stefan's request: the reaction as a pointer, the common shapes of the deepest rules (asked toward, never labelled), seeing loosens and tests empty, rules tested and not presumed false, forward through tests and not back for causes, and allowing the feared outcome to be possible. What he offers and the point-by-point mapping are the first addendum, of 2026-10-12, in `research--growth--kegan-immunity-to-change.md` | not ruled; written at Stefan's word. Rides with rows 3, 5 and 7 of the discovery queue |
+| The default mode network and breath (Part 2, Candidate N) | 2026-10-13 | Six candidates from Stefan's questions on the default mode network and intensive breathing: the Whisp and Mara as reflection and rumination, the future self as a stranger becoming known, wandering and Live, slow breathing as an exercise, intensive breathwork kept outside the Whisp (a recommendation), and breath as lore in the older mythology. The research and the risks are the addendum of 2026-10-13 in `research--growth--thinkers-and-models-behind-the-whisp.md` | not ruled; written at Stefan's word. N-5 waits for his ruling. Rides with rows 5, 6 and 12 of the discovery queue |
+| MacIntyre: internal and external goods (Part 2, Candidate O) | 2026-10-14 | Five candidates from Alasdair MacIntyre's goods internal and external to a practice, asked about by Stefan: goods found only inside a practice and not scarce, "not mine yet" as a correction to the sorting question, rewards that inform and never replace the good (with CQ-023), a life as a quest, and the universe's roles as practices. The full description, kept for later pick-up at Stefan's request, is the addendum of 2026-10-14 in `research--growth--thinkers-and-models-behind-the-whisp.md` | not ruled; written at Stefan's word. Rides with rows 5, 9 and 11 of the discovery queue |
+| Eudaimonia and the daimon (Part 2, Candidate P) | 2026-10-14 | Three candidates from Stefan's question on eudaimonia: flourishing as a way of living judged across a life, the Whisp as a good spirit of one's own (a resonance for the backdrop), and the guiding spirit given before life as deep-bible lore. The philosophy and the daimon are the addendum of 2026-10-14 in `research--growth--what-fills-a-life.md` | not ruled; written at Stefan's word. Rides with rows 5 and 12 of the discovery queue |
+| Ten sentences (Part 2, Candidate Q) | 2026-10-21 | Six candidates from a list of ten sayings Stefan gave (Q004): feelings as signals asked as questions, motivation and habits, the past as a chapter, believed thoughts, choices that show becoming, and "control is an illusion" not kept, replaced by the Stoic form | not ruled; logged at Stefan's word. Rides with rows 3 and 5 |
+| Naming yourself among the people you love (Part 2, Candidate R) | 2026-10-21 | Three candidates from a saying Stefan gave (Q005): the list exercise, a late-arc question near the reveal, and the fence against reproach | not ruled; logged at Stefan's word. Rides with rows 5 and 6 |
+| Teaching stories (Part 2, Candidate S) | 2026-10-21 | **Stefan's ruling, 2026-10-15:** the Whisp tells stories and asks the FIM to reflect on them, kept in their own collection, `stories--collection.md` (twelve stories, T001 to T012, and a scouting list). Rows S-2 to S-5 are rules drawn from the stories | S-1 ruled in substance (and with it I-1); S-2 to S-5 and the scouting list wait for Stefan. Rides with row 5 |
+| Overfunctioning and the drama triangle (Part 2, Candidate T) | 2026-10-21 | Seven candidates: the Whisp never does what the FIM could do, never rescues or persecutes; one's own stance, the dance, the triangles across the three perspectives; cord healing that strengthens and never replaces; the inner triangle; role switches in stories. Research in the Kegan and thinkers reports, addenda of 2026-10-15 | not ruled; logged at Stefan's word. Rides with rows 3, 5, 10 and 11 |
+| A signal from inside the dream (Part 2, Candidate U) | 2026-10-21 | Three deep-bible candidates for the older mythology from Keith Hearne's 1975 proof of lucid dreaming: the first signal out of a dream, the cue device before the Gimbal, and dialogue across the boundary. Research in the parallel-worlds report, addendum of 2026-10-21, beside a note on Matt Haig's *The Midnight Train* (no candidate) | not ruled; logged at Stefan's word. Rides with row 12 |
+| Parfit: connectedness (Part 2, Candidate V) | 2026-11-04 | Three candidates from Derek Parfit's Relation R, asked about by Stefan: the Whisp's filling as connectedness growing, Mara's release loosening a connection while continuity holds, and the past as linked, not binding. The research supplements entry 2 of `research--growth--thinkers-and-models-behind-the-whisp.md`, in its addendum of 2026-11-04 | not ruled; written at Stefan's word. Rides with rows 5 and 7 |
 
 ---
 
@@ -714,6 +731,560 @@ Nothing here is truth. A row enters the bible only when its session rules on it;
 | D-12 | A Mist stands on the threshold itself: in neither world, seeing both sides and acting in none; that is where a crossing becomes possible. | portal-fantasy report, the liminal mode (lines 883, 912); parallel-worlds report (line 451) | B-16; §2.14, §3.5 | 2 (Fundamentals I) |
 | D-13 | Behind the crossing runs the loop the other-world stories of the East run on: try, die, return, keep what you learned. | portal-fantasy report, the two streams (lines 897–899, 910, 923); this file, line 248 | S-05; §5.4 | 8 (Narrative I) |
 | D-14 | The far sides keep the Ordinary World's clock: the body is here, so an hour of the Whisp's is an hour of the FIM's — or the folklore rate, if the universe wants it. | parallel-worlds report, the time-slip (lines 391, 321, 345, 110); portal-fantasy report (lines 283, 773) | W-10, W-05; §2.6 | 12 (The mythology) |
+
+---
+
+### Candidate E — The Bardo Thödol: a guide read to a traveller in the in-between (2026-10-07; candidate material, not locked)
+
+**Date:** 2026-10-07
+**Status:** CANDIDATE MATERIAL -- NOT LOCKED
+**Kind:** Research-fed candidates from a find Stefan asked to have recorded. His words: "we shall record it as an interesting find that we might want to consider during our writing of the legend of the FringeIsland universe. Either as some kind of part of the whisp or as part of the back story of our worlds and what could have impacted the Gimbal and portals."
+**Relates to:** the addendum of 2026-10-07 in [`research--worlds--parallel-worlds.md`](research--worlds--parallel-worlds.md) (Addenda), which holds the finding and its sources; the bible's §5.10 (the older mythology) and Open box S-13; §3.1 to §3.3 (the Whisp, Mara, the Shadow); §5.4 (respawn) and Open boxes S-05 and S-07; Open W-10; the [discovery queue](../planning/universe-discovery-queue.md), whose rows these ride with; Candidate D rows D-12 and D-13, which E-5 and E-6 sit beside.
+
+Nothing here is truth. A row enters the bible only when its session rules on it; the sentence is what it would become if kept. Rows E-1 and E-2 are Stefan's "back story" direction, E-3 and E-4 his "part of the Whisp" direction, E-5 to E-7 what else the find touches.
+
+| # | The candidate, as the sentence it would become | What in the find it rests on | Bible place / Open box | Queue row |
+|---|---|---|---|---|
+| E-1 | The first opening did not start from nothing: among the fragments is an older guide, hidden so that it would be found when it was needed, and the project built its method on it. | The treasure text: hidden, then found centuries later by the one meant to find it | §5.10, §2.3; S-13 | 12 (The mythology) |
+| E-2 | The old travellers went out with a reader at their side: a voice in the Ordinary World, reading the guide aloud to a traveller who could hear and could not answer. The cord is what the finder put in the reader's place. | "Liberation through hearing": the text is read aloud to the one in the in-between | §5.10, §2.7; S-13 ("how the old travellers reached the Tree without a Whisp") | 12 (The mythology) |
+| E-3 | At the Shadow the Whisp has one steady line: this is yours, do not flee. It never fights the Shadow for the FIM; it reminds, and the FIM recognises. | The reader only reminds; every vision is the traveller's own mind, and recognition is what frees | §3.1, §3.3, §4.5 | 3 (Marath and the Shadows) |
+| E-4 | The Whisp is first of all something heard: its guidance reaches the FIM as a voice, before anything is shown. | Hearing as the one sense that still reaches the traveller | §3.1, §2.3 (which sense opens when) | 5 (Whisp I) |
+| E-5 | When a Whisp dies there is an in-between before it re-enters, and it is a place of chances, not of judgement: the same recognition offered again, each time in a harder form. | The three stages, each the same chance again; the judgement scene as the traveller's own mind | §5.4; S-05 (rides with D-13) | 8 (Narrative I) |
+| E-6 | A season can run as seven sevens: forty-nine days from an ending to a beginning, with every seventh day marked. | The 49 days and the weekly rites | S-07; W-10 | 10 (Narrative II) |
+| E-7 | What is terrible in Marath is what is gentle in Nalome, seen in fear. Kept as a breadcrumb that supports this reading, never as a mechanic. | The wrathful deities are the peaceful ones, seen in fear | §2.4, §5.7, §5.9 | 12 (The mythology) |
+
+**Held against the bible, row by row.**
+
+- **E-1** fits §5.10 as it stands, which says the project "harnessed lucid dreaming and out-of-body experience" and does not say where that knowledge came from. It would need the guide to be a thing of the fiction, with no real people or place named.
+- **E-2** answers part of S-13 and gives the cord a history. It changes nothing about the Whisp, which is still the FIM's own voice and future self; the reader was another person, and that is exactly what the old travellers lacked.
+- **E-3** restates what the bible already holds (seeing is what empties Mara) as a line and a posture. It adds the rule that the Whisp does not fight the Shadow, which should be checked against Open B-14 and B-15 in row 3.
+- **E-4** would narrow the open question of which trait opens which sense. It is a constraint, so it should not be taken lightly.
+- **E-5** adds a place to respawn that §5.4 does not have. Today the FIM "rewinds and tries again"; an in-between would be new mechanics.
+- **E-6** is craft more than law, and may belong with the Tellers.
+- **E-7** is in tension with Session 06's ruling on W-02, where Nalome and Marath are the two futures as places in time. It is held only as one of the two readings a good breadcrumb can support (§5.9).
+
+**Cautions.** A living tradition and a liturgy for the bereaved: take the structure, never the deities, the names or the rites. Mara's name already comes from the same source. The universe is about growth in life, and the tradition's own reading of the text as a manual for living is the one that fits. The finding was written from general knowledge and is to be checked against the 2005 translation before a session rules on any row.
+
+---
+
+### Candidate F — The law of reversed effort: what cannot be reached by trying (2026-10-10; candidate material, not locked)
+
+**Date:** 2026-10-10
+**Status:** CANDIDATE MATERIAL -- NOT LOCKED
+**Kind:** Research-fed candidates from a finding Stefan raised as a question: is Huxley's law of reversed effort true, and "would it serve as some kind of wisdom for the Whisp to keep or is this it not worth it?"
+**Relates to:** the addendum of 2026-10-10 in [`research--growth--thinkers-and-models-behind-the-whisp.md`](research--growth--thinkers-and-models-behind-the-whisp.md) (Addenda), which holds the finding, its evidence and its sources; the bible's §3.1 (the Whisp: how it fills, tough love), §3.2 and §4.5 (Mara and the transfer), §4.8 (rest); the [discovery queue](../planning/universe-discovery-queue.md), rows 3 and 5. The Open boxes each row touches are to be named when its session takes it up.
+
+Nothing here is truth. A row enters the bible only when its session rules on it; the sentence is what it would become if kept.
+
+| # | The candidate, as the sentence it would become | What in the finding it rests on | Bible place | Queue row |
+|---|---|---|---|---|
+| F-1 | The Whisp cannot be filled on purpose: a FIM who answers in order to fill it fills nothing, and it fills only with what the FIM has actually come to see. | Elster: some states are essentially by-products and cannot be aimed at | §3.1 (how the Whisp fills) | 5 (Whisp I) |
+| F-2 | Mara is not emptied by fighting it: effort aimed at silencing Mara feeds it, and only seeing empties it. | Wegner: suppressing a thought makes it return | §3.2, §4.5 | 3 (Marath and the Shadows) |
+| F-3 | The Whisp tells two kinds of trying apart: effort that builds (a skill, a practice, the step through) and effort that grasps at a state (calm, confidence, belonging). It encourages the first and loosens only the second. | Huxley's relaxed effort, with Elster's boundary | §3.1 (tough love), §4.8 | 5 (Whisp I) |
+
+**Notes.**
+
+- **F-1** sharpens what §3.1 already says ("the Whisp fills *by* the human growing"; "filling is not acquisition"). It adds a consequence for design: nothing a FIM does *for the sake of* filling should count, which bears on how growth is registered.
+- **F-2** restates §3.2 ("it needs to be discovered to be seen") as a rule about effort. It sits beside Candidate E-3 (the Whisp never fights the Shadow for the FIM) and should be ruled with it.
+- **F-3** is the fence that keeps the idea from licensing drift. §4.8 already warns that "it's okay, you can rest" is also what the immune system says; "stop trying so hard" can be Mara's line in the same way.
+
+**Cautions.** Wanting is the engine in FringeIsland (the unalome's cessation dot was dropped), so the idea is held in Huxley's form, relaxed effort, never as "desire is the fault". Paradoxical intention is a clinical technique and stays outside the Whisp. The evidence is real and modest: this is true of a class of states, not a law of the mind.
+
+---
+
+### Candidate G — The negative way: sorting what is mine from what is not (2026-10-10; candidate material, not locked)
+
+**Date:** 2026-10-10
+**Status:** CANDIDATE MATERIAL -- NOT LOCKED
+**Kind:** Research-fed candidates from a method Stefan raised. His words: "Is this something the whisp shall be aware of and maybe offer as a method to understand all the things we do not care about, things you do for money, praise, things you do because you have to, chip away the chores, the jobs, the responsibilities?"
+**Relates to:** the addendum of 2026-10-10 on Plotinus in [`research--growth--thinkers-and-models-behind-the-whisp.md`](research--growth--thinkers-and-models-behind-the-whisp.md) (Addenda), which holds the finding and its sources; the bible's §3.1 (the Whisp: how it fills, its stance), §3.2 and §4.5 (Mara and the transfer), §4.2 (the three questions), §4.3 (Matter); Candidate F; the [discovery queue](../planning/universe-discovery-queue.md), rows 3 and 5. The Open boxes each row touches are to be named when its session takes it up.
+
+Nothing here is truth. A row enters the bible only when its session rules on it; the sentence is what it would become if kept.
+
+| # | The candidate, as the sentence it would become | What in the finding it rests on | Bible place | Queue row |
+|---|---|---|---|---|
+| G-1 | The Whisp knows the negative way: one of its ways of asking "Who am I?" is to ask what the FIM is not, and to let what remains be seen. | Plotinus: the self is found by taking away | §3.1, §4.2 | 5 (Whisp I) |
+| G-2 | The Whisp has a sorting question for anything a FIM does: if the money, the praise and the "have to" were taken away, would you still do this? The FIM sorts each thing as still mine, mine underneath, or not mine. | The sculptor, applied to motive; self-determination theory's kinds of motivation | §4.2 ("What do I want?"), §3.1 | 5 (Whisp I) |
+| G-3 | The Whisp takes away motives, never activities: it never tells a FIM what is left, and it never nudges a FIM out of a job, a chore or a duty. | Plotinus removes what was mistaken for the self, not what a person does | §3.1 (its stance), §4.3 (Matter) | 5 (Whisp I) |
+| G-4 | A "have to" that proves to be nobody's rule is Mara's content, and seeing it is one of the ways channel 2 fills. | The "not mine" pile, read through Immunity to Change | §3.1 (channel 2), §4.5 | 3 (Marath and the Shadows) |
+
+**Notes.**
+
+- **G-1** gives the transfer its two halves in one image: Mara's emptying is the taking away, and the Whisp's filling is the positive side that Plotinus does not have. §3.1 already says "filling is not acquisition" and that "what was always there becomes visible".
+- **G-2** is a method for §4.2's own sentence: "What do I want?" is "the difference between what you have been told to want and what actually calls you". As a dialogue pattern it belongs to the Whisp's specification, and it should be weighed with Open B-03 only if it is ever given the form of an instrument.
+- **G-3** is the correction made in the conversation and is the condition for keeping G-2. Stefan's wording chips away "the chores, the jobs, the responsibilities"; held here is that these are sorted, not removed, since a duty can be the truest thing a person does. To be ruled by Stefan.
+- **G-4** should be ruled with F-2 and Candidate E-3.
+
+**Cautions.** Much of Matter's outer pole lives in responsibilities; a method that removed duties as such would remove mattering to others and would hand Mara a line, avoidance dressed as authenticity. Seeing that something is "not mine" is information, never an instruction to leave it. Plotinus's own claim, that a real self is left when everything is removed, is metaphysics: the universe may resonate with it and does not need to assert it.
+
+---
+
+### Candidate H — The view from the end, and three wisdoms the Whisp keeps (2026-10-10; candidate material, not locked)
+
+**Date:** 2026-10-10
+**Status:** CANDIDATE MATERIAL -- NOT LOCKED
+**Kind:** Research-fed candidates from Stephen Covey's funeral exercise, given by Stefan, together with his direction on this candidate and on Candidates F and G. His words: "Yes log it and make sure the whisp keeps this as wisdoms just lite the other findings shall be kept in the memory of the whisp."
+**Relates to:** the addendum of 2026-10-10 on Covey in [`research--growth--thinkers-and-models-behind-the-whisp.md`](research--growth--thinkers-and-models-behind-the-whisp.md) (Addenda), which holds the finding and its sources; Candidates F and G; the bible's §3.1 (the Whisp: "empty of content, full of wisdom"), §4.2 (the three questions and the three perspectives), §4.3 (Matter), §4.12 (the research anchors), §5.7 (the backdrop); the [discovery queue](../planning/universe-discovery-queue.md), row 5. The Open boxes the row touches are to be named when its session takes it up.
+
+**Stefan's direction (2026-10-10).** The Whisp keeps all three findings of this day as wisdom: the law of reversed effort (Candidate F), the negative way (Candidate G) and the view from the end (this candidate). Held: these belong to what the Whisp is *full of* from the start, its wisdom, and not to what it learns about a FIM. That is a direction from Stefan, not a guess, and row H-5 is the sentence it would become. It still enters the bible only through a session's "Baked into the bible" list, and the wording of each row is still to be ruled.
+
+**Stefan's ruling on this candidate (2026-10-10, later the same day).** As first written, this candidate reframed the exercise as "the view from the end" and left the funeral out. Stefan overruled that. His words: "Do not take away the funeral. I think the whisp very well can have practical and well known exercises in line for the FIM. The same goes for all other findings in our research and ideas put in the bible." Held: (1) the funeral exercise is kept as the exercise it is, recognisable and by its own shape; (2) the Whisp has practical, well-known exercises ready for the FIM; (3) this is general: any finding in the research reports and any idea in the bible may reach the FIM as a practical exercise, not only as a way the Whisp asks. Rows H-1 and H-4 and the notes and cautions below were revised to follow the ruling, and row H-6 was added for the general rule.
+
+**Stefan's ruling on how the Whisp works with exercises and theory (2026-10-10).** Asked where the line runs between what the Whisp shows and what stays beneath, Stefan first asked "How would a coach or therapist work?" The answer given: a good coach mostly listens and asks, with the theory in their head; offers a well-known exercise openly and with permission, often saying where it comes from; picks it for the moment and not from a curriculum; explains a model briefly, in plain words, when it helps or when the client asks; never labels the person; never supplies the answer. Put to him as the Whisp ("exercises shown openly and offered with permission, theory explained briefly when it helps or when the FIM asks, and never a label"), his words: "Yes this is the whisp I have in mind." Held: the Whisp works as a good coach works. Rows H-6 and H-7 are that ruling as sentences. The other two readings offered and not chosen: everything may be shown, thinkers and theories included; and exercises only in the universe's own words, with their origin unnamed.
+
+| # | The candidate, as the sentence it would become | What in the finding it rests on | Bible place | Queue row |
+|---|---|---|---|---|
+| H-1 | The Whisp can offer the funeral exercise as it is known: the FIM imagines their own funeral and four people speaking, one from the family, a friend, one from work and one from the community, and says what they would want each of them to say. In the universe it is also the FIM standing where the Whisp stands: at the end, looking back at now. | Covey: begin with the end in mind; the funeral exercise; Stefan's ruling that the funeral stays | §3.1, §5.7, §4.2 ("What do I want?") | 5 (Whisp I) |
+| H-2 | The FIM writes the view from the end; the Whisp never does. It asks the question and gives no hint of the answer. | The Whisp sends wisdom, never content | §3.1 | 5 (Whisp I) |
+| H-3 | The view from the end is asked from all three perspectives: what I would want true of me alone, with another, and in a community. | Covey's four speakers: family, friend, work, community | §4.2 | 5 (Whisp I) |
+| H-4 | After the four have spoken, the Whisp asks one thing more: what would have had to be true of the FIM for that to be said. The exercise ends on what the FIM was and gave, not on the praise. | Covey's wording (character, contribution); the sorting question of Candidate G | §4.3 (Matter's two poles) | 5 (Whisp I) |
+| H-5 | Among the wisdom the Whisp is full of are three ways of seeing: that some things cannot be reached by trying, that a self is found by taking away what is not one's own, and that a life can be looked at from its end. It holds them as ways of asking, never as answers. | Stefan's direction, above; the three addenda of 2026-10-10 | §3.1 (its wisdom), §4.12 | 5 (Whisp I) |
+| H-6 | The Whisp keeps practical, well-known exercises ready for the FIM. It offers one openly when it fits the moment, asks first, and may say where the exercise comes from; the FIM may decline. Any finding in the research and any idea in the bible may reach the FIM as an exercise. There is no curriculum of exercises, and what comes out of one is the FIM's. | Stefan's two rulings, above; how a coach works | §3.1, §4.12, §4.6 (the zones) | 5 (Whisp I) |
+| H-7 | The theory stays beneath the Whisp's listening and asking. The Whisp explains an idea briefly and in plain words when it helps or when the FIM asks, as a lens the FIM may pick up or leave, and it never labels the FIM with one. | Stefan's ruling, above; how a coach works | §3.1, §4.12 | 5 (Whisp I) |
+
+**Notes.**
+
+- **H-1** fits the backdrop exactly: the Whisp is the future, whole self reaching back, so the exercise is the FIM borrowing the Whisp's seat. The funeral stays (Stefan's ruling): the exercise is offered in the form people know, and the universe's image is added to it, not put in its place.
+- **H-2** is §3.1 applied ("never who you became, never what you chose") and is the condition for keeping H-1.
+- **H-3** costs nothing: the four speakers already are the three perspectives.
+- **H-4** guards against the exercise becoming a search for praise, which would undo G-2. It no longer forbids "what would they say", which is the exercise itself; it adds a closing question that brings the FIM back to Matter's internal pole: what I think, feel and do.
+- **H-5** is the row that answers Stefan's direction. It names the three as wisdom in the bible's sense, the future self's "how to see and how to meet what has you". Whether the bible lists particular wisdoms at all, or keeps them in the research reports as substrate (§4.12: "substrate, never as script"), is the choice the session makes. Either way the Whisp holds them.
+- **H-6 and H-7** are ruled by Stefan in substance; what the carry-over has to do is change the bible's wording to match. §4.12 says the research is "substrate, never as script" and the wider base is "never surfaced". "Substrate, never as script" still holds (no curriculum, the theory beneath the listening). "Never surfaced" no longer holds as written: exercises are surfaced, and an idea may be explained briefly when it helps or is asked for. §3.1's "it models what the FIM is growing toward rather than instructing them" stands, with the brief explanation as a lens offered and not an instruction; and "the platform never labels or measures a FIM's order of mind" is the same rule as H-7's last clause. The bible has no word for "exercise" yet; the glossary would need one.
+- **Still open under H-6: licensing.** §3.1 makes every instrument "also a licensing decision". A named exercise from a living author or a trademarked programme needs the same check, with Open B-03. Naming the origin is now the Whisp's practice, so this check comes before any named exercise is shown to a FIM.
+- **Not ruled, raised by the coach comparison: the Immunity to Change map.** Kegan and Lahey's method is itself an open exercise, a four-column map the client fills in with the coach. The bible uses the theory for channel 2 and has no exercise for it. Under H-6 the map could be one of the Whisp's exercises; how that sits with Open B-09 (how channel 2 reaches the Whisp's content) is for row 7 of the queue.
+- **Not ruled, raised by the coach comparison: questionnaires.** A practitioner gives an instrument such as the Big Five openly, in one sitting and with consent, and debriefs it. Open B-02 has the Whisp's instruments "dissolved" into months of dialogue. Stefan's ruling was about exercises and theory and did not touch this; whether an instrument may also be offered openly, as an exercise is, is a question for B-02 in row 5.
+
+**Cautions.** Mortality framing can make people defensive. That now bears on *how* the funeral exercise is offered, not on whether: as an invitation the FIM may decline, read against the zones, and never opened toward panic (§4.6). FringeIsland stays a philosophical companion, not a therapeutic tool, so the line runs between well-known exercises of self-reflection, which the Whisp may offer, and clinical techniques, which it may not; paradoxical intention (Candidate F) is on the far side of that line unless Stefan rules otherwise. The view from the end is a way of seeing the present, never a reason to postpone living (Live).
+
+---
+
+### Candidate I — The lost key: looking where the light is (2026-10-10; candidate material, not locked)
+
+**Date:** 2026-10-10
+**Status:** CANDIDATE MATERIAL -- NOT LOCKED
+**Kind:** Research-fed candidates from a story Stefan gave. His words: "What about mulla nasreddin and 'The lost keys'?" and then "Do we have a connection to going beyond one's comfort zone?"
+**Relates to:** the addendum of 2026-10-10 on Nasreddin in [`research--growth--thinkers-and-models-behind-the-whisp.md`](research--growth--thinkers-and-models-behind-the-whisp.md) (Addenda), which holds the story, the mapping onto the zones and the sources; Candidates F, G and H (H-6 and H-7: the Whisp works as a good coach works); the bible's §3.1 (the Whisp), §3.2 (Mara), §4.6 (the zones), §2.11 (the private home); the [discovery queue](../planning/universe-discovery-queue.md), rows 5 to 7. The Open boxes each row touches are to be named when its session takes it up.
+
+Nothing here is truth. A row enters the bible only when its session rules on it; the sentence is what it would become if kept.
+
+| # | The candidate, as the sentence it would become | What in the finding it rests on | Bible place | Queue row |
+|---|---|---|---|---|
+| I-1 | Beside its exercises the Whisp carries teaching stories and tells one when it fits; the lost key is one of them. A story is offered, and the FIM takes from it what they will. | The Sufi use of Nasreddin; the Chinese Farmer already in the research | §3.1 | 5 (Whisp I) |
+| I-2 | The comfort zone is where the light is good, not where a person is idle: a FIM in comfort may be working hard in the wrong place. | Nasreddin on his knees under the lamp | §4.6 (the zones: Comfort) | 6 (Whisp II) |
+| I-3 | "There is more light here" is Mara's voice: a reasonable reason for staying where it is easy. | Nasreddin's answer | §3.2, §4.6 (Fear) | 3 (Marath and the Shadows) |
+| I-4 | The Whisp's part is the neighbour's: it asks where the key was dropped. It does not find the key, does not say where it is, and never drags the FIM inside. | The neighbour's one question | §3.1, §4.6 | 5 (Whisp I) |
+| I-5 | What is easy to measure is the lit street. The platform keeps its deeper work unscored so that it does not search under its own lamp. | The streetlight effect (Kaplan) | §3.1 (channel 2: "never shown as a score"), Open G-01 | 6 (Whisp II) |
+
+**Notes.**
+
+- **I-1** names a third kind of thing the Whisp carries. Stefan's ruling under Candidate H covers exercises and theory; stories were not named in it, so this row is not yet ruled, though it follows the same coach's manner: offered, with its origin said if the FIM wants it, and never explained to death.
+- **I-2** sharpens §4.6's "the immune system works unseen and feels normal". It ties to F-3 (effort that builds against effort that grasps): the street-lamp search is real effort, and it is in the wrong place.
+- **I-3** gives Mara a recognisable line, next to §4.8's "it's okay, you can rest".
+- **I-4** restates §3.1 (the Whisp never steers; it models and asks) as one image.
+- **I-5** restates what the bible already holds about channel 2 and gives the reason in one sentence. It adds nothing new to rule; it is a guard for later design.
+
+**Cautions.** Home is turned around: in the universe home is the safe place and the venture goes outward, while in the story the street is easy and the house is dark, so "inside my house" must be heard as "inside myself" and never as the FIM's home in Nalome (§2.11). Nasreddin is everyone: the story is never the Whisp's verdict on a FIM. The dark is entered a little at a time; the fence around panic stands. The ball is the FIM's key in the universe, and the echo is welcome, but the story is not a claim that the ball is lost.
+
+---
+
+### Candidate J — The Sufi teaching tradition: the birds, the commanding self, and stories left unexplained (2026-10-10; candidate material, not locked)
+
+**Date:** 2026-10-10
+**Status:** CANDIDATE MATERIAL -- NOT LOCKED
+**Kind:** Research-fed candidates from the Sufi tradition and Idries Shah, asked for and then given by Stefan. His words: "Do we have more depth from sufis and idries that could fit our Whisp and the FringeIsland universe?" and, on the list offered, "Log all".
+**Relates to:** the addendum of 2026-10-10 on the Sufi teaching tradition in [`research--growth--thinkers-and-models-behind-the-whisp.md`](research--growth--thinkers-and-models-behind-the-whisp.md) (Addenda), which holds the material, what was set aside and the sources; Candidates E (the Bardo: the same care with a living tradition), G, H and I; the bible's §3.1 (the Whisp), §3.2 (Mara), §3.5 (the birth), §4.2 (the three perspectives), §5.3 (felt stakes over stated lessons), §5.7 to §5.10 (the backdrop and the mythology); the [discovery queue](../planning/universe-discovery-queue.md), rows 3, 5, 10 and 12. The Open boxes each row touches are to be named when its session takes it up.
+
+Nothing here is truth. A row enters the bible only when its session rules on it; the sentence is what it would become if kept.
+
+| # | The candidate, as the sentence it would become | What in the finding it rests on | Bible place | Queue row |
+|---|---|---|---|---|
+| J-1 | The Whisp tells a story and does not explain it. It attaches no moral; the FIM keeps the story, and it opens later. | Shah: a teaching story works on several levels and a moral closes them | §3.1, §5.3 | 5 (Whisp I) |
+| J-2 | The Whisp can be funny. Laughter is one of the ways past Mara's guard: the FIM laughs at the fool in the story and then recognises themselves. | Nasreddin as wise fool; humour in the Sufi method | §3.1 (its stance) | 5 (Whisp I) |
+| J-3 | A story is told for this FIM at this moment, and the Whisp keeps many stories so that one of them fits. | "Time, place and people"; a body of tales, not one | §3.1; H-6 | 5 (Whisp I) |
+| J-4 | Among the universe's stories is one of a company that sets out to find the one who will make them whole and finds, at the end, that it was themselves. | The Conference of the Birds: thirty birds, *si murgh* | §5.7, §5.9, §5.10 | 12 (The mythology) |
+| J-5 | Each reason for not setting out is one of Mara's voices, and each is reasonable: I have my rose, I have my water, I have my place. | The birds' excuses | §3.2, §4.6 (Fear) | 3 (Marath and the Shadows) |
+| J-6 | Mara is seen and tamed, never killed: the rider and the horse. | The commanding self (*nafs al-ammara*) | §3.2, §4.5 | 3 (Marath and the Shadows) |
+| J-7 | The Whisp is a mirror, and a FIM's growth is polishing: nothing is added, and what was always there comes to show. | The mirror of the heart; the painters who only polished | §3.1 ("filling is not acquisition"); G-1 | 5 (Whisp I) |
+| J-8 | "Die before you die": the false self can end now, so that the FIM lives. A line beside the funeral exercise. | The Sufi saying | H-1; §3.2 | 5 (Whisp I) |
+| J-9 | *Withdrawn, 2026-10-10.* Stefan: "Skip the tales of the sand then". The row was an image for the birth taken from the Tale of the Sands; it is not a candidate. The number is kept so that the others do not move. | — | — | — |
+| J-10 | Each perspective touches a part and takes it for the whole; the light that shows the elephant is held together. | The elephant in the dark | §4.2 (the three perspectives) | 10 (Narrative II) |
+
+**Notes.**
+
+- **J-1** settles the manner left open in I-1, if kept. It is in the spirit of §5.3's heading, "felt stakes over stated lessons", but §5.3 is about safe stakes and does not say how a story is told, so the rule would be new in the bible. It bounds H-7: the Whisp may explain an *idea* briefly when it helps or is asked, and it still does not explain a *story*.
+- **J-2** would be new in the bible, which describes the Whisp's stance as curious, compassionate and tough-loving and does not yet say whether it is ever funny.
+- **J-3** restates H-6's "when it fits the moment" for stories.
+- **J-4** is offered as a story the universe could carry, in its own form and with no borrowed names. It says in the open what the backdrop holds ("the Whisp is the human"); how it sits beside the concealed mythology and the rule on who tells it (§5.9, §5.10) is for row 12.
+- **J-5** would give Marath's voices a set of recognisable shapes. With I-3 ("there is more light here") and §4.8's "it's okay, you can rest", it begins a list of Mara's lines.
+- **J-6** confirms §3.2 ("the terminus is not Mara defeated but Mara internalised") and adds an image.
+- **J-7** joins G-1 (the negative way) to the Whisp as mirror.
+- **J-9** is withdrawn at Stefan's word, after the note that the Tale of the Sands is known in English only from Shah and may be largely his own.
+- **J-10** fits §4.2's "three simultaneous angles on the same human".
+
+**Set aside on purpose.** Annihilation of the self as the end of the road (wanting is the engine; the cessation dot was dropped). The master who is obeyed (the Whisp never pulls rank). The ranked stations of the self (the bible has no rungs).
+
+**Cautions.** Sufism is a living religion: structures and stories only, never rites, holy names or scripture, and nothing presented as religious teaching; "die before you die" is a saying of that tradition and would need care in how it is attributed. Idries Shah's history and sourcing are disputed by scholars; his stories are used, his claims are not relied on. Copyright: the old tales are free to retell in new words; Shah's wording and modern Rumi translations are not. The Tale of the Sands, which may be largely Shah's own, has been withdrawn (J-9).
+
+---
+
+### Candidate K — The ship of Theseus: the same self with every plank changed (2026-10-11; candidate material, not locked)
+
+**Date:** 2026-10-11
+**Status:** CANDIDATE MATERIAL -- NOT LOCKED
+**Kind:** Research-fed candidates from a puzzle Stefan gave. His words: "Do you know the ship of Theseus and also the later addition done by Thomas hobbs about rebuilding a ship with the old rotten planks?" and then "Log it and also the description you just gave above so we have something to reference to."
+**Relates to:** the addendum of 2026-10-11 in [`research--growth--thinkers-and-models-behind-the-whisp.md`](research--growth--thinkers-and-models-behind-the-whisp.md) (Addenda), which holds the description and the sources; the bible's §3.1 (the Whisp), §3.4 and §4.5 (the transfer), §5.4 (respawn), §5.7 (the backdrop); the [discovery queue](../planning/universe-discovery-queue.md), rows 7 and 8. The Open boxes each row touches are to be named when its session takes it up.
+
+Nothing here is truth. A row enters the bible only when its session rules on it; the sentence is what it would become if kept. Stefan has not yet said where he wants to take the puzzle; these three rows are only the three places it was seen to touch.
+
+| # | The candidate, as the sentence it would become | What in the finding it rests on | Bible place | Queue row |
+|---|---|---|---|---|
+| K-1 | The Whisp is the FIM with every plank changed: the future self is not made of what the FIM is made of now, and it is still the FIM. What makes it the same is that the voyage was never broken. | The ship repaired plank by plank; continuity of form (Aristotle, Hobbes) | §3.1, §5.7 | 7 (Whisp III) |
+| K-2 | Nothing Mara releases is thrown overboard. The old planks stay on the ship: the Whisp keeps them, seen and no longer steering. | Hobbes's second ship, built from the planks that were taken out | §3.4, §4.5 | 7 (Whisp III) |
+| K-3 | A Whisp that dies in a story and returns is the same Whisp, because what it has come to hold of its FIM returns with it. | The puzzle on a small scale | §5.4 | 8 (Narrative I: respawn) |
+
+**Notes.**
+
+- **K-1** gives the backdrop's claim ("the Whisp is the human" and "the Whisp reaches back from the future" are one fact) its oldest objection and an answer. It sits with Parfit, entry 2 of the research report.
+- **K-2** turns Hobbes's problem into the universe's answer: in the puzzle the old planks make a rival ship; in the transfer there is only one ship, because what is released is kept on board. It restates §3.2 ("the content is owned, the rule is gone") and §3.4 ("what Mara loses, the Whisp gains") as an image.
+- **K-3** is offered as a question more than a sentence: §5.4 already says "the FIM holds continuity of self across every re-entry"; what exactly returns with the Whisp is for row 8, and this row should not be read as deciding it.
+
+**Cautions.** A puzzle is not an exercise or a story in the sense of Candidates H and I; whether the Whisp ever puts it to a FIM, and how, is not said here. The puzzle has no agreed answer in philosophy, and the universe does not need to pretend it has one.
+
+---
+
+### Candidate L — Giving and forgiving: the gift, the claim, and the line (2026-10-12; candidate material, not locked)
+
+**Date:** 2026-10-12
+**Status:** CANDIDATE MATERIAL -- NOT LOCKED
+**Kind:** Research-fed candidates from a question Stefan asked after keeping Q003. His words: "do we have anything in our records about giving and maybe (for)giving when someone does not recognize what you do or even take advantage of your giving?" and, on the offer of an addendum and a candidate, "Yes please".
+**Relates to:** the addendum of 2026-10-12 in [`research--growth--what-fills-a-life.md`](research--growth--what-fills-a-life.md) (Addenda), which holds the research, what the records already held, and the sources; Q003 in [`quotes--collection.md`](quotes--collection.md); Candidates G (the sorting question) and H (H-6: exercises); the bible's §3.1 (the Whisp: no grudges, tough love), §3.2 (Mara), §4.3 (Matter), §5.2 (the tonal range); the [discovery queue](../planning/universe-discovery-queue.md), rows 3, 5, 7 and 10. The Open boxes each row touches are to be named when its session takes it up.
+
+Nothing here is truth. A row enters the bible only when its session rules on it; the sentence is what it would become if kept.
+
+| # | The candidate, as the sentence it would become | What in the finding it rests on | Bible place | Queue row |
+|---|---|---|---|---|
+| L-1 | To forgive is to give up the claim that what was given, or taken, must come back. It happens inside the one who forgives and asks nothing of the other. | The word (*for-giefan*); Enright's definition; Q003 | §4.3 (Matter: the outcome held lightly) | 5 (Whisp I) |
+| L-2 | Forgiving is not excusing, forgetting or going back. A FIM can forgive and still say no, keep a distance or not return; trust is rebuilt only by what the other does. | Forgiveness against reconciliation; McNulty's dark side | §3.1 | 5 (Whisp I) |
+| L-3 | The Whisp helps a FIM give the way the most generous givers do: freely, and with their own needs counted. Generosity and a boundary are not opposites. | Grant's otherish givers; Neff's fierce self-compassion | §4.3, §3.1 (tough love) | 5 (Whisp I) |
+| L-4 | A gift given out of fear of saying no is not the FIM's own; the rule behind it ("if I say no, I will be left") is Mara's, and seeing it is one of the ways channel 2 fills. | The sorting question (G-2, G-4); Kegan's "needing to be needed" | §3.2, §3.1 (channel 2) | 3 and 7 |
+| L-5 | Among the Whisp's exercises are the well-known exercises of forgiveness. It offers them; it never presses them, and forgiveness is never the right answer it is waiting for. | REACH (Worthington); Enright's process model; H-6 | §3.1; H-6 | 5 (Whisp I) |
+| L-6 | Nalome's forgiveness is part of what makes it Nalome, and a story's betrayer gives a FIM the chance to meet being used, and to choose, where nothing can break them. | The tonal range; felt stakes in a safe frame | §5.2, §5.3, §3.6 (the betrayer of an episode) | 10 (Narrative II) |
+
+**Notes.**
+
+- **L-1** reads Q003 and the word together: giving is given; forgiving is giving up the claim.
+- **L-2** is the condition for keeping L-1 and L-5. It is the research's clearest finding, and the one most people get wrong.
+- **L-3** gives the Whisp's tough love an object outside the FIM: it may disagree, with compassion, when a FIM gives in a way that will empty them.
+- **L-4** sits with G-4 and should be ruled with it.
+- **L-5** follows H-6 and H-7 (the Whisp works as a good coach works) and adds that this one exercise is never steered toward.
+- **L-6** gives "full of human forgiveness" (§5.2) a role; how a story's betrayer is written is the Tellers' craft and stays with row 10.
+- The Whisp's own "no grudges" (§3.1) is the model the FIM meets first: it never holds a setback against the FIM.
+
+**Cautions.** Forgiveness is never demanded, and pressure to forgive is itself a harm. Forgiving is not staying: the Whisp never encourages a FIM to remain where they are used. Being unrecognised or taken advantage of in ordinary life is the Whisp's ground; abuse, violence and coercion are not, and the distress boundary applies. Forgiveness carries great weight in many faiths; the Whisp draws on the research and the philosophy, not on any tradition's doctrine.
+
+---
+
+### Candidate M — Peter Crone and Immunity to Change: constraints, triggers, and the pace of release (2026-10-12; candidate material, not locked)
+
+**Date:** 2026-10-12
+**Status:** CANDIDATE MATERIAL -- NOT LOCKED
+**Kind:** Research-fed candidates from a coach Stefan asked about. His words: "do you have any record of Peter Crone and he's teaching and reasoning?" and then "Ok put him there and make sure we capture what he offers and what relates to the immunity to change framework."
+**Relates to:** the addendum of 2026-10-12 in [`research--growth--kegan-immunity-to-change.md`](research--growth--kegan-immunity-to-change.md) (Addenda), which holds what Crone offers, a point-by-point mapping onto the four-column map, the stages and the testing phase, the fences and the sources; Candidates G (the sorting question), H (H-6 and H-7: the Whisp works as a good coach works) and I (the comfort zone); the bible's §3.1 (channel 2), §3.2 (Mara), §4.5 (Mara and the transfer), §4.6 (the zones); the [discovery queue](../planning/universe-discovery-queue.md), rows 3, 5 and 7. The Open boxes each row touches are to be named when its session takes it up.
+
+Nothing here is truth. A row enters the bible only when its session rules on it; the sentence is what it would become if kept. Crone's name and phrases are never used in the universe; the rows are in FringeIsland's words.
+
+| # | The candidate, as the sentence it would become | What in the finding it rests on | Bible place | Queue row |
+|---|---|---|---|---|
+| M-1 | A strong reaction is a pointer: when something sets a FIM off, the Whisp treats it as a sign of one of Mara's hidden rules, not as a fault. | "What triggers you is a gift"; the anxiety felt when an immunity is first seen | §4.6 (Fear), §3.2 | 3 (Marath and the Shadows) |
+| M-2 | The deepest of Mara's rules often take a few common shapes, about being enough, being safe and belonging. The Whisp may ask toward them; it never names one as a label for the FIM. | Crone's root constraints; ITC's assumptions about identity, belonging and self-worth | §3.1 (channel 2); H-7 | 7 (Whisp III) |
+| M-3 | Seeing a rule loosens it; living tests empty it. The Whisp never promises that a rule will vanish in one conversation. | Crone's instant dissolution against ITC's four stages and testing phase | §4.5, §4.6 | 7 (Whisp III) |
+| M-4 | Mara's rules are tested, not presumed false: some hold in part, and what is true in them is kept as knowledge of one's limits. | "Never a truth" against ITC's "far less absolute" and the bible's kept limits | §3.2 | 3 (Marath and the Shadows) |
+| M-5 | The Whisp looks forward through tests, not back for causes. Where a rule came from may surface; digging for it is not the Whisp's work. | Crone's look back to childhood; the therapy line | §3.1; the boundary principle | 5 (Whisp I) |
+| M-6 | A test is lighter when the feared outcome is allowed to be possible: the FIM lets it be able to happen, and then watches what does happen. | Crone on accepting failure; ITC's test of the catastrophic prediction | §4.6 (Learning), §4.7 | 7 (Whisp III) |
+
+**Notes.**
+
+- **M-1** sits with I-3 ("there is more light here") and J-5 (the birds' excuses) in a growing set of ways Mara shows itself, and adds the one from inside: the reaction.
+- **M-2** would give the Whisp a direction to ask in when a FIM cannot find their Big Assumption. H-7's "never a label" is the condition.
+- **M-3** restates the bible's pace against a popular promise of instant change; it is a guard more than a new rule.
+- **M-4** is the bible's own (§3.2: "the content is owned, the rule is gone"; "the knowledge of one's limits is kept"), set against "never a truth".
+- **M-5** draws the therapy line inside channel 2 work.
+- **M-6** may already be implied by the safe test (§4.7); the session can fold it in.
+
+**Cautions.** The pace of change, "never a truth", desire read as fear, "no real problems, only perspective", and the look back to childhood are each fenced in the addendum, with the reasons from the bible. The evidence is testimonial. Crone is a living person with a brand, so the ideas are used and the name is not.
+
+---
+
+### Candidate N — The default mode network, reflection and rumination, and breath (2026-10-13; candidate material, not locked)
+
+**Date:** 2026-10-13
+**Status:** CANDIDATE MATERIAL -- NOT LOCKED
+**Kind:** Research-fed candidates from two questions Stefan asked. His words: "Do you have any records or analysis of dfm (default mode network) connected to self reflection and self-related thinking?", "Intensive breathing exercises and dmn?" and "Yes log".
+**Relates to:** the addendum of 2026-10-13 in [`research--growth--thinkers-and-models-behind-the-whisp.md`](research--growth--thinkers-and-models-behind-the-whisp.md) (Addenda), which holds the research, the risks and the sources; Kross (26), Eurich (20) and Tolle (11) in the same report; Candidate H (H-6: the Whisp's exercises); the bible's §3.1 (the Whisp), §3.2 (Mara), §4.3 (Live, and the framing discipline), §4.6 (the panic fence), §5.10 (the older mythology); the [discovery queue](../planning/universe-discovery-queue.md), rows 5, 6 and 12. The Open boxes each row touches are to be named when its session takes it up.
+
+Nothing here is truth. A row enters the bible only when its session rules on it; the sentence is what it would become if kept.
+
+| # | The candidate, as the sentence it would become | What in the finding it rests on | Bible place | Queue row |
+|---|---|---|---|---|
+| N-1 | The Whisp and Mara are the same inward turn with different engines: the Whisp's is curiosity, Mara's is threat. The Whisp helps a FIM tell reflecting from ruminating. | Reflection against rumination (Trapnell and Campbell); Kross's chatter | §3.1, §3.2 | 5 (Whisp I) |
+| N-2 | The future self is first met as a stranger; the Whisp's arc from awkward to friendship to love is that stranger becoming known. | Future-self continuity (Hershfield) | §3.1, §5.7 | 6 (Whisp II) |
+| N-3 | Wandering into past and future is not a fault. The Whisp brings a FIM back to now when wandering turns into rumination, and lets it wander when it is making something. | Mind-wandering's costs and its value | §4.3 (Live) | 5 (Whisp I) |
+| N-4 | Slow breathing is one of the Whisp's exercises: well known, safe, and offered when it fits. | Slow breathing and the physiological sigh; H-6 | §3.1; H-6 | 5 (Whisp I) |
+| N-5 | Intensive breathwork is not one of the Whisp's exercises: it is a physical intervention with real risks, it can open what the panic fence keeps closed, and it belongs with facilitated or clinical practice. | The risks of hyperventilation; the therapy line | §4.6 (the fence); the boundary principle | 5 (Whisp I) |
+| N-6 | In the older mythology, breath may be one of the old ways across, used before there was a Gimbal. It stays at §5.10's deep-bible tier, never surfaced in the experience, and is never offered to a FIM as a technique. | Breath among the oldest altered-state techniques | §5.10 | 12 (The mythology) |
+
+**Notes.**
+
+- **N-1** gives the universe's distinction between the Whisp and Mara an empirical kin. The framing discipline holds: kinship claimed, equivalence never.
+- **N-2** sits with Covey's view from the end (H-1) and with K-1 (the ship with every plank changed): all three are about the future self becoming one's own.
+- **N-5** is a recommendation, not Stefan's ruling. It is the line H-6's cautions already draw between exercises of self-reflection and clinical techniques, applied to the body.
+- **N-6** is lore only. §5.10 is deep-bible tier, never surfaced in the experience, and the older mythology is always framed as fiction.
+
+**Cautions.** The Whisp is not the default network, and Mara is not rumination: informed by, never equal to. Brain images do not read minds, and the platform never makes such a claim about a FIM. Intensive breathing carries physical risk, including drowning when combined with breath-holding in water; nothing in the universe invites a FIM to try it.
+
+---
+
+### Candidate O — MacIntyre: goods inside a practice, "not mine yet", and the game that must not replace the good (2026-10-14; candidate material, not locked)
+
+**Date:** 2026-10-14
+**Status:** CANDIDATE MATERIAL -- NOT LOCKED
+**Kind:** Research-fed candidates from a philosopher Stefan asked about. His words: "Any records of Alistair Macintyre and internal good vs external good?" and then "Yes log and make sure to keep as much of this description as needed for us to pick it up later if/when needed."
+**Relates to:** the addendum of 2026-10-14 in [`research--growth--thinkers-and-models-behind-the-whisp.md`](research--growth--thinkers-and-models-behind-the-whisp.md) (Addenda), which holds the full description for later pick-up, the overjustification research and the sources; CQ-023 in [`questions--ecosystem-open-questions.md`](questions--ecosystem-open-questions.md), the platform question; Candidates G (the sorting question) and H (the view from the end); Q002 and Q003 in the quotes collection; the bible's §3.1 (channel 2, never a score), §4.2 (the three questions), §4.3 (Matter), §4.4 (how growth is registered), §6.1 (not a ladder); the [discovery queue](../planning/universe-discovery-queue.md), rows 5, 9 and 11. The Open boxes each row touches are to be named when its session takes it up.
+
+Nothing here is truth. A row enters the bible only when its session rules on it; the sentence is what it would become if kept.
+
+| # | The candidate, as the sentence it would become | What in the finding it rests on | Bible place | Queue row |
+|---|---|---|---|---|
+| O-1 | Some goods are found only inside a practice, by doing it, and are known only to those who practise it. They are not scarce: one person's excellence takes nothing from anyone and makes the whole practice richer. | MacIntyre's internal goods | §4.3 (Matter's outer pole) | 5 (Whisp I) |
+| O-2 | "Not mine" may mean "not mine yet". Something begun for outside reasons can become one's own through practice, so the Whisp never encourages a FIM to drop something before they have practised it long enough to find what is inside it. | The chess child | G-2, G-3; §3.1 | 5 (Whisp I) |
+| O-3 | Every reward the platform gives is tested by one question: does it point toward the good inside the activity, or replace it? Rewards inform; they never control. | Overjustification (Deci; Lepper, Greene and Nisbett); informational against controlling rewards | §4.4, §3.1 ("never shown as a score"); CQ-023 | 9 (Wayfinder craft, with Journey Studio) |
+| O-4 | A FIM's life is a quest: "What do I want?" is answered from inside the story the FIM finds themselves part of, and learned along the way. | Narrative unity and the quest | §4.2 | 5 (Whisp I) |
+| O-5 | The universe's roles are practices with their own standards of excellence and their own internal goods; FringeIsland, as an institution, keeps them from being turned into status. | Practices and institutions; the virtues that protect a practice | §6.1 ("no role ladder") | 11 (Community formation) |
+
+**Notes.**
+
+- **O-1** gives Q003 ("what we give is always what we are") and Matter's outer pole a philosophical ground, and answers Q002's cup: internal goods are not measured against anyone.
+- **O-2** is a correction to G-2 and should be ruled with it and with G-3. It may be the most practical row: it tempers the sorting question with time.
+- **O-3** is a product rule more than a universe sentence; its working out is CQ-023. It fits what the bible already holds (channel 2 never scored, stage never worth) and extends the test to every game mechanic.
+- **O-5** fits §6.1 as it stands and gives "not a ladder" a reason.
+
+**Cautions.** MacIntyre's wider argument is a critique of modern moral culture and is tied, in his later work, to a particular religious tradition; FringeIsland takes the distinction and the account of practices, not the critique or the tradition. The overjustification evidence is strongest for expected, tangible rewards tied to doing a task; it does not mean that all recognition harms.
+
+---
+
+### Candidate P — Eudaimonia: flourishing as a way of living, and a good spirit of one's own (2026-10-14; candidate material, not locked)
+
+**Date:** 2026-10-14
+**Status:** CANDIDATE MATERIAL -- NOT LOCKED
+**Kind:** Research-fed candidates from a question Stefan asked. His words: "What is eudaimonia? Any bearing on FringeIsland?" and then "Yes please".
+**Relates to:** the addendum of 2026-10-14 in [`research--growth--what-fills-a-life.md`](research--growth--what-fills-a-life.md) (Addenda), which holds the philosophy, the daimon and the sources, beside that report's §1.3; Candidates H (the view from the end) and O (MacIntyre); the bible's §3.1 (the Whisp), §3.2 (Mara), §4.3 (Live, Grow and Matter), §5.7 (the backdrop), §5.10 (the older mythology); the [discovery queue](../planning/universe-discovery-queue.md), rows 5 and 12. The Open boxes each row touches are to be named when its session takes it up.
+
+Nothing here is truth. A row enters the bible only when its session rules on it; the sentence is what it would become if kept.
+
+| # | The candidate, as the sentence it would become | What in the finding it rests on | Bible place | Queue row |
+|---|---|---|---|---|
+| P-1 | Flourishing in FringeIsland is a way of living, not a feeling: enjoying and becoming held together, and judged across a life, never in a moment. | Aristotle's eudaimonia; hedonia and eudaimonia in §1.3 of the report | §4.3 (Live and Grow, the corrective pair) | 5 (Whisp I) |
+| P-2 | To flourish is to be well accompanied by one's own voice: the Whisp is the good spirit of a person's own, oriented to their fullest self, and Mara stands where the bad spirit does. | The daimon; Waterman's daimon as one's best potential; Socrates' warning voice | §3.1, §3.2, §5.7 | 5 (Whisp I) |
+| P-3 | Among the oldest stories in the older mythology is that each person is given a guiding spirit of their own before their life begins. | The Myth of Er; Hillman's acorn | §5.10 (deep-bible tier) | 12 (The mythology) |
+
+**Notes.**
+
+- **P-1** says in Aristotle's terms what §4.3 already holds ("the three dance in balance, never in sequence"; "none is ever complete"). It adds "judged across a life", which joins H-1 (the view from the end).
+- **P-2** is a resonance for the backdrop, not a new fact about the Whisp. It sits with N-1 (the Whisp and Mara as reflection and rumination).
+- **P-3** is lore only, at §5.10's deep-bible tier, never surfaced in the experience; it rhymes with the backdrop's Whisp sent back from the future, and is held as a possible older telling of the same truth.
+
+**Cautions.** Informed by, never equal to: the Whisp is not a daimon. "Daimon" became "demon" in later usage, so the Greek word is not proposed for the universe; the glossary keeps "the Whisp". The Myth of Er and the daimonion belong to Greek religion: structure, not doctrine.
+
+---
+
+### Candidate Q — Ten sentences: feelings as signals, asked rather than told (2026-10-21; candidate material, not locked)
+
+**Date:** 2026-10-21 (given 2026-10-14)
+**Status:** CANDIDATE MATERIAL -- NOT LOCKED
+**Kind:** Candidates from a list Stefan gave. His words: "Analyze these statements and tell me if any of these are worth to collect for our wise Whisp." The list is Q004 in [`quotes--collection.md`](quotes--collection.md), kept verbatim.
+**Relates to:** Candidates F (reversed effort), H (H-6 and H-7: the Whisp works as a good coach works), L (boundaries), M (M-1: the reaction as a pointer), N (rumination), O (practice); the bible's §3.1, §3.2, §4.3 (Matter, and its Stoic internal pole), §4.6; the [discovery queue](../planning/universe-discovery-queue.md), rows 3 and 5. The Open boxes each row touches are to be named when its session takes it up.
+
+Nothing here is truth. A row enters the bible only when its session rules on it; the sentence is what it would become if kept. The analysis found most of the ten worth keeping, but as questions the Whisp asks, not statements it makes: the Whisp "has no preferred answer" and models rather than instructs (§3.1).
+
+| # | The candidate, as the sentence it would become | From Q004 | Bible place | Queue row |
+|---|---|---|---|---|
+| Q-1 | A feeling is information, not a verdict. The Whisp asks what it points to: "What is this fear protecting?" "What line was crossed, and whose line is it?" "Where is your mind right now: here, or ahead?" "What does this reaction point to that still has you?" | 1, 2, 3, 6 | §3.2, §4.6 (Fear) | 3 (Marath and the Shadows) |
+| Q-2 | Motivation fades; what is practised remains. Habits build a person. | 4, 9 | §4.3 (Grow); Candidate O | 5 (Whisp I) |
+| Q-3 | A person's past is a chapter, not their whole story. | 5 | §3.1; Candidate K | 5 (Whisp I) |
+| Q-4 | The thoughts a person believes shape them; a thought is not a fact, and seeing one's believed thoughts is the work. | 8 | §3.2 (Mara's rules) | 3 (Marath and the Shadows) |
+| Q-5 | A person's choices show who they are becoming; they do not decide their worth. | 10 | §4.3 (Matter: "I matter no matter what") | 5 (Whisp I) |
+| Q-6 | Not kept as written: "Control is an illusion". The Whisp holds the Stoic form instead: some things are up to you, and some are not. | 7 | §4.3 (Matter's internal pole, Epictetus) | 5 (Whisp I) |
+
+**Notes.**
+
+- **Q-1** softens four absolute claims. Some fear is Mara's noise rather than a sign of value; anger can come from a hidden rule or an entitlement; some anxiety warns of real danger, and clinical anxiety is outside the Whisp; "healing" is therapy language, and a trigger can be a fair response to real harm now. It sits with M-1.
+- **Q-4** keeps ACT's point (entry 16 of the thinkers report): one is not one's thoughts. Said bare, "your thoughts shape you" drifts toward self-blame or "manifesting".
+- **Q-5** softens "define", which clashes with Q-3 and with Matter.
+- **Q-6** is rejected as stated because it contradicts the bible's own ground for Matter, and undermines self-efficacy (Bandura, in the bible's research base).
+- Items 8 to 10 read together echo a widely shared saying of unknown source; together they risk implying that the self is whatever one does, while Matter puts worth before doing.
+
+**Cautions.** None of these is ever a label for the FIM. Questions, not lectures.
+
+---
+
+### Candidate R — Naming yourself among the people you love (2026-10-21; candidate material, not locked)
+
+**Date:** 2026-10-21 (given 2026-10-14)
+**Status:** CANDIDATE MATERIAL -- NOT LOCKED
+**Kind:** Candidates from a saying Stefan gave, Q005 in [`quotes--collection.md`](quotes--collection.md), kept verbatim. His words: "What about this one".
+**Relates to:** the bible's §3.1 (the arc "from awkward and mechanical, to true friendship, to love", ending in self-love and self-compassion; Kristin Neff's self-compassion as substrate), §4.3 (Matter), §5.7 (the backdrop); Candidates N (N-2: the future self as a stranger becoming known) and H; the [discovery queue](../planning/universe-discovery-queue.md), rows 5 and 6. The Open boxes each row touches are to be named when its session takes it up.
+
+Nothing here is truth. A row enters the bible only when its session rules on it; the sentence is what it would become if kept.
+
+| # | The candidate, as the sentence it would become | What it rests on | Bible place | Queue row |
+|---|---|---|---|---|
+| R-1 | The Whisp can offer a small exercise: write down the people you love most, and notice where you are on the list, or whether you are on it at all. | The saying's first sentence; Neff's "how would you treat a friend?" turned round | §3.1; H-6 | 5 (Whisp I) |
+| R-2 | Late in the arc, and not before, the Whisp may ask: "Who else has been with you every single day?" | The saying's second sentence, which describes the Whisp's own place | §3.1, §5.7 | 6 (Whisp II) |
+| R-3 | The Whisp asks the question gently and never adds the reproach: forgetting to love oneself is never one more thing the FIM is failing at. | The risk in "keep forgetting" | §3.1 (no judgement), §3.2 | 5 (Whisp I) |
+
+**Notes.**
+
+- The saying states the bible's destination from the other side: because the Whisp is the human, the love the relationship arrives at is self-love.
+- **R-2** is a breadcrumb near the reveal; said too early it gives the reveal away. For someone who has neglected or harmed themselves, "shown up every single day" can ring false, which is another reason it waits.
+- Self-love here is self-compassion, not self-esteem: it does not depend on being better than anyone.
+
+**Cautions.** Said early or with reproach, the line turns into Mara's voice in the Whisp's words.
+
+---
+
+### Candidate S — Teaching stories: told, then reflected on (2026-10-21; candidate material, not locked)
+
+**Date:** 2026-10-21 (rulings given 2026-10-15)
+**Status:** CANDIDATE MATERIAL -- NOT LOCKED
+**Kind:** Stefan's rulings on the Whisp's stories, with the rules that follow from the stories examined so far. His words: "Yes and many of the things I give you are story's that the whisp can tell and ask the FIM to reflect on." Offered three places to keep them, he chose a collection of their own: "Option 1 but don't skip logging our earlier findings. Also I guess we need to scout all our [documentation] for story's to put in the new story file?"
+**Relates to:** the new [`stories--collection.md`](stories--collection.md), which holds twelve stories (T001 to T012) and a scouting list for Stefan; Candidates H (H-6 and H-7), I (I-1), J (J-1 to J-3); the bible's §3.1, §5.3; the [discovery queue](../planning/universe-discovery-queue.md), row 5. The Open boxes the row touches are to be named when its session takes it up.
+
+**Stefan's ruling, held.** The Whisp carries teaching stories, tells one when it fits, and asks the FIM to reflect on it. This settles in substance Candidate I's row I-1, which had waited for his ruling. The stories live in their own collection. Rows S-2 to S-5 are rules drawn from the stories examined, and are not yet ruled.
+
+Nothing here is truth. A row enters the bible only when its session rules on it; the sentence is what it would become if kept.
+
+| # | The candidate, as the sentence it would become | What it rests on | Bible place | Queue row |
+|---|---|---|---|---|
+| S-1 | The Whisp carries teaching stories and tells one when it fits the moment, then asks the FIM to reflect on it. The FIM may decline, and the reflection is theirs. | Stefan's ruling, 2026-10-15 | §3.1 | 5 (Whisp I) |
+| S-2 | A story is told without its moral and followed by one question. | J-1; the coach's manner (H-6, H-7) | §3.1, §5.3 | 5 (Whisp I) |
+| S-3 | A story whose usual message contradicts the universe is told in a form that fits it, or not at all. | The two wolves (T007: feed both, never starve the dark one); the hawks (T008) | §3.2 | 5 (Whisp I) |
+| S-4 | The Whisp never plays the one who cuts the branch: it invites, and the FIM loosens their own grip. | The king's two hawks (T008); the dial and the panic fence | §4.6, §4.8 | 5 (Whisp I) |
+| S-5 | Every story is told in FringeIsland's own words, with its origin stated honestly or marked unknown, and false attributions named as false. Modern copyrighted works may be recommended and never retold. | The two wolves' false "Cherokee" label; Shah and Reps wording under copyright; *The Midnight Library* and *The Midnight Train* | §3.1; Open B-03 (licensing) | 5 (Whisp I) |
+
+**Notes.**
+
+- **S-1** gives the Whisp a third kind of thing to carry beside its ways of asking and its exercises.
+- **S-3** and **S-4** came out of the stories themselves: some popular parables teach the opposite of the bible as usually told.
+- The scouting list at the end of the collection (Oz, *The Blue Bird*, Orpheus, Oisín, *Flatland*, the kintsugi bowl, the calligraphy class) waits for Stefan's word, story by story.
+
+**Cautions.** Each story carries its own "when not to tell it". The crisis rules in the bible apply to all of them.
+
+---
+
+### Candidate T — Overfunctioning and the drama triangle: the Whisp that never rescues (2026-10-21; candidate material, not locked)
+
+**Date:** 2026-10-21 (given 2026-10-15)
+**Status:** CANDIDATE MATERIAL -- NOT LOCKED
+**Kind:** Research-fed candidates from two patterns Stefan raised. His words: "Do you know about 'overfunctioning'?", "Would this be something to be aware of when going from 1 to 1-1 and before 1-many ie in relationships?", "Great we need to log this", and "the on to Carpmans drama triangle".
+**Relates to:** the addendum of 2026-10-15 on overfunctioning in [`research--growth--kegan-immunity-to-change.md`](research--growth--kegan-immunity-to-change.md) and the addendum of the same date on the drama triangle in [`research--growth--thinkers-and-models-behind-the-whisp.md`](research--growth--thinkers-and-models-behind-the-whisp.md), which hold the research and sources; Candidates H (H-6, H-7), L (giving and forgiving), S (S-4); the bible's §2.7 and §2.12 (the cord and the lines), §3.1, §3.2 (Mara at three levels), §4.2 (the three perspectives), §6.3 (support roles); the [discovery queue](../planning/universe-discovery-queue.md), rows 5, 10 and 11. The Open boxes each row touches are to be named when its session takes it up.
+
+Nothing here is truth. A row enters the bible only when its session rules on it; the sentence is what it would become if kept.
+
+| # | The candidate, as the sentence it would become | What it rests on | Bible place | Queue row |
+|---|---|---|---|---|
+| T-1 | The Whisp never does for the FIM what the FIM could do themselves: every Whisp behaviour is tested by that question. | Bowen: overfunctioning keeps the other underfunctioning | §3.1 ("never steers"; "mirror, never engine") | 5 (Whisp I) |
+| T-2 | The Whisp never rescues and never persecutes; it coaches and challenges, without taking over and without blame. | Karpman's roles; Emerald's Coach and Challenger | §3.1 (tough love); H-6, H-7 | 5 (Whisp I) |
+| T-3 | A FIM first sees their own stance alone, then the dance with another, then the roles and triangles in a group: the same differentiation practised at three scales. | Bowen across the three perspectives | §4.2 | 5 (Whisp I) |
+| T-4 | An over- and underfunctioning dance is one of a pair's shared hidden rules, and only one's own step in it can be changed. | Reciprocity; the bible's pair-level Mara | §3.2, §4.5 | 3 (Marath and the Shadows) |
+| T-5 | When FIMs heal one another's cords, the healing strengthens the other's own care and never replaces it. | One FIM carrying another indefinitely along a shared line | §2.7, §2.12 | 11 (Community formation) |
+| T-6 | All three roles can live inside one person; the Whisp may ask, "In this situation, which corner are you standing in?" | The inner drama triangle | §3.2 | 3 (Marath and the Shadows) |
+| T-7 | Stories may run on role switches: the betrayer of an episode is often a rescuer turned persecutor. | Karpman built the model from fairy tales | §3.6, §5.6 | 10 (Narrative II) |
+
+**Notes.**
+
+- **T-1** is the strongest row: it is the reason behind rules the bible already holds.
+- **T-5** is a design point for community formation, where Stewards and Guides carry the same risk at 1+many.
+- **T-6** sits with Q-1 and M-1 in the set of ways Mara shows itself.
+
+**Cautions.** Patterns, never labels. The Whisp hears one side and never casts a person in the FIM's life as the underfunctioner, the persecutor or the victim. "Victim" is a role in a pattern, never a judgement on someone actually harmed; abuse is outside the Whisp's ground. Sometimes doing more is simply right.
+
+---
+
+### Candidate U — A signal from inside the dream (2026-10-21; candidate material, not locked)
+
+**Date:** 2026-10-21 (given 2026-10-16)
+**Status:** CANDIDATE MATERIAL -- NOT LOCKED
+**Kind:** Research-fed candidates for the older mythology from a researcher Stefan named. His words: "Lucid dreaming and researcher keath hearne?"
+**Relates to:** the addendum of 2026-10-21 on Keith Hearne in [`research--worlds--parallel-worlds.md`](research--worlds--parallel-worlds.md) (Addenda); Candidates B and E; the bible's §2.3 (the Gimbal), §2.7 (the cord), §5.10 (the older mythology, deep-bible tier); the [discovery queue](../planning/universe-discovery-queue.md), row 12. The Open boxes each row touches are to be named when its session takes it up.
+
+Nothing here is truth. A row enters the bible only when its session rules on it; the sentence is what it would become if kept. All three rows are lore at §5.10's deep-bible tier, never surfaced in the experience, and the older mythology is always framed as fiction.
+
+| # | The candidate, as the sentence it would become | What in the finding it rests on | Bible place | Queue row |
+|---|---|---|---|---|
+| U-1 | Among the first openings was a signal sent from inside a dream to the waking world: the first proof that someone could be awake on the other side. | Hearne's eye signal, 1975 | §5.10 | 12 (The mythology) |
+| U-2 | Before the Gimbal there were simple cue devices that helped a sleeper realise where they were; the Gimbal is their far descendant. | Hearne's Dream Machine | §5.10, §2.3 | 12 (The mythology) |
+| U-3 | Dialogue across the boundary came after the signal: first one sign out, then question and answer. The cord and the Whisp are where that line of work arrived. | The 2021 two-way conversations with lucid dreamers | §5.10, §2.7 | 12 (The mythology) |
+
+**Notes.** These give the older mythology a believable modern step between ancient practice and the Gimbal. They use the mechanism only.
+
+**Cautions.** Real people stay real: Hearne, Worsley and LaBerge never appear as characters, and nothing is presented as a real-world event. Lucid-dream induction is not one of the Whisp's exercises.
+
+---
+
+### Candidate V — Parfit: the Whisp's filling as connectedness growing (2026-11-04; candidate material, not locked)
+
+**Date:** 2026-11-04 (given 2026-11-03)
+**Status:** CANDIDATE MATERIAL -- NOT LOCKED
+**Kind:** Research-fed candidates from a philosopher Stefan asked about. His words: "Do you know Derek parfit and his idea about that we are connected moments and not our past?" and "Yes add it".
+**Relates to:** the addendum of 2026-11-04 in [`research--growth--thinkers-and-models-behind-the-whisp.md`](research--growth--thinkers-and-models-behind-the-whisp.md) (Addenda), which supplements that report's entry 2; Candidates K (the ship of Theseus), N (N-2: the future self as a stranger), Q (Q-3: the past as a chapter); the bible's §3.1 (empty of content, full of wisdom; how the Whisp fills), §3.2 and §3.4 (the transfer), §5.7 (the backdrop); the [discovery queue](../planning/universe-discovery-queue.md), rows 5 and 7. The Open boxes each row touches are to be named when its session takes it up.
+
+Nothing here is truth. A row enters the bible only when its session rules on it; the sentence is what it would become if kept.
+
+| # | The candidate, as the sentence it would become | What in the finding it rests on | Bible place | Queue row |
+|---|---|---|---|---|
+| V-1 | What the Whisp lacks at the start is connection, not identity: it is the FIM from the first moment, and its filling is the links between the FIM of now and the FIM it already is, growing. | Parfit's Relation R; connectedness in degrees | §3.1 (how the Whisp fills), §5.7 | 7 (Whisp III) |
+| V-2 | When Mara releases a rule, a connection to the past loosens while the person's continuity holds: the FIM goes on, and the old rule no longer runs them. | Connectedness against continuity | §3.2, §3.4 | 7 (Whisp III) |
+| V-3 | A person's past is part of them to the extent that it is still connected to them now; it is linked, not binding. | Parfit, against "you are your past" | §3.1 | 5 (Whisp I) |
+
+**Notes.**
+
+- **V-1** gives the bible's "empty of content, full of wisdom" a philosophical reading that fits the backdrop's "the Whisp is the human" without contradiction. It sits with N-2 and K-1, and could be ruled with them.
+- **V-2** restates §3.2 ("the content is owned, the rule is gone") in Parfit's terms.
+- **V-3** is Q-3 with its reason, and could replace it.
+
+**Cautions.** "There is no fixed self" can unsettle someone dissociating or losing their footing; the Whisp does not bring it up in distress. It never weakens Matter. Informed by, never equal to: the universe resonates with Parfit and does not claim his metaphysics is true.
+
+---
+
+### Candidate W — NPCs built from the inside out: the seven-forces model and the book project's NPC rulings (2026-12-01; candidate material, not locked)
+
+**Date:** 2026-12-01
+**Status:** CANDIDATE MATERIAL -- NOT LOCKED
+**Kind:** Material handed over from Stefan's book project *De sju krafterna* (*The Seven Forces*); filed, translated, on his instruction ("file these files in relevant folder(s)", then "translate the files to English before storing them. Then we go for option 1").
+**Relates to:** [`research--growth--seven-forces-model.md`](research--growth--seven-forces-model.md) (the model), [`research--growth--npc-handover-from-the-book-project.md`](research--growth--npc-handover-from-the-book-project.md) (ten rulings from the book project), [`research--growth--vera-holm-npc-profile.md`](research--growth--vera-holm-npc-profile.md) (the worked example); the bible's §3.6 (NPCs), §2.2 (the Ordinary World), §2.3 (the Shimmer), §3.3 (the Shadow), §6 (World Studio, Arc Studio); Open B-17, B-18, B-19, W-04, S-15; [`research--growth--kegan-immunity-to-change.md`](research--growth--kegan-immunity-to-change.md) (the five rows are Kegan & Lahey's immunity map). The queue row is to be named when the NPC session is scheduled.
+
+Nothing here is truth. The handover calls its ten rulings "locked"; they are locked for the book project, not in the universe. A row enters the bible only when a session rules on it; the sentence is what it would become if kept.
+
+| # | The candidate, as the sentence it would become | Handover ruling | Bible place | Fit with the bible |
+|---|---|---|---|---|
+| W-1 | An NPC's inner make-up is the seven forces, each with five measures, plus guards, a needs map, filters and a place on the awareness staircase; it is authored independently of the world and can be fixed early. | 1 | §3.6 | New. Could be the content of the bible's *character* layer, or a fourth layer beside body, culture and character (B-17 asks whether behaviour is a fourth layer). |
+| W-2 | Events are shared; each NPC holds its own version of them, and an NPC may be wrong about the world, within limits. | 2, 6 | §3.6 | New; fits "memory is a story". |
+| W-3 | What an event did to an NPC is fixed early; where, when and why it happened is anchored to canon late. | 3, 5 | §3.6, §5 | New; touches how canon is commissioned (§5, §6). |
+| W-4 | A relationship is an object of its own with two directions, including between an NPC and each FIM. | 4 | §3.6 | New. Caution: the bible keeps the relationship and collective perspectives for real people only; an NPC–FIM relationship must never stand in for them (§4). |
+| W-5 | Canon has three statuses, proposal, tentative and canon, and NPCs feed canon through a shared event register. | 5, 7 | §5, §6 | Overlaps B-18 (who deepens an NPC) and the canon function; who is the canon council is open (handover §6). |
+| W-6 | NPCs come in three depths: main, secondary and a third, lightest kind with only a name, a relationship and the events it appears in. | 8 | §3.6 | **Overlaps** the bible's depth-on-demand layers (background figure: body; cultural figure: body and culture; story-critical: all three). The two scales need reconciling or one chosen. **Name clash:** the book's word for the lightest kind is *skuggperson*, "shadow figure"; the glossary keeps "Shadow" for Mara met as a form. A new name is needed. |
+| W-7 | Each NPC has four parts that change at different rates: core, state, memory, relationships. | 9 | §3.6 | New; bears on B-17 (how NPCs are driven). |
+| W-8 | The first NPCs grow up in the Ordinary World; the near side follows, the far side later. | 10 | §2.2, §3.6 | **Pulls against** the bible: NPCs act in both worlds, and B-19 (where NPCs live) and W-04 (Marath's creatures) are open. The handover's "near side" and "far side" do not say whether Nalome's or Marath's. |
+
+**Notes.**
+
+- **The Vera test figure** runs a ferry "between the Ordinary World and the near side". The bible has the Shimmer as an edge seen through, not crossed, and the FIM's body never leaving the Ordinary World. Whether an NPC crosses, and how, is unsaid; the session should rule before a ferry becomes a pattern.
+- **The book is the source of truth for the model** (Stefan's rule for this project): FringeIsland may extend it but not contradict it. Where the model and the bible seem to clash, flag it, don't change either.
+- **Vocabulary.** The book's *rader* is translated "rows" (the five rows, the three rows), because "lines" are the bonds between FIMs. Drive, Focus, Alarm, Brake and Joy are working English names; Bond and Rank are the book's own.
+- **The Whisp.** The model's tools (the force check, the three rows, past the guard) read as things the Whisp could offer a FIM as well as an NPC engine. That is a separate question, for the Whisp rows of the queue.
+- **The handover's own open questions** (§6): NPCs born on the near and far side; whether time runs the same in all worlds; what a FIM, a group and a season can change; which NPCs change and which are fixed points; who the canon council is.
+
+**Cautions.** The questionnaires are licensed instruments except IPIP; no items are reproduced, and licences are checked before commercial use. No diagnosis is used as a label. The model's myths list (MBTI types, power posing and others) is not to be used anywhere in FringeIsland.
 
 ---
 
@@ -3421,3 +3992,144 @@ For Claude Code to carry into `bible--fringeisland-universe.md`, box by box. Eac
 **Outside the bible, for Claude Code.**
 - `record--universe-bible-plan.md`: remove the eight answered boxes from row 1; move B-12 to row 5 (Whisp I), since it waits on CQ-021 and the Whisp's specification; row 1 is then empty and removed.
 - `questions--ecosystem-open-questions.md`: CQ-009 gains a note that R-10 was folded into R-02 as a named candidate (Session 06, S119); CQ-021 gains a note that the universe half of B-12 is ruled in principle (S118–S119) and its form waits on CQ-021's legal reading.
+
+### Session 07 — 2026-12-02 — three corrections: rankings and counts, the Whisp's tough love, growth not deficiency
+
+**Date:** 2026-12-02
+**Status:** Closed at S123
+**Relates to:** Stefan's change brief of 2026-12-02, "Three corrections to the bible", worded with the inspiration team's project manager against the bible at fingerprint `5a6b39681670` (checked: the bible in the worktree has that fingerprint, so the brief's line numbers hold, and the line numbers below use the same version). Not a queue row: brought by Stefan after the inspiration library's pilot run, in which readers took three principles as clashes in ways he did not mean. The bible's chapter 1 (lines 25, 37, 40, 43); §3.1 (lines 271, 298, 300, 304, 320); §3.2 (line 354); §4.1 (line 445); §4.3 (line 476); §4.6 (line 525); §4.9 (line 555); §5.3 (lines 617, 619); §5.6, Open S-10 (line 667); §5.7 (line 681); §7.3 (line 893); the glossary (*Growth is delight, not deficiency*, line 1155; *Stories first, themes invisible*, line 1317; *Tough love*, line 1337; *Retired names*, line 1381); `docs/ecosystem/VISION.md`, principle 6; Session 01 S3 and S5 (tough love; "never judging in a negative way"), S28 (Grow "not because one is not good enough"), S38 (where "no counts" entered the record, in the held interpretation); Session 05 S106 (the newborn without grudges, biases or prejudgements); Candidate H, row H-7 (the Whisp coaches without labels).
+**Participants:** Stefan (Founder), Claude (Cowork)
+**Focus:** The three corrections of the brief, one statement each, held against the whole bible and challenged where the brief's list of places or its wording leaves a gap. Two are clarifications; the third is a change of canon.
+
+#### 120. Rankings and counts: FringeIsland never compares FIMs; a FIM may count for themselves
+
+**Statement (Stefan, 2026-12-02, in the change brief):** "FringeIsland never ranks or counts FIMs against each other. A FIM may rank and count things for themselves, and may share those numbers with a friend." Proposed wording for chapter 1: "Private by default; every ball glows equal. FringeIsland never ranks or counts FIMs against each other. A FIM may count and rank whatever they like for themselves, and may share those numbers along a line." For §7.3: "the universe shows no rankings, no counts and no comparative progress between FIMs". A clarification: the rule against comparing FIMs stays.
+
+**Held (interpretation check):**
+- **What the rule protects** is equality between FIMs: no leaderboard, no "you are ahead of most", no comparative progress, anywhere. What it never meant is that numbers are banned from a person's own life. "No counts" first entered the record not in Stefan's words but in the held interpretation of S38 ("no counts surfaced anywhere"), as a guard against the Tree becoming a ranking; this correction narrows it back to its purpose.
+- **Three places say it, not two.** Besides chapter 1 (line 43) and §7.3 (line 893), §4.9 ends: "Nowhere in the universe is there a ranking, a count or a comparative progress" (line 555). It needs the same fix, or a reader of §4.9 alone still finds the old rule.
+- **Line 445 stands:** a FIM's own count is not a comparison with anyone.
+- **"Along a line" covers a group bond too:** a line joins two or more FIMs (§7.3), so sharing with a community the FIM is bound to is included.
+
+**Challenge:**
+1. *Who does the counting.* "Whatever they like for themselves" leaves open whether the platform itself may show a FIM numbers about them, and of what. Three things already hold and the new sentence must not undo them: the Whisp's filling and its second channel are "never shown as a score" (§4.10); there is "no zone meter" (§4.6); and story, not metrics or scores, is how FringeIsland helps a person discover who they are (§5.1). One well-known pattern also clashes with rest (§4.8) and with the ban on guilt (§4.1): the streak, which turns a missed day into a loss.
+   - *Option 1 (recommended):* a FIM counts whatever they choose, and the platform may show a FIM counts of their own doings (journeys walked, days journaled, places visited) when the FIM asks to see them. No streaks, no reminders built on a number, and the person's growth itself is never a number, even privately: the Whisp's filling, what Mara has released, the zones.
+   - *Option 2:* only the FIM's own counting. A FIM may keep any tally in their journal or their own tools; the platform itself shows no counts at all, even private ones.
+   - *Option 3:* the platform may offer private counters of any kind, streaks included. Not recommended: a streak is a guilt engine, and §4.8 says a return after rest is never punished.
+2. *Side by side.* When numbers are shared along a line, the platform never sets two FIMs' numbers next to each other. If people compare, they do it themselves; FringeIsland never builds the comparison. Held as the meaning of "never ranks or counts FIMs against each other"; for Stefan to confirm.
+
+#### 121. The Whisp's tough love: it tells the truth, never steers, never judges the person
+
+**Statement (Stefan, 2026-12-02, in the change brief):** "The Whisp uses tough love. It tells the truth even when the truth hurts. 'Never steers' means it has no preferred answer. It does not mean it stays quiet. 'Never judges' means it passes no verdict on the person. It does not mean it holds back hard truths." Proposed wording: "The human decides. The Whisp tells the truth, also when the truth hurts. It never steers: it has no preferred answer, and the choice stays with the human." and "It never judges the person. It does name what it sees." For line 298: "never judging the person, though it names what it sees". A clarification: §3.1 already says it (lines 300 and 304); the short forms in chapter 1 leave it out, and readers took them alone.
+
+**Held (interpretation check):**
+- **Nothing new in substance.** Since S3 the Whisp "has its say" and disagrees; line 300 has tough love never "at the cost of avoiding what would hold them back", and line 304 has "never steers" as having no preferred answer. The correction carries that into the short forms (chapter 1, lines 25 and 40) and into "never judging in a negative way" (line 298, from S5), so that no line read alone says the Whisp stays quiet.
+- **Two pairs, kept apart.** To steer is to want a particular answer: never. To name is to say what it sees: yes. To judge is to pass a verdict on the person: never. To say a hard thing about what the person does: that is tough love.
+- **A fourth place carries the short form:** §3.1, line 271, "fully wise and entirely without judgement". In its paragraph it means without prejudgement, the newborn's openness (S106: no grudges, no biases, no prejudgements); read alone it says what this correction rules out. Suggested: "fully wise and entirely without prejudgement".
+- **The glossary's *Tough love*** ("disagrees with compassion") gains the clause "it tells the truth, even when the truth hurts".
+- **English:** "also when the truth hurts" is a Swedish turn (*även när*); in the bible it reads "even when the truth hurts".
+- **What stays:** in genuine distress the game stops, with no tough love (line 320); the panic fence stands; and the holding environment still balances contradiction with confirmation, so a hard truth comes with the person held.
+
+**Challenge:** *Naming and labelling.* "It does name what it sees" can be read as licence to label the person: "you are a people-pleaser", "you are avoidant". A label is a verdict on the person, which is what "never judges" rules out, and it clashes with what already holds: "Who am I?" is answered "with tools that illuminate, never tests that categorise" (§4.2); an instrument "never says who they alone are" (§4.4); and the Whisp coaches without labels (Stefan's ruling of 2026-10-10, Candidate H, row H-7).
+- *Option 1 (recommended):* it names what it sees the person say and do, and what that seems to cost them, offered as its own reading; never a label for who the person is. Chapter 1: "It never judges the person. It does name what it sees them say and do." Line 298: "never judging the person, though it names what it sees them say and do".
+- *Option 2:* the brief's wording as it stands, "It does name what it sees", with the line between naming and labelling left to the Whisp's specification (queue row 5).
+
+#### 122. Growth, not deficiency: growth is often a delight and sometimes it hurts; a story may put the Whisp in a hard place
+
+**Statement (Stefan, 2026-12-02, in the change brief):** "The heart of FringeIsland is growth, not deficiency. Growth does not always have to be a delight. Stories may put the FIM's Whisp in a hard place, because strong feelings can make a person stop and think. The person is still never told they are lacking, and never pushed by fear or guilt." The line it draws: "Emotion inside the story is allowed. Pressure on the person is not." The principle, renamed: "**Growth, not deficiency.** Nothing here runs on 'you are not good enough'. Growth is often a delight and sometimes it hurts; both belong." A new line for stories: "A story may put the FIM's Whisp in a hard place: deceived, drugged, betrayed. Strong feelings can make a person stop and think. What a story never does is tell the FIM they are lacking, or use fear or guilt to push them on." A real change of canon and a rename of a glossary term; lines 525 (fear zone), 681 (the dark future, never a whip) and 320 (distress) stay untouched and must not be weakened.
+
+**Held (interpretation check):**
+- **What changes:** "delight" leaves the principle's name. The guarded core is the contrast with deficiency, Grow "not because one is not good enough" (S28), and that stays whole. What goes is the promise that growth always feels good: it is often a delight, sometimes it hurts, and both belong.
+- **What does not change:** nothing runs on "you are not good enough"; every mechanic that motivates by threat, guilt or comparison stays ruled out (line 445); the dark future stays a stake, never a whip; the game stops in genuine distress.
+- **The story line extends what §5.3 already says:** "Stories can put a FIM through hard things because the FIM cannot be broken by them" (line 617). What is new is the reason, said out loud: strong feelings are wanted for what they do, they make a person stop and think.
+- **Places in the bible:** as the brief lists (lines 37, 445, 476 and the glossary headword at 1155), plus the glossary's *Retired names* list, which should carry "Growth is delight, not deficiency → Growth, not deficiency", so the old term, kept in Part 3 and in the research, still leads to the new one. The glossary definition says "threat or guilt" where line 445 says "threat, guilt or comparison"; suggested to align it to line 445.
+- **Outside the bible, settled by the registers' own rules, no ruling needed:** the old term stays in Part 3 of this file (lines 2478, 2857, 3074, 3096, 3172), which is never rewritten, and in the Kegan report's body, which grows only by addenda. The inspiration team rebuilds its canon background from the bible.
+- **Line 243** ("approached out of delight") stays, as the brief says: it is about tending the garden, not about growth.
+- **A lineage, offered:** the pair *growth* and *deficiency* is Abraham Maslow's (deficiency motivation and growth motivation, *Toward a Psychology of Being*, 1962). It is not in the research reports; if Stefan wants it cited, it goes as an addendum to the What Fills a Life report.
+
+**Challenge:**
+1. *VISION.md says it too.* Principle 6 of `docs/ecosystem/VISION.md` reads: "Growth is delight, not deficiency — FringeIsland never runs on 'you are not good enough.' Guard this." VISION constrains the bible; if the bible renames the principle and VISION keeps the old name, the two disagree on a guarded core value. VISION's line 25 (the drives: to grow "out of curiosity and delight — never because they are not good enough") is about why people grow, and still holds.
+   - *Option 1 (recommended):* principle 6 is renamed the same way in this session: "Growth, not deficiency — FringeIsland never runs on 'you are not good enough.' Growth is often a delight and sometimes it hurts; both belong. Guard this." Line 25 stays. Claude writes it in `docs/ecosystem/` on Stefan's word.
+   - *Option 2:* the same change, left to Claude Code at the sweep, beside the bible.
+   - *Option 3:* VISION keeps its wording, and the bible and VISION name the principle differently. Not recommended.
+2. *Where a hard place ends and a frightening story begins.* The brief names line 525 only, but four places speak of it, two of them more strongly: §3.2, line 354 (fear "is not a feeling the world is designed to cause"); §4.6, line 525 (no story "is designed to frighten a FIM into" the fear zone); §5.3, line 619 (fear is Mara's voice met through the Whisp, "not a feeling a story aims to cause"); and the glossary's *Stories first, themes invisible* with Open S-10 ("the fear zone is never a story's target"). A story that drugs or betrays a FIM's Whisp is built to make the FIM afraid for it; read as they stand, lines 354 and 619 forbid that.
+   - *Option 1 (recommended):* the line runs by whose fear it is. A story may make the FIM afraid for their Whisp, and let them grieve, rage or reel with it: that is felt stakes, the Jake-and-Avatar care (§3.1). What a story never aims at is the fear zone's fear, the FIM's fear about their own life, Mara saying "what will others think"; that fear comes when a hidden rule is seen, at the FIM's own dial, never because a story set out to scare them. Lines 354, 525 and 619 are reworded to say "the fear zone's fear", and the new story line gains: "A story may make a FIM afraid for their Whisp; it never aims at the FIM's fear for themselves."
+   - *Option 2:* strong feelings, but not fear. A story may bring grief, anger, shock and betrayal, never fear or dread of any kind; the four places stay as they are. The cost: Marath's traps and the analog-horror lineage the bible draws on (§5.12) lose most of their pull.
+   - *Option 3:* fear of any kind may be aimed at, and a story may bring a FIM into the fear zone when they have dialled for it. This changes line 525, which the brief says the new line must not weaken. Not recommended.
+3. *Where the story line goes, and what it leans on.* The brief puts it beside the Fear paragraph in §4.6. But §5.3, "Felt stakes over stated lessons", already holds "Stories can put a FIM through hard things" and the two rules for every author, and that is where a reader looks for what a story may do.
+   - *Option 1 (recommended):* the line goes into §5.3, beside the author rules, with a one-line pointer from §4.6's Fear paragraph; and it ends on what already keeps the FIM safe: the FIM can always reel in, the Whisp never refuses a retreat, and in genuine distress the game stops.
+   - *Option 2:* as in the brief, beside the Fear paragraph in §4.6 only.
+
+#### 123. The rulings: counts as recommended; the Whisp names what it sees; VISION renamed now; fear for the Whisp allowed; the story line in §5.3
+
+**Statement (Stefan, 2026-12-02):** "1 = ok. 2 = ok. 3 = opt2. 4 = ok. 5 = ok. 6 = ok. 7 = ok."
+
+**Held (interpretation check):**
+- **1, counts: Option 1.** A FIM counts and ranks whatever they like for themselves. The platform shows a FIM counts of their own doings (journeys walked, days journaled, places visited) when the FIM asks to see them. No streaks, no reminders built on a number, and a FIM's growth itself is never a number, even privately: not the Whisp's filling, not what Mara has released, not the zones.
+- **2, side by side: confirmed.** Shared numbers travel along a line, a group bond included, and the platform never sets two FIMs' numbers next to each other. Any comparison is one people make themselves, never one FringeIsland builds.
+- **3, naming: Option 2.** The brief's wording stands: "It never judges the person. It does name what it sees." Where naming ends and labelling begins is left to the Whisp's specification; the bible holds it as a new Open box, B-20, in queue row 5 (Whisp I).
+- **4, VISION.md: Option 1.** Principle 6 is renamed in this session: "Growth, not deficiency — FringeIsland never runs on 'you are not good enough.' Growth is often a delight and sometimes it hurts; both belong. Guard this." Line 25 stays. Written by Claude in `docs/ecosystem/VISION.md` on Stefan's word.
+- **5, fear: Option 1.** The line runs by whose fear it is. A story may make a FIM afraid for their Whisp, and let them grieve, rage or reel with it: that is felt stakes. A story never aims at the fear zone's fear, the FIM's fear about themselves, which comes when a hidden rule is seen, at the FIM's own dial. Lines 354, 525 and 619 are reworded to say so; the glossary's *Stories first, themes invisible* and Open S-10 already say "the fear zone" and stay as they are.
+- **6, the story line: Option 1.** It goes into §5.3, beside the rules for every author, with a pointer from §4.6's Fear paragraph, and ends on what keeps the FIM safe: the FIM can always reel in, the Whisp never refuses a retreat, and in genuine distress the game stops.
+- **7, the small fixes: all yes.** (a) §4.9 gets the counts fix; (b) line 271 reads "entirely without prejudgement"; (c) the glossary's *Tough love* gains "it tells the truth, even when the truth hurts"; (d) "even when", not "also when", throughout; (e) the retired-names entry for the old term, and the glossary definition aligned to "threat, guilt or comparison"; (f) the Maslow lineage logged as the addendum of 2026-12-02 in `research--growth--what-fills-a-life.md`, and cited beside the principle in §4.1.
+- **The dial and hard places**, offered in the reply as an open question for the story bible, was not taken up; it goes into Open S-10.
+
+#### Patterns and cross-cutting observations
+
+- **Short forms travel alone.** All three misreadings came from one-line forms, mostly in chapter 1, read without the paragraph behind them. The fix each time was to make the short form carry its own limit: never judges *the person*; never ranks FIMs *against each other*; growth, not deficiency, without a promise that it always feels good.
+- **A held interpretation hardened into a rule.** "No counts" was Claude's guard in the held of S38, not Stefan's words, and it reached chapter 1 as a principle. Keeping statements and helds apart is what made the drift visible and correctable.
+- **A cold reader is a cheap test.** The inspiration library's readers took the bible at its word, and that is how the gaps showed. Reading the bible as a newcomer would is a quick check that it says what Stefan means.
+- **What the Whisp may say is left open rather than over-specified.** Stefan kept "names what it sees" and left the line against labelling to the Whisp's specification.
+
+#### Open threads
+
+- **Naming and labelling** (new Open box B-20): where the Whisp's naming of what it sees ends and a label on the person begins. For the Whisp's specification, queue row 5 (Whisp I). The ruling of 2026-10-10 that the Whisp coaches without labels (Candidate H, row H-7), still waiting to be carried in with row 5, belongs beside it.
+- **The dial and hard places** (added to Open S-10): whether the FIM's dial sets how hard a place a story may put their Whisp in, as well as how far out on the cord it goes. For the story bible.
+- **The inspiration library's entries** that cite these principles as clashes (about eight of the ten published, Disco Elysium, I0007, the most) are re-checked by the inspiration team once the bible is updated. Outside the bible and this register.
+
+#### Baked into the bible
+
+For Claude Code to carry into `bible--fringeisland-universe.md`. Line numbers are those of the version at fingerprint `5a6b39681670`. No Open box is answered; one is added (B-20) and one extended (S-10).
+
+**Chapter 1, Start here (S120–S123).**
+- *The Whisp* (line 25): "It practises tough love, it never judges, and everything it offers is voluntary." becomes "It practises tough love: it tells the truth, even when the truth hurts. It never judges the person, and everything it offers is voluntary."
+- The principles, line 37: "Growth is delight, not deficiency. Nothing here runs on "you are not good enough"." becomes "Growth, not deficiency. Nothing here runs on "you are not good enough". Growth is often a delight and sometimes it hurts; both belong."
+- The principles, line 40: "The human decides; the Whisp never steers. Voluntariness sets the ceiling, care sets the floor." becomes "The human decides. The Whisp tells the truth, even when the truth hurts. It never steers: it has no preferred answer, and the choice stays with the human. Voluntariness sets the ceiling, care sets the floor."
+- The principles, line 43: "Private by default; every ball glows equal; no rankings, no counts." becomes "Private by default; every ball glows equal. FringeIsland never ranks or counts FIMs against each other. A FIM may count and rank whatever they like for themselves, and may share those numbers along a line." The bullet's first sentence, "What is intimate is seen only along the bond that can help it.", stays.
+
+**§3.1 The Whisp (S121, S123).**
+- Line 271: "fully wise and entirely without judgement" becomes "fully wise and entirely without prejudgement".
+- Line 298, *Its stance*: "never judging in a negative way" becomes "never judging the person, though it names what it sees".
+- **New Open box**, with the other Open boxes of §3.1, after Open B-07: "**Open B-20 — Where naming ends and labelling begins.** The Whisp never judges the person and does name what it sees. Where naming what it sees becomes a label on who the person is, read against what already holds: "Who am I?" is answered with tools that illuminate, never tests that categorise (§4.2), and an instrument never says who a person alone is (§4.4). *Waits for:* the Whisp's specification." Chapter 8 gains its index line among chapter 3's: "| [B-20](#open-b-20) | Where naming ends and labelling begins | 3. The beings | the Whisp's specification |".
+- Lines 300, 304 and 320 stay.
+
+**§3.2 Mara (S123, point 5).** Line 354: "Fear is Mara's voice, met through the Whisp; it is not a feeling the world is designed to cause." becomes "The fear zone's fear, the FIM's fear about themselves, is Mara's voice, met through the Whisp; it is not a feeling the world is designed to cause."
+
+**§4.1 What the universe is for (S122–S123).** Line 445: "And growth is delight, not deficiency." becomes "And it is growth, not deficiency. Growth is often a delight and sometimes it hurts; both belong." After the sentence ending "is ruled out by it.", add: "*Lineage of the name: Abraham Maslow's deficiency motivation and growth motivation (1955) and* Toward a Psychology of Being *(1962); the [What Fills a Life report](research--growth--what-fills-a-life.md), addendum of 2026-12-02.*" The rest of the paragraph stays.
+
+**§4.3 Live, Grow, Matter (S122).** Line 476: "Growth is delight, never repair." becomes "Growth is never repair."
+
+**§4.6 The zones, *Fear* (S123, points 5 and 6).** Line 525: "It is never a feeling the world is designed to cause, and no story is designed to frighten a FIM into it." becomes "Its fear, the FIM's fear about themselves, is never a feeling the world is designed to cause, and no story is designed to frighten a FIM into it. A story may make a FIM afraid for their Whisp; what a story may and may not do is §5.3's." The rest of the paragraph stays.
+
+**§4.9 The two ways of engaging (S120, S123, points 1, 2, 7a).** Line 555: "Nowhere in the universe is there a ranking, a count or a comparative progress: every ball glows equal, the Tree's lines are ambient to all but those who share them, and the cord's signals are legible only to their endpoints." becomes: "Nowhere does the universe rank, count or compare FIMs against each other: every ball glows equal, the Tree's lines are ambient to all but those who share them, and the cord's signals are legible only to their endpoints. A FIM may count and rank whatever they like for themselves, and the platform shows a FIM counts of their own doings, the journeys walked or the days journaled, when the FIM asks to see them. There are no streaks and no reminders built on a number, and a FIM's growth itself is never a number, even privately: not the Whisp's filling, not what Mara has released, not the zones. A FIM may share their numbers along a line; the platform never sets two FIMs' numbers side by side, so any comparison is one people make themselves, never one FringeIsland builds."
+
+**§5.3 Felt stakes over stated lessons (S122–S123, points 5 and 6).**
+- Line 619: "fear is Mara's voice met through the Whisp, not a feeling a story aims to cause" becomes "the fear zone's fear, the FIM's fear about themselves, is Mara's voice met through the Whisp, not a feeling a story aims to cause".
+- **New paragraph after line 619:** "A story may put the FIM's Whisp in a hard place: deceived, drugged, betrayed. Strong feelings can make a person stop and think, and growth is often a delight and sometimes it hurts. A story may make a FIM afraid for their Whisp, and let them grieve, rage or reel with it; it never aims at the FIM's fear for themselves. What a story never does is tell the FIM they are lacking, or use fear or guilt to push them on: emotion inside the story is allowed, pressure on the person is not. And what keeps the FIM safe still holds: the FIM can always reel in, the Whisp never refuses a retreat, and in genuine distress the game stops."
+
+**§5.6 — Open S-10 extended (S123).** Line 667: before *Waits for*, add "Also whether the FIM's dial sets how hard a place a story may put their Whisp in, as well as how far out on the cord it goes." Its index line stays.
+
+**§7.3 How members are bound to one another (S120).** Line 893: "there are no rankings, no counts and no comparative progress anywhere" becomes "the universe shows no rankings, no counts and no comparative progress between FIMs".
+
+**Chapter 9, the glossary (S121–S123).**
+- Line 1155: the headword *Growth is delight, not deficiency* becomes *Growth, not deficiency*, in the same place; the entry reads: "**Growth, not deficiency** — The guarded core value: nothing runs on "you are not good enough", and every mechanic that motivates by threat, guilt or comparison is ruled out. Growth is often a delight and sometimes it hurts; both belong. *Lineage of the name: Abraham Maslow.* Chapter 4."
+- Line 1337, *Tough love*: "**Tough love** — The Whisp's stance: it always wants its human well, never at the cost of avoiding what holds them back; it tells the truth, even when the truth hurts, and disagrees with compassion. Chapter 3."
+- *Retired names*, under **Growth**: "- Growth is delight, not deficiency → Growth, not deficiency: the guarded value renamed; growth is often a delight and sometimes it hurts."
+
+**Stays as it is:** line 243 (tending "approached out of delight", about the garden, not growth); lines 300, 304 and 320; line 681 (the dark future, never a whip); the glossary's *Stories first, themes invisible* (line 1317), which already says "the fear zone", and *Live / Grow / Matter* (line 1199), which already says "never from deficiency".
+
+**Outside the bible, for Claude Code.**
+- `docs/ecosystem/VISION.md`: principle 6 is already renamed, by Claude in this session on Stefan's word (S123, point 4); commit it with the sweep.
+- `docs/fringeisland-thinking/research--growth--what-fills-a-life.md`: the addendum of 2026-12-02 is already written; commit it with the sweep.
+- `docs/planning/universe-discovery-queue.md`: row 5 (Whisp I) gains B-20; S-10 stays parked.
+- Nothing in Part 3 of this file or in the research bodies changes: the old term stays there as history.

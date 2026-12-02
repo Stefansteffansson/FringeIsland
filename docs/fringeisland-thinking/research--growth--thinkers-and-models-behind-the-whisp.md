@@ -1639,4 +1639,500 @@ This entry reframes what the Whisp is actually *doing*. Its work is not primaril
 
 New findings, newest last, each dated and with its source: the thinker, the work, the link. The report above is never rewritten. A finding that bears on the universe also gets a candidate in Part 2 of `discovery--the-universe-in-the-making.md`, and the bible changes only through a session; where the bible cites this report for an idea an addendum changes, the citation is refreshed at the next carry-over.
 
-*None yet.*
+### 2026-10-10 — The law of reversed effort, and the states that cannot be reached by trying
+
+**Given by:** Stefan, 2026-10-10, as a question: is Huxley's law of reversed effort true, and is it wisdom for the Whisp to keep?
+
+**The finding.** Some things get further away the harder a person tries for them by conscious will. Aldous Huxley gave the idea its best-known wording: the harder we try with the conscious will, the less we succeed, and proficiency comes to those who learn to combine relaxation with activity, doing and not doing. The idea is older than Huxley and narrower than a law.
+
+**Lineage.**
+
+- **Émile Coué and Charles Baudouin** (the Nancy school of autosuggestion, about 1920) coined it as the *law of reversed effort*: when will and imagination are in conflict, imagination wins, so straining by willpower produces the opposite of what was wanted.
+- **Aldous Huxley** carried it into his essays on education and the "non-verbal humanities". His version is *relaxed effort*: disciplined training, then letting go in the doing. It is not "do not try".
+- **Alan Watts** renamed it the *backwards law* in *The Wisdom of Insecurity* (1951), and leaned it toward "wanting is the problem". That lean is the part that does not fit FringeIsland (see the fences).
+- **Wu wei** in the Taoist tradition is the old form of the same observation; Edward Slingerland's *Trying Not to Try* (2014) is the modern scholarly treatment.
+
+**Is it true? Partly: for one class of things.**
+
+| Where it holds | Evidence |
+|---|---|
+| Suppressing a thought makes it return, most of all under stress or mental load | Daniel Wegner's ironic process theory. The rebound is real and modest in size |
+| Trying to fall asleep keeps a person awake | Sleep effort in insomnia research; paradoxical intention (Viktor Frankl) is a recognised treatment |
+| Watching a well-practised skill step by step degrades it | Choking under pressure: Roy Baumeister (1984); Sian Beilock and Thomas Carr (2001) |
+| Chasing the feeling of happiness lowers it | Iris Mauss and colleagues (2011) |
+
+Where it does not hold: most of life. Learning a language, building strength, writing, practising a craft all answer to effort. The most precise statement of the boundary is **Jon Elster's**: some states are *essentially by-products* (sleep, spontaneity, calm, being natural, being impressive, being loved). They arrive as the side effect of doing something else, and aiming straight at them drives them off.
+
+**What it gives the Whisp.**
+
+- *A mechanism for the keystone.* "Presence is the ground from which wanting, growing, and contributing become real rather than compulsive" (the keystone above): reversed effort is why compulsive reaching defeats itself.
+- *A reason for mirror-not-engine.* Entry 29 says the exit is presence, not force. This finding makes that a matter of craft: a Whisp that pushed a FIM toward calm, confidence or self-acceptance would push those states away.
+- *Embodiment as a by-product.* The bible already holds that the Whisp fills *by* the human growing and that a move between orders "cannot be willed into being". Elster names the category: the filling cannot be aimed at, only arrived at through real curiosity.
+- *Mara.* Wegner's result is the experimental form of what the bible says of Mara, that it needs to be seen, not fought: effort aimed at silencing the negative voice strengthens it.
+
+**Cross-links in this report.** Tolle (11) and ACT (16) carry the same attitude as acceptance and non-resistance; the Chinese Farmer (14) carries it as story; entry 29 as the fear-structure. What this addendum adds to them is the mechanism (Wegner) and the boundary (Elster).
+
+**Three fences.**
+
+1. *Wanting is the engine.* FringeIsland dropped the unalome's cessation dot because wanting is engine, not disease. Keep Huxley's relaxed effort; leave out Watts' reading that desire itself is the fault.
+2. *It must not license drifting.* Read loosely it becomes Hill's drifter (17) and Mara's own line, "it's okay, you can rest". The Whisp holds the boundary: effort works for what can be built; only the by-product states reverse.
+3. *The therapy line.* Paradoxical intention is a clinical technique. The Whisp may hold the idea; it never runs the technique.
+
+**Sources.**
+
+- Charles Baudouin, *Suggestion and Autosuggestion* (English edition 1920), after Émile Coué.
+- Aldous Huxley: the passage beginning "There is a Law of Reversed Effort" circulates widely without its source; reproduced at [awakin.org](https://awakin.org/v2/read/view.php?tid=100). **The original essay is not yet confirmed** (probably one of the 1950s essays on education); the line is not in the quotes collection until it is.
+- Alan Watts, *The Wisdom of Insecurity* (1951).
+- Jon Elster, *Sour Grapes: Studies in the Subversion of Rationality* (1983), chapter 2, "States that are essentially by-products".
+- Daniel M. Wegner, "Ironic processes of mental control", *Psychological Review* 101(1), 1994, 34–52. [doi:10.1037/0033-295X.101.1.34](https://doi.org/10.1037/0033-295X.101.1.34)
+- Roy F. Baumeister, "Choking under pressure", *Journal of Personality and Social Psychology* 46(3), 1984; Sian L. Beilock and Thomas H. Carr, "On the fragility of skilled performance", *Journal of Experimental Psychology: General* 130(4), 2001.
+- Iris B. Mauss, Maya Tamir, Craig L. Anderson and Nicole S. Savino, "Can seeking happiness make people unhappy? Paradoxical effects of valuing happiness", *Emotion* 11(4), 2011. [doi:10.1037/a0022010](https://doi.org/10.1037/a0022010)
+- Edward Slingerland, *Trying Not to Try* (2014).
+- Overview for the general reader: [Big Think, "The law of reversed effort"](https://bigthink.com/neuropsych/law-reversed-effort/).
+
+**Bears on the universe:** yes. Candidate F in Part 2 of [`discovery--the-universe-in-the-making.md`](discovery--the-universe-in-the-making.md) points here.
+
+---
+
+### 2026-10-10 — Plotinus and the negative way: finding who you are by taking away
+
+**Given by:** Stefan, 2026-10-10: finding who you are by the negative way, and whether the Whisp should know it and "offer as a method to understand all the things we do not care about, things you do for money, praise, things you do because you have to".
+
+**The finding.** Plotinus (about 204–270 CE; the *Enneads*, edited by his student Porphyry) teaches that the self is found by subtraction. The true self is already there and covered over; a person does not build it, they remove what is not it. His word is *aphairesis*, taking away. "Via negativa" is a later Latin name for the same road.
+
+- *The sculptor* (Ennead I.6, "On Beauty", chapter 9). Withdraw into yourself and look; if you do not yet find yourself beautiful, do as a sculptor does with a statue: cut away what is too much, straighten what is crooked, and do not stop working on it.
+- *What is taken away, in order.* Not the body, not the passions and appetites, not even step-by-step reasoning. What remains, for Plotinus, is a part of the soul that never fully came down into the body (Enneads I.1 and IV.8).
+- *The command* (Ennead V.3, chapter 17): take away everything.
+- *Why negative.* His highest principle, the One, is beyond being and cannot be described; of it we say what it is not, never what it is (Enneads V.3 and VI.9). The self is approached the same way because at its root it touches the One.
+
+**Lineage.** The root is the first hypothesis of Plato's *Parmenides*. Pseudo-Dionysius the Areopagite (about 500 CE, *The Mystical Theology*) turned the method into the apophatic theology the medieval West called the via negativa, and reused the sculptor. Relatives in other traditions: the Upanishads' *neti neti* ("not this, not this"); Meister Eckhart's detachment; the Buddhist analysis "this is not mine, this I am not". Modern forms that keep the method without the metaphysics: Roberto Assagioli's disidentification exercise ("I have a body, but I am not my body") and the observing self of ACT (entry 16).
+
+**Two things often missed.** For Plotinus the cutting away is purification, a way of living, more than an argument. And it rests on a commitment: that something real is left when everything is removed. The modern forms do not make that claim.
+
+**What it gives the Whisp: a sorting question, applied to motive.** Stefan's use of it is for the things a person does without caring about them. The method fits, with one correction: it takes away the *motive*, never the *activity*. Plotinus removes what a person has mistaken for themselves; he does not remove what they do. Asked of one thing at a time ("if the money, the praise and the 'have to' were taken away, would you still do this?"), three answers come out:
+
+| Answer | What it means |
+|---|---|
+| Still mine | I would do it anyway; the reward was never the reason |
+| Mine underneath | I do not enjoy it, but it serves something I care about |
+| Not mine | Only the reward or the fear holds it in place |
+
+The evidence for the three piles is **self-determination theory** (Edward Deci and Richard Ryan): the same act can be done for an outside reward or to avoid guilt (controlled motivation), or because the person values it or enjoys it (autonomous motivation), and the second kind goes with wellbeing and persistence. "Mine underneath" is what the theory calls identified regulation: a duty a person has made their own. A chore, a job or a responsibility can sit in any of the three piles, which is why the method sorts motives and leaves the activities standing.
+
+**Cross-links in this report.** Jung (19) and the mirror questions: what is disowned; this is the reverse move, what was taken on and is not one's own. ACT (16): the observing self is the modern via negativa. Kegan, in the companion report: a "have to" that proves to be nobody's rule is a Big Assumption. Hill (17): the drifter is the failure this method must not produce. The addendum above (reversed effort): both say the self is uncovered, not manufactured.
+
+**Three fences.**
+
+1. *The Whisp never names what is left.* It asks; the FIM sorts. It has no preferred answer.
+2. *Seeing is not quitting.* That a job is "not mine" is information. What the FIM does with it is theirs, and the Whisp never nudges a person out of a job or a duty.
+3. *Responsibilities are where much of Matter lives.* A method that chipped away duties as such would remove mattering to others, and would give Mara a line: avoidance dressed as authenticity.
+
+**Sources.**
+
+- Plotinus, *Enneads* I.1, I.6 (chapter 9), IV.8, V.3 (chapters 14 and 17), VI.9. Standard English translations: A. H. Armstrong (Loeb Classical Library, 1966–1988); Stephen MacKenna (1917–1930). Overview: [Stanford Encyclopedia of Philosophy, "Plotinus"](https://plato.stanford.edu/entries/plotinus/).
+- Pseudo-Dionysius the Areopagite, *The Mystical Theology* (about 500 CE).
+- Pierre Hadot, *Plotinus or the Simplicity of Vision* (1963; English 1993), for the method as a way of living.
+- Roberto Assagioli, *Psychosynthesis* (1965), the disidentification exercise.
+- Richard M. Ryan and Edward L. Deci, "Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being", *American Psychologist* 55(1), 2000, 68–78. [doi:10.1037/0003-066X.55.1.68](https://doi.org/10.1037/0003-066X.55.1.68)
+- Edward L. Deci and Richard M. Ryan, "The 'what' and 'why' of goal pursuits", *Psychological Inquiry* 11(4), 2000, 227–268. [doi:10.1207/S15327965PLI1104_01](https://doi.org/10.1207/S15327965PLI1104_01)
+
+**Bears on the universe:** yes. Candidate G in Part 2 of [`discovery--the-universe-in-the-making.md`](discovery--the-universe-in-the-making.md) points here.
+
+---
+
+### 2026-10-10 — Stephen Covey's funeral exercise: the view from the end
+
+**Given by:** Stefan, 2026-10-10, as Covey's "eulogies" exercise, to be logged and kept as wisdom of the Whisp with the two findings above.
+
+**The finding.** Stephen R. Covey opens Habit 2, "Begin with the End in Mind", of *The 7 Habits of Highly Effective People* (1989) with an exercise. The reader imagines walking into a funeral three years from now and finding that it is their own. Four people will speak: one from the family, a friend, someone from work, and someone from the church or community. The reader asks what they would want each of the four to say about their character, their contributions and the difference they made. What comes out is, for Covey, the person's own definition of success, and the raw material for a personal mission statement. The principle beneath it is that everything is created twice, first in the mind and then in fact, so a life not designed from its end is designed by default, by other people's agendas.
+
+**Relatives.**
+
+- The Stoics' *memento mori*: keeping death in view in order to live well.
+- David Brooks, *The Road to Character* (2015): résumé virtues (what you bring to the market) against eulogy virtues (what is said of you at the end).
+- Acceptance and Commitment Therapy (entry 16) uses a near-identical funeral or tombstone exercise to clarify values.
+- Laura King's "Best Possible Self" writing exercise (2001): the same move without the death, and the form with the most research behind it.
+- Hal Hershfield's work on future-self continuity: people who feel connected to their future self choose better for it.
+
+**How solid it is.** The funeral exercise itself has little direct research. Its support is borrowed: values clarification, Best Possible Self studies (gains in wellbeing and optimism), and future-self continuity. One caution from terror management research: reminders of death can make people more defensive of what they already believe, not more reflective, so the framing matters.
+
+**What it gives the Whisp.**
+
+- *It is the Whisp's own vantage.* The Whisp is the future, whole self reaching back. The exercise puts the FIM in that seat for a moment: at the end, looking back at now.
+- *It is the positive half of the negative way.* Plotinus (the addendum above) takes away what is not one's own; the view from the end names what is. The things in the "not mine" pile are not what a person wants remembered.
+- *The four speakers are the three perspectives.* Family and friend are "me with another"; work and community are "me in a community"; and the one listening is "me". The exercise already asks the question at all three scales of self.
+- *It serves "What do I want?"* It is a method for the second founding question, as the sorting question is.
+
+**Three fences.**
+
+1. *The FIM writes it; the Whisp never does.* The Whisp sends wisdom, never content: never who the FIM became, never what they chose. It may ask the question; it may not hint at the answer, and it never pulls rank from the future.
+2. *What I would want to have been and given, not what I would want said.* "What will they say about me?" slides back into living for praise, which the sorting question chips at. Covey's own wording is about character and contribution; the Whisp keeps it there.
+3. *The end, not the death.* FringeIsland is a philosophical companion, not a therapeutic tool, and the mortality research warns about framing. The universe has its own image for the end, the whole self looking back, and does not need the funeral.
+
+**Cross-links in this report.** Jobs (9): the dots connect only looking back, and this is the looking back done early. McAdams (15): the eulogy is a life story told from its last page. Chronos and kairos (10): a view from the end is vertical time. The keystone: embodiment happens in the present, so the view from the end is a way of seeing now, never a plan to defer living. The two addenda above: reversed effort (a good life as a by-product of living it) and the negative way.
+
+**Sources.**
+
+- Stephen R. Covey, *The 7 Habits of Highly Effective People* (1989), Habit 2, "Begin with the End in Mind".
+- David Brooks, *The Road to Character* (2015).
+- Steven C. Hayes, Kirk D. Strosahl and Kelly G. Wilson, *Acceptance and Commitment Therapy* (1999), the funeral and tombstone exercises.
+- Laura A. King, "The health benefits of writing about life goals", *Personality and Social Psychology Bulletin* 27(7), 2001, 798–807. [doi:10.1177/0146167201277003](https://doi.org/10.1177/0146167201277003)
+- Hal E. Hershfield, "Future self-continuity: how conceptions of the future self transform intertemporal choice", *Annals of the New York Academy of Sciences* 1235, 2011, 30–43.
+- Brian L. Burke, Andy Martens and Erik H. Faucher, "Two decades of terror management theory: a meta-analysis of mortality salience research", *Personality and Social Psychology Review* 14(2), 2010, 155–195. [doi:10.1177/1088868309352321](https://doi.org/10.1177/1088868309352321)
+
+**Bears on the universe:** yes. Candidate H in Part 2 of [`discovery--the-universe-in-the-making.md`](discovery--the-universe-in-the-making.md) points here, and carries Stefan's direction that the Whisp keeps all three findings of 2026-10-10 as wisdom.
+
+---
+
+### 2026-10-10 — Ruling on the addendum above: the funeral stays, and the Whisp offers exercises
+
+**Given by:** Stefan, 2026-10-10, on reading the addendum above. His words: "Do not take away the funeral. I think the whisp very well can have practical and well known exercises in line for the FIM. The same goes for all other findings in our research and ideas put in the bible."
+
+**What this supersedes.** The third fence of the addendum above ("The end, not the death", with its claim that the universe "does not need the funeral") no longer holds, and the heading's "view from the end" is an image added to the exercise, not a replacement for it. The funeral exercise is kept in the form people know: one's own funeral, four speakers, what one would want each to say.
+
+**What stands.** The first two fences: the FIM writes it and the Whisp gives no hint of the answer; and the exercise comes back to character and contribution, now as a closing question ("what would have had to be true of you for that to be said?") and no longer as a ban on asking what would be said. The caution from the mortality research stands as a matter of how the exercise is offered: as an invitation the FIM may decline, and never toward panic.
+
+**The general rule it sets for this report.** Every entry and addendum here may reach the FIM in two ways: as a way the Whisp sees and asks, and as a practical, well-known exercise the Whisp has ready and offers by its own shape. Entries that already carry such an exercise include ACT (16: defusion, the observing self, values work), Kross (26: distanced self-talk), McAdams (15: telling the life story), the Chinese Farmer (14: "maybe"), Kegan and Lahey's immunity map in the companion report, and the three addenda of this day (the sorting question, the funeral exercise). One line is unchanged: a clinical technique is not a well-known exercise of self-reflection, and FringeIsland is a philosophical companion, not a therapeutic tool; so paradoxical intention, in the first addendum of this day, stays outside the Whisp unless Stefan rules otherwise.
+
+**Bears on the universe:** yes. Row H-6 of Candidate H in Part 2 of [`discovery--the-universe-in-the-making.md`](discovery--the-universe-in-the-making.md) carries the general rule and what in the bible it has to be squared with (§4.12, Open B-02, Open B-03).
+
+---
+
+### 2026-10-10 — Mulla Nasreddin and the lost key: looking where the light is
+
+**Given by:** Stefan, 2026-10-10, as Mulla Nasreddin and "The lost keys", with the question whether it connects to going beyond one's comfort zone.
+
+**The story.** A neighbour finds Nasreddin on his knees under a street lamp, searching the ground. He has lost his key, and the neighbour gets down to help. After a while the neighbour asks where exactly he dropped it. "Inside my house." Then why search out here? "Because there is more light here."
+
+**Where it comes from.** Nasreddin (Nasreddin Hodja, Mulla Nasruddin) is a wise-fool figure placed by tradition in 13th-century Anatolia, with a tomb shown at Akşehir in Turkey, and claimed across the Turkish, Persian, Arab and Central Asian worlds. The stories are folk tales with no single author. The Sufis use them as teaching tales; Idries Shah brought them to Western readers in the 1960s. In the philosophy of science the same story is the *drunkard's search* (Abraham Kaplan, 1964) or the *streetlight effect*: people look where measuring is easy, not where the answer is.
+
+**What it means.** The Sufi reading: we search for ourselves outside, where it is bright and easy, when what we lost is inside, where it is dark. The light is whatever is visible and countable: money, praise, status, results.
+
+**The connection to the comfort zone.** It maps onto the five zones of the bible's §4.6 almost one for one.
+
+| In the story | Zone | What it shows |
+|---|---|---|
+| Searching under the lamp | Comfort | The immune system works unseen and feels normal. Nasreddin is not afraid; he is simply not where the key is |
+| "There is more light here" | Mara's voice | A perfectly reasonable reason for staying where it is easy |
+| The neighbour's question, "where did you drop it?" | The step into Fear | The excuse is seen for what it is, and the dark house now has to be faced |
+| Going into the dark house to look | Learning | Looking where the key actually is, a little at a time |
+| Finding the key | Growth | What was lost is found |
+| A house too dark to enter at all | Panic | The fence the Whisp never opens |
+
+Three things the story adds to the usual talk of comfort zones. *The comfort zone is not laziness:* Nasreddin is working hard, and comfort often looks like effort spent in the wrong place (the first addendum of this day, reversed effort). *It says why we stay:* less from cowardice than because the light is better; out there a person can see what they are doing, count it and show it to others. *One is helped out by a question, not pushed:* the neighbour never drags him inside.
+
+**What it gives the Whisp.**
+
+- *A teaching story.* Beside the Chinese Farmer (14) this is a second story the Whisp can tell. A story is a third kind of thing the Whisp carries, with its ways of asking and its exercises.
+- *The neighbour's part.* The Whisp's move in the story is the single question, where did you drop it? It does not find the key and does not say where it is.
+- *The day's third piece on "Who am I?"* Plotinus: take away what is not you. Covey: look from the end. Nasreddin: you are looking in the wrong place, and here is why.
+- *A warning for the platform itself.* What is easy to measure is the lit street. Questionnaires are the lamp; the deeper work is in the dark and is never scored.
+
+**Cautions.**
+
+1. *Home is turned around.* In FringeIsland home is the safe place a FIM returns to and the venture goes outward. In the story the street is the easy place and the house the dark one. "Inside my house" has to be heard as "inside myself", never as the FIM's home.
+2. *Nasreddin is everyone.* He is a wise fool, and the joke is on all of us. The story is told as a story the FIM may take or leave, never as the Whisp's verdict on the FIM.
+3. *The dark is entered a little at a time.* The story does not say "go in at once". The zones and the fence stand.
+
+**Cross-links in this report.** The Chinese Farmer (14): the other teaching story. Jung (19) and the mirror questions: what is unseen in oneself. Entry 29: the fear-structure guards the threshold of the dark house. Loewenstein (25): the neighbour's question opens an information gap. The three addenda above.
+
+**Sources.**
+
+- Traditional; no single author. A standard English collection: Idries Shah, *The Exploits of the Incomparable Mulla Nasrudin* (1966). Background: [Nasreddin](https://en.wikipedia.org/wiki/Nasreddin).
+- Abraham Kaplan, *The Conduct of Inquiry: Methodology for Behavioral Science* (1964), "the principle of the drunkard's search".
+- David H. Freedman, *Wrong: Why Experts Keep Failing Us* (2010), for "the streetlight effect". Background: [Streetlight effect](https://en.wikipedia.org/wiki/Streetlight_effect).
+
+**Bears on the universe:** yes. Candidate I in Part 2 of [`discovery--the-universe-in-the-making.md`](discovery--the-universe-in-the-making.md) points here.
+
+---
+
+### 2026-10-10 — The Sufi teaching tradition and Idries Shah: stories, the commanding self, and the birds
+
+**Given by:** Stefan, 2026-10-10, following the Nasreddin addendum above: "Do we have more depth from sufis and idries that could fit our Whisp and the FringeIsland universe?" and then "Log all".
+
+**What this is.** Sufism is the inward, contemplative current of Islam, and a living religious tradition. Over a thousand years it built a psychology of the self and a way of teaching through stories, poems and jokes. Idries Shah (1924–1996) presented that material to Western readers from the 1960s as a psychology and a method of learning. This addendum holds what fits the Whisp and the universe, what does not, and the cautions.
+
+**Six pieces that fit.**
+
+1. *The Conference of the Birds* (Farid ud-Din Attar of Nishapur, *Mantiq al-Tayr*, about 1177). The birds of the world gather to find their king, the Simurgh. A hoopoe offers to lead. One after another the birds give their reasons for not going: the nightingale has its rose, the duck its water, the hawk its place at court. Those who set out cross seven valleys (quest, love, knowledge, detachment, unity, wonderment, poverty and annihilation). Thirty arrive, and find that they themselves are the Simurgh: in Persian *si murgh* means "thirty birds". What it gives: the one who is sought is the seeker; the excuses are a catalogue of the voices that hold a person back; and the journey is made as a company.
+2. *The commanding self* (*nafs al-ammara*). Sufi psychology names a lower self that gives orders and is obeyed without being noticed. Tradition reads three states of the self from the Qur'an: the self that commands, the self that reproaches itself, and the self at peace. The work is to see the commanding self and tame it, as a rider tames a horse, and not to kill it. Shah's last major book carries the name (*The Commanding Self*, 1994).
+3. *Polishing the mirror.* The heart is a mirror covered in rust; the work is polishing, not adding. Al-Ghazali and Rumi both tell of two groups of painters competing on facing walls: one paints, the other only polishes its wall until it reflects everything. This is Plotinus's sculptor in Sufi form, and the kinship is historical: Plotinus reached the Islamic world in Arabic as the so-called *Theology of Aristotle*.
+4. *"Die before you die."* A saying the Sufis attribute to the Prophet Muhammad: let the false self end now, so that you live. The funeral exercise as one line.
+5. *The Tale of the Sands.* A stream reaches a desert and cannot cross; every rush forward sinks into the sand. A voice tells it to let the wind carry it. It fears losing itself, lets go, is lifted as vapour, and falls as rain beyond the desert, still itself. Identity that survives a change of form; and reversed effort, as a story. **Set aside by Stefan, 2026-10-10 ("Skip the tales of the sand then"), because the story may be largely Shah's own and would need a licensing check. It is kept here as a record only and is not a candidate.**
+6. *The elephant in the dark* (Rumi, *Masnavi* III; earlier in Sanai, and older still in the Buddhist scriptures). An elephant stands in a dark house. People go in and feel it with their hands: one finds a pillar, one a fan, one a pipe, and they quarrel. With one candle among them they would have agreed.
+
+**What Shah adds about method.**
+
+- *A teaching story is not explained.* It works on several levels at once, and a moral fixed to it closes all but one. The listener keeps the story, and it opens later, when life supplies the occasion.
+- *Humour gets past the guard.* One laughs at Nasreddin and then recognises oneself. The joke is the way in.
+- *"Time, place and people."* A teaching is given only when it fits this person, here, now; the same story is right for one and useless for another.
+- *A body of stories, not one story.* The tales are meant to be many, familiar, and returned to.
+
+**What it gives the Whisp and the universe.**
+
+- The manner for the Whisp's stories, left open in Candidate I: told when they fit, not explained, left to open. It is in the spirit of the heading of the bible's §5.3, "felt stakes over stated lessons"; that section is about safe stakes and does not itself say how a story is told, so this would be new.
+- A long lineage for Mara: an inner voice that commands and is obeyed unseen, to be seen and tamed and never destroyed, is what §3.2 says ("the terminus is not Mara defeated but Mara internalised").
+- A story that carries the backdrop without telling it: the seeker is the sought; the Whisp is the human.
+- An image for the Whisp as mirror, and for growth as polishing: what was always there becomes visible.
+
+**What does not fit, set aside on purpose.**
+
+1. *Annihilation of the self* (*fana*). The Sufi end-point is the self passing away in God. FringeIsland dropped the cessation dot because wanting is the engine; the seventh valley is not taken.
+2. *The master.* The Sufi path has a teacher who is obeyed. The Whisp never pulls rank, and its advice stands on its own.
+3. *Ladders.* The states of the self are ranked stations. The bible has no rungs to climb.
+
+**Cautions.**
+
+1. *A living religion.* As with the Bardo addendum in the parallel-worlds report: take structures and stories, never the rites, the holy names or the scripture. Nothing here is offered as religious teaching.
+2. *Shah is contested.* Scholars, most sharply L. P. Elwell-Sutton, criticised him for presenting Sufism detached from Islam and for doubtful claims about his sources and lineage. Others, among them Doris Lessing and the psychologist Robert Ornstein, held his work in high regard. His story collections remain the best known in English; his history is not to be relied on.
+3. *Copyright.* The old tales are free to retell in one's own words. Shah's wording is not, and neither are modern Rumi translations. The Tale of the Sands is known in English only from Shah's *Tales of the Dervishes*, where he gives an older source; given the doubts about his sourcing it may be largely his own, so it needs the licensing check before it is ever told to a FIM.
+
+**Cross-links in this report.** The Chinese Farmer (14) and Nasreddin (above): the Whisp's stories. Jung (19): the Unintegrated Self beside the commanding self. Kegan, in the companion report: subject becoming object is "seeing" the commanding self. Ross (24): naïve realism is the elephant in the dark. Hermes Trismegistus (1) and Plotinus (above): the Neoplatonic thread. The reversed-effort addendum: the Tale of the Sands.
+
+**Sources.**
+
+- Farid ud-Din Attar, *The Conference of the Birds*, translated by Afkham Darbandi and Dick Davis (Penguin, 1984). Background: [The Conference of the Birds](https://en.wikipedia.org/wiki/The_Conference_of_the_Birds).
+- Jalal al-Din Rumi, *Masnavi*, Book I (the painters) and Book III (the elephant in the dark house); al-Ghazali, *The Revival of the Religious Sciences*, on the marvels of the heart.
+- Idries Shah, *The Sufis* (1964); *Tales of the Dervishes* (1967); *Learning How to Learn* (1978); *The Commanding Self* (1994). Background: [Idries Shah](https://en.wikipedia.org/wiki/Idries_Shah).
+- L. P. Elwell-Sutton, "Sufism and Pseudo-Sufism", *Encounter*, May 1975, for the criticism.
+- Robert E. Ornstein, *The Psychology of Consciousness* (1972), for the use of the teaching story in psychology.
+- Annemarie Schimmel, *Mystical Dimensions of Islam* (1975), the standard scholarly survey, for the self, the mirror and the stations. Background: [Nafs](https://en.wikipedia.org/wiki/Nafs).
+
+**Bears on the universe:** yes. Candidate J in Part 2 of [`discovery--the-universe-in-the-making.md`](discovery--the-universe-in-the-making.md) points here.
+
+---
+
+### 2026-10-11 — The ship of Theseus, and Hobbes's second ship
+
+**Given by:** Stefan, 2026-10-11: the ship of Theseus and "the later addition done by Thomas Hobbes about rebuilding a ship with the old rotten planks", to be logged with the description given in the conversation "so we have something to reference to". The description below is that one.
+
+**The original puzzle.** Plutarch tells it in his *Life of Theseus* (around 100 CE). The Athenians kept Theseus's ship in the harbour for centuries as a memorial. As planks rotted, they replaced them one by one with new timber. Eventually no original wood remained, and philosophers argued over whether it was still the same ship. Plutarch says it became their standing example for the question of whether a thing that grows and changes stays the same thing.
+
+**Hobbes's addition.** In *De Corpore* (1655) Thomas Hobbes made it harder. Suppose someone collects every old plank as it is removed and later reassembles them in the original order. Now there are two ships:
+
+- the repaired one, which has sailed continuously but shares no wood with the original;
+- the rebuilt one, which is made of all the original wood but was put together afterwards.
+
+Both have a claim to be Theseus's ship, and they cannot both be it.
+
+**The main answers.**
+
+- *Continuity of form.* The repaired ship is the original, because its shape, function and history were never broken. This is Aristotle's line, and also Hobbes's own conclusion. He compares it to a river, or to a man who is the same from infancy to old age although his matter changes.
+- *Sameness of matter.* The rebuilt ship is the original, because it is the same wood.
+- *Neither, or it depends what you are asking.* Hobbes also says "same" has no single meaning: one must say whether one means same matter or same form.
+- *For persons.* John Locke moved the question to people and answered that continuity of consciousness is what counts. Derek Parfit (entry 2 of this report) went further: identity may not be what matters at all, and what matters is continuity and connection.
+
+**Where it touches FringeIsland.**
+
+- *The Whisp is the ship after every plank has been changed.* It is the future self, and it is still the FIM.
+- *Hobbes's second ship resembles the transfer.* What Mara releases is not thrown away. The Whisp keeps it, so the old planks are still on board, seen and no longer steering.
+- *Respawn.* A Whisp that dies in a story and returns raises the same question on a small scale.
+
+**Cross-links in this report.** Parfit (2): the non-fixed self; this is the puzzle his answer is given to. McAdams (15): the story is what stays the same while the planks change. Kintsugi (8): the mended bowl is the same bowl, and shows its mending. The addenda of 2026-10-10: Plotinus takes away what is not the self, and this asks what is left when everything has been replaced.
+
+**Sources.**
+
+- Plutarch, *Life of Theseus*, chapter 23. Background: [Ship of Theseus](https://en.wikipedia.org/wiki/Ship_of_Theseus).
+- Thomas Hobbes, *De Corpore* (1655), Part II, chapter 11, "Of Identity and Difference", section 7.
+- John Locke, *An Essay Concerning Human Understanding*, Book II, chapter 27, "Of Identity and Diversity" (second edition, 1694).
+- Derek Parfit, *Reasons and Persons* (1984), Part III.
+- Overview: [Stanford Encyclopedia of Philosophy, "Identity Over Time"](https://plato.stanford.edu/entries/identity-time/).
+
+**Bears on the universe:** yes. Candidate K in Part 2 of [`discovery--the-universe-in-the-making.md`](discovery--the-universe-in-the-making.md) points here.
+
+---
+
+### 2026-10-13 — The default mode network, self-related thinking, and intensive breathing
+
+**Given by:** Stefan, 2026-10-13: "Do you have any records or analysis of dfm (default mode network) connected to self reflection and self-related thinking?" and then "Intensive breathing exercises and dmn?", followed by "Yes log". There was no earlier record of the default mode network in the folder; the nearest material is Kross (26), Eurich (20), Tolle (11) and Flavell (28).
+
+**The default mode network.** Marcus Raichle and colleagues described it in 2001: a set of brain regions that is *more* active when a person is not focused on an outside task, and quietens when they are. Its main hubs are the medial prefrontal cortex, the posterior cingulate cortex and precuneus, and parts of the lateral parietal and medial temporal lobes. It is the brain's network for:
+
+- thinking about oneself (self-referential processing);
+- remembering one's own past (autobiographical memory);
+- imagining one's future, and oneself in it (Randy Buckner and Daniel Carroll called this "self-projection");
+- thinking about other people's minds;
+- mind-wandering, and building the running story of who one is.
+
+**Its costs.**
+
+- Mind-wandering is common and, on average, unhappy: Matthew Killingsworth and Daniel Gilbert (2010) sampled thousands of people through the day and found their minds wandering almost half their waking time, and that they were less happy while it wandered, even when the wandering was to pleasant things.
+- Depressive rumination goes with a default network that is overactive and over-connected (reviewed by Paul Hamilton and colleagues, 2015).
+- Experienced meditators show lower default-network activity and changed connectivity during meditation (Judson Brewer and colleagues, 2011).
+
+**Its value.** The same network supports planning, meaning-making, imagining futures, and creativity, where it works together with the brain's focused-control networks (Roger Beaty and colleagues, 2018). A third network, the salience network, switches between inward and outward attention (Vinod Menon's triple-network model). The default network is not an enemy to switch off; what matters is which way the inward turn goes, and whether one can step out of it.
+
+**Reflection and rumination.** Paul Trapnell and Jennifer Campbell (1999) split self-focused thinking into two kinds. *Reflection* is driven by curiosity and goes with the Big Five trait openness; *rumination* is driven by threat and goes with neuroticism. Both are self-related thinking; they feel different and lead to different places.
+
+**The future self as a stranger.** Hal Hershfield and colleagues found that when people think about themselves ten years on, the brain's pattern looks more like thinking about another person than about oneself now; those for whom the future self is less of a stranger choose better for it (Ersner-Hershfield, Wimmer and Knutson, 2009).
+
+**Intensive breathing.** Holotropic Breathwork (Stanislav and Christina Grof), the Wim Hof method, Tummo and "conscious connected breathing" all use fast, deep breathing for minutes at a time.
+
+- *What it does in the body.* It blows off carbon dioxide (hypocapnia). Low carbon dioxide narrows the brain's blood vessels and reduces blood flow to the brain, and brings tingling, cramping hands, light-headedness and, for many people, strong altered states: images, emotional release, a sense of the self loosening. Recent studies attribute the altered states mainly to the fall in carbon dioxide. The Wim Hof method has also been shown to let trained people raise their stress hormones on purpose and damp an inflammatory response (Kox and colleagues, 2014).
+- *What it may do to the default network: a hypothesis, not a finding.* The states it brings are often compared with psychedelic ones, and psychedelics measurably disrupt the default network in step with the loosening of the self (Robin Carhart-Harris and colleagues, 2012). That intensive breathwork does something similar is plausible; brain-imaging studies of it are few and small.
+- *Slow breathing is better understood, and different.* Breathing at around six breaths a minute, box breathing and the "physiological sigh" calm the nervous system and raise heart-rate variability (Zaccaro and colleagues, 2018). Attending to the breath, as in meditation, also lowers default-network activity. A 2023 Stanford study found a few minutes a day of cyclic sighing improved mood more than the same time of mindfulness meditation (Balban and colleagues).
+- *The risks of the intensive kind.* Fainting, tetany and panic. Hyperventilating before breath-holding in water is a known cause of drowning, and has caused deaths. It is not advised for people with epilepsy, heart conditions, pregnancy, or a history of psychosis or bipolar disorder, and it can surface old trauma suddenly. Holotropic Breathwork is done only with trained facilitators for these reasons.
+
+**What it gives the Whisp and the universe.**
+
+- *The Whisp and Mara on the same ground.* Both are self-related thinking. The difference the universe draws, the Whisp curious and Mara threatening, is the difference Trapnell and Campbell measured between reflection and rumination. It also ties to Kross (26): chatter is rumination; distanced self-talk is the way out.
+- *The Whisp makes the future self familiar.* If the future self is first met as a stranger, the Whisp's arc "from awkward and mechanical, to true friendship, to love" (bible §3.1) is that stranger becoming known.
+- *Live.* Mind-wandering into past and future is Tolle's horizontal time (11); the Whisp's presence is the step out of it, not a ban on wandering.
+- *Breath in the lineage.* The universe's altered states descend from old techniques; breath is among the oldest. It could have a place in the older mythology (bible §5.10), as lore at that section's deep-bible tier, never surfaced in the experience.
+
+**Fences.**
+
+1. *Informed by, never equal to.* The Whisp is not the default network, and Mara is not rumination. The bible's framing discipline (§4.3) holds: kinship claimed, equivalence never.
+2. *Brain images do not read minds.* A region lighting up does not say what a person is thinking; such claims are easy to overstate, and the platform never makes them about a FIM.
+3. *Slow breathing, not intensive breathing.* Under the coach ruling (Candidate H, H-6), a well-known, safe practice such as slow breathing can be one of the Whisp's exercises. Intensive breathwork is a physical intervention with real risks; it can open what the panic fence exists to keep closed; and it belongs with facilitated or clinical practice. This is a recommendation for Stefan to rule on.
+4. *Lore is never instruction.* If breath enters the older mythology, it is framed as fiction and never as a technique the FIM is invited to try.
+
+**Sources.**
+
+- Marcus E. Raichle and colleagues, "A default mode of brain function", *PNAS* 98(2), 2001, 676–682. [doi:10.1073/pnas.98.2.676](https://doi.org/10.1073/pnas.98.2.676)
+- Randy L. Buckner, Jessica R. Andrews-Hanna and Daniel L. Schacter, "The brain's default network: anatomy, function, and relevance to disease", *Annals of the New York Academy of Sciences* 1124, 2008, 1–38. [doi:10.1196/annals.1440.011](https://doi.org/10.1196/annals.1440.011)
+- Randy L. Buckner and Daniel C. Carroll, "Self-projection and the brain", *Trends in Cognitive Sciences* 11(2), 2007.
+- Matthew A. Killingsworth and Daniel T. Gilbert, "A wandering mind is an unhappy mind", *Science* 330(6006), 2010, 932. [doi:10.1126/science.1192439](https://doi.org/10.1126/science.1192439)
+- J. Paul Hamilton and colleagues, "Depressive rumination, the default-mode network, and the dark matter of clinical neuroscience", *Biological Psychiatry* 78(4), 2015, 224–230.
+- Judson A. Brewer and colleagues, "Meditation experience is associated with differences in default mode network activity and connectivity", *PNAS* 108(50), 2011, 20254–20259. [doi:10.1073/pnas.1112029108](https://doi.org/10.1073/pnas.1112029108)
+- Roger E. Beaty and colleagues, "Robust prediction of individual creative ability from brain functional connectivity", *PNAS* 115(5), 2018, 1087–1092.
+- Vinod Menon, "Large-scale brain networks and psychopathology: a unifying triple network model", *Trends in Cognitive Sciences* 15(10), 2011, 483–506.
+- Paul D. Trapnell and Jennifer D. Campbell, "Private self-consciousness and the five-factor model of personality: distinguishing rumination from reflection", *Journal of Personality and Social Psychology* 76(2), 1999, 284–304. [doi:10.1037/0022-3514.76.2.284](https://doi.org/10.1037/0022-3514.76.2.284)
+- Hal Ersner-Hershfield, G. Elliott Wimmer and Brian Knutson, "Saving for the future self: neural measures of future self-continuity predict temporal discounting", *Social Cognitive and Affective Neuroscience* 4(1), 2009, 85–92.
+- Robin L. Carhart-Harris and colleagues, "Neural correlates of the psychedelic state as determined by fMRI studies with psilocybin", *PNAS* 109(6), 2012, 2138–2143.
+- Stanislav Grof and Christina Grof, *Holotropic Breathwork* (2010).
+- Matthijs Kox and colleagues, "Voluntary activation of the sympathetic nervous system and attenuation of the innate immune response in humans", *PNAS* 111(20), 2014, 7379–7384.
+- Andrea Zaccaro and colleagues, "How breath-control can change your life: a systematic review on psycho-physiological correlates of slow breathing", *Frontiers in Human Neuroscience* 12, 2018, 353.
+- Melis Yilmaz Balban and colleagues, "Brief structured respiration practices enhance mood and reduce physiological arousal", *Cell Reports Medicine* 4(1), 2023, 100895.
+
+**Bears on the universe:** yes. Candidate N in Part 2 of [`discovery--the-universe-in-the-making.md`](discovery--the-universe-in-the-making.md) points here.
+
+---
+
+### 2026-10-14 — Alasdair MacIntyre: goods internal and external to a practice
+
+**Given by:** Stefan, 2026-10-13: "Any records of Alistair Macintyre and internal good vs external good?" There were none; the nearest material was the hedonic and eudaimonic distinction in the What Fills a Life report, and the sorting question and self-determination theory in the Plotinus addendum above. Stefan then asked for it to be logged, "and make sure to keep as much of this description as needed for us to pick it up later if/when needed." The description below is the one given in the conversation, kept nearly whole for that reason.
+
+**Who he is.** Alasdair MacIntyre (1929–2025), born in Glasgow, was a Scottish-born moral philosopher who taught for most of his career in the United States, latterly at the University of Notre Dame; he died in May 2025, aged 96. His *After Virtue* (1981) revived Aristotle's ethics of character for the modern reader, and argued that modern moral argument had lost the shared idea of the good that made the old virtues make sense. The distinction between goods internal and external to a practice is the heart of its fourteenth chapter, "The Nature of the Virtues".
+
+**A practice.** For MacIntyre a *practice* is a complex, cooperative human activity with its own standards of excellence, which a person enters by accepting those standards and learning from those who already meet them: chess, medicine, farming, building, architecture, teaching, science, painting, raising a family. Laying bricks is not a practice; architecture is. Throwing a ball is not; football is.
+
+**External goods.** Money, status, power and fame. They are attached to a practice only by circumstance, and can be gained through many other activities too. They are always someone's property and possession. And they are scarce: the more one person has, the less there is for others; they are objects of competition in which there are winners and losers.
+
+**Internal goods.** Goods that can only be had inside a particular practice, by doing it: the excellence of doing the thing well, and the kind of person one becomes in doing it. They can only be recognised by people who have practised (someone who has never played chess cannot judge what is good in a game). And they are not scarce: when one person achieves them, the whole community of the practice is richer. A painter's mastery, a doctor's judgement, a teacher's skill add to what everyone in the practice can see and reach for.
+
+**His chess example.** A child is offered sweets to play chess, and more sweets if the child wins. At first the child plays for the sweets, and so has every reason to cheat if cheating can go undetected, since cheating gets the sweets just as well. If the child comes to love the game itself (its analytical skill, strategic imagination and competitive intensity), cheating changes meaning: it now cheats the child out of the very thing they want. External goods can be had by cheating; internal goods cannot.
+
+**Institutions.** Hospitals, universities, clubs and companies are needed to keep practices alive: they gather resources, train newcomers and carry standards across time. But institutions run on external goods (money, status, power), and so they constantly risk corrupting the practices they house, rewarding what can be counted over what is excellent. The virtues are what let a practice withstand its own institutions.
+
+**Virtues.** In this account a virtue is a quality whose possession lets a person reach the goods internal to practices, and whose lack largely blocks them. Three are needed in any practice: *justice* (giving others their due, including recognising who is better at it), *courage* (taking risks for the practice and for others in it) and *honesty* (above all about one's own work).
+
+**The larger frame: a life as a quest.** MacIntyre goes beyond single practices. A human life has *narrative unity*: a person can only answer "what am I to do?" if they can answer the prior question, "of what story or stories do I find myself a part?" A good life is a quest for the good, during which one learns what one is seeking. And every life sits inside a *tradition*, a long argument across generations about what the good is.
+
+**Where it fits FringeIsland.**
+
+- *It is the philosophy beneath the sorting question.* "If the money, the praise and the 'have to' were taken away, would you still do this?" (the Plotinus addendum above, Candidate G) is a test for internal goods. Self-determination theory gave the evidence; MacIntyre gives the reason.
+- *It corrects the sorting question in one important way.* The chess child shows that something begun for external reasons can *become* one's own through practice. "Not mine" may mean "not mine yet". The Whisp should not encourage a FIM to drop something too early, before they have practised it long enough to find what is inside it.
+- *It fits Q002 and Q003 in the quotes collection.* Internal goods are not scarce, so a person who gives their excellence takes nothing from anyone. That is Matter's outer pole (bible §4.3), and the opposite of the cup measured to see who has more.
+- *A life as a quest* sits beside McAdams' narrative identity (15), Covey's view from the end (the addendum of 2026-10-10) and the three questions (bible §4.2): "What do I want?" is answered from inside one's story.
+- *The community as practices.* The roles of the universe (Tellers, Wayfinders, Guides, Stewards, Dreamineers) are practices in MacIntyre's sense, each with standards of excellence and internal goods. The bible's "there is no role ladder" (§6.1) is a guard against turning them into external goods.
+
+**A challenge for the platform itself.** FringeIsland is a gamified platform, which makes it an institution in MacIntyre's sense. Points, badges, levels and ranks are external goods. Psychology names the risk: the *overjustification effect*. Rewarding something people already enjoy can make them enjoy it less: Edward Deci (1971) showed it with puzzles and money, Mark Lepper, David Greene and Richard Nisbett (1973) with children's drawing and a promised certificate. A large meta-analysis (Deci, Koestner and Ryan, 1999) found that expected, tangible rewards tied to doing a task reliably undermine intrinsic motivation, while informational feedback and unexpected recognition generally do not, and praise can even help. The difference is whether a reward *controls* ("do this to get that") or *informs* ("this is how well you did").
+
+The bible already guards against the danger: channel 2 is never scored and "never shown as a score" (§3.1), maturity shows "as stage, never as worth", and "there is no role ladder" (§6.1). MacIntyre gives the guard a reason, and gives every game mechanic a test: *does it point toward the good inside the activity, or does it replace it?* This is logged as CQ-023 in the questions register.
+
+**Cross-links in this report.** McAdams (15): the life story. The Plotinus addendum: the sorting question, and the self-determination theory it rests on. The reversed-effort addendum: internal goods are often by-products, reached by doing the practice and not by aiming at them. The Covey addendum: the eulogy as the record of a quest.
+
+**Sources.**
+
+- Alasdair MacIntyre, *After Virtue: A Study in Moral Theory* (1981; third edition 2007), chapter 14, "The Nature of the Virtues", and chapter 15, "The Virtues, the Unity of a Human Life and the Concept of a Tradition". Overview: [Stanford Encyclopedia of Philosophy, "Virtue Ethics"](https://plato.stanford.edu/entries/ethics-virtue/).
+- His death: ["Renowned philosopher and Catholic convert Alasdair MacIntyre dies at 96", Catholic World Report, 23 May 2025](https://www.catholicworldreport.com/2025/05/23/renowned-philosopher-and-catholic-convert-alasdair-macintyre-dies-at-96/).
+- Edward L. Deci, "Effects of externally mediated rewards on intrinsic motivation", *Journal of Personality and Social Psychology* 18(1), 1971, 105–115.
+- Mark R. Lepper, David Greene and Richard E. Nisbett, "Undermining children's intrinsic interest with extrinsic reward: a test of the 'overjustification' hypothesis", *Journal of Personality and Social Psychology* 28(1), 1973, 129–137.
+- Edward L. Deci, Richard Koestner and Richard M. Ryan, "A meta-analytic review of experiments examining the effects of extrinsic rewards on intrinsic motivation", *Psychological Bulletin* 125(6), 1999, 627–668.
+
+**Bears on the universe:** yes. Candidate O in Part 2 of [`discovery--the-universe-in-the-making.md`](discovery--the-universe-in-the-making.md) points here; the platform challenge is CQ-023 in [`questions--ecosystem-open-questions.md`](questions--ecosystem-open-questions.md).
+
+---
+
+### 2026-10-15 — Karpman's drama triangle, and the ways out
+
+**Given by:** Stefan, 2026-10-15: "And the on to Carpmans drama triangle - do you know this one?" (Logged on 2026-10-21.)
+
+**The triangle.** Stephen Karpman described it in 1968 ("Fairy Tales and Script Drama Analysis", *Transactional Analysis Bulletin*), from transactional analysis. It names three roles people step into in conflict:
+
+- *Persecutor:* blames, criticises, controls. "It's all your fault."
+- *Victim:* helpless, hopeless, done to. "Poor me."
+- *Rescuer:* fixes, saves, takes over, often unasked. "Let me help you."
+
+The key is that *the roles switch*. The Rescuer, unthanked, becomes a Persecutor ("after all I've done for you"); the Victim turns on the Rescuer. The switch keeps the drama going, and nobody grows while it runs. Karpman built the model from fairy tales: stories run on role switches.
+
+**Relation to overfunctioning.** The Rescuer is Bowen's overfunctioner and the Victim the underfunctioner (the Kegan report, addendum of the same date): the Rescuer needs a Victim to be a Rescuer. Bowen's *triangles* are a different idea (two people pulling in a third to manage their tension), but the two fit: the third person pulled in usually arrives as a Rescuer.
+
+**The well-known ways out.**
+
+- David Emerald, *The Power of TED\** (2005), "The Empowerment Dynamic": Victim becomes *Creator* (what do I want, and what can I do?); Persecutor becomes *Challenger* (pushes for growth without blame); Rescuer becomes *Coach* (asks, believes the other can, does not take over).
+- Acey Choy's Winner's Triangle (1990): vulnerable instead of victim, assertive instead of persecuting, caring instead of rescuing.
+
+**What it gives the Whisp and the universe.**
+
+- *It names what the Whisp must never be.* A Whisp that rescues makes its FIM a Victim; a Whisp that scolds becomes a Persecutor, which is Mara's voice. Emerald's Coach is Stefan's ruling that the Whisp works as a good coach works (Candidate H, H-6 and H-7); tough love is the Challenger without blame.
+- *It works inward.* All three roles can live inside one person: the inner critic persecutes, part of us feels the victim, part rushes to rescue others to feel worthwhile. A way to see Mara at work, asked as a question: "In this situation, which corner are you standing in?"
+- *Story craft for Tellers.* The bible's betrayer of an episode (§3.6, §5.6) is often a Rescuer turned Persecutor; Nalome and Marath stories can use role switches deliberately (row 10 of the queue).
+
+**Fences.**
+
+1. *"Victim" is a role in a pattern, not a judgement on anyone actually harmed.* Real abuse is outside the Whisp's ground, and the Whisp never tells someone who was wronged that they are "playing the victim".
+2. *A role, not a person:* no labels.
+3. *Evidence.* A widely used clinical and coaching model with little research behind it; TED\* is a popular coaching book, not a validated method.
+
+**Sources.**
+
+- Stephen B. Karpman, "Fairy tales and script drama analysis", *Transactional Analysis Bulletin* 7(26), 1968, 39–43.
+- David Emerald, *The Power of TED\* (\*The Empowerment Dynamic)* (2005).
+- Acey Choy, "The Winner's Triangle", *Transactional Analysis Journal* 20(1), 1990, 40–46.
+
+**Bears on the universe:** yes. Candidate T in Part 2 of [`discovery--the-universe-in-the-making.md`](discovery--the-universe-in-the-making.md) points here.
+
+---
+
+### 2026-11-04 — Derek Parfit, continued: connectedness, continuity, and what matters (supplements entry 2)
+
+**Given by:** Stefan, 2026-11-03: "Do you know Derek parfit and his idea about that we are connected moments and not our past?", and "Yes add it". Entry 2 of this report holds Parfit's main claim (the non-fixed self, reductionism about persons); this addendum adds what it does not hold. The body of entry 2 is not changed.
+
+**A correction to the common framing.** Parfit does not say that a person is *not* their past. He says that what makes someone the same person over time is no further fact (no soul, no fixed self) but only psychological connections: memories, intentions carried out, beliefs, desires and character that persist. The past is part of a person to the extent that it is still connected to them now.
+
+**Connectedness and continuity.** Parfit separates two relations:
+
+- *Psychological connectedness:* direct links between two moments of a life, such as remembering yesterday, or doing today what one intended last week.
+- *Psychological continuity:* overlapping chains of such links. One may not remember being four years old, but each year is linked to the next.
+
+He calls the two together *Relation R*.
+
+**It comes in degrees.** A person is strongly connected to themselves of yesterday and weakly to themselves of forty years ago or forty years ahead. Identity is not all-or-nothing.
+
+**"Identity is not what matters."** What matters, for Parfit, is Relation R itself. In his teleporter and splitting cases (the modern form of the ship of Theseus, addendum of 2026-10-11), if a future person is fully connected to one's memories and character, the question "but is it really me?" has no further answer worth caring about.
+
+**What it did for him.** He wrote that his life had seemed like a glass tunnel through which he moved faster every year, with darkness at the end, and that when he changed his view "the walls of my glass tunnel disappeared": he cared less about his own death and more about the lives of others (*Reasons and Persons*, §95).
+
+**Where it fits FringeIsland.**
+
+- *The Whisp's filling is connectedness growing.* The Whisp arrives "empty of content, empty of being *you*" (bible §3.1): it has almost no memory links to the FIM's past, and yet it *is* the FIM, the future, whole self. As it fills, the connections grow. In Parfit's terms the bible's arc is a future self becoming more and more connected to the present one.
+- *The future self as a stranger* (addendum of 2026-10-13; Candidate N, N-2). Hershfield's research is the empirical side of Parfit's degrees: the self of ten years on feels like someone else because the links are weaker. The Whisp strengthens them.
+- *Mara's release changes connections while continuity holds.* An old rule lets go, and the person carries on: the ship that keeps sailing with new planks (Candidate K, K-2).
+- *"Your past is a chapter, not your whole story"* (Q004; Candidate Q, Q-3) is Parfit in a sentence: the past is linked, not binding.
+- *The Buddhist teaching of no fixed self,* which Parfit himself compared his view to, and with it Tolle (11), entry 29 and the Sufi addendum.
+
+**Fences.**
+
+1. *"There is no fixed self" can unsettle.* For someone dissociating or losing their footing it can make things worse. It is not something the Whisp brings up in distress; the bible's rule on not reinforcing loss of contact with reality applies.
+2. *It does not weaken Matter.* "I matter no matter what" never depended on a fixed self.
+3. *Informed by, never equal to.* The universe's backdrop does not claim Parfit's metaphysics is true; it resonates with it.
+
+**Sources.**
+
+- Derek Parfit, *Reasons and Persons* (1984), Part III, "Personal Identity" (Relation R and the distinction between connectedness and continuity are set out in its first chapters; the glass tunnel is in §95).
+- Derek Parfit, "Personal identity", *Philosophical Review* 80(1), 1971, 3–27.
+- Overview: [Stanford Encyclopedia of Philosophy, "Personal Identity"](https://plato.stanford.edu/entries/identity-personal/).
+
+**Bears on the universe:** yes. Candidate V in Part 2 of [`discovery--the-universe-in-the-making.md`](discovery--the-universe-in-the-making.md) points here.

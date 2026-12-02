@@ -546,4 +546,129 @@ For the Whisp, this means seven concrete design principles:
 
 New findings, newest last, each dated and with its source: the thinker, the work, the link. The report above is never rewritten. A finding that bears on the universe also gets a candidate in Part 2 of `discovery--the-universe-in-the-making.md`, and the bible changes only through a session; where the bible cites this report for an idea an addendum changes, the citation is refreshed at the next carry-over.
 
-*None yet.*
+### 2026-10-12 — Giving and forgiving: when what is given is not recognised, or is taken advantage of
+
+**Given by:** Stefan, 2026-10-12, after keeping the line "What we give doesn't always return, but what we give is always what we are" (Q003 in `quotes--collection.md`): "do we have anything in our records about giving and maybe (for)giving when someone does not recognize what you do or even take advantage of your giving?" A search of the records found pieces (listed under "What the records already hold") and no research on forgiveness, on givers and takers, or on boundaries. This addendum adds them. It belongs with §4 of this report, the social and relational dimensions, beside §4.5 (generativity) and §4.6 (compassion and prosocial behaviour).
+
+**The word.** *Forgive* is Old English *forgiefan*: *for-*, completely or away, and *giefan*, to give; it was formed on the pattern of Latin *perdonare*, to give thoroughly. To forgive is to give something up completely: the claim that what was given, or what was taken, must be paid back. Read beside Q003, forgiving is giving up the claim that what one gave must return.
+
+**What forgiveness is, and is not.** The research is solid and consistent on one distinction above all.
+
+- *What it is.* Robert Enright defines forgiveness as giving up resentment toward someone who has wronged one, and in its fullest form offering them some goodwill they have not earned. Michael McCullough describes the same change as motivation turning: less wish for revenge, less avoidance, more goodwill. Everett Worthington separates *decisional* forgiveness (I decide not to pursue repayment) from *emotional* forgiveness (the resentment itself is replaced, which takes longer).
+- *What it is not.* Not excusing or condoning the act; not forgetting it; not denying that it hurt; and not reconciling. Forgiveness happens inside the one who forgives and asks nothing of the other. Reconciliation needs two people, and trust is rebuilt only by what the other person does.
+- *Does it help?* A meta-analysis of interventions designed to promote forgiveness (Wade, Hoyt, Kidwell and Worthington, 2014) found that they increase forgiveness and also reduce depression and anxiety and raise hope, with the effect growing with the time spent.
+- *The well-known exercises.* Worthington's REACH (recall the hurt, empathise with the one who hurt you, give forgiveness as an altruistic gift, commit to it, hold on to it when doubt returns) and Enright's process model (uncovering the hurt, deciding, working through, deepening) are used in self-help and psychoeducational groups as well as in therapy.
+
+**The dark side, and why it sets a fence.** James McNulty (2011) followed newly married couples and found that partners who forgave more readily went on to receive more psychological and physical aggression, not less. Forgiving inside a relationship where the other keeps taking advantage can teach them that there is no cost. Hence the distinction above carries weight: one can forgive and still say no, still keep distance, still not go back.
+
+**Givers, takers and matchers.** Adam Grant's *Give and Take* (2013) sorts people at work by how they handle reciprocity: *givers* (give without keeping score), *takers* (get more than they give) and *matchers* (keep things even). Givers are over-represented at the bottom of success measures and also at the top. The difference is between *selfless* givers, who give at their own expense and burn out or are used, and *otherish* givers, who are as generous and also count their own interests, and who learn to recognise takers and give to them more carefully. Generosity and self-protection are not opposites; the most generous givers hold both.
+
+**Receiving no recognition.** §4.6 above already holds that giving benefits the giver (spending on others brings more happiness than spending on oneself). The old answer to ingratitude is the Stoic one. Seneca wrote a whole work, *On Benefits*, much of it on ingratitude, and held that a gift is complete in the giving; the return is a separate thing. Marcus Aurelius sets three kinds of giver side by side: one who keeps an account of what is owed, one who does not say it but still thinks of the other as a debtor, and one who is like a vine that bears its grapes and asks nothing more once it has borne its fruit. This is the bible's Matter (§4.3): the outer pole "pursued through what one can offer and influence, with the outcome held lightly", and "rejection then wounds but does not destroy: the floor was never in another's hands."
+
+**Boundaries.** Neff's later work (*Fierce Self-Compassion*, 2021) adds a protective side to the self-compassion already in this report: besides tender self-compassion (comforting oneself), fierce self-compassion protects (saying no, drawing a line), provides (meeting one's own needs) and motivates. A boundary is self-compassion in its protecting form, not a failure of generosity.
+
+**What the records already hold.**
+
+- The bible's §4.3 (Matter), quoted above.
+- The Kegan report (with generativity): at order 3, care for others "is often entangled with needing to be needed"; at order 4, "care can be genuinely given without requiring reciprocation". The same act of giving is felt differently at different orders of mind; unrecognised giving hurts most where worth is held by others.
+- The thinkers-behind-the-Whisp report, keystone: Matter as "I matter no matter what anyone has said or will ever say about me", with outward contribution flowing "from that settled present rather than from compulsive, self-abandoning reaching".
+- The bible's §3.1: the Whisp holds "no grudges", which "are what experience writes into a person, and in FringeIsland that is Mara's material". The Whisp models non-grudging toward its FIM.
+- The bible's §5.2: the world runs from Nalome, "full of human forgiveness", to Marath, "full of traps and betrayal"; and stories may carry "the betrayer of this episode" (§3.6 and §5.6).
+- The thinkers report's addendum of 2026-10-10 on Plotinus: a gift given out of fear of saying no is in the "not mine" pile, and such a "have to" is often Mara's hidden rule.
+
+**What it gives the Whisp.** A way to meet a FIM who feels unseen or used without either side of the usual trap: neither "forgive and forget" nor "stop giving". The Whisp can help the FIM tell the gift from the claim (forgiving the claim), tell forgiving from going back (trust is earned again by the other), tell otherish from selfless giving, and see whether a particular gift was theirs or Mara's.
+
+**Fences.**
+
+1. *Forgiveness is never demanded.* Pressure to forgive is itself a harm. The Whisp may offer forgiveness as a possibility and an exercise; it never makes it the right answer.
+2. *Forgiving is not staying.* The Whisp never encourages a FIM to remain where they are being used, and it never treats leaving or saying no as a failure to forgive.
+3. *The therapy line.* Being unrecognised or taken advantage of in ordinary life is the Whisp's ground. Abuse, violence and coercion are not: the platform is a philosophical companion, not a therapeutic tool, and the distress boundary applies.
+4. *A living subject in many faiths.* Forgiveness carries great weight in religious traditions; the Whisp draws on the research and the philosophy, and does not teach any tradition's doctrine of it.
+
+**Sources.**
+
+- Etymology: [Online Etymology Dictionary, "forgive"](https://www.etymonline.com/word/forgive).
+- Robert D. Enright and Richard P. Fitzgibbons, *Forgiveness Therapy* (APA, 2015); Robert D. Enright, *Forgiveness Is a Choice* (APA, 2001).
+- Everett L. Worthington Jr., *Forgiving and Reconciling: Bridges to Wholeness and Hope* (2003), the REACH model.
+- Michael E. McCullough, *Beyond Revenge: The Evolution of the Forgiveness Instinct* (2008).
+- Nathaniel G. Wade, William T. Hoyt, Julia E. M. Kidwell and Everett L. Worthington Jr., "Efficacy of psychotherapeutic interventions to promote forgiveness: a meta-analysis", *Journal of Consulting and Clinical Psychology* 82(1), 2014, 154–170. [doi:10.1037/a0035268](https://doi.org/10.1037/a0035268)
+- James K. McNulty, "The dark side of forgiveness: the tendency to forgive predicts continued psychological and physical aggression in marriage", *Personality and Social Psychology Bulletin* 37(6), 2011, 770–783.
+- Adam Grant, *Give and Take: Why Helping Others Drives Our Success* (2013).
+- Seneca, *On Benefits* (*De Beneficiis*); Marcus Aurelius, *Meditations*, Book 5, section 6.
+- Kristin Neff, *Fierce Self-Compassion* (2021).
+
+**Bears on the universe:** yes. Candidate L in Part 2 of [`discovery--the-universe-in-the-making.md`](discovery--the-universe-in-the-making.md) points here.
+
+---
+
+### 2026-10-14 — Eudaimonia: the philosophy behind §1.3, and the daimon
+
+**Given by:** Stefan, 2026-10-14: "What is eudaimonia? Any bearing on FringeIsland?", and on the answer, "Yes please" to logging it. This report's §1.3 already holds the hedonic and eudaimonic distinction as psychology; the bible uses it beneath Live and Grow as a corrective pair (§4.3). This addendum adds the philosophy behind the word and one part of it, the *daimon*, that bears on the Whisp.
+
+**The word.** Greek *eu*, good, and *daimon*, spirit: literally "having a good spirit". It is usually translated "happiness", better "flourishing".
+
+**Aristotle.** In the *Nicomachean Ethics* eudaimonia is the highest human good, the one thing chosen for its own sake and for whose sake everything else is chosen. It is not a feeling but a way of living: the activity of a person using their best human capacities well, in accordance with virtue (*aretē*, excellence), "in a complete life". It needs some outside goods too (friends, health, enough means, a measure of luck), and it can only really be judged across a whole life, not a day: one swallow does not make a spring.
+
+**Hedonia and eudaimonia today.** Modern psychology keeps both. *Hedonia* is pleasure, comfort and satisfaction; *eudaimonia* is meaning, growth, and realising one's potential. As §1.3 records, they correlate but have distinct causes and effects; eudaimonic pursuits predict long-term flourishing more strongly, and people do best with both. The main modern lines:
+
+- Carol Ryff's psychological wellbeing (§1.2 of this report), six dimensions drawn partly from Aristotle.
+- Self-determination theory, which Richard Ryan and Edward Deci describe as an account of eudaimonic living.
+- Alan Waterman's "personal expressiveness": activities that feel like an expression of who one truly is. Waterman reads the *daimon* as a person's true self and best potential, the self one is capable of becoming.
+
+**The daimon.** For the Greeks a daimon was a guiding spirit close to each person.
+
+- Socrates said he had a *daimonion*, an inner voice that, since childhood, warned him when he was about to go wrong (Plato's *Apology*).
+- In the Myth of Er, at the end of Plato's *Republic*, souls choose their next lives before birth, and each is given the daimon it chose, as guardian and fulfiller of that life.
+- James Hillman built *The Soul's Code* (1996) on the Myth of Er: his "acorn theory" holds that each person's daimon carries their calling from the start.
+- So eudaimonia can be read as *being well accompanied by one's own spirit*. Its Greek opposite, *kakodaimonia*, is "having a bad spirit".
+
+**Bearing on FringeIsland.**
+
+- *Live and Grow as the two halves.* The bible's corrective pair (§4.3: "Live without Grow is indulgence, Grow without Live is joyless striving") is the hedonia and eudaimonia pair; Aristotle's account says the flourishing life holds both, with eudaimonia as the frame.
+- *The Whisp as a good spirit of one's own.* A voice close to the person, oriented to their best potential, which Waterman would call their truer, fuller self, is very near the Whisp: "each person's own inner dialogue oriented toward growth and compassion" and, in the backdrop, "the person's own future, whole self" (bible §3.1, §5.7). Mara stands where the bad spirit does.
+- *Socrates' inner voice that warns* is close to the Whisp's tough love, which "disagrees, with compassion, when what the human expresses does not serve their long-term growth" (§3.1).
+- *A spirit chosen before life* (the Myth of Er) has the shape of the backdrop's Whisp sent from the future, and could have a place in the older mythology, as lore at §5.10's deep-bible tier.
+- *A whole life.* Aristotle's "in a complete life" is Covey's view from the end (the thinkers report, 2026-10-10), and MacIntyre's virtues and internal goods (the thinkers report, 2026-10-14) are, for him and for Aristotle, the path to eudaimonia.
+
+**Cautions.**
+
+1. *Informed by, never equal to.* This is a resonance for the backdrop and the lore. The Whisp is not a daimon, and the bible's framing discipline holds: kinship claimed, equivalence never.
+2. *The word.* "Daimon" became "demon" in later Christian usage, and many people would hear it that way. The glossary keeps "the Whisp"; the Greek word is not proposed for use.
+3. *Religious myth.* The Myth of Er and Socrates' daimonion belong to Greek religion and philosophy. As with the Bardo addendum in the parallel-worlds report: the structure may be used, the doctrine is not.
+
+**Sources.**
+
+- Aristotle, *Nicomachean Ethics*, Book I (especially 1097a–1098a, the highest good and the function argument) and Book X. Overview: [Stanford Encyclopedia of Philosophy, "Aristotle's Ethics"](https://plato.stanford.edu/entries/aristotle-ethics/).
+- Plato, *Apology* 31c–d (the daimonion); *Republic* X, 614b–621d (the Myth of Er).
+- Alan S. Waterman, "Two conceptions of happiness: contrasts of personal expressiveness (eudaimonia) and hedonic enjoyment", *Journal of Personality and Social Psychology* 64(4), 1993, 678–691.
+- Carol D. Ryff, "Happiness is everything, or is it? Explorations on the meaning of psychological well-being", *Journal of Personality and Social Psychology* 57(6), 1989, 1069–1081.
+- Richard M. Ryan and Edward L. Deci, "On happiness and human potentials: a review of research on hedonic and eudaimonic well-being", *Annual Review of Psychology* 52, 2001, 141–166.
+- Veronika Huta and Alan S. Waterman, "Eudaimonia and its distinction from hedonia", *Journal of Happiness Studies* 15, 2014, 1425–1456.
+- James Hillman, *The Soul's Code: In Search of Character and Calling* (1996).
+
+**Bears on the universe:** yes. Candidate P in Part 2 of [`discovery--the-universe-in-the-making.md`](discovery--the-universe-in-the-making.md) points here.
+
+### 2026-12-02 — Growth and deficiency: where the renamed principle's name comes from
+
+**Given by:** Stefan, 2026-12-02, in Session 07 of `discovery--the-universe-in-the-making.md` (S122–S123): the bible's guarded value "Growth is delight, not deficiency" is renamed "Growth, not deficiency", because growth is often a delight and sometimes it hurts; asked whether the pair of words should be traced to its source, Stefan said yes (S123, point 7f).
+
+**The finding.** The pair is Abraham Maslow's. At the Nebraska Symposium on Motivation in 1955 he set *deficiency motivation*, the drive to fill a lack (food, safety, belonging, esteem), against *growth motivation*, the pull toward becoming more fully oneself, which comes from fullness rather than lack. He developed the distinction in *Toward a Psychology of Being* (1962). Two features matter here. A deficiency falls quiet once it is filled, while growth motivation tends to grow as it is fed. And growth is a choice made again and again between going back toward safety and going forward toward growth; Maslow describes it as bringing its own pains as well as its delights, and it happens when the step forward is more attractive to the person than staying where they are.
+
+**Bearing on FringeIsland.**
+
+- *The name.* "Growth, not deficiency" is Maslow's pair: Grow comes from curiosity and fullness, never from filling a lack in the person (the bible's §4.1 and §4.3; Stefan's S28, "not because one is not good enough").
+- *Delight is not the definition.* Growth motivation is defined by where it comes from, not by how it feels, and it can hurt. That is the rename: growth is often a delight and sometimes it hurts; both belong.
+- *Safety or growth.* The choice between going back to safety and stepping forward sits close to the bible's rest and comfort (§4.8: a return to comfort is part of the rhythm, not a step back) and to its voluntariness: the world invites the step forward and never forces it.
+
+**Cautions.**
+
+1. *The hierarchy is not adopted.* This report (§5.2) records that Maslow's strict sequential hierarchy of needs is not supported by the evidence (Tay and Diener, 2011). Only the pair of motivations is borrowed, as the lineage of a name; the bible's Live, Grow and Matter are danced in balance, never climbed in sequence.
+2. *Informed by, never equal to.* The modern evidence for growth from interest rather than lack is self-determination theory's intrinsic motivation (Deci and Ryan), already in this report. Maslow is where the name comes from, not its proof.
+
+**Sources.**
+
+- Abraham H. Maslow, "Deficiency motivation and growth motivation", in M. R. Jones (ed.), *Nebraska Symposium on Motivation 1955*, University of Nebraska Press, pp. 1–30.
+- Abraham H. Maslow, *Toward a Psychology of Being* (1962), Part II, "Growth and Motivation".
+- Louis Tay and Ed Diener, "Needs and subjective well-being around the world", *Journal of Personality and Social Psychology* 101(2), 2011, 354–365.
+
+**Bears on the universe:** yes. Ruled directly in Session 07 (S123): the bible cites this addendum beside the renamed principle in §4.1. No Part 2 candidate is needed, since the session settled it.
