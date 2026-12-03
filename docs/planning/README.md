@@ -24,6 +24,8 @@ docs/planning/
 │
 ├── cycles/                                ← Shape Up betting cycles (2-3 weeks + cooldown)
 │
+├── backdrop-lab/                          ← candidate backdrops from the inspiration library: the canon pack + the rubric (deep-bible tier)
+│
 ├── hub-v2/                                ← Hub v2 rebuild initiative — plan + substrate-audit + per-slice notes
 │
 ├── backlog/                               ← ephemeral TASK-*.md files for the active cycle
