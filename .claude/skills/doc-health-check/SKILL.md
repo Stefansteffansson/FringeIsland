@@ -256,7 +256,7 @@ README files at these locations are expected to list their directory contents (o
 |--------|---------------------|
 | `docs/README.md` | Top-level ecosystem + planning map |
 | `docs/ecosystem/README.md` | Files directly under `ecosystem/` |
-| `docs/fringeisland-thinking/README.md` | **Every** file in the flat folder, both directions — a file on disk with no row, or a row with no file, is a finding (no curation: the folder has no sub-directories, so the index is the only navigation). Names must match the `<register>--<area>--<topic>` convention the README states |
+| `docs/fringeisland-thinking/README.md` | **Every** file in the flat folder, both directions — a file on disk with no row, or a row with no file, is a finding (no curation: the folder has no sub-directories but one, so the index is the only navigation). Names must match the `<register>--<area>--<topic>` convention the README states. **The one exception is `inspiration/`** (Stefan's decision of 2026-12-02): the README carries a single section for the sub-folder, not a row per file; files in `inspiration/` are not findings here — named `<kind>--<slug>.md`, they are indexed by the library's own `inspiration/catalogue.md`. Any other sub-directory under the folder is a finding |
 | `docs/products/README.md` | All product subdirectories + their status |
 | `docs/products/{name}/README.md` | Files and subdirectories under that product |
 | `docs/platform/README.md` | Core + domain structure |
