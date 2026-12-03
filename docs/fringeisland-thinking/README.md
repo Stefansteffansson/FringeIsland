@@ -1,6 +1,6 @@
 # FringeIsland Thinking — the universe, the discovery work, the research
 
-**Purpose:** Everything that describes FringeIsland as a world and everything we learned while working it out — the Universe Bible, the discovery work it grew from, the research reports that inform it, the design records, the open questions, the quotes kept for later. One folder, one level deep. **The filename carries the register, and the name says what is inside.**
+**Purpose:** Everything that describes FringeIsland as a world and everything we learned while working it out — the Universe Bible, the discovery work it grew from, the research reports that inform it, the design records, the open questions, the quotes kept for later. One folder, one level deep, with one named exception, the inspiration library in `inspiration/`. **The filename carries the register, and the name says what is inside.**
 
 **This is for:** Universe design (the bible: worlds, beings, growth, story, roles and governance, community), the discovery work (where it stands, the ideas on the table, the sessions record), research reports (growth, worlds, method, engineering), cross-cutting design records, the ecosystem open-questions register, and the quotes collection.
 
@@ -37,6 +37,7 @@ One home per kind of finding, written once. The bible changes only through a ses
 | A research finding: a thinker, a study, a work, a model | The Addenda of the matching `research--` report, dated and with its source; a new `research--<area>--<topic>.md` only when no report fits. If it bears on the universe, a Part 2 candidate points at it | Claude.ai, when Stefan gives the finding or asks for it |
 | A business, product or technical question | The questions register, as a new CQ | Claude.ai or Claude Code |
 | A quote, a saying, a line for a story | The quotes collection, appended at the end | Claude.ai |
+| An idea from a film, a series, a book, a game, a myth or a real event, kept as possible inspiration | The inspiration library, `inspiration/`, one file per idea; it reaches the bible only when Stefan promotes it, as a Part 2 candidate ruled in a session | The inspiration team's librarian |
 | A platform decision | An ADR under `../architecture/decisions/`, then the specs it binds | Claude Code |
 | The order in which the open questions are taken up | [`../planning/universe-discovery-queue.md`](../planning/universe-discovery-queue.md) | Claude Code |
 
@@ -94,6 +95,12 @@ One file, three parts. Content here is not truth until it is baked into the bibl
 | File | What it is |
 |---|---|
 | [`quotes--collection.md`](quotes--collection.md) | Quotes, sayings and lines Stefan wants to keep for later — Whisp lines, breadcrumbs, seeds for seasons and episodes. Stored as they are, numbered Q001 onward; any analysis happens in a discovery session that links back here. |
+
+---
+
+## inspiration/ — the inspiration library (the one sub-folder)
+
+Ideas from outside FringeIsland (films, TV series, novels, short stories, comics, games, myths, legends, real events and the theories behind them), each in its own file with a summary, a one-liner on what is unique, and two ratings from 1 to 5: uniqueness and relevance to FringeIsland. **Nothing in it is canon.** It is the one exception to the flat-folder rule, by Stefan's decision of 2026-12-02: its files are named `<kind>--<slug>.md`, its index is its own [`catalogue.md`](inspiration/catalogue.md) rather than this README, and its own [`README.md`](inspiration/README.md) explains the kinds and fields. It is written only by the inspiration team's librarian, a Claude Code agent team run from `D:\WebDev\GitHub\FringeIsland-inspiration`, outside this repository; the sweep commits it like any other file here.
 
 ---
 

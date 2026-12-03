@@ -1,0 +1,57 @@
+---
+id: I0032
+title: "The three souls of the Nahua (tonalli, teyolia, ihiyotl)"
+kind: myth
+year: "16th c."
+creator: "Nahua (Aztec) tradition, as reconstructed by Alfredo López Austin"
+origin: "Central Mexico"
+uniqueness: 3
+relevance: 2
+one_liner: "A person is held to carry three life forces, in the head, the heart and the liver, and the one in the head can leave the body and must be brought back."
+tags: [soul, many-selves, wandering-soul, body, fate, living-tradition, contested-scholarship]
+touches: [whisp, cord]
+roots: []
+related: [myth--the-fylgja-norse]
+status: new
+promoted_to: ""
+notes: "The three-part scheme is a modern scholar's model built from early colonial texts and later ethnography, not a doctrine the sources state. Year is the century of the earliest written sources. The queue dates López Austin's book to 1980; the pages read cite its 1984 second edition and the 1988 English translation, so 1980 is unconfirmed here. Queue hook checked: 'one of them can wander' holds for the tonalli."
+analysed: 2026-12-02
+checked: 2026-12-02
+sources:
+  - https://www.cambridge.org/core/journals/ancient-mesoamerica/article/an-animating-principle-in-confrontation-with-christianity-dereconstructing-the-nahua-soul/9151B77ACEBDAFDF779D42B50876FCCD
+  - https://en.wikipedia.org/wiki/Tonalli
+  - https://en.wikipedia.org/wiki/Teyol%C3%ADa
+---
+
+## The idea
+
+In the reading made standard by the scholar Alfredo López Austin, the ancient Nahua of Mexico, the Aztecs among them, held that a person carries three life forces, each centred in a part of the body. The tonalli sits in the head, in the hair and the soft spot of the skull; it is tied to the sun's warmth and to the day sign a person is born under, and it gives vigour, growth and a destiny. The teyolia sits in the heart, is the seat of knowledge, feeling, memory and will, and is the part said to travel on after death. The ihiyotl, a word for breath, is centred in the liver. The three can act apart from the body: above all the tonalli can leave, and its loss is felt as cold, weakness and fading awareness, and brings death if it is not restored.
+
+**One-liner:** A person is held to carry three life forces, in the head, the heart and the liver, and the one in the head can leave the body and must be brought back.
+
+## Uniqueness: 3/5
+
+The scheme of three is López Austin's, set out in his book Cuerpo humano e ideología, and Justyna Olko and Julia Madajczak, writing in Ancient Mesoamerica in 2018, say it has inspired generations of scholars. It has neighbours: the same authors cite a 2017 study titled The Three Souls of the Otomi. They also point to a much older Christian triad, taken from Isidore of Seville, of the soul by which we live, the mind by which we are governed and the spirit by which we breathe, and call its likeness to the model striking and perhaps no accident. Their own finding goes further: the word for the heart-soul, -yolia, is in their judgement a term coined in the early colonial period to translate the Spanish word for "soul", with next to no evidence for it before the Conquest. What they leave standing is the tonalli, which they call a major indigenous concept that survives to this day. Its mix of traits is the distinctive part: one force that is at once body heat, a calendar sign, a fate and a thing that can go missing. In short, a striking picture whose most original element is well attested and whose tidy three-part form is partly a modern, and partly a colonial, construction.
+
+## Relevance to FringeIsland: 2/5
+
+**Where it fits:**
+
+- **A part of the person that can travel.** In López Austin's words, as Olko and Madajczak quote them, the entities are "structured units with the capacity of independence" from their place in the body. The Whisp is the person's avatar in the Fringe and walks there on the cord while the body stays.
+- **Growth as warmth.** The tonalli is the force that gives vigour and growth, and it is felt as warmth. The Whisp is the person's own inner dialogue oriented toward growth; the picture of growth as heat is one a writer could use.
+- **It must come back.** A tonalli that has left has to be restored. In the canon the Whisp walks on the cord, the lifeline, never severed.
+
+**Where it clashes:**
+
+- **Loss of the soul is illness and death.** A departed tonalli leaves the body cold and fading, and death follows if it stays away. In FringeIsland the cord is never severed, the human is never the thing at risk, and FringeIsland is never a therapy service.
+- **A fate fixed at birth.** The tonalli carries the day sign and with it a destiny. In the canon a future is possible, never fixed, and the human decides.
+- **Three forces, not two voices.** The model divides a person into three powers seated in organs. The canon has one human with two voices, the Whisp and Mara, and neither is an organ or a substance.
+- **Taken from others.** By Wikipedia's account the tonalli of captives was sought in war and sacrifice to add to one's own. In FringeIsland the ball glows and works only in its true owner's hands.
+
+**My suggestion:** Take very little, and take it as a shape, not as a belief: a part of a person that can go out and has to find its way back, and growth felt as warmth. Both are already in the canon in other words (the Whisp on the cord; the Whisp's orientation toward growth), so this entry is a parallel to know about more than a source to draw on. Leave the three-part scheme, the organs, the day signs and every Nahuatl name out of the universe. Caveats, and they are heavy. First, the scheme is a scholar's reconstruction: López Austin built it by joining early colonial texts to much later ethnography from several peoples, and Olko and Madajczak argue that one of its three terms is a colonial Christian coinage, so "the three souls of the Nahua" should never be presented as what the Nahua believed. Second, the Nahua are a living people; the tonalli is part of belief and healing in their communities today, and Wikipedia's article notes that modern Nahua name its departure as a cause of illness. FringeIsland should not borrow from that, name it, or dress its own ideas in it. Third, the older sources are bound up with war and human sacrifice, which has no place in FringeIsland's fiction. This draft rests on one scholarly article read in full and two Wikipedia articles; neither López Austin's book nor a Nahua-authored account was read for it. It relates to `myth--the-fylgja-norse`, another tradition in which part of a person can be met apart from the body. The research reports and the discovery file do not mention it.
+
+## Sources
+
+- [Justyna Olko and Julia Madajczak, "An Animating Principle in Confrontation with Christianity? De(re)constructing the Nahua 'Soul'", Ancient Mesoamerica 30 (2019; online December 2018) — Cambridge Core](https://www.cambridge.org/core/journals/ancient-mesoamerica/article/an-animating-principle-in-confrontation-with-christianity-dereconstructing-the-nahua-soul/9151B77ACEBDAFDF779D42B50876FCCD) — López Austin's three entities and their centres in head, heart and liver; the entities' independence from the body; the teyolia as the part that travels on after death; the model's influence on later scholars; his method of joining colonial texts to later ethnography; the Otomi study; the parallel with Isidore's triad; ihiyotl as breath; the finding that -yolia is an early colonial coinage; the tonalli as a concept surviving today (the abstract is on this page; the body was read through the publisher's own share link to the same article)
+- [Tonalli — Wikipedia](https://en.wikipedia.org/wiki/Tonalli) — the tonalli in the hair and fontanel; sun's warmth and day sign; vigour and growth; destiny; the hair of captives and war; soul loss felt as cold and fading awareness, leading to death if not restored; modern Nahua naming its departure as a cause of illness
+- [Teyolía — Wikipedia](https://en.wikipedia.org/wiki/Teyol%C3%ADa) — the teyolia in the heart as the seat of knowledge, feeling, memory and will; its journey after death; its place in the beliefs of some modern indigenous groups
