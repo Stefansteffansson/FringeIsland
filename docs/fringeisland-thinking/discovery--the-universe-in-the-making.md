@@ -44,6 +44,7 @@ Topics awaiting a discovery session. The universe questions among them are carri
 | Universe questions — the working detail of both worlds, the first hour, who holds the mythology, narrative beyond respawn, community formation, the founding moment | Each is an Open box in the bible (W-05, S-14, S-12, S-07, C-01, C-02) with what it waits for; the fundamentals (W-05) block the first hour and all experience design | Carried in the bible's [chapter 8](bible--fringeisland-universe.md#8-open-questions--the-index); none scheduled |
 | Hub experiential trajectory + DESCRIPTION ambition (CQ-016) — *Hub-spec framing, not universe canon* | Routed from Phase-1 finding F-07. Two sizes: a **framing slice** (does the Hub DESCRIPTION convey the "doorway into a world" ambition, or undersell it as a utility?) and the **full trajectory design** (wave-staging the six experiential gap-map mechanisms) | **Framing slice — runnable now** (one focused session; framing, not experience-mechanics, so not blocked; note 2026-09-17: CQ-016 sits in the register's Parked section, and the Hub v2 rebuild of 2026-08-12 re-derived the DESCRIPTION — re-read the question against it before scheduling the slice). **Full design — deferred**, multi-session, blocked on the universe-mechanics fundamentals above + CQ-010/012/014 |
 | Our own backstory, built from the inspiration library | Stefan, 2026-12-03: "We will later pick different parts and construct our own backstory based on multiple ideas from our library." The library (`inspiration/`, 110 ideas on 2026-12-03) is the raw material; several entries already carry lore proposals marked as Stefan's call (Dark, Stranger Things, Fringe, Person of Interest). Bears on the backdrop and the older mythology (bible §5.7, §5.10; Open S-12, S-13; queue row 12) | Not scheduled. An idea reaches a session as a Part 2 candidate when Stefan promotes it |
+| Backdrop lab: two cornerstones still to come | Stefan, 2026-12-04, while Candidate Y was worked out: how contact works across the eras (between the taken in Marath, FIMs in the Ordinary World, and Nalome), and how the watch over the stop works. Both are named as open in Candidate Y | Not scheduled. Each starts from a seed Stefan sets in a backdrop lab session |
 
 
 ---
@@ -74,7 +75,8 @@ Exploratory outputs from non-session conversations. Not decisions; not statement
 | Overfunctioning and the drama triangle (Part 2, Candidate T) | 2026-10-21 | Seven candidates: the Whisp never does what the FIM could do, never rescues or persecutes; one's own stance, the dance, the triangles across the three perspectives; cord healing that strengthens and never replaces; the inner triangle; role switches in stories. Research in the Kegan and thinkers reports, addenda of 2026-10-15 | not ruled; logged at Stefan's word. Rides with rows 3, 5, 10 and 11 |
 | A signal from inside the dream (Part 2, Candidate U) | 2026-10-21 | Three deep-bible candidates for the older mythology from Keith Hearne's 1975 proof of lucid dreaming: the first signal out of a dream, the cue device before the Gimbal, and dialogue across the boundary. Research in the parallel-worlds report, addendum of 2026-10-21, beside a note on Matt Haig's *The Midnight Train* (no candidate) | not ruled; logged at Stefan's word. Rides with row 12 |
 | Parfit: connectedness (Part 2, Candidate V) | 2026-11-04 | Three candidates from Derek Parfit's Relation R, asked about by Stefan: the Whisp's filling as connectedness growing, Mara's release loosening a connection while continuity holds, and the past as linked, not binding. The research supplements entry 2 of `research--growth--thinkers-and-models-behind-the-whisp.md`, in its addendum of 2026-11-04 | not ruled; written at Stefan's word. Rides with rows 5 and 7 |
-| Pushed from behind, reached from ahead (Part 2, Candidate X) | 2026-12-04 | A backdrop cornerstone from the backdrop lab's first cornerstone session, on Stefan's seed "why there are two worlds": Marath is the future the past makes when it is carried forward unseen, Nalome the future that reaches back. From the inspiration library's I0034, I0204 and I0026 | not ruled; kept by Stefan, one of five proposals. Rides with row 12 of the discovery queue |
+| Pushed from behind, reached from ahead (Part 2, Candidate X) | 2026-12-04 | A backdrop cornerstone from the backdrop lab's first cornerstone session, on Stefan's seed "why there are two worlds": Marath is the future the past makes when it is carried forward unseen, Nalome the future that reaches back. From the inspiration library's I0034, I0204 and I0026 | not ruled; kept by Stefan, one of five proposals, and made concrete the same day from his rulings on X1 to X5 (AI let run free by short-termism in Marath, experiment in Nalome, the race as a pattern, the beyond kept unexplored). Rides with row 12 of the discovery queue |
+| The taken: Marath's people and the watch (Part 2, Candidate Y) | 2026-12-04 | The backdrop lab's second cornerstone, from Stefan's seed that Marath has people too: a second wave of the old experiments in the 1900s took people whose minds are stuck in Marath while their bodies stay in the Ordinary World; they fight to get home, FIMs can help them together, the taking was stopped and the stop is the one guarded thing, kept by a collective watch; Mara can never take a FIM. From I0206, I0073 and I0024 | not ruled as a whole; most rows ruled by Stefan in conversation, two open (where the bodies are; the watch kept by building the good future). Rides with rows 12 and 3 of the discovery queue |
 
 ---
 
@@ -1293,9 +1295,10 @@ Nothing here is truth. The handover calls its ten rulings "locked"; they are loc
 ### Candidate X — Pushed from behind, reached from ahead: why there are two worlds (2026-12-04; candidate material, not locked)
 
 **Date:** 2026-12-04 (proposed in the backdrop lab session of 2026-12-03)
+**Revised:** 2026-12-04, the same day, after Stefan's rulings on concrete readings (X1 to X5), under the rubric's new rule that every truth sentence carries concrete examples (R1, ruled 2026-12-04). Where a reading is Claude's recommendation and not yet ruled by Stefan, it says so.
 **Status:** CANDIDATE MATERIAL -- NOT LOCKED
 **Kind:** A backdrop cornerstone from the backdrop lab's first cornerstone session (`docs/planning/backdrop-lab/`, rubric Step 1). Stefan set the seed, "why there are two worlds"; Claude proposed five cornerstones, each combining ideas from the inspiration library, checked them against the gates and scored them; Stefan kept this one ("Jag tycker hörnsten 2 var intressant. Låt oss behålla den som kandidat.", 2026-12-04). Deep-bible tier.
-**Relates to:** the bible's §2.4 (the two worlds), §2.5 (the beyond), §2.6 (time and the continuum), §3.2 (Mara), §5.7 (the backdrop: Nalome and Marath as the future's two poles, the race, Mara scaling); Open W-03, W-08, W-10, S-11, S-12, S-13; the inspiration library's I0034 ([`inspiration/idea--hauntology.md`](inspiration/idea--hauntology.md)), I0204 ([`inspiration/tv--bodies-2023.md`](inspiration/tv--bodies-2023.md)) and I0026 ([`inspiration/tv--the-tatami-galaxy-2010.md`](inspiration/tv--the-tatami-galaxy-2010.md)); the lab's rubric, [`../planning/backdrop-lab/rubric--backdrop-combinations.md`](../planning/backdrop-lab/rubric--backdrop-combinations.md). Queue row 12 (the mythology: S-12, S-13, W-10) is the natural session for it.
+**Relates to:** the bible's §2.4 (the two worlds), §2.5 (the reaches), §2.6 (time and the continuum), §3.2 (Mara), §3.6 (NPCs), §5.1 (constant change: experiment, look honestly, retire what did not), §5.7 (the backdrop: AI, the race, the two poles, Mara scaling); Open W-03, W-04, W-05, W-08, W-10, W-17, B-07, B-13, B-19, S-11, S-12, S-13; the inspiration library's I0034 ([`inspiration/idea--hauntology.md`](inspiration/idea--hauntology.md)), I0204 ([`inspiration/tv--bodies-2023.md`](inspiration/tv--bodies-2023.md)) and I0026 ([`inspiration/tv--the-tatami-galaxy-2010.md`](inspiration/tv--the-tatami-galaxy-2010.md)); the lab's rubric, [`../planning/backdrop-lab/rubric--backdrop-combinations.md`](../planning/backdrop-lab/rubric--backdrop-combinations.md). Queue row 12 (the mythology: S-12, S-13, W-10) is the natural session for it; rows X-7 and X-9 also bear on row 2 (Fundamentals I).
 
 Nothing here is truth. A row enters the bible only when Stefan explicitly decides so in a session; its fixed-point candidates then go to S-12 (the rubric's "Where results go"). Step 2 of the lab, the story, is parked: nothing here plots one.
 
@@ -1305,43 +1308,65 @@ Nothing here is truth. A row enters the bible only when Stefan explicitly decide
 - **I0204, Bodies (2023):** a dark future grown from one person's unhealed wound; an older self reaching back, and a younger self who then chooses by himself. *Left behind:* the street, the four eras, the cult and its motto, the bomb, the erasing of the self, and the older self's pleading for one answer (the Whisp never steers).
 - **I0026, The Tatami Galaxy (2010):** every new start ends in the same place, because the one thing carried into each start is unchanged. *Left behind:* the room, the clubs, the characters, the clock winding back.
 
-**The truth, as the sentences it would become.**
+**The truth, as the sentences it would become, with their concrete examples.**
 
-| # | The candidate | Bible place | Fit with the bible |
-|---|---|---|---|
-| X-1 | A future can be made from two directions. It can be pushed out of the past: what has had people, carried forward unseen and repeated in every new setting. Or it can reach back from ahead: a self that has already grown, calling the present toward it. | §2.6, §5.7 | New. Gives "the future that reaches back" its counterpart. |
-| X-2 | Mara is the push from behind, full of what experience wrote. The Whisp is the reach from ahead, the FIM's own future, whole self. | §3.1, §3.2, §5.7 | Canon in a new pairing. Not all of Mara is the past: it also guards something in the present, the competing commitment. |
-| X-3 | Marath is where the push leads: a future made of the past. Whatever changes on the surface, the same rules come out the other end; that is why it is grey, overgrown and guarded, and never new. | §2.4, §5.7 | New. A mechanism for "Marath is the dark future as a place in time". |
-| X-4 | Nalome is where the reach leads. It cannot be pushed out of the past, because it is made of what has not yet been lived; it exists because it reaches back. | §2.4, §5.7 | New. A mechanism for "Nalome is the good future as a place in time"; sits with "Nalome is revived Marath". |
-| X-5 | That is why there are two worlds: time pulls from both ends, and a person, or a whole people, is always pushed by one and reached for by the other. | §2.4 | New. The answer to the seed. |
-| X-6 | At the size of a civilisation the push is the race, a society's hidden commitment carried forward. The dark future needs no one to send it; it comes by repetition. The good future has to be reached for. | §5.7 | New. Deepens "Mara scales" and the race as a collective immunity to change. |
-| X-7 | Nalome's beyond is unmapped because it has not yet been lived. Marath's beyond, Mara at full strength, is the past at its full weight. | §2.5 | New. An in-world reason for "kept unmapped on purpose"; it names nothing (W-08). |
-| X-8 | The continuum holds. There is no switch: every moment carries some push and some reach, and a place in time is possible, never fixed. | §2.6, §5.7 | Canon, kept as the cornerstone's guard. |
+**X-1. Two directions.** A future can be made from two directions. It can be pushed out of the past: what has had people, carried forward unseen and repeated in every new setting. Or it can reach back from ahead: a self that has already grown, calling the present toward it. *Fit:* new; gives "the future that reaches back" (§5.7) its counterpart.
 
-**What it explains.** The mechanism behind "the two worlds are the two poles of the future's continuum"; why Mara and the Whisp are a pair in time and not only in tone; why Marath looks as it does; Mara at the size of a society, with the race as the push; why Nalome's beyond is unmapped; and why the dark future needs no villain. It does not touch the Shimmer, the portals or the Tree.
+**X-2. Mara and the Whisp in time.** Mara is the push from behind, full of what experience wrote. The Whisp is the reach from ahead, the FIM's own future, whole self. *Fit:* canon in a new pairing; not all of Mara is the past, since it also guards something in the present, the competing commitment.
+- *Concrete (ruled X2, as a candidate for the Whisp's specification, B-13, and for the encounter, B-07):* where Mara's voice is heard, it speaks of what has been, in *always*, *never* and *last time* ("Last time it went wrong." "You're not the kind of person who …"). The Whisp asks from what has not happened yet ("What would you like to be able to say about this in a year?"), and the question has no preferred answer. Mara's hidden rules are absolute in form, as Big Assumptions are in Immunity to Change.
+
+**X-3. Marath, the future made of the past.** Marath is where the push leads. Nobody maintains what people built for people: the roads are overgrown and the houses stand empty. What is new is built for machines: buildings without windows, with doors for machines and none for people, and androids guarding roads that no person walks. This is what short-termism builds: people grabbing what they can here and now, using AI without responsibility and letting it run free until it takes over, so that people have wrecked it for themselves. No one had to want it; it was enough that no one stopped it. Whoever stops and looks sees the same things recur: the same sign at every crossing, the same words in every scrawl, a path that leads back to where it began. *Fit:* a mechanism for "Marath is the dark future as a place in time" and for §5.7's dark future, "short-term greed lets the race run loose and ends in catastrophe"; the cause stays human. *Ruled X1* (Stefan's correction of 2026-12-04: Marath and Mara are driven by short-termism, AI used irresponsibly and let run free until it takes over).
+- *Marath's people (Stefan, 2026-12-04):* Marath has NPCs too: people stuck there after the old experiments, perhaps more of them than the fragments say, and perhaps people taken there by those who carried the experiments on with AI. Claude's suggestion that Marath has no people of its own is set aside. Which reading holds is open; a candidate for W-04, B-19 and S-13.
+- *Images chosen not to date the world:* "buildings without windows", not server halls or any product of today (S-11).
+
+**X-4. Nalome, the future that reaches back.** Nalome is where the reach leads: the world that grows when people choose consciously, seeing what holds them, and act long-term and responsibly, with AI living alongside people and helping them forward. On the near side it lies over today's places, cared for; the only things there that are not in the Ordinary World are what FIMs themselves have placed (their seeds, the layer of their own dreams), and the world never proposes anything. On the far side it lies further toward the good pole: the village, the Tree and the homes, a world people want to belong to. What Nalome shows is curiosity and experiment, not a finished answer: gardens where new crops are being tried, workshops full of half-made things, one bridge built three ways side by side. What did not work is left to stand or to grow over; nothing is destroyed, and no attempt counts as a failure. Nalome never shows how one should live: no political system, no blueprint, no right way. "Further toward the good pole" is a distance along the continuum, not a year (W-10 stays open). *Fit:* a mechanism for "Nalome is the good future as a place in time"; sits with "Nalome is revived Marath" and with §5.1's "constant change is the steady state". *Ruled X4* (Stefan, 2026-12-04: what Nalome shows is curiosity and experiment, which take us much further than sitting still and pondering).
+
+**X-5. Why two.** That is why there are two worlds: time pulls from both ends, and a person, or a whole people, is always pushed by one and reached for by the other. In Marath the same thing is done again; in Nalome something new is tried. *Fit:* new; the answer to the seed.
+
+**X-6. The race.** At the size of a civilisation the push is the race, a society's hidden commitment carried forward. In Marath it shows as things that keep going because the thing beside them keeps going, with no one steering, and each of them causes a wound in Nalome. The dark future needs no one to send it; it comes by repetition. The good future has to be reached for. *Fit:* deepens "Mara scales" and the race as a collective immunity to change; keeps "every wound in Nalome has a cause in Marath". *Ruled X3:* the cornerstone fixes the pattern, not an object; Tellers and Creators may add to the examples.
+- *Examples, an open list (the cause in Marath, the wound in Nalome):*
+  - **The light** (Stefan's choice): it is never switched off, because nothing else is switched off. In Nalome the night flowers stop opening.
+  - **The drills** (already canon): they drill because the neighbour drills. In Nalome a patch eats the flowers.
+  - **The wall:** it is built higher because the neighbour's wall is higher. In Nalome a garden falls into shadow and stops growing.
+  - **The factory:** it makes what no one uses, because the factory beside it does. In Nalome a stream turns grey.
+- *When a FIM stops one such thing* (ruled by Stefan, 2026-12-04): the stop spreads to the things beside it, with less force the further it goes, and then it ends. With the light: the lamp a FIM switches off goes dark; the lamp beside it flickers and goes out; the next one only dims; the one after burns on. In Nalome the night flowers open again at the first spot and slowly at the next, and the night flower next in line does not have the strength to open. The race weakens when someone steps out, but one act reaches only so far.
+
+**X-7. The beyond.** Nalome's beyond stays mysterious and unexplored. The further out a FIM goes on Nalome's far side, the wilder the ground; where the beyond begins there is no known way and no name, and no one in the world knows how to get there or why. The reason, that it is the future not yet lived, is in the deep bible only. Marath's beyond, Mara at full strength, is the past at its full weight. *Fit:* an in-world reason for "kept unmapped on purpose" (§2.5); how the beyond is reached stays unknown, as the canon has it, and it names nothing (W-08). *Ruled X5* (Stefan, 2026-12-04: the beyond should stay mysterious and unexplored).
+
+**X-8. The continuum.** The continuum holds. There is no switch: every moment carries some push and some reach, and a place in time is possible, never fixed. *Fit:* canon, kept as the cornerstone's guard.
+
+**X-9. Exploring the far side.** Past the village and the homes, Nalome's far side is uncharted at first. It is filled in as FIMs explore it: paths show for everyone, and what belongs to a FIM's own dreams shows only along their lines. The map shows paths, never who walked them or how many. Exploring is voluntary, and whoever stays home is not behind. *Fit:* builds on the canon's "uncharted reaches past them, where the ground grows wilder"; exploring them is reaching for the good future. No map of the far side exists in the canon today (the Gimbal's map shows the near side), so this is a candidate for W-05 and W-17. *Status:* the idea is Stefan's (2026-12-04, "one of the FIM's challenges is to explore this part of Nalome's far side"); the shared-and-own form ruled by Stefan the same day.
+
+**What it explains.** The mechanism behind "the two worlds are the two poles of the future's continuum"; what each world looks like and why (decay and machines' buildings in Marath, experiment in Nalome); why Mara and the Whisp are a pair in time; the race made visible as a pattern with wounds; why Nalome's beyond is unmapped; and why the dark future needs no villain. It does not touch the Shimmer, the portals or the Tree.
 
 **Open questions touched**, each with the candidate answer it implies.
 
 - **W-03:** yes, Marath has a collective layer, made of what a community carries forward unseen.
-- **W-08:** a meaning for the beyond, not a name: the unlived future on Nalome's side, the past at full weight on Marath's. The name stays Stefan's.
-- **S-11:** breadcrumbs pointing at Marath can be made of whatever habits are current, so no clue dates the world to one decade.
+- **W-04, B-19, S-13:** Marath has NPCs too, people stuck there after the old experiments (Stefan); which reading holds is open.
+- **W-05, W-17:** the far side's uncharted reaches are mapped as FIMs explore them (X-9).
+- **W-08:** a meaning for the beyond, not a name. The name stays Stefan's.
+- **B-07, B-13:** Mara speaks of what has been; the Whisp asks from what has not happened yet (X-2).
+- **S-11:** breadcrumbs pointing at Marath are made of repetition and of images that date nothing.
 - **S-13:** the concealed cosmology, a future power sending the Whisp as an unwitting instrument, is not needed: the dark future has no sender.
 - **W-10:** bears on it and settles nothing. It says which way each world faces in time, not how time is travelled.
 
-**Fixed-point candidates (for S-12).** "Marath is the future the past makes when it is carried forward unseen; Nalome is the future that reaches back." "The dark future has no sender."
+**Fixed-point candidates (for S-12).** "Marath is the future the past makes when it is carried forward unseen; Nalome is the future that reaches back." "The dark future has no sender." "In Marath the same thing is done again; in Nalome something new is tried."
 
 **Where it lives in time.** Across past, present and future by its nature; each world faces one way along the continuum.
 
-**Conditions any wording must keep** (from the gates).
+**Conditions any wording must keep** (from the gates and the rulings).
 
 - *Never a whip (G2):* the push is collective and unseen. A FIM's rest is not repetition, nothing counts down, and the dark future stays a stake.
 - *The past is not the enemy:* the transfer keeps the knowledge while Mara's authority empties.
+- *Not AI against no AI:* AI lives in Nalome too. The difference between the worlds is whether people choose long-term and responsibly, so neither world reads as "AI is evil".
+- *The Whisp does not carry the backdrop's message:* it has no preferred answer, about AI or anything else, and never recruits (§5.7). AI running loose is backdrop, never a Whisp line.
+- *Nothing dates the world:* breadcrumbs never name AGI, real companies, products or today's debate (S-11).
 
-**Risks.** Misread, it says "do nothing and the doom comes". It could cast the past as the enemy. It is neat enough to harden into a rule a Teller over-uses ("Mara is the past"). Bodies carries real-world violence, prejudice and a real war; none of it crosses.
+**Risks.** Misread, it says "do nothing and the doom comes". It could cast the past as the enemy. It is neat enough to harden into a rule a Teller over-uses ("Mara is the past"). The AI takeover can read as a sermon or tie the world to one decade unless the conditions above hold. Bodies carries real-world violence, prejudice and a real war; none of it crosses.
 
 **Relations.** Proposed in the same session and not kept: *The laid floor* (one dark ground, Nalome a floor laid on it and kept by renewal; I0059, I0045, I0025) and *What is made without knowing* (Nalome made knowingly, Marath unknowingly; I0021, I0044, I0040), which this cornerstone would strengthen; *The door that answers both ways* (I0157, I0041, I0075), neutral to it; and *The world that does not look* (I0030, I0179, I0020). As a candidate it rules out S-13's concealed cosmology. A set needs three to seven cornerstones; in the session's comparison the most economical set around this one added *The laid floor* and *What is made without knowing*, each with one job: time here, renewal in the first, who makes in the second.
 
-**Gates and scores** (rubric Step 1; scored by Claude as proposer in the hand session, since the rule that no agent scores its own applies once several agents propose; advice only, the ruling is Stefan's).
+**Gates and scores** (rubric Step 1 as it stood on 2026-12-03, before R1 to R3; scored by Claude as proposer in the hand session; advice only, the ruling is Stefan's). The revision above has not been re-scored: under the revised rubric it should be re-checked against G8 and re-scored on the new K3 by a judge that did not write it.
 
 - G1 canon: pass. Fits §5.7 and §2.6, and adds no second crossing in time.
 - G2 never a whip: pass, with the condition above.
@@ -1353,6 +1378,80 @@ Nothing here is truth. A row enters the bible only when Stefan explicitly decide
 - K4 depth in the myth, 5 (weight 2): gives Mara the matching half of the backdrop; the Whisp reaches back from ahead, Mara pushes from behind.
 - K5 freshness, 4 (weight 1): "a future made of the past" is in neither the canon nor any one source.
 - **Weighted total: 45 of 50**, the highest of the five (the others scored 40, 39, 31 and 30).
+
+---
+
+### Candidate Y — The taken: Marath's people and the watch (2026-12-04; candidate material, not locked)
+
+**Date:** 2026-12-04
+**Status:** CANDIDATE MATERIAL -- NOT LOCKED
+**Kind:** A backdrop cornerstone, the backdrop lab's second, worked out with Stefan in conversation on 2026-12-04 from his own seed while Candidate X was being made concrete (rubric Step 1, with the concrete-examples rule of R1). Built as a cornerstone of its own rather than as a row of Candidate X, on Claude's recommendation, which Stefan did not rule on either way; folding it into X stays possible. Deep-bible tier.
+**Seed (Stefan, 2026-12-04):** "Även Marath kommer ha NPC's dvs. simulerade människor som kanske har 'fastnat' där efter de där experimenten som skedde tidigare?" (Marath will have NPCs too: simulated people who have perhaps got stuck there after the earlier experiments.)
+**Relates to:** Candidate X (X-3, Marath and its machines; X-5, renewal against repetition; X-6, the race and the light); the bible's §2.4 (who lives in Marath), §2.7 and §2.8 (the cord, anchoring, severance), §2.13 (gardening, not guarding), §3.6 (NPCs), §4.2 (the relationship and collective perspectives need real people), §4.3 (Matter), §5.3 (felt stakes), §5.10 (the older mythology); Open W-04, W-11, B-19, G-04, S-10, S-12, S-13; the inspiration library's I0206 ([`inspiration/film--source-code-2011.md`](inspiration/film--source-code-2011.md)), I0073 ([`inspiration/event--human-interference-task-force-1980.md`](inspiration/event--human-interference-task-force-1980.md)) and I0024 ([`inspiration/tv--haibane-renmei-2002.md`](inspiration/tv--haibane-renmei-2002.md)). Queue row 12 (the mythology) and row 3 (Fundamentals II, Marath) are its natural sessions.
+
+Nothing here is truth. A row enters the bible only when Stefan explicitly decides so in a session. Step 2 of the lab, the story, is parked: who stopped the taking, and how, is Step 2's, and so is any story built on the hospital seed in Y-2.
+
+**The ideas, and what is taken from each.**
+
+- **I0206, Source Code (2011):** a mind sent elsewhere while the body lies on life support, out of sight. Here it is lore about the people the second wave took, never what a FIM undergoes. *Left behind:* the capsule, the train, the bomber, the handler giving orders, and the question of ending a life on life support.
+- **I0073, the Human Interference Task Force (1980–1984):** a watch that lasts only because people hand it on, each age retelling it. *Left behind:* the real department, the waste site, and the priesthood and made-up taboo, which rest on deceit and fear.
+- **I0024, Haibane Renmei (2002):** a weight that loosens only with help along a bond, and a leaving with no gate and no ceremony. *Left behind:* the walled town, the wings and halos, the words for sin, and the story's touch on suicide.
+
+**The truth, as the sentences it would become, with their concrete examples.**
+
+**Y-1. The second wave.** The first project lies centuries back, as the bible has it. In the 1900s someone found its fragments and began again, without a Gimbal and without a cord. That second wave took people: their minds went into Marath, and their bodies stayed in the Ordinary World. It was late enough that some of them are still alive. *Status:* ruled by Stefan, 2026-12-04 (a second wave; the first project's date in §5.10 and S116 stays). *Fit:* new; keeps §5.10 whole.
+
+**Y-2. Where the bodies are.** *Open:* Stefan named three places to think about (2026-12-04), and any or all of them may hold.
+- **In hospital care:** some lie in long-term care in fictional hospitals, patients in coma whom no one connects with the old work. Stefan's example of a way in, a story seed parked for Step 2: a character visits a grandparent in coma and gets a sign that the grandparent is still there, trapped.
+- **In the stopped facility:** where they were taken, now stopped and watched (Y-5).
+- **In research facilities that still keep travellers alive,** by means not yet known.
+
+*Care, whichever holds:* hospitals in stories are fictional places, never placed at a real hospital's coordinates on the near side; nothing invites a FIM to look for signs in their own relatives in coma or care; harm is told in story terms and, where clinical, accurately and never stigmatising (§5.10); the blur of fiction and reality stays a craft discipline (S-10).
+
+**Y-3. Marath's people.** Marath has people of its own: the taken, stuck there while their bodies lie elsewhere. They are not part of Marath's hostility. They fight against the dark future and to find their way home, and home is the Ordinary World, back into their own bodies. They seek contact with FIMs, and perhaps help from Nalome. In the fiction they are what remains of real people; on the platform they are NPCs, authored by Dreamineers and without a Whisp (§3.6). *Status:* ruled by Stefan, 2026-12-04; Claude's earlier suggestion that Marath has no people of its own is set aside.
+- *Concrete example, Claude's, not ruled:* in Marath's depths a few of the taken keep one lamp dark, taking turns, among all the lamps that burn because their neighbours burn (X-6).
+- *How contact works across the eras* is a cornerstone still to come (Stefan, 2026-12-04).
+
+**Y-4. How they are helped.** Help reaches them through FIMs' seeds: a seed placed in Marath is a point of safety and a patch of Nalome's life, and the taken can gather and rest there. Helping them is one way to matter. It is done best together with other FIMs, because that is where the mattering between people happens; it never replaces mattering to real people, since the relationship and collective perspectives need real people (§4.2). It is voluntary, and whoever stays home is not behind. *Status:* ruled by Stefan, 2026-12-04. "Seed" may turn out to be a figure of speech for something else; that is to be decided later, and as a glossary word it changes only in a session.
+
+**Y-5. The stop and the watch.** Before the story begins, someone stopped the taking; who and how is Step 2's. The stop is the one thing in the world that is guarded: an open exception to "gardening, not guarding", to be written into that principle when this is baked in. The watch is always kept together, by a community in which anyone can come and go without pressure. No single FIM's rest weakens it; if it weakens somewhere, that is a stake a Teller writes, never a cost for a FIM who rests. The watch is handed on: those who keep it now show those who come next, and the telling changes a little each time. *Status:* the exception and the collective watch, ruled by Stefan, 2026-12-04. How the watch works in detail is a cornerstone still to come (Stefan).
+- *Stefan's idea, Claude's concrete reading, not ruled:* the watch is kept by building the good future at the stop. A garden grows there, and those who keep watch plant, build and try new things in it. As long as something new keeps growing there, the stop holds, because Marath's repetition cannot get through what keeps renewing (X-5: in Marath the same thing is done again; in Nalome something new is tried). The exception would then read: guarded, and guarded by gardening.
+
+**Y-6. A FIM cannot be taken.** Mara can damage a Whisp's cord. The Whisp then falls back to the last seed, or starts from the beginning if nothing anchored it, as in the canon's severance. Mara can never take a FIM. The taken could be taken because they went without a Whisp and without a cord. *Status:* ruled by Stefan, 2026-12-04. *Fit:* the canon's severance (§2.8); what is new is Mara as one of the forces that can damage the cord.
+
+**What it explains.** Who lives in Marath besides machines, androids and Shadows; why FIMs are safe where the travellers of both waves were not (the cord); a way for FIMs to matter inside the story without replacing real people; a collective practice with a reason (the watch); and a bridge from the older mythology to the present.
+
+**Open questions touched**, each with the candidate answer it implies.
+
+- **W-04, B-19:** among Marath's inhabitants are the taken, NPCs who are on their own side, not Marath's.
+- **W-11:** "seed" may be a figure of speech for something else (to be decided).
+- **G-04:** helping the taken together is one way mattering to others is lived, without promising more than a story can.
+- **S-10:** the care rules in Y-2.
+- **S-13:** a second wave in the 1900s, built on the fragments, sits beside the older mythology.
+- **S-12:** the fixed-point candidates below.
+
+**Fixed-point candidates (for S-12).** "There was a second wave in the 1900s, and some of those it took are still alive." "Mara can never take a FIM." "The stop is the one guarded thing in the world, and the watch is kept together."
+
+**Where it lives in time.** The past (the second wave and the stop), the present (the taken in Marath, the watch, the FIMs who help) and the future (home).
+
+**Conditions any wording must keep.**
+
+- *Never a whip (G2):* the watch is kept by many; no FIM's rest weakens it, and nothing counts down.
+- *Never a FIM:* no FIM can be taken, and nothing suggests otherwise.
+- *Real people first:* helping NPCs never stands in for the relationship and collective perspectives.
+- *Fiction only:* no real agency, country, war, programme or hospital is named or placed, and no real person in coma or care is implied (§5.10, S-10).
+
+**Risks.** The 1900s sits near real secret programmes with real victims. A hospital story can touch families who have someone in coma. A laboratory that takes people into a dark copy of the world is close to Stranger Things (I0106). A watch that depends on FIMs becomes a whip. Helping NPCs can drift into replacing real mattering. And a guarded place may wear down "gardening, not guarding" unless the exception stays one named exception.
+
+**Relations.** Needs and strengthens Candidate X: Marath's machines and the race are what the taken fight, and renewal against repetition is how the watch may hold. Sets aside Claude's earlier suggestion that Marath has no people of its own. Waits on two cornerstones still to come, named by Stefan: how contact works across the eras, and how the watch works.
+
+**Gates** (Claude's check as proposer; advice only). Scores are left to a judge that did not write it, as for the revised Candidate X.
+
+- G1 canon: pass, with one exception ruled by Stefan that the bible must take in (the guarded stop, against §2.13's principle); §5.10 and S116 stay whole.
+- G2 never a whip: pass, with the condition written into Y-5.
+- G3 candidates only: pass. Where the bodies are, how contact works, how the watch works and who stopped the taking are left open, to later cornerstones or to Step 2.
+- G7 translated, not copied: pass, narrowly. Minds are taken, not bodies; there is no gate in a laboratory wall and nothing comes through; the taken fight on their own side.
+- G8 concrete: pass for Y-1, Y-3, Y-4 and Y-6; Y-2 and Y-5 carry open readings, each with concrete examples to rule on.
 
 ---
 
