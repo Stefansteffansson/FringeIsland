@@ -11,7 +11,7 @@ one_liner: "The gods of every old story are read as visitors from another world 
 tags: [pseudo-history, contested-science, gods, first-contact, left-behind-things, forerunner, deep-time, hidden-knowledge]
 touches: [gimbal, finder, older-mythology, backdrop]
 roots: []
-related: [tv--battlestar-galactica-1978, film--2001-a-space-odyssey-1968, tv--the-x-files-1993, story--encounter-in-the-dawn-1953]
+related: [tv--battlestar-galactica-1978, film--2001-a-space-odyssey-1968, tv--the-x-files-1993, story--encounter-in-the-dawn-1953, game--halo-2001]
 status: new
 promoted_to: ""
 notes: "The root of tv--battlestar-galactica-1978 (I0121). A pseudo-historical claim, treated here as an idea that fiction uses and never as history: archaeologists reject it, and it is criticised for denying ancient and indigenous peoples their own achievements. Year: Wikipedia finds the idea first in fiction (1892, 1898), lists Charles Fort's The Book of the Damned (1919) as the earliest of the books that argue it, and says Harold T. Wilkins proposed it in earnest in 1954; 1919 is used as the first non-fiction form, and von Däniken's famous book is from 1968 (German title: Erinnerungen an die Zukunft). No root is named: Jason Colavito's tracing of the idea to H. P. Lovecraft's stories is one writer's argument, so it stays in the text. Sales: Wikipedia gives 70 million for all von Däniken's books by 2017; the Skeptic article gives the same figure for the first book alone; Wikipedia's reading is used. Britannica refused an automated fetch and Hyperallergic's article sits behind a sign-in, so neither was used. Not in the research reports or the discovery file."
