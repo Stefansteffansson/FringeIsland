@@ -28,6 +28,7 @@ A proposal that leaves a field empty is returned unscored.
 | **Name and seed** | A working name, and the human seed it answers: the question, idea or theme Stefan set before the combining began ("How the lab uses AI" below) |
 | **The ideas** | The library IDs combined (e.g. `I0112 + I0010`), what is taken from each and what is deliberately left behind |
 | **The truth** | What is true, in plain present-tense sentences, as the Bible states its own truths |
+| **Concrete examples** | For every truth sentence, at least one concrete example of what is seen, heard or met in the world, written as a bold label and a specific detail. Where a sentence can be read in more than one way, two or three concrete readings labelled Option 1 / Option 2 / Option 3, with the proposer's recommendation. When Stefan rules, the sentence is rewritten to the chosen reading and the ruled examples are kept with the cornerstone. |
 | **What it explains** | Which fundamentals of the universe and its environment it accounts for: the worlds, time, the beings, the Whisp, Marath, the Tree, the cord, the portals, or whatever else it reaches |
 | **Open questions touched** | The Bible's Open IDs it bears on (chapter 8), each with the candidate answer it implies |
 | **Fixed-point candidates** | Which of its truths it proposes as fixed points, the unchangeable backdrop facts no story may contradict. The list is Stefan's and open (S-12) |
@@ -43,6 +44,9 @@ A proposal that leaves a field empty is returned unscored.
 | **G2 Never a whip** | Is it a truth that by its nature would hurry, guilt or pace the person: a fixed doom date, a cost for not engaging? The dark future is a stake, never a whip | §5.3, §5.7 |
 | **G3 Candidates only** | Does it settle an open question by the back door instead of offering a candidate answer? | ch. 8 |
 | **G7 Translated, not copied** | Would it read as the source work's own world: its names, characters, places or plot carried over? An idea is taken for what it means, never lifted whole | §5.9, its lineage note |
+| **G8 Concrete, not vague** | Can every truth sentence be drawn, filmed or tested? A sentence that rests on abstractions (essence, energy, resonance, "in a sense") without a concrete example fails, and the cornerstone is returned unscored, as with an empty field. | — |
+
+**Pass with a condition.** A gate may pass on a condition only if the condition is written into the cornerstone's truth itself. A condition left outside the truth fails the gate.
 
 ### 1.3 The criteria — scored 1 to 5
 
@@ -52,7 +56,7 @@ The scorer writes one sentence of reasons per score, citing the cornerstone's ow
 |---|---|---|---|---|---|---|
 | K1 | **Carrying power** | 3 | How much story could stand on it, across past, present and future, without plotting any? | Room for one story | Room for several, in one tone | Room for a world's worth of stories, eras and tones |
 | K2 | **Explanatory power** | 2 | How much of the universe does it account for, and how much does it leave unexplained that it should explain? | One detail | One area | Several fundamentals at once, simply |
-| K3 | **Fit** | 2 | Does it sit with the canon and with the other cornerstones without contradiction or strain? | Conflicts | Compatible, not connected | Needs the others and makes them truer |
+| K3 | **Fit with the other cornerstones** | 2 | Does it need, strengthen or conflict with the other cornerstones, kept or proposed? Fit with the canon is G1's and is not counted again. | Conflicts with a kept cornerstone | Stands alone, compatible | Needs the others and makes them truer |
 | K4 | **Depth in the myth** | 2 | Does it deepen the backdrop already canon (the future self reaching back, the continuum, Mara scaling to the collective)? | Bolted on beside the myth | Neutral to it | Makes the existing myth truer |
 | K5 | **Freshness** | 1 | Is the whole new, beyond the sum of its sources? | A known world renamed | A fresh mix of known parts | Nothing like it, yet unmistakably FringeIsland |
 
@@ -109,3 +113,5 @@ A cornerstone or a set Stefan wants to keep is written into the discovery file (
 | 2026-12-03 | Weights: carrying power highest, freshness lowest |
 | 2026-12-03 | Gate G7, translated not copied, stays in the rubric (Claude's recommendation, accepted with Stefan's "go ahead") |
 | 2026-12-03 | Nothing from the lab, the momentum ruling included, enters the Bible until Stefan explicitly decides so |
+| 2026-12-04 | R1 to R3 (Option 1): a Concrete examples field and gate G8; a pass with a condition must write the condition into the truth; K3 measures fit with the other cornerstones, while canon fit stays G1's. Ruled after the first hand session, in which the gates stopped nothing and K3 did not separate the five |
+| 2026-12-04 | The lab app is built in the Discovery Canvas; the rubric is a file the app reads, and the app records Stefan's own ruling beside the judge's scores. The Step 2 tool waits until a cornerstone set holds |
