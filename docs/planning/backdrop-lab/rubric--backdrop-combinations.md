@@ -115,3 +115,4 @@ A cornerstone or a set Stefan wants to keep is written into the discovery file (
 | 2026-12-03 | Nothing from the lab, the momentum ruling included, enters the Bible until Stefan explicitly decides so |
 | 2026-12-04 | R1 to R3 (Option 1): a Concrete examples field and gate G8; a pass with a condition must write the condition into the truth; K3 measures fit with the other cornerstones, while canon fit stays G1's. Ruled after the first hand session, in which the gates stopped nothing and K3 did not separate the five |
 | 2026-12-04 | The lab app is built in the Discovery Canvas; the rubric is a file the app reads, and the app records Stefan's own ruling beside the judge's scores. The Step 2 tool waits until a cornerstone set holds |
+| 2026-12-04 | The Discovery Canvas is not used for the lab for now; the lab works by hand in Claude.ai until Stefan decides otherwise. The rubric stays a file, and the app decision of the row above is paused |
