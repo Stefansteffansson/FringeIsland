@@ -74,6 +74,7 @@ Exploratory outputs from non-session conversations. Not decisions; not statement
 | Overfunctioning and the drama triangle (Part 2, Candidate T) | 2026-10-21 | Seven candidates: the Whisp never does what the FIM could do, never rescues or persecutes; one's own stance, the dance, the triangles across the three perspectives; cord healing that strengthens and never replaces; the inner triangle; role switches in stories. Research in the Kegan and thinkers reports, addenda of 2026-10-15 | not ruled; logged at Stefan's word. Rides with rows 3, 5, 10 and 11 |
 | A signal from inside the dream (Part 2, Candidate U) | 2026-10-21 | Three deep-bible candidates for the older mythology from Keith Hearne's 1975 proof of lucid dreaming: the first signal out of a dream, the cue device before the Gimbal, and dialogue across the boundary. Research in the parallel-worlds report, addendum of 2026-10-21, beside a note on Matt Haig's *The Midnight Train* (no candidate) | not ruled; logged at Stefan's word. Rides with row 12 |
 | Parfit: connectedness (Part 2, Candidate V) | 2026-11-04 | Three candidates from Derek Parfit's Relation R, asked about by Stefan: the Whisp's filling as connectedness growing, Mara's release loosening a connection while continuity holds, and the past as linked, not binding. The research supplements entry 2 of `research--growth--thinkers-and-models-behind-the-whisp.md`, in its addendum of 2026-11-04 | not ruled; written at Stefan's word. Rides with rows 5 and 7 |
+| Pushed from behind, reached from ahead (Part 2, Candidate X) | 2026-12-04 | A backdrop cornerstone from the backdrop lab's first cornerstone session, on Stefan's seed "why there are two worlds": Marath is the future the past makes when it is carried forward unseen, Nalome the future that reaches back. From the inspiration library's I0034, I0204 and I0026 | not ruled; kept by Stefan, one of five proposals. Rides with row 12 of the discovery queue |
 
 ---
 
@@ -1286,6 +1287,72 @@ Nothing here is truth. The handover calls its ten rulings "locked"; they are loc
 - **The handover's own open questions** (§6): NPCs born on the near and far side; whether time runs the same in all worlds; what a FIM, a group and a season can change; which NPCs change and which are fixed points; who the canon council is.
 
 **Cautions.** The questionnaires are licensed instruments except IPIP; no items are reproduced, and licences are checked before commercial use. No diagnosis is used as a label. The model's myths list (MBTI types, power posing and others) is not to be used anywhere in FringeIsland.
+
+---
+
+### Candidate X — Pushed from behind, reached from ahead: why there are two worlds (2026-12-04; candidate material, not locked)
+
+**Date:** 2026-12-04 (proposed in the backdrop lab session of 2026-12-03)
+**Status:** CANDIDATE MATERIAL -- NOT LOCKED
+**Kind:** A backdrop cornerstone from the backdrop lab's first cornerstone session (`docs/planning/backdrop-lab/`, rubric Step 1). Stefan set the seed, "why there are two worlds"; Claude proposed five cornerstones, each combining ideas from the inspiration library, checked them against the gates and scored them; Stefan kept this one ("Jag tycker hörnsten 2 var intressant. Låt oss behålla den som kandidat.", 2026-12-04). Deep-bible tier.
+**Relates to:** the bible's §2.4 (the two worlds), §2.5 (the beyond), §2.6 (time and the continuum), §3.2 (Mara), §5.7 (the backdrop: Nalome and Marath as the future's two poles, the race, Mara scaling); Open W-03, W-08, W-10, S-11, S-12, S-13; the inspiration library's I0034 ([`inspiration/idea--hauntology.md`](inspiration/idea--hauntology.md)), I0204 ([`inspiration/tv--bodies-2023.md`](inspiration/tv--bodies-2023.md)) and I0026 ([`inspiration/tv--the-tatami-galaxy-2010.md`](inspiration/tv--the-tatami-galaxy-2010.md)); the lab's rubric, [`../planning/backdrop-lab/rubric--backdrop-combinations.md`](../planning/backdrop-lab/rubric--backdrop-combinations.md). Queue row 12 (the mythology: S-12, S-13, W-10) is the natural session for it.
+
+Nothing here is truth. A row enters the bible only when Stefan explicitly decides so in a session; its fixed-point candidates then go to S-12 (the rubric's "Where results go"). Step 2 of the lab, the story, is parked: nothing here plots one.
+
+**The ideas, and what is taken from each.**
+
+- **I0034, hauntology (in Mark Fisher's sense):** a future presses on the present as a possibility before it happens, and a present that keeps recycling its past is a cancelled future. The sign is turned: here nothing is lost, and both futures stay possible. *Left behind:* the word, Derrida's argument, the politics, the mood of mourning.
+- **I0204, Bodies (2023):** a dark future grown from one person's unhealed wound; an older self reaching back, and a younger self who then chooses by himself. *Left behind:* the street, the four eras, the cult and its motto, the bomb, the erasing of the self, and the older self's pleading for one answer (the Whisp never steers).
+- **I0026, The Tatami Galaxy (2010):** every new start ends in the same place, because the one thing carried into each start is unchanged. *Left behind:* the room, the clubs, the characters, the clock winding back.
+
+**The truth, as the sentences it would become.**
+
+| # | The candidate | Bible place | Fit with the bible |
+|---|---|---|---|
+| X-1 | A future can be made from two directions. It can be pushed out of the past: what has had people, carried forward unseen and repeated in every new setting. Or it can reach back from ahead: a self that has already grown, calling the present toward it. | §2.6, §5.7 | New. Gives "the future that reaches back" its counterpart. |
+| X-2 | Mara is the push from behind, full of what experience wrote. The Whisp is the reach from ahead, the FIM's own future, whole self. | §3.1, §3.2, §5.7 | Canon in a new pairing. Not all of Mara is the past: it also guards something in the present, the competing commitment. |
+| X-3 | Marath is where the push leads: a future made of the past. Whatever changes on the surface, the same rules come out the other end; that is why it is grey, overgrown and guarded, and never new. | §2.4, §5.7 | New. A mechanism for "Marath is the dark future as a place in time". |
+| X-4 | Nalome is where the reach leads. It cannot be pushed out of the past, because it is made of what has not yet been lived; it exists because it reaches back. | §2.4, §5.7 | New. A mechanism for "Nalome is the good future as a place in time"; sits with "Nalome is revived Marath". |
+| X-5 | That is why there are two worlds: time pulls from both ends, and a person, or a whole people, is always pushed by one and reached for by the other. | §2.4 | New. The answer to the seed. |
+| X-6 | At the size of a civilisation the push is the race, a society's hidden commitment carried forward. The dark future needs no one to send it; it comes by repetition. The good future has to be reached for. | §5.7 | New. Deepens "Mara scales" and the race as a collective immunity to change. |
+| X-7 | Nalome's beyond is unmapped because it has not yet been lived. Marath's beyond, Mara at full strength, is the past at its full weight. | §2.5 | New. An in-world reason for "kept unmapped on purpose"; it names nothing (W-08). |
+| X-8 | The continuum holds. There is no switch: every moment carries some push and some reach, and a place in time is possible, never fixed. | §2.6, §5.7 | Canon, kept as the cornerstone's guard. |
+
+**What it explains.** The mechanism behind "the two worlds are the two poles of the future's continuum"; why Mara and the Whisp are a pair in time and not only in tone; why Marath looks as it does; Mara at the size of a society, with the race as the push; why Nalome's beyond is unmapped; and why the dark future needs no villain. It does not touch the Shimmer, the portals or the Tree.
+
+**Open questions touched**, each with the candidate answer it implies.
+
+- **W-03:** yes, Marath has a collective layer, made of what a community carries forward unseen.
+- **W-08:** a meaning for the beyond, not a name: the unlived future on Nalome's side, the past at full weight on Marath's. The name stays Stefan's.
+- **S-11:** breadcrumbs pointing at Marath can be made of whatever habits are current, so no clue dates the world to one decade.
+- **S-13:** the concealed cosmology, a future power sending the Whisp as an unwitting instrument, is not needed: the dark future has no sender.
+- **W-10:** bears on it and settles nothing. It says which way each world faces in time, not how time is travelled.
+
+**Fixed-point candidates (for S-12).** "Marath is the future the past makes when it is carried forward unseen; Nalome is the future that reaches back." "The dark future has no sender."
+
+**Where it lives in time.** Across past, present and future by its nature; each world faces one way along the continuum.
+
+**Conditions any wording must keep** (from the gates).
+
+- *Never a whip (G2):* the push is collective and unseen. A FIM's rest is not repetition, nothing counts down, and the dark future stays a stake.
+- *The past is not the enemy:* the transfer keeps the knowledge while Mara's authority empties.
+
+**Risks.** Misread, it says "do nothing and the doom comes". It could cast the past as the enemy. It is neat enough to harden into a rule a Teller over-uses ("Mara is the past"). Bodies carries real-world violence, prejudice and a real war; none of it crosses.
+
+**Relations.** Proposed in the same session and not kept: *The laid floor* (one dark ground, Nalome a floor laid on it and kept by renewal; I0059, I0045, I0025) and *What is made without knowing* (Nalome made knowingly, Marath unknowingly; I0021, I0044, I0040), which this cornerstone would strengthen; *The door that answers both ways* (I0157, I0041, I0075), neutral to it; and *The world that does not look* (I0030, I0179, I0020). As a candidate it rules out S-13's concealed cosmology. A set needs three to seven cornerstones; in the session's comparison the most economical set around this one added *The laid floor* and *What is made without knowing*, each with one job: time here, renewal in the first, who makes in the second.
+
+**Gates and scores** (rubric Step 1; scored by Claude as proposer in the hand session, since the rule that no agent scores its own applies once several agents propose; advice only, the ruling is Stefan's).
+
+- G1 canon: pass. Fits §5.7 and §2.6, and adds no second crossing in time.
+- G2 never a whip: pass, with the condition above.
+- G3 candidates only: pass. W-10 untouched; S-13 offered, not settled.
+- G7 translated, not copied: pass.
+- K1 carrying power, 5 (weight 3): past, present and future in one shape, tones from a tragic repeat to hope, personal and civilisational at once.
+- K2 explanatory power, 4 (weight 2): why two worlds, Marath's look, Mara and the Whisp in time, the race, the beyond; silent on the Shimmer, portals and the Tree.
+- K3 fit, 4 (weight 2): fits canon and would make the two neighbours above truer, but stands without them.
+- K4 depth in the myth, 5 (weight 2): gives Mara the matching half of the backdrop; the Whisp reaches back from ahead, Mara pushes from behind.
+- K5 freshness, 4 (weight 1): "a future made of the past" is in neither the canon nor any one source.
+- **Weighted total: 45 of 50**, the highest of the five (the others scored 40, 39, 31 and 30).
 
 ---
 

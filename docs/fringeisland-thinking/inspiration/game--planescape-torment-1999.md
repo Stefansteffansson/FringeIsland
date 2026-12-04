@@ -11,7 +11,7 @@ one_liner: "The hero cannot die for good, so every death is a waking and not an 
 tags: [death-as-loop, amnesia, identity, split-self, wholeness, regret, belief-shapes-world]
 touches: [whisp, respawn, cord, mara, shadow, transfer, marath]
 roots: []
-related: [game--disco-elysium-2019, novel--a-wizard-of-earthsea-1968, tv--the-tatami-galaxy-2010, film--the-saragossa-manuscript-1965, novel--the-tatami-galaxy-2004, tv--doctor-who-1963, film--total-recall-1990, film--edge-of-tomorrow-2014, novel--all-you-need-is-kill-2004]
+related: [game--disco-elysium-2019, novel--a-wizard-of-earthsea-1968, tv--the-tatami-galaxy-2010, film--the-saragossa-manuscript-1965, novel--the-tatami-galaxy-2004, tv--doctor-who-1963, film--total-recall-1990, film--edge-of-tomorrow-2014, novel--all-you-need-is-kill-2004, game--eve-frontier-2024]
 status: new
 promoted_to: ""
 notes: ""

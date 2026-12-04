@@ -11,7 +11,7 @@ one_liner: "Ships left by a vanished alien people fly to destinations no one can
 tags: [left-behind-things, the-unknowable, guilt, memory, therapy, machine-analyst, lottery]
 touches: [portals, older-mythology, finder, transfer, mara]
 roots: []
-related: [novel--leviathan-wakes-2011, novel--roadside-picnic-1972]
+related: [novel--leviathan-wakes-2011, novel--roadside-picnic-1972, game--halo-2001, game--eve-frontier-2024]
 status: new
 promoted_to: ""
 notes: "The root of novel--leviathan-wakes-2011 (I0123): Wikipedia's Expanse series page reports the authors naming Gateway and the other Heechee books as an inspiration. First of the Heechee saga (five novels). Serialised in Galaxy from November 1976, published as a book in April 1977. A 2015 television plan for Syfy came to nothing. Not in the research reports, the discovery file or the bible. No documented source for the key idea was found, so roots is empty; the Strugatskys' Roadside Picnic (1972) is a precedent for alien leftovers that draw risk-takers, not a named source. The 2019 Tor.com essay on the book refused an automated fetch, so it is not used."

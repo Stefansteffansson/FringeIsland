@@ -1,8 +1,8 @@
 # The inspiration library — catalogue
 
-*Generated on 2026-12-03 by the inspiration team's `scripts/build-catalogue.mjs`. Don't edit this file by hand: edit the idea files and rebuild. Every idea here is inspiration, never canon.*
+*Generated on 2026-12-04 by the inspiration team's `scripts/build-catalogue.mjs`. Don't edit this file by hand: edit the idea files and rebuild. Every idea here is inspiration, never canon.*
 
-**227 ideas.** By kind: film 69, tv 57, novel 32, story 7, comic 1, game 9, myth 12, legend 9, event 7, idea 24. By status: new 227.
+**229 ideas.** By kind: film 69, tv 57, novel 32, story 7, comic 1, game 11, myth 12, legend 9, event 7, idea 24. By status: new 229.
 
 Sorted by relevance (R), then uniqueness (U), both on a 1–5 scale.
 
@@ -170,6 +170,7 @@ Sorted by relevance (R), then uniqueness (U), both on a 1–5 scale.
 | I0201 | [Déjà Vu](film--deja-vu-2006.md) | film | 2006 | 3 | 2 | new | A surveillance screen that seems to replay the last four days turns out to be a live window into the past, and the investigator who watches a murdered woman through it ends by crossing over to save her and the people a bomb is about to kill. |
 | I0161 | [Do Androids Dream of Electric Sheep?](novel--do-androids-dream-of-electric-sheep-1968.md) | novel | 1968 | 3 | 2 | new | On a dying Earth where owning a living animal is the mark of a decent person, the line between human and android is drawn by a test of empathy, and the humans keep their own empathy alive by gripping a box that fuses them with a suffering old man climbing a hill. |
 | I0126 | [Dune and Dune: Part Two](film--dune-2021.md) | film | 2021-2024 | 3 | 2 | new | A blockbuster whose chosen one is the product of a prophecy planted centuries earlier, and whose victory is the start of the catastrophe he foresaw. |
+| I0229 | [EVE Frontier](game--eve-frontier-2024.md) | game | 2024 | 3 | 2 | new | Clones woken without memory rebuild a dead civilisation's ruins as a shared sandbox, and the developers make every player creation canon by treating it as a trace of memories the clones carry from an unknown source. |
 | I0187 | [Ex Machina](film--ex-machina-2014.md) | film | 2014 | 3 | 2 | new | A week-long Turing test in a sealed house turns inside out: the man sent to judge whether a machine can think becomes the subject, as the machine reads his longing and uses it to walk free. |
 | I0114 | [Fallout](game--fallout-1997.md) | game | 1997 | 3 | 2 | new | Someone raised in a sealed shelter is sent out into the ruined world to save it, finds that every problem outside can be solved by talking, sneaking or fighting, and comes home changed to a door that will not open. |
 | I0087 | [Fallout](tv--fallout-2024.md) | tv | 2024 | 3 | 2 | new | The company that sold people their shelters from the end of the world is shown to have started it, and to have frozen its own loyal staff so that they would be in charge afterwards. |
@@ -178,6 +179,7 @@ Sorted by relevance (R), then uniqueness (U), both on a 1–5 scale.
 | I0097 | [Foundation](tv--foundation-2021.md) | tv | 2021 | 3 | 2 | new | The emperor of the galaxy is one man kept alive as three clones of different ages, child, ruler and elder, who govern side by side and never change, while a mathematician plants a colony to outlast the fall he has calculated. |
 | I0108 | [Fringe](tv--fringe-2008.md) | tv | 2008-2013 | 3 | 2 | new | A case-of-the-week series about impossible science turns out to hang on one act of love: a father crossed into a parallel world to take its copy of his dead son, and the crossing has been tearing that world apart ever since. |
 | I0217 | [Gattaca](film--gattaca-1997.md) | film | 1997 | 3 | 2 | new | A caste system built not on what people do but on what their genes forecast at birth, beaten by a man who lives inside another man's identity and scrubs away his own body every morning so the forecast cannot find him. |
+| I0228 | [Halo](game--halo-2001.md) | game | 2001-2026 | 3 | 2 | new | A ring world that looks like paradise is the last-resort weapon of a vanished elder people, worshipped as the road to salvation by those who never learned what it does, and behind it lies a deep history in which each age of makers is undone by what it made. |
 | I0155 | [Invasion of the Body Snatchers](film--invasion-of-the-body-snatchers-1978.md) | film | 1978 | 3 | 2 | new | The pod story is moved from a small town to a big city where strangers are already hard to read, a soothing psychiatrist explains every alarm away, and in the end even the hero is one of them. |
 | I0218 | [Jurassic Park](film--jurassic-park-1993.md) | film | 1993 | 3 | 2 | new | Dinosaurs cloned from blood in amber-trapped mosquitoes fill a theme park whose fences fail in one stormy night, turning wonder into a hunt and showing that living things will not stay inside the plans made for them. |
 | I0209 | [Kingdom](tv--kingdom-2019.md) | tv | 2019-2021 | 3 | 2 | new | A zombie plague that begins when the powerful refuse to let a dead king stay dead, and spreads first among the starving, set in a Joseon kingdom still reeling from war. |
