@@ -11,7 +11,7 @@ one_liner: "A time loop run as a machine: a man's mind is sent again and again i
 tags: [loops, constrained-inquiry, body-left-behind, borrowed-body, experiment, parallel-worlds, detective]
 touches: [respawn, cord, whisp, portals, ball, stories-seasons-episodes]
 roots: []
-related: [film--edge-of-tomorrow-2014, idea--many-worlds-interpretation]
+related: [film--edge-of-tomorrow-2014, idea--many-worlds-interpretation, film--groundhog-day-1993]
 status: new
 promoted_to: ""
 notes: "Year 2011 confirmed: SXSW premiere 11 March 2011, US release 1 April 2011, per Wikipedia. The bible's §5.4 already names the film as the 'constrained inquiry' loop texture for respawn, and the discovery file lists it among the respawn references. No root named: the Encyclopedia of Science Fiction compares the film with Groundhog Day (1993), but no source read shows the writer or director drew on it, so it is a precedent, as in an earlier ruling on Groundhog Day (queue Q196); the same entry doubts that Ubik or Rogue Moon were direct influences. No real link to Dark (I0088) was found: Dark's loops are closed and fixed, while this film's ending branches into a new world, so Dark is not in related. Not in the research reports."

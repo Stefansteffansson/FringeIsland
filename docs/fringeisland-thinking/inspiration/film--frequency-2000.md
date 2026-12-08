@@ -11,7 +11,7 @@ one_liner: "Time travel without a traveller: an old radio carries only a voice b
 tags: [time-crossing, future-reaching-back, father-and-son, family, grief, detective, free-will, old-device]
 touches: [backdrop, portals, whisp, lines, gimbal, dark-future]
 roots: []
-related: [film--back-to-the-future-1985, tv--dark-2017, film--12-monkeys-1995, film--the-call-2020, tv--signal-2016, film--dont-let-go-2019, film--mirage-2018, tv--11-22-63-2016, film--deja-vu-2006, film--the-lake-house-2006]
+related: [film--back-to-the-future-1985, tv--dark-2017, film--12-monkeys-1995, film--the-call-2020, tv--signal-2016, film--dont-let-go-2019, film--mirage-2018, tv--11-22-63-2016, film--deja-vu-2006, film--the-lake-house-2006, film--il-mare-2000, film--the-caller-2011, tv--frequency-2016]
 status: new
 promoted_to: ""
 notes: "Stefan's own candidate. Year 2000 confirmed (US release 28 April 2000, per Wikipedia). Adapted as an American TV series on The CW (2016-2017, one season of 13 episodes, per Wikipedia); the series gets no entry of its own. The Korean series Signal (tvN, 2016) is a loose adaptation, per SlashFilm. No root named: sending messages to change the past is older (Benford's Timescape, 1980), but no page read says the film drew on it, so it is a precedent, not a root. Timeline type: one mutable timeline whose changes overwrite memory, as in Back to the Future, against the fixed loops of Dark and 12 Monkeys; it is not a bootstrap paradox and not many worlds. Roger Ebert's review page refused an automated fetch (HTTP 403); his view is taken from the Wikipedia reception section. Not in the research reports or the discovery file."

@@ -11,7 +11,7 @@ one_liner: "Two strangers are paired on the same wordless road, able only to sin
 tags: [guide, lost-travellers, way-home, loops, wordless, strangers, pilgrimage]
 touches: [lines, mist, community, respawn, rest, stories-seasons-episodes, privacy]
 roots: []
-related: [game--oneshot-2016, film--wings-of-desire-1987, game--mutazione-2019, idea--heros-journey]
+related: [game--oneshot-2016, film--wings-of-desire-1987, game--mutazione-2019, idea--heros-journey, game--ico-2001]
 status: new
 promoted_to: ""
 notes: "Released for PlayStation 3 on 13 March 2012; later on PlayStation 4, Windows and iOS. The story arc follows Joseph Campbell's hero's journey; see the suggestion."

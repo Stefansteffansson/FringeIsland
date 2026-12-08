@@ -11,7 +11,7 @@ one_liner: "A crew of ordinary space hauliers answers a signal that turns out to
 tags: [first-contact, warning, left-behind-things, sealed-place, monsters, lost-travellers, survivors, ordinary-hero, made-beings, body-horror]
 touches: [older-mythology, backdrop, dark-future, marath]
 roots: []
-related: [event--human-interference-task-force-1980, film--2001-a-space-odyssey-1968]
+related: [event--human-interference-task-force-1980, film--2001-a-space-odyssey-1968, comic--metal-hurlant-1974]
 status: new
 promoted_to: ""
 notes: "First shown at the Seattle International Film Festival on 24 May 1979; wide release in the United States on 22 June 1979. No root is named. The likeness to A. E. van Vogt's story Discord in Scarlet (1939) is disputed: Dan O'Bannon denied it was a source and a legal claim was reportedly settled out of court, so it is kept in the text and out of `roots`. O'Bannon admitted taking one image, the giant skeleton, from the film Planet of the Vampires (1965); an image is not the key idea, so that too stays in the text. Rotten Tomatoes' own page showed 93% of 210 reviews when read; Wikipedia records 93% of 208. The first reviews are given by Wikipedia's account. Not in the research reports or the discovery file."

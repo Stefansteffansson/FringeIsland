@@ -11,7 +11,7 @@ one_liner: "The machines wake when they recognise that the voice commanding them
 tags: [inner-voice, loops, made-beings, awakening, puzzle-box]
 touches: [whisp, mara, transfer, respawn, gimbal, ball, dark-future]
 roots: [idea--bicameral-mind, film--westworld-1973]
-related: [idea--bicameral-mind, game--disco-elysium-2019, film--westworld-1973, idea--homeric-psychology, novel--the-invention-of-morel-1940, tv--serial-experiments-lain-1998, tv--severance-2022, tv--fallout-2024, tv--silo-2023, tv--battlestar-galactica-2004, tv--farscape-1999, tv--person-of-interest-2011, film--blade-runner-1982, film--blade-runner-2049-2017, film--a-i-artificial-intelligence-2001, film--i-robot-2004, film--upgrade-2018, novel--do-androids-dream-of-electric-sheep-1968, story--supertoys-last-all-summer-long-1969, novel--i-robot-1950, film--ex-machina-2014, film--ghost-in-the-shell-1995, tv--murderbot-2025, tv--visionquest-2026, tv--humans-2015, tv--love-death-and-robots-2019]
+related: [idea--bicameral-mind, game--disco-elysium-2019, film--westworld-1973, idea--homeric-psychology, novel--the-invention-of-morel-1940, tv--serial-experiments-lain-1998, tv--severance-2022, tv--fallout-2024, tv--silo-2023, tv--battlestar-galactica-2004, tv--farscape-1999, tv--person-of-interest-2011, film--blade-runner-1982, film--blade-runner-2049-2017, film--a-i-artificial-intelligence-2001, film--i-robot-2004, film--upgrade-2018, novel--do-androids-dream-of-electric-sheep-1968, story--supertoys-last-all-summer-long-1969, novel--i-robot-1950, film--ex-machina-2014, film--ghost-in-the-shell-1995, tv--murderbot-2025, tv--visionquest-2026, tv--humans-2015, tv--love-death-and-robots-2019, tv--real-humans-2012, novel--the-murderbot-diaries-2017]
 status: new
 promoted_to: ""
 notes: ""

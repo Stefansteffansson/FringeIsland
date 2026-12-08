@@ -14,7 +14,7 @@ roots: []
 related: [myth--the-fylgja-norse, myth--myth-of-er]
 status: new
 promoted_to: ""
-notes: "Yoruba: orí (inner head, orí inú). A living religion and philosophy, drawn here from scholarly summaries only. No date: the tradition is oral and its age cannot be fixed. The scout's hook said character decides the outcome; the sources add effort, and the help of divination, and scholars disagree on how fixed the choice is."
+notes: "Yoruba: orí (inner head, orí inú). A living religion and philosophy, drawn here from scholarly summaries only. The scout's hook said character decides the outcome; the sources add effort, and the help of divination, and scholars disagree on how fixed the choice is. No year can be sourced: the Ifá verses are passed on orally and no first written version could be dated (2026-12-08)."
 analysed: 2026-12-02
 checked: 2026-12-02
 sources:

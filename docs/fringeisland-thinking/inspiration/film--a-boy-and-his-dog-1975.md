@@ -11,7 +11,7 @@ one_liner: "After a nuclear war a boy and the clever telepathic dog who thinks f
 tags: [post-apocalypse, sealed-place, a-lie-obeyed, satire, talking-animal, black-comedy, cult-following, adaptation]
 touches: [whisp, mara, marath, dark-future, home]
 roots: [story--a-boy-and-his-dog-1969]
-related: [game--fallout-1997, tv--fallout-2024, novel--wool-2011]
+related: [game--fallout-1997, tv--fallout-2024, novel--wool-2011, story--a-boy-and-his-dog-1969]
 status: new
 promoted_to: ""
 notes: "The root of I0114 Fallout (1997); facts agree with that entry (Wikipedia gives the film's underground community as an influence on the game, through the Fallout developer Jess Heinig). Root: Harlan Ellison's novella A Boy and His Dog, first published in New Worlds in April 1969 (per the Encyclopedia of Science Fiction); filed as a story, the Library's kind for short fiction. Ellison began the script but could not finish it; L.Q. Jones completed it. Wikipedia's Rotten Tomatoes figure is 78% from 36 reviews; search results show 80% from 35 on the live page; the draft uses Wikipedia's. Not in the research reports or the discovery file."

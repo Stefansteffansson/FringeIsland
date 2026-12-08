@@ -11,7 +11,7 @@ one_liner: "A king hides the monstrous result of his own broken promise at the c
 tags: [labyrinth, monster, thread, sacrifice, hidden-shame, hybrid, hero-and-monster]
 touches: [cord, marath, shadow, mara, npcs]
 roots: []
-related: [story--the-house-of-asterion-1947, novel--piranesi-2020]
+related: [story--the-house-of-asterion-1947, novel--piranesi-2020, idea--ship-of-theseus]
 status: new
 promoted_to: ""
 notes: "Greek: Μινώταυρος; also called Asterion or Asterius. Root of story--the-house-of-asterion-1947 (I0069). The year is the date of the oldest evidence in the sources read, Athenian vase paintings of the sixth century BCE shown on the Theoi page; the tale itself may be older. The ancient accounts differ on details (how often the tribute was sent, what weapon Theseus used); the summary follows the common version. The myth is not in the research reports; the ship of Theseus, from the same hero's legend, is (Addenda, 2026-10-11, in research--growth--thinkers-and-models-behind-the-whisp.md)."

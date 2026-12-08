@@ -11,7 +11,7 @@ one_liner: "Beneath each person's own unconscious lies a second layer that nobod
 tags: [shared-mind, archetypes, unconscious, myth, inheritance, contested-science]
 touches: [marath, shadow, mara, whisp, community]
 roots: []
-related: [tv--serial-experiments-lain-1998, novel--a-wizard-of-earthsea-1968, idea--heros-journey]
+related: [tv--serial-experiments-lain-1998, novel--a-wizard-of-earthsea-1968, idea--heros-journey, idea--the-id-freud]
 status: new
 promoted_to: ""
 notes: "German: das kollektive Unbewusste. Year: the term first appears in Jung's essay 'The Structure of the Unconscious' (1916), first printed in French translation; his fullest short statement is the London lecture 'The Concept of the Collective Unconscious' (1936). The queue row said early 20th century. Root of tv--serial-experiments-lain-1998. Jung is in the research: `research--growth--thinkers-and-models-behind-the-whisp.md`, entry 19, studies his idea of the rejected part of the self under the name 'the Unintegrated Self' and sets the collective unconscious aside in one line as contested; this entry is the first treatment of it. No root is given: Jung names forerunners for parts, listed in the uniqueness paragraph."

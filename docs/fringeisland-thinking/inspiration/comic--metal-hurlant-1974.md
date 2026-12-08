@@ -1,0 +1,68 @@
+---
+id: I0290
+title: "Métal hurlant"
+kind: comic
+year: "1974"
+creator: "Jean Giraud (Moebius), Philippe Druillet, Jean-Pierre Dionnet and Bernard Farkas; Les Humanoïdes Associés"
+origin: "France"
+uniqueness: 4
+relevance: 2
+one_liner: "A French magazine founded by its own artists to give science-fiction and fantasy comics for adults a home of their own, whose wordless, dreamlike and grimy imagined worlds set the look that later magazines, comics and films took up."
+tags: [anthology, adult-comics, science-fiction, fantasy, visual-design, wordless-storytelling, inner-space]
+touches: [marath, mara, backdrop, authoring, stories-seasons-episodes]
+roots: []
+related: [comic--heavy-metal-1977, film--heavy-metal-1981, tv--love-death-and-robots-2019, film--alien-1979, film--blade-runner-1982]
+status: new
+promoted_to: ""
+notes: "Title means 'Howling Metal' or 'Screaming Metal'. Sources differ on the dates: Wikipedia gives December 1974 to July 1987 for the first run; the Encyclopedia of Science Fiction gives a launch in January 1975 and a last issue, #133, in August 1987. The founding is dated December 1974, so the slug keeps 1974. Later runs: 14 issues from 2002 to 2004, and a third run from 2021 (Wikipedia also records a 2024 crowdfunding drive). Its American licensed edition, Heavy Metal (1977), is in the library. Not in the research reports or the discovery file."
+analysed: 2026-12-08
+checked: 2026-12-08
+sources:
+  - https://en.wikipedia.org/wiki/M%C3%A9tal_hurlant
+  - https://sf-encyclopedia.com/entry/metal_hurlant
+  - https://profadamroberts.substack.com/p/metal-hurlant
+  - https://www.dazeddigital.com/artsandculture/article/32448/1/the-french-sci-fi-comic-that-inspired-blade-runner-and-akira
+  - https://hal.archives-ouvertes.fr/hal-03132157
+  - https://en.wikipedia.org/wiki/Arzach
+  - https://en.wikipedia.org/wiki/The_Long_Tomorrow_(comics)
+  - https://en.wikipedia.org/wiki/Barbarella_(comics)
+  - https://en.wikipedia.org/wiki/L%27%C3%89cho_des_savanes
+---
+
+## The idea
+
+Métal hurlant is a French comics magazine founded in December 1974 by the artists Moebius (Jean Giraud) and Philippe Druillet, the writer Jean-Pierre Dionnet and the finance man Bernard Farkas, who called themselves Les Humanoïdes Associés and gave that name to the company that published it. Neither of the comics magazines they knew, Pilote or L'Écho des savanes, had room for a whole anthology of science fiction, as Dazed tells it, and a publishing house of their own was the answer. The magazine came out quarterly, turned monthly in September 1976 and from then carried a warning that it was not to be sold to minors. Its pages held science fiction, fantasy and horror by many hands, including Enki Bilal, Richard Corben, Jean-Claude Mézières and Jacques Tardi, beside reviews of books, films and music. Two early pieces show its range: Moebius's Arzach, four short stories without a single word in which a silent rider on a pterodactyl-like beast crosses a strange, empty land, and "The Long Tomorrow" (1976), a science-fiction story written by the American screenwriter Dan O'Bannon and drawn by Moebius, whose design would travel far. It nearly went under in 1980, was bought by Hachette in 1985, lost quality and readers, and closed in 1987, with short revivals in 2002–2004 and from 2021.
+
+**One-liner:** A French magazine founded by its own artists to give science-fiction and fantasy comics for adults a home of their own, whose wordless, dreamlike and grimy imagined worlds set the look that later magazines, comics and films took up.
+
+## Uniqueness: 4/5
+
+Its parts were not new in 1974: Jean-Claude Forest's Barbarella (1962) was already an adult science-fiction comic, and L'Écho des savanes (1972), where Moebius had begun to appear, was already a French comics magazine marked for adults. Wikipedia still places it among the pioneers, calling it "one of the first mature expressions" of comics made for grown-ups, and the Encyclopedia of Science Fiction records that it sold well from the start and that its stories were soon reprinted by magazines in several other countries. Later works did borrow from it: its American edition Heavy Metal began in 1977 by carrying its stories in English, and Nicolas Labarre's study shows that edition introducing Moebius, Bilal and Tardi to a broad American readership. The film influence is credited to one story rather than to the magazine's idea: Wikipedia records that the design of "The Long Tomorrow" inspired the look of Alien (1979), Blade Runner (1982), Tron (1982) and The Abyss (1989), and William Gibson, quoted there, says art he saw in Heavy Metal shaped how Neuromancer looks, while only assuming the same of Blade Runner; Dazed's wider list of admirers, the director of Akira among them, is not counted here. Against this, the Encyclopedia of Science Fiction notes the charge of putting "emphasis on graphics rather than content" and a decline after 1985 into a faded copy of itself. Looking back in 2025, the critic and novelist Adam Roberts judged that its influence, "visually, was outsize", above all on cyberpunk and on dystopia in film. A known format given a look of its own, early enough to count among the first and widely copied abroad, is clearly fresh with few precedents, but not a new idea, so it stands at 4.
+
+## Relevance to FringeIsland: 2/5
+
+**Where it fits:**
+
+- **Inner space, not outer.** Speaking to Heavy Metal in 1980, as Dazed reports, Moebius said older science fiction "confused external space with internal space", and that he and his peers had changed that view. On my own reading, which goes beyond his words, that suggests imagined outer worlds can stand for inner space; read so, it echoes Marath being Mara made into a place, and the principle of one system with two faces, outer and inner, without adding a new backdrop truth.
+- **A world shown, never explained.** Arzach crosses its land without words, and Wikipedia notes that its images are often likened to dreams or the subconscious. As a way of telling, that brushes the rule that the backdrop is discovered breadcrumb by breadcrumb, never told, and the principle to leave something unmapped; it is a method for stories, seasons and episodes, not a backdrop truth.
+- **Artists who own the house.** The founders set up their own company to print what their old publishers would not. As a model it brushes how FringeIsland's authoring might gather many makers under one roof; that belongs to practice, not to the universe.
+
+**Where it clashes:**
+
+- **No shared world.** An anthology has many worlds and no cosmology, while FringeIsland is one universe with one backdrop beneath every story.
+- **Sex and shock as the draw.** Roberts calls some of its art quasi-pornographic and much of it violent and grotesque, and the cover sold it as adults only. That pull sits far from an edutainment universe built to help people live, grow and matter, whose stories never aim at the FIM's fear for themselves.
+- **Dystopia as spectacle.** Its grimy futures fed the look of film dystopia; Marath is dystopian too, but evil at first sight and not at last sight, and the dark future is a stake, never a whip.
+
+**My suggestion:** Take two small things from the magazine itself and no content. The first is Moebius's 1980 remark that older science fiction confused outer space with inner space; my reading of it, which goes beyond what he said, is that imagined worlds can stand for inner ones. Read so, it is not a new backdrop truth but an outside echo of one already held, that Marath is Mara made into a place, and it may help explain the universe's logic to collaborators. The second is Arzach's method, a world shown without words and left unexplained, as a model for how stories can let the backdrop be found rather than told; the dream comparison is the critics', and FringeIsland keeps dreams and altered states for the older mythology only. The stories, the characters and the look belong to the work. Caveats: much of the magazine is sexually explicit and violent; every story is the copyrighted work of an individual artist, several of them living; and the Moebius look is too recognisable to borrow. Claims that it shaped particular films should be cited only as far as the sources go.
+
+## Sources
+
+- [Métal Hurlant, Wikipedia](https://en.wikipedia.org/wiki/M%C3%A9tal_hurlant) — the founders and the dates of the first run, the later runs, the reviews it carried, the phrase quoted on mature comics and the graphics, images and plots it is credited with
+- [Métal Hurlant, The Encyclopedia of Science Fiction](https://sf-encyclopedia.com/entry/metal_hurlant) — the January 1975 launch date, early sales success, reprints abroad, the contributors named, quarterly then monthly with the warning on minors, the Hachette sale in 1985, the decline and last issue #133 in August 1987, the 2002–2004 revival, and the phrase quoted on graphics over content
+- [Metal Hurlant, by Adam Roberts](https://profadamroberts.substack.com/p/metal-hurlant) — the founding in December 1974 and the company name, the adults-only cover, quasi-pornographic and violent art, near bankruptcy in 1980, closure in 1987, and the phrase quoted on its visual influence on cyberpunk and film dystopia
+- [The French sci-fi comic that inspired Blade Runner and Akira, Dazed](https://www.dazeddigital.com/artsandculture/article/32448/1/the-french-sci-fi-comic-that-inspired-blade-runner-and-akira) — why the founders started their own magazine, Moebius's 1980 remark to Heavy Metal and the phrase quoted from it, the wider influence claims set aside here
+- [“The Illustrated Fantasy Magazine from France.” From Métal Hurlant to Heavy Metal, by Nicolas Labarre](https://hal.archives-ouvertes.fr/hal-03132157) — Heavy Metal first published in March 1977 and bringing Moebius, Bilal and Tardi to a wide American readership
+- [Arzach, Wikipedia](https://en.wikipedia.org/wiki/Arzach) — four wordless stories first printed in Métal hurlant in 1975, the silent rider and his pterodactyl-like mount, the comparison with dreams and the subconscious
+- [The Long Tomorrow (comics), Wikipedia](https://en.wikipedia.org/wiki/The_Long_Tomorrow_(comics)) — written by Dan O'Bannon and drawn by Moebius, printed in Métal hurlant in 1976, its design as inspiration for Alien, Blade Runner, Tron and The Abyss, and William Gibson's remark on Heavy Metal art and Neuromancer
+- [Barbarella (comics), Wikipedia](https://en.wikipedia.org/wiki/Barbarella_(comics)) — Jean-Claude Forest's adult science-fiction comic, first serialised in 1962
+- [L'Écho des savanes, Wikipedia](https://en.wikipedia.org/wiki/L%27%C3%89cho_des_savanes) — the comics magazine for adults founded in May 1972, with Moebius among its early outside contributors

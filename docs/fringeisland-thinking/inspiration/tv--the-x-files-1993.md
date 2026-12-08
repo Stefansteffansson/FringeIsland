@@ -11,7 +11,7 @@ one_liner: "A believer and a sceptic, written as the two halves of their maker's
 tags: [conspiracy, believer-and-sceptic, the-unknowable, anthology, puzzle-box, hidden-knowledge, urban-legends, cult-following]
 touches: [backdrop, older-mythology, finder, stories-seasons-episodes, authoring, whisp, mara]
 roots: [tv--kolchak-the-night-stalker-1974]
-related: [tv--the-twilight-zone-1959, legend--montauk-project-american, tv--kolchak-the-night-stalker-1974, film--the-night-stalker-1972, idea--ancient-astronauts]
+related: [tv--the-twilight-zone-1959, legend--montauk-project-american, tv--kolchak-the-night-stalker-1974, film--the-night-stalker-1972, idea--ancient-astronauts, novel--the-night-stalker-1973]
 status: new
 promoted_to: ""
 notes: "Nine seasons on Fox, 10 September 1993 to 19 May 2002, then two short revival seasons in 2016 and 2018, and two films (1998, 2008). Root: Kolchak: The Night Stalker, the ABC series of 1974-1975 about a reporter who meets a new monster each week and is never believed; Carter calls it the show that inspired his, and the Encyclopedia of Science Fiction says the same. Kolchak first appeared in the television film The Night Stalker (1972), so the lead may prefer that as the root's first year. Not roots, by Wikipedia's account of the conception: a report on how many Americans believed they had been abducted, the Watergate scandal, The Twilight Zone, Twin Peaks, The Silence of the Lambs and The Avengers, which are sparks or models for parts. Already in the discovery file: item 75 (Stefan's statement of 2026-09-24 on keeping the backdrop untold) cites this series' split between mythology episodes and stand-alone episodes. Not in the research reports."

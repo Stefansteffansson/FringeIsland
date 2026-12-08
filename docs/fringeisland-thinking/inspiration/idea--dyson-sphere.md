@@ -1,0 +1,63 @@
+---
+id: I0234
+title: "The Dyson sphere"
+kind: idea
+year: "1937-1960"
+creator: "Olaf Stapledon (Star Maker, 1937) and Freeman Dyson (Science, 1960)"
+origin: "United Kingdom; United States"
+uniqueness: 5
+relevance: 2
+one_liner: "The thought that a civilisation might enclose its own star to catch its light, and that the heat it could not use would give it away, turned a novelist's vision into a way of searching the sky for builders."
+tags: [megastructure, thought-experiment, energy-hunger, technosignature, hard-science, coined-term, future-at-stake]
+touches: [backdrop, dark-future, older-mythology, seeds]
+roots: [novel--star-maker-1937]
+related: [novel--ringworld-1970, novel--star-maker-1937]
+status: new
+promoted_to: ""
+notes: ""
+analysed: 2026-12-08
+checked: 2026-12-08
+sources:
+  - https://en.wikipedia.org/wiki/Dyson_sphere
+  - https://sf-encyclopedia.com/entry/dyson_sphere
+  - https://en.wikipedia.org/wiki/Star_Maker
+  - https://arxiv.org/abs/2006.16734
+  - https://theconversation.com/dyson-spheres-astronomers-report-potential-candidates-for-alien-megastructures-heres-what-to-make-of-it-230364
+  - https://en.wikipedia.org/wiki/Tabby%27s_Star
+---
+
+## The idea
+
+The Dyson sphere is the thought that a civilisation whose needs outgrow its planet would surround its own star with built structures, so as to catch most of the star's light instead of the tiny share that falls on one world. Olaf Stapledon pictured it first in his novel Star Maker (1937), whose English narrator finds himself free of his body, with no cause ever given, roams the galaxy as a mind, and comes upon advanced worlds that screen each sun to gather its energy. The physicist Freeman Dyson took the image from Stapledon and turned it into a scientific proposal in a 1960 paper in Science. His argument was that such structures could never use all the energy they caught, so they would shed the rest as far-infrared heat, and a survey of stars that glow too warm could reveal their builders. Dyson had in mind many separate collectors and habitats, each on its own orbit, not the solid shell that fiction later made famous; he called a rigid shell or ring around a star mechanically impossible. Astronomers have looked for that heat signature ever since, and no candidate has been confirmed.
+
+**One-liner:** The thought that a civilisation might enclose its own star to catch its light, and that the heat it could not use would give it away, turned a novelist's vision into a way of searching the sky for builders.
+
+## Uniqueness: 5/5
+
+Stapledon's Star Maker (1937) is named as the earliest modern picture of the idea, in a passage where every sun of a galactic society sits inside a "gauze of light-traps"; Dyson wrote in 1979 that the credit writers gave him belonged to Stapledon, and he later suggested the structure should carry Stapledon's name. What Dyson added in 1960 was the step from vision to method: the unused energy must leave as infrared heat, so the sky could be searched for it, and a civilisation that harnesses a whole star became what Nikolai Kardashev's scale of the 1960s, which rates civilisations by the power they command, calls Type II. Both fields borrowed it: in fiction the SF Encyclopedia counts Larry Niven's Ringworld (1970), Bob Shaw's Orbitsville (1975) and Frederik Pohl and Jack Williamson's Wall Around a Star (1983) among its heirs, while in science SETI researchers and Fermilab combed infrared surveys and found only ambiguous candidates. The popular image is the part scholars reject: Jason Wright's invited review of 2020 sets out why a monolithic sphere would be torn apart by gravity and radiation pressure and would buckle, which is why Dyson insisted on a swarm. The premise has a critic too: the astronomer Simon Goodwin argued in 2024 that Dyson and Kardashev projected the steep rise in energy use of their own day forward without limit, while today's trend toward efficiency suggests a civilisation able to build such a sphere might have no need of one. The searches keep the idea in the news without confirming it: Tabby's Star (KIC 8462852) set off talk of a megastructure in 2015 until a 2018 study led by Tabetha Boyajian found that its dimming changed with wavelength and was most likely dust, and the seven red dwarfs that Project Hephaistos flagged in 2024 drew plainer explanations such as distant galaxies veiled in dust. The verdict is an idea with one acknowledged literary source that Dyson made into both a standing test in astronomy and a stock structure in fiction, which is what a 5 asks.
+
+## Relevance to FringeIsland: 2/5
+
+**Where it fits:**
+
+- **Power that outgrows its users.** Dyson's premise is a civilisation whose hunger for energy rises until it must take its whole sun. As texture for the dark future this echoes the backdrop's cause: the arrival of AI places more power in human hands, faster, than anything before, and the race is a collective immunity to change. Goodwin's objection, that efficiency may make the hunger needless, gives the image a second pole, in keeping with a future that is possible, never fixed.
+- **Found by what it cannot hide.** Dyson's method finds builders not through a message but through the heat they are forced to shed. That is a pattern a story could use for a backdrop discovered breadcrumb by breadcrumb, never told: the old project traced by the traces it could not conceal, such as the smaller sealed facilities later found around the globe, rather than by its own records.
+- **A swarm, not a shell.** Dyson's own picture is many separate bodies, each on its own path, that together catch the light. As an image it sits closer to seeds, each placed one at a time to anchor and grow the world, and to every ball glowing equal, than the solid shell does; it is an image only, not a mechanism.
+- **Stapledon's traveller out of the body.** In Star Maker the light-traps are seen by a narrator who has left his body and travels as a mind. That echoes the older mythology, in which a classified project reached the worlds through lucid dreaming and out-of-body experience, but the strand belongs to the novel, not to the Dyson sphere.
+
+**Where it clashes:**
+
+- **Mastery of a star.** The sphere is hardware in space, made by engineering a sun. Nalome and Marath lie behind the Shimmer, laid over daily life, and the body always stays in the Ordinary World; the Fringe is entered by choosing and seeding, not reached by building machines around a sun.
+- **Progress measured as power.** Read through Kardashev, the idea ranks civilisations by the energy they command. That pulls against growth, not deficiency, and sits badly with a universe that never ranks or counts FIMs against each other; as a picture of progress it is the race's logic, not FringeIsland's.
+- **Alien builders to be found.** The idea's frame is a search for an extraterrestrial civilisation. FringeIsland's backstory turns on a human project and its finder, and the saviour is the human, never the machine.
+
+**My suggestion:** For the backdrop lab, no strand of the Dyson sphere works as a truth about the universe: nothing in FringeIsland encloses a star, and nothing should be added that does. Two strands could serve as texture. The first is the image of a civilisation whose appetite for power grows until it must swallow its own sun, as a picture of where the race leads, always as a stake, never a whip; take it from Dyson's paper and Goodwin's critique together, so the image keeps both poles, endless hunger or an efficiency that makes the hunger needless. The second is Dyson's method of finding builders by the heat they cannot hide, as a pattern for how a story might trace the older mythology through what the project left behind. If a visual image is wanted, take the swarm rather than the shell: the shell is the fiction Dyson rejected, and it reads at once as Ringworld (I0231) or Orbitsville. That also marks the line between this entry and I0231: the idea itself is only the enclosure of a star and its heat signature, while the ring as a land to walk on, with people living in its ruins and revering its makers, is Niven's own. Stapledon's disembodied narrator fits the older mythology better than the sphere does, and Star Maker would repay its own entry. Caveats: the science is speculative and the searches have confirmed nothing, so it must never be presented as a real discovery; Tabby's Star shows how fast press claims can outrun the evidence. No research report covers Dyson, Stapledon or Kardashev, and the discovery file does not mention them.
+
+## Sources
+
+- [Dyson sphere, Wikipedia](https://en.wikipedia.org/wiki/Dyson_sphere) — the definition, Stapledon's passage and the "gauze of light-traps", Dyson's inspiration from Star Maker and his 1979 remark in Disturbing the Universe, his suggestion to name it after Stapledon, the 1960 Science paper and its infrared argument, the Type II Kardashev link, the SETI and Fermilab searches and their ambiguous candidates, Tabby's Star, the 2024 candidates and the dust-obscured galaxies explanation
+- [Dyson Sphere, The Encyclopedia of Science Fiction](https://sf-encyclopedia.com/entry/dyson_sphere) — Dyson's statement that a solid shell or ring is mechanically impossible and that he meant a swarm on independent orbits; Ringworld, Orbitsville and Wall Around a Star as fictional uses of the structure
+- [Star Maker, Wikipedia](https://en.wikipedia.org/wiki/Star_Maker) — the English narrator who travels free of his body as a mind, with no cause given; Dyson basing the concept on a section of the book
+- [Dyson Spheres, Jason T. Wright, arXiv (2020)](https://arxiv.org/abs/2006.16734) — invited review: monolithic spheres unstable under gravity and radiation pressure and liable to buckle
+- [Dyson spheres: astronomers report potential candidates for alien megastructures, The Conversation (2024)](https://theconversation.com/dyson-spheres-astronomers-report-potential-candidates-for-alien-megastructures-heres-what-to-make-of-it-230364) — Simon Goodwin on the seven M-dwarf candidates, the infrared signature, Kardashev's scale based on power use, and the case against Dyson spheres from slowing energy growth and efficiency
+- [Tabby's Star, Wikipedia](https://en.wikipedia.org/wiki/Tabby%27s_Star) — the 2015 megastructure speculation and the January 2018 Boyajian study finding wavelength-dependent dimming, most likely dust

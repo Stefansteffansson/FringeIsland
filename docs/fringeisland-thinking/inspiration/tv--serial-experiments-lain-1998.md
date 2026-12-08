@@ -11,7 +11,7 @@ one_liner: "The network is treated as humanity's shared unconscious given a wire
 tags: [unseen-layer, identity, many-voices, made-beings, thresholds, memory, loneliness]
 touches: [shimmer, ordinary-world, fringe, mara, shadow, becoming-a-fim, dark-future]
 roots: [idea--collective-unconscious]
-related: [tv--denno-coil-2007, tv--haibane-renmei-2002, tv--westworld-2016, idea--collective-unconscious, tv--pluribus-2025, tv--black-mirror-2011, film--the-matrix-1999, novel--neuromancer-1984, film--ghost-in-the-shell-1995]
+related: [tv--denno-coil-2007, tv--haibane-renmei-2002, tv--westworld-2016, idea--collective-unconscious, tv--pluribus-2025, tv--black-mirror-2011, film--the-matrix-1999, novel--neuromancer-1984, film--ghost-in-the-shell-1995, comic--ghost-in-the-shell-1989]
 status: new
 promoted_to: ""
 notes: "Thirteen episodes, each called a 'layer'. The story opens with a schoolgirl's suicide; see the caveat."

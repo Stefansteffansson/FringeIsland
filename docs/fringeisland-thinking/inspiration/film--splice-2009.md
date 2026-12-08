@@ -11,7 +11,7 @@ one_liner: "Two genetic engineers secretly raise a fast-growing human-animal hyb
 tags: [hybrids, genetic-engineering, made-beings, parenthood, control, body-horror]
 touches: [shadow, mara, marath, whisp]
 roots: [film--frankenstein-1931, novel--frankenstein-1818]
-related: []
+related: [novel--frankenstein-1818, film--frankenstein-1931]
 status: new
 promoted_to: ""
 notes: "Premiered at the Sitges Film Festival on 6 October 2009; released in Canada on 4 June 2010 and in France on 30 June 2010. Rated on its own reviews. Not in the research reports or the discovery file."

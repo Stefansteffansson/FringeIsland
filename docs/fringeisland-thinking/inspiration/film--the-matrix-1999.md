@@ -11,7 +11,7 @@ one_liner: "The everyday world is the fake one, a shared simulation fed to sleep
 tags: [awakening, hidden-layer, artificial-intelligence, choice, overlaid-worlds, dream-or-waking, resistance, genre-mix]
 touches: [ordinary-world, becoming-a-fim, cord, respawn, dark-future]
 roots: [novel--neuromancer-1984, idea--platos-cave, idea--simulacra-and-simulation]
-related: [tv--doctor-who-1963, tv--serial-experiments-lain-1998, tv--silo-2023, novel--neuromancer-1984, idea--platos-cave, idea--simulacra-and-simulation, film--the-creator-2023, film--ghost-in-the-shell-1995]
+related: [tv--doctor-who-1963, tv--serial-experiments-lain-1998, tv--silo-2023, novel--neuromancer-1984, idea--platos-cave, idea--simulacra-and-simulation, film--the-creator-2023, film--ghost-in-the-shell-1995, comic--ghost-in-the-shell-1989]
 status: new
 promoted_to: ""
 notes: "First release confirmed: 31 March 1999 in the United States. Individual reviews (Strick, Rosenbaum, Time Out) are taken from Wikipedia's reception section, not from the reviews themselves."

@@ -11,7 +11,7 @@ one_liner: "A teenager meets his own parents when they are his age, finds his mo
 tags: [time-travel, family, coming-of-age, comedy, choice, the-past, nostalgia, free-will]
 touches: [backdrop, portals, mara, zones]
 roots: [idea--grandfather-paradox]
-related: [tv--dark-2017, film--je-taime-je-taime-1968, tv--the-tatami-galaxy-2010, film--frequency-2000, idea--grandfather-paradox, tv--signal-2016, film--mirage-2018, tv--11-22-63-2016]
+related: [tv--dark-2017, film--je-taime-je-taime-1968, tv--the-tatami-galaxy-2010, film--frequency-2000, idea--grandfather-paradox, tv--signal-2016, film--mirage-2018, tv--11-22-63-2016, novel--11-22-63-2011]
 status: new
 promoted_to: ""
 notes: "First release confirmed: 3 July 1985 in the United States. Named reviews (Siskel, Benson, Corliss, Maltin) are taken from Wikipedia's reception section; Pauline Kael's line is from the excerpt on Rotten Tomatoes' page."

@@ -11,7 +11,7 @@ one_liner: "The hidden land is no realm of gods or immortals but a village of or
 tags: [hidden-land, thresholds, unmapped, way-home, lost-travellers, utopia, refuge]
 touches: [nalome, far-side, portals, beyond, village-tree-drips, privacy, ordinary-world, ball]
 roots: []
-related: [film--stalker-1979, tv--over-the-garden-wall-2014, myth--king-lavanas-dream-indian, myth--saiva-sami, novel--the-magicians-nephew-1955]
+related: [film--stalker-1979, tv--over-the-garden-wall-2014, myth--king-lavanas-dream-indian, myth--saiva-sami, novel--the-magicians-nephew-1955, novel--men-like-gods-1923]
 status: new
 promoted_to: ""
 notes: "Chinese title: 桃花源記 (Táohuā Yuán Jì, 'Record of the Peach Blossom Spring'). A short prose tale followed by a poem. Paraphrased only; no lines are quoted."

@@ -11,7 +11,7 @@ one_liner: "Death becomes a save point: a coward relives one battle until dying 
 tags: [loops, death-as-loop, war, hive-mind, adaptation]
 touches: [respawn, whisp, cord, zones, lines, rest, stories-seasons-episodes]
 roots: [novel--all-you-need-is-kill-2004]
-related: [game--planescape-torment-1999, tv--doctor-who-1963, tv--the-tatami-galaxy-2010, novel--all-you-need-is-kill-2004, film--source-code-2011]
+related: [game--planescape-torment-1999, tv--doctor-who-1963, tv--the-tatami-galaxy-2010, novel--all-you-need-is-kill-2004, film--source-code-2011, film--groundhog-day-1993]
 status: new
 promoted_to: ""
 notes: "Also sold for home media as Live Die Repeat: Edge of Tomorrow. First release confirmed: 28 May 2014 in the first territories, 6 June 2014 in the United States. Source verified: Wikipedia calls the film loosely based on Hiroshi Sakurazaka's light novel All You Need Is Kill (2004). Scores read on 2026-12-03. rogerebert.com refused the fetch for this film's review and was not used; the Guardian address tried returned 404."

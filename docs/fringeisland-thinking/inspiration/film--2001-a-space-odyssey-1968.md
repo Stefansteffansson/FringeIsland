@@ -11,7 +11,7 @@ one_liner: "A silent black slab waits at each threshold of human growth, and the
 tags: [first-contact, deep-time, left-behind-things, the-unknowable, artificial-intelligence, unmapped, thresholds]
 touches: [gimbal, finder, older-mythology, backdrop, birth, beyond, portals, whisp]
 roots: [story--the-sentinel-1951, story--encounter-in-the-dawn-1953]
-related: [novel--roadside-picnic-1972, novel--solaris-1961, event--human-interference-task-force-1980, film--interstellar-2014, film--alien-1979, film--wargames-1983, film--i-robot-2004, film--upgrade-2018, film--forbidden-planet-1956, idea--ancient-astronauts, story--the-sentinel-1951, story--encounter-in-the-dawn-1953, novel--i-robot-1950, film--ex-machina-2014, film--her-2013, film--ghost-in-the-shell-1995, tv--murderbot-2025, tv--love-death-and-robots-2019, game--halo-2001]
+related: [novel--roadside-picnic-1972, novel--solaris-1961, event--human-interference-task-force-1980, film--interstellar-2014, film--alien-1979, film--wargames-1983, film--i-robot-2004, film--upgrade-2018, film--forbidden-planet-1956, idea--ancient-astronauts, story--the-sentinel-1951, story--encounter-in-the-dawn-1953, novel--i-robot-1950, film--ex-machina-2014, film--her-2013, film--ghost-in-the-shell-1995, tv--murderbot-2025, tv--love-death-and-robots-2019, game--halo-2001, game--marathon-1994]
 status: new
 promoted_to: ""
 notes: "First release confirmed: premiere 2 April 1968 (Washington, D.C.). Source verified: Wikipedia gives The Sentinel (written 1948, first published 1951) as the primary story and Encounter in the Dawn (1953) as the source of the opening part; Clarke's novel was written alongside the script. Scores read on 2026-12-03."

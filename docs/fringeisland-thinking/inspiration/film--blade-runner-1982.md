@@ -11,7 +11,7 @@ one_liner: "A hunter of made beings who carry false memories and four-year lives
 tags: [made-beings, memory, identity, detective, tender-monster, adaptation, cult-following]
 touches: [marath, dark-future, mara, transfer, backdrop]
 roots: [novel--do-androids-dream-of-electric-sheep-1968]
-related: [tv--westworld-2016, film--westworld-1973, tv--battlestar-galactica-2004, idea--hauntology, film--blade-runner-2049-2017, film--the-fifth-element-1997, film--i-robot-2004, novel--do-androids-dream-of-electric-sheep-1968, novel--neuromancer-1984, film--ex-machina-2014, film--the-creator-2023, film--ghost-in-the-shell-1995, tv--humans-2015, tv--altered-carbon-2018]
+related: [tv--westworld-2016, film--westworld-1973, tv--battlestar-galactica-2004, idea--hauntology, film--blade-runner-2049-2017, film--the-fifth-element-1997, film--i-robot-2004, novel--do-androids-dream-of-electric-sheep-1968, novel--neuromancer-1984, film--ex-machina-2014, film--the-creator-2023, film--ghost-in-the-shell-1995, tv--humans-2015, tv--altered-carbon-2018, novel--frankenstein-1818, idea--turing-test, tv--real-humans-2012, comic--metal-hurlant-1974]
 status: new
 promoted_to: ""
 notes: "First release confirmed: 25 June 1982 (United States). Scores read on 2026-12-03. rogerebert.com and britannica.com refused an automated fetch and were not used."

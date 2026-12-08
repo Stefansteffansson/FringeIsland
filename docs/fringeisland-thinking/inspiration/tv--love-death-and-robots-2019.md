@@ -11,7 +11,7 @@ one_liner: "An anthology of short animated films, mostly adapted from science-fi
 tags: [anthology, artificial-intelligence, made-beings, post-apocalypse, future-at-stake, adaptation, cult-following]
 touches: [backdrop, dark-future, rest, stories-seasons-episodes]
 roots: [film--heavy-metal-1981, story--zima-blue-2005]
-related: [tv--black-mirror-2011, tv--the-twilight-zone-1959, tv--westworld-2016, film--2001-a-space-odyssey-1968, film--upgrade-2018, tv--person-of-interest-2011]
+related: [tv--black-mirror-2011, tv--the-twilight-zone-1959, tv--westworld-2016, film--2001-a-space-odyssey-1968, film--upgrade-2018, tv--person-of-interest-2011, story--zima-blue-2005, film--heavy-metal-1981, comic--metal-hurlant-1974]
 status: new
 promoted_to: ""
 notes: "Four volumes on Netflix, 15 March 2019 to 15 May 2025, 45 episodes of 6 to 21 minutes. Tim Miller and David Fincher first tried for years to remake the animated film Heavy Metal (1981); the series grew from that, and Rotten Tomatoes' consensus names its influence, so it is given as a root of the format. Sixteen of the eighteen first-volume shorts adapt short stories; the AI episodes named here come from Alastair Reynolds (Zima Blue, 2005; Beyond the Aquila Rift) and John Scalzi (Three Robots, When the Yogurt Took Over, Automated Customer Service). Only Zima Blue is given as a root, since it carries the strand the suggestion keeps. The ratings describe the AI episodes, set against the reception of the series as a whole. Not in the research reports or the discovery file."

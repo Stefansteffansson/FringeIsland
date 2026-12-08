@@ -11,7 +11,7 @@ one_liner: "The walking dead become the running living: a virus of pure rage, sh
 tags: [zombies, contagion, rage, collapse, false-sanctuary, waking]
 touches: [mara, marath, dark-future, mist, community, whisp, shadow]
 roots: [film--night-of-the-living-dead-1968, film--dawn-of-the-dead-1978, novel--the-day-of-the-triffids-1951]
-related: [film--28-years-later-the-bone-temple-2026, film--night-of-the-living-dead-1968, tv--the-walking-dead-2010]
+related: [film--28-years-later-the-bone-temple-2026, film--night-of-the-living-dead-1968, tv--the-walking-dead-2010, novel--i-am-legend-1954, film--dawn-of-the-dead-1978, comic--the-walking-dead-2003, novel--the-day-of-the-triffids-1951, film--28-years-later-2025]
 status: new
 promoted_to: ""
 notes: "Released in Britain on 1 November 2002; the American cinema release later added an alternative ending after the credits. The first film of a series, continued by 28 Weeks Later (2007) and 28 Years Later (2025); 28 Years Later: The Bone Temple is drafted separately. Rated on its own reviews. Not in the research reports or the discovery file."

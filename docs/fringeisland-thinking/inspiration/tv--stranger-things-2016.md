@@ -11,7 +11,7 @@ one_liner: "A secret laboratory's experiment on a gifted child tears open a way 
 tags: [mirror-world, secret-project, thresholds, childhood, friendship, nostalgia, monsters]
 touches: [older-mythology, near-side, marath, shimmer, portals, lines, cord, backdrop]
 roots: [legend--montauk-project-american, novel--firestarter-1980]
-related: [tv--dark-2017, legend--montauk-project-american, film--donnie-darko-2001]
+related: [tv--dark-2017, legend--montauk-project-american, film--donnie-darko-2001, novel--firestarter-1980, novel--carrie-1974]
 status: new
 promoted_to: ""
 notes: "Five seasons, 15 July 2016 to 31 December 2025. FringeIsland has already studied the Upside Down: research--worlds--parallel-worlds.md has an entry for it, and the discovery file cites it for the reading of the worlds as the same coordinates seen two ways. Roots: the series was pitched under the title Montauk, after the Montauk Project conspiracy stories, and its gifted child held by a government laboratory follows Stephen King's Firestarter (1980). King's novella The Mist (1980), named by a critic for the laboratory that opens a door, and the real Cold War programme the makers say they read about are sparks and are named in the text only. The series calls one of its monsters the Shadow Monster; that has nothing to do with the canon Shadow."

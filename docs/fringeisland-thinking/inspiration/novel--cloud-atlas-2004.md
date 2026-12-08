@@ -11,7 +11,7 @@ one_liner: "Six stories from the mid-nineteenth century to a far future are nest
 tags: [reincarnation, nested-stories, deep-time, message-to-the-future, many-selves, genre-mix, breadcrumbs, found-manuscript]
 touches: [backdrop, stories-seasons-episodes, dark-future, respawn, authoring]
 roots: []
-related: [film--cloud-atlas-2012, novel--the-manuscript-found-in-saragossa-1805, myth--myth-of-er]
+related: [film--cloud-atlas-2012, novel--the-manuscript-found-in-saragossa-1805, myth--myth-of-er, film--intolerance-1916]
 status: new
 promoted_to: ""
 notes: "Root of film--cloud-atlas-2012 (I0133); the facts shared with that entry agree. Mitchell's third novel, published in 2004. No root named. Italo Calvino's If on a Winter's Night a Traveller (1979), a novel of interrupted stories, is the model for the form, by Wikipedia's account, and the folding back after the central story is Mitchell's change to it. That is a source of form, not of the key idea, so it is named in the text. Russell Hoban's Riddley Walker (1980) shaped the language of the far-future story, a source of one part. The UK and US editions differ markedly, as the scholar Martin Paul Eve found; this entry follows Wikipedia's summary. The Booker Prizes' page refused an automated fetch (403) and the Guardian address tried for Byatt's review returned 404, so Byatt is cited from the Complete Review's digest. The Goodreads score is read from a search-result snippet of Goodreads' own page. Not in the research reports or the discovery file."

@@ -11,7 +11,7 @@ one_liner: "A lonely man's love affair with the voice of his operating system is
 tags: [artificial-intelligence, loneliness, voices, unexpressed-love, growth, leaving-home, near-future, screens]
 touches: [whisp, gimbal, graduation, lines, ordinary-world, transfer]
 roots: []
-related: [film--ex-machina-2014, tv--black-mirror-2011, film--a-i-artificial-intelligence-2001, film--blade-runner-2049-2017, film--2001-a-space-odyssey-1968, film--upgrade-2018]
+related: [film--ex-machina-2014, tv--black-mirror-2011, film--a-i-artificial-intelligence-2001, film--blade-runner-2049-2017, film--2001-a-space-odyssey-1968, film--upgrade-2018, idea--turing-test]
 status: new
 promoted_to: ""
 notes: "First release confirmed: premiere at the New York Film Festival on 12 October 2013; limited United States release 18 December 2013; wide release 10 January 2014. Stefan's list gave 2014, the local release. Original screenplay. Electric Dreams (1984) is the precedent reviewers named, but Jonze has said he never saw it, so it is not a root. The related slug film--ex-machina-2014 is a draft in the same batch. Scores read on 2026-12-03."

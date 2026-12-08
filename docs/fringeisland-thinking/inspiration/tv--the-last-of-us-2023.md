@@ -11,7 +11,7 @@ one_liner: "A fungus that steers insects learns to steer people, and the zombie 
 tags: [zombies, contagion, fungus, journey, found-family, lies, adaptation]
 touches: [lines, whisp, mara, dark-future]
 roots: [game--the-last-of-us-2013]
-related: []
+related: [game--the-last-of-us-2013, tv--planet-earth-2006]
 status: new
 promoted_to: ""
 notes: "Premiered on HBO on 15 January 2023; two seasons so far (2023 and 2025), with a third expected in 2027. Adapts Naughty Dog's game The Last of Us (2013), named as the root, and in its second season the first half of The Last of Us Part II (2020). Rated on reviews of the series itself. The game's own idea of the infected came from a segment on Cordyceps fungi in the BBC documentary Planet Earth (2006). Not in the research reports or the discovery file."

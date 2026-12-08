@@ -11,7 +11,7 @@ one_liner: "A zombie apocalypse told as a cable serial with no end in sight, whe
 tags: [post-apocalypse, survivors, monsters, long-running, enemy-within, community, adaptation]
 touches: [mara, shadow, community, stories-seasons-episodes]
 roots: [comic--the-walking-dead-2003, film--night-of-the-living-dead-1968]
-related: [film--night-of-the-living-dead-1968, tv--black-summer-2019, film--28-days-later-2002]
+related: [film--night-of-the-living-dead-1968, tv--black-summer-2019, film--28-days-later-2002, comic--the-walking-dead-2003, tv--z-nation-2014]
 status: new
 promoted_to: ""
 notes: ""

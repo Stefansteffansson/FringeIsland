@@ -11,7 +11,7 @@ one_liner: "Beneath the world's hero stories lies one story in three movements: 
 tags: [story-structure, pilgrimage, thresholds, way-home, guide, comparative-mythology, contested-scholarship]
 touches: [stories-seasons-episodes, ordinary-world, shimmer, mist, graduation, mara, whisp, transfer, respawn, rest]
 roots: [idea--rites-of-passage-van-gennep]
-related: [game--journey-2012, novel--a-wizard-of-earthsea-1968, myth--myth-of-er, idea--collective-unconscious, idea--rites-of-passage-van-gennep, film--dune-2021, novel--dune-1965]
+related: [game--journey-2012, novel--a-wizard-of-earthsea-1968, myth--myth-of-er, idea--collective-unconscious, idea--rites-of-passage-van-gennep, film--dune-2021, novel--dune-1965, film--star-wars-1977]
 status: new
 promoted_to: ""
 notes: "Set out in The Hero with a Thousand Faces (1949). Already canon: the bible's §5.1 names the Hero's Journey as FringeIsland's narrative framework, and Open S-01 leaves its use open; see the relevance section. Also in the research reports: research--worlds--portal-fantasy.md treats Campbell's 'Crossing the Threshold'. Campbell took the word 'monomyth' from James Joyce and the three-part shape from Arnold van Gennep's The Rites of Passage, given here as the root. The twelve-stage version most writers know is Christopher Vogler's (memo, then The Writer's Journey, 1992), not Campbell's seventeen."

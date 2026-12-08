@@ -11,7 +11,7 @@ one_liner: "The world's computer networks become a place: a hacker plugs his ner
 tags: [cyberspace, hidden-layer, overlaid-worlds, artificial-intelligence, body-left-behind, heist, dystopia, coined-term]
 touches: [cord, whisp, gimbal, respawn, marath, dark-future]
 roots: []
-related: [film--the-matrix-1999, film--blade-runner-1982, tv--serial-experiments-lain-1998, film--ghost-in-the-shell-1995, tv--altered-carbon-2018]
+related: [film--the-matrix-1999, film--blade-runner-1982, tv--serial-experiments-lain-1998, film--ghost-in-the-shell-1995, tv--altered-carbon-2018, comic--ghost-in-the-shell-1989, novel--altered-carbon-2002]
 status: new
 promoted_to: ""
 notes: "Gibson's first novel, published in 1984 as a mass-market paperback in Ace's Science Fiction Specials; first book of the Sprawl trilogy. Root of film--the-matrix-1999 (I0139); the facts shared with that entry agree. No root named. Cyberspace and jacking in first appeared in Gibson's own story Burning Chrome; the SF Encyclopedia dates it to Omni, July 1982, while Wikipedia's lead says 1981 and its body says 1982. As Gibson's own earlier work it is named in the text, not in roots. Models for style and tone, not for the key idea: Raymond Chandler's detective fiction, William S. Burroughs's Naked Lunch (which one critic calls its principal source), and Moebius's comics. Gibson is an American and Canadian writer, and was working at the University of British Columbia when the novel was commissioned; origin is given as both countries. An Apple TV+ series is announced for 22 January 2027. The Goodreads score was read from Goodreads' own page on 2026-12-03. Not in the research reports or the discovery file."

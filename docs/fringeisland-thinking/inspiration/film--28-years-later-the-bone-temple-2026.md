@@ -11,7 +11,7 @@ one_liner: "In a post-plague Britain, a doctor who builds a memorial of bones ta
 tags: [contagion, post-apocalypse, monster-with-a-person-inside, taming, memorial, cult, a-voice-obeyed, sequel]
 touches: [marath, shadow, mara, dark-future, npcs]
 roots: [film--28-years-later-2025, film--28-days-later-2002]
-related: [film--28-days-later-2002]
+related: [film--28-days-later-2002, film--28-years-later-2025]
 status: new
 promoted_to: ""
 notes: "Year 2026 confirmed: UK release 13 January 2026, US 16 January 2026, per Wikipedia. Direct sequel to 28 Years Later (2025) and the fourth film in the series begun by 28 Days Later (2002); both in roots, neither yet in the library. Released under a year ago, so the reception is still forming. The Haitian zombi is not named as a root here: the film's infected are living people with a virus, not the dead raised. Not in the research reports or the discovery file."

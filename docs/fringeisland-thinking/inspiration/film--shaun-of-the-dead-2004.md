@@ -11,7 +11,7 @@ one_liner: "A zombie apocalypse breaks out around a man so stuck in his routine 
 tags: [zombies, comedy, routine, growing-up, friendship, satire]
 touches: [mara, shadow, lines, transfer, ordinary-world, whisp]
 roots: [film--dawn-of-the-dead-1978, film--night-of-the-living-dead-1968]
-related: [film--night-of-the-living-dead-1968]
+related: [film--night-of-the-living-dead-1968, film--dawn-of-the-dead-1978]
 status: new
 promoted_to: ""
 notes: "Premiered in London on 29 March 2004; released in Britain on 9 April and in the United States on 24 September 2004. The first film of Wright and Pegg's Three Flavours Cornetto trilogy, followed by Hot Fuzz (2007) and The World's End (2013). Grew out of a zombie episode of their sitcom Spaced (1999-2001). Romero's Dead films are its declared model, named as roots. Not in the research reports or the discovery file."

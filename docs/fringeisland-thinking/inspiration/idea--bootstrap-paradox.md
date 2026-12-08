@@ -2,7 +2,7 @@
 id: I0117
 title: "The bootstrap paradox"
 kind: idea
-year: ""
+year: "1940"
 creator: "No single author; a figure of pulp science fiction around 1940-41, made famous by Robert A. Heinlein and later discussed by philosophers and physicists"
 origin: "United States (the magazine stories); the later debate is international"
 uniqueness: 3
@@ -14,7 +14,7 @@ roots: []
 related: [tv--dark-2017, film--terminator-2-judgment-day-1991, film--looper-2012, film--tenet-2020, film--12-monkeys-1995, idea--grandfather-paradox, film--la-jetee-1962, film--deja-vu-2006, film--the-lake-house-2006, tv--bodies-2023]
 status: new
 promoted_to: ""
-notes: "The root of tv--dark-2017 (I0088). Also called the causal loop, the information loop or the ontological paradox. The year is left empty: no page read documents a first use of the name. The usual answer, that idea and name come from Heinlein's By His Bootstraps (1941), holds only in part: the Encyclopedia of Science Fiction lists closed-loop stories from 1940 and earlier in 1941, and Wikipedia traces 'bootstrapping' to the old idiom, not to the story's title. Wikipedia dates All You Zombies to 1958, as the Dark entry does; the Encyclopedia of Science Fiction gives its magazine appearance as March 1959. Not in the research reports; the discovery file uses 'bootstrap' once, in an unrelated sense."
+notes: "The root of tv--dark-2017 (I0088). Also called the causal loop, the information loop or the ontological paradox. The usual answer, that idea and name come from Heinlein's By His Bootstraps (1941), holds only in part: the Encyclopedia of Science Fiction lists closed-loop stories from 1940 and earlier in 1941, and Wikipedia traces 'bootstrapping' to the old idiom, not to the story's title. Wikipedia dates All You Zombies to 1958, as the Dark entry does; the Encyclopedia of Science Fiction gives its magazine appearance as March 1959. Not in the research reports; the discovery file uses 'bootstrap' once, in an unrelated sense. Year: the earliest closed time loop the SF Encyclopedia gives, a May 1940 Amazing Stories contest (set 2026-12-08)."
 analysed: 2026-12-03
 checked: 2026-12-03
 sources:

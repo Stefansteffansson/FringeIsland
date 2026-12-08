@@ -11,7 +11,7 @@ one_liner: "The visitors never noticed us: they stopped, left and dropped their 
 tags: [forbidden-zone, left-behind-things, scavengers, true-desire, the-unknowable, first-contact, unmapped]
 touches: [ordinary-world, near-side, beyond, marath, gimbal, finder, older-mythology, backdrop]
 roots: []
-related: [film--stalker-1979, novel--solaris-1961, story--tlon-uqbar-orbis-tertius-1940, tv--3-body-problem-2024, tv--fallout-2024, tv--the-expanse-2015, game--fallout-1997, novel--the-three-body-problem-2006, novel--leviathan-wakes-2011, film--2001-a-space-odyssey-1968, novel--gateway-1977, film--annihilation-2018, game--halo-2001]
+related: [film--stalker-1979, novel--solaris-1961, story--tlon-uqbar-orbis-tertius-1940, tv--3-body-problem-2024, tv--fallout-2024, tv--the-expanse-2015, game--fallout-1997, novel--the-three-body-problem-2006, novel--leviathan-wakes-2011, film--2001-a-space-odyssey-1968, novel--gateway-1977, film--annihilation-2018, game--halo-2001, novel--annihilation-2014]
 status: new
 promoted_to: ""
 notes: "Original title: Piknik na obochine (Пикник на обочине)."

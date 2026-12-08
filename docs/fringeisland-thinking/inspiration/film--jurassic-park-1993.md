@@ -11,7 +11,7 @@ one_liner: "Dinosaurs cloned from blood in amber-trapped mosquitoes fill a theme
 tags: [de-extinction, cloning, theme-park, containment, hubris, creatures]
 touches: [seeds, npcs, marath, whisp, stories-seasons-episodes]
 roots: [novel--jurassic-park-1990, film--westworld-1973]
-related: [film--westworld-1973, film--the-andromeda-strain-1971]
+related: [film--westworld-1973, film--the-andromeda-strain-1971, novel--jurassic-park-1990, novel--the-andromeda-strain-1969, idea--dinosaur-capsule-1985]
 status: new
 promoted_to: ""
 notes: "Premiered on 9 June 1993 and released in the United States on 11 June 1993. Adapts Michael Crichton's novel Jurassic Park (1990). The first film of a long franchise; rated on its own reviews. Not in the research reports or the discovery file."

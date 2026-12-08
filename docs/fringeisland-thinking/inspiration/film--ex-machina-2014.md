@@ -11,7 +11,7 @@ one_liner: "A week-long Turing test in a sealed house turns inside out: the man 
 tags: [artificial-intelligence, made-beings, test, sealed-place, self-deception, late-reveal, cautionary-tale]
 touches: [whisp, gimbal, finder, backdrop, dark-future]
 roots: [idea--turing-test]
-related: [film--2001-a-space-odyssey-1968, tv--westworld-2016, film--upgrade-2018, film--blade-runner-1982, film--a-i-artificial-intelligence-2001, tv--black-mirror-2011, film--her-2013, film--the-creator-2023, tv--murderbot-2025]
+related: [film--2001-a-space-odyssey-1968, tv--westworld-2016, film--upgrade-2018, film--blade-runner-1982, film--a-i-artificial-intelligence-2001, tv--black-mirror-2011, film--her-2013, film--the-creator-2023, tv--murderbot-2025, novel--frankenstein-1818, idea--turing-test, novel--the-murderbot-diaries-2017]
 status: new
 promoted_to: ""
 notes: "First release confirmed: premiere at BFI Southbank on 16 December 2014; United Kingdom release 21 January 2015; United States release 10 April 2015. Stefan's list gave 2015, the local release. Original screenplay. Scores read on 2026-12-03."

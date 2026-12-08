@@ -11,7 +11,7 @@ one_liner: "A woman whose whole body is a machine hunts a hacker who turns out t
 tags: [artificial-intelligence, identity, body, cyberspace, consciousness, inner-voice, hybrid, transformation, adaptation, cult-following]
 touches: [whisp, cord, birth, beyond, backdrop]
 roots: [comic--ghost-in-the-shell-1989, novel--neuromancer-1984]
-related: [novel--neuromancer-1984, film--the-matrix-1999, film--blade-runner-1982, tv--serial-experiments-lain-1998, tv--westworld-2016, film--2001-a-space-odyssey-1968, tv--altered-carbon-2018]
+related: [novel--neuromancer-1984, film--the-matrix-1999, film--blade-runner-1982, tv--serial-experiments-lain-1998, tv--westworld-2016, film--2001-a-space-odyssey-1968, tv--altered-carbon-2018, comic--ghost-in-the-shell-1989, idea--ghost-in-the-machine]
 status: new
 promoted_to: ""
 notes: "Original title: Kōkaku Kidōtai (Armored Shell Mobile Unit). First release confirmed: Japan, November 1995; Stefan's list gave 1996, the United States release. Rated as a work in its own right. Masamune Shirow's manga (1989) is the source; William Gibson's Neuromancer, already in the library, is the genre root a reviewer names. Scores read on 2026-12-03."

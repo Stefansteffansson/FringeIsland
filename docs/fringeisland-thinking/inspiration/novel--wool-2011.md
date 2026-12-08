@@ -11,7 +11,7 @@ one_liner: "The people sent out of the buried city to die always clean its camer
 tags: [sealed-place, forbidden-zone, a-lie-obeyed, post-apocalypse, unknown-cause, twist, serial-story]
 touches: [older-mythology, backdrop, dark-future, gimbal, shimmer]
 roots: []
-related: [tv--silo-2023, tv--fallout-2024, film--a-boy-and-his-dog-1975]
+related: [tv--silo-2023, tv--fallout-2024, film--a-boy-and-his-dog-1975, story--a-boy-and-his-dog-1969]
 status: new
 promoted_to: ""
 notes: "The root of tv--silo-2023 (I0091). Wool began in 2011 as a self-published short story, now the first of the five parts (Holston, Proper Gauge, Casting Off, The Unraveling, The Stranded) that make up the novel; the slug takes that first year. Wikipedia covers the book on its page for the whole Silo series, which continues in Shift and Dust; this entry keeps to Wool. No single earlier source was found for the key idea, so roots is empty; Wikipedia's 'See also' names Philip K. Dick's The Penultimate Truth (1964) as a novel with a similar theme, recorded here as a forerunner, not a root. The Goodreads figures were read from the data embedded in the page, by an ordinary fetch that returned the page normally. Not in the research reports or the discovery file."

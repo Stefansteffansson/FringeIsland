@@ -11,7 +11,7 @@ one_liner: "A device left on the Moon by an unknown people has waited for ages b
 tags: [left-behind-things, the-unknowable, signal, sealed-place, forerunner, threshold]
 touches: [older-mythology, finder, gimbal, backdrop]
 roots: []
-related: [film--2001-a-space-odyssey-1968, story--encounter-in-the-dawn-1953, game--halo-2001]
+related: [film--2001-a-space-odyssey-1968, story--encounter-in-the-dawn-1953, game--halo-2001, novel--ringworld-1970]
 status: new
 promoted_to: ""
 notes: "The root of film--2001-a-space-odyssey-1968 (I0129). Dates confirmed: Wikipedia says it was written in 1948 for a BBC competition, in which it failed to place, and first published in the Spring 1951 issue of 10 Story Fantasy as 'Sentinel of Eternity'; the Encyclopedia of Science Fiction gives the same first appearance. The sources differ on the artefact's age: Wikipedia's plot summary says several billion years, the Encyclopedia says millions. The review record for a short story is thin: one notable critical response (Algis Budrys, hostile) and the Encyclopedia's judgement are all that the sources read carry; the story is mostly discussed through the film. Its sister root, story--encounter-in-the-dawn-1953, is being drafted in the same batch. Not in the research reports, the discovery file or the bible."

@@ -11,7 +11,7 @@ one_liner: "Lifelike robot servants arrive in an ordinary present-day family hom
 tags: [artificial-intelligence, made-beings, consciousness, identity, replacement, family, adaptation, remake]
 touches: [ordinary-world, mara, backdrop, dark-future]
 roots: [tv--real-humans-2012]
-related: [tv--westworld-2016, film--blade-runner-1982, film--a-i-artificial-intelligence-2001, tv--black-mirror-2011, novel--i-robot-1950, tv--person-of-interest-2011]
+related: [tv--westworld-2016, film--blade-runner-1982, film--a-i-artificial-intelligence-2001, tv--black-mirror-2011, novel--i-robot-1950, tv--person-of-interest-2011, tv--real-humans-2012]
 status: new
 promoted_to: ""
 notes: "Three series of eight episodes, 14 June 2015 to 5 July 2018, on Channel 4 in the United Kingdom and AMC in the United States; cancelled in May 2019. An adaptation of the Swedish series Real Humans (Äkta människor, SVT, 2012-2014, created by Lars Lundström), named in roots. The conscious synths, their maker David Elster and his son Leo all carry over from the Swedish original (David Eischer and Leo there). A Chinese remake, also called Humans, followed in 2021. Not in the research reports or the discovery file."
