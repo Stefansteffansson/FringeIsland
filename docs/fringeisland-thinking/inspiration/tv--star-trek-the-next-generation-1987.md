@@ -11,7 +11,7 @@ one_liner: "A starship crew who no longer quarrel among themselves travel a peac
 tags: [good-future, utopia, exploration, diplomacy, made-beings, story-room, episodic]
 touches: [nalome, backdrop, stories-seasons-episodes, npcs, graduation, community]
 roots: [tv--star-trek-1966]
-related: [tv--mushishi-2005, tv--star-trek-deep-space-nine-1993, tv--the-orville-2017, tv--star-trek-1966]
+related: [tv--mushishi-2005, tv--star-trek-deep-space-nine-1993, tv--the-orville-2017, tv--star-trek-1966, novel--consider-phlebas-1987]
 status: new
 promoted_to: ""
 notes: "Seven seasons, 178 episodes, 1987 to 1994. A sequel series: the ship, the Federation and the mission come from Star Trek (1966-1969), the root. Set apart from the 1966 series by a crew without quarrels, and from Deep Space Nine (1993), a separate entry, which stays in one place and questions this series' tidy answers. Uniqueness is rated on this series' own reception, under the rule for sequels (Stefan, 2026-12-03); it was 2 under the earlier reading."

@@ -11,7 +11,7 @@ one_liner: "A space-fantasy saga is retold from the ground with the magic left o
 tags: [resistance, tyranny, ordinary-hero, bureaucracy, sacrifice, community, prequel]
 touches: [mara, transfer, marath, community, stories-seasons-episodes]
 roots: [film--rogue-one-2016]
-related: []
+related: [film--rogue-one-2016, film--star-wars-1977]
 status: new
 promoted_to: ""
 notes: "Full title: Andor, also billed as Star Wars: Andor and, for the second season, Andor: A Star Wars Story. Two seasons, 24 episodes; a prequel to the film Rogue One (2016), which supplies the hero and his end. The setting is that of Star Wars (1977), a source of the world and not a root of the key idea. The resistance films critics and Gilroy name (Army of Shadows, The Battle of Algiers) are sources of manner, not roots."

@@ -11,7 +11,7 @@ one_liner: "Each episode lets a student live his first two university years over
 tags: [loops, parallel-lives, regret, ideal-life, self-deception, friendship]
 touches: [respawn, mara, marath, zones]
 roots: [novel--the-tatami-galaxy-2004]
-related: [game--planescape-torment-1999, film--the-saragossa-manuscript-1965, novel--the-tatami-galaxy-2004, tv--dark-2017, tv--dark-matter-2024, tv--for-all-mankind-2019, tv--doctor-who-1963, novel--dark-matter-2016, idea--many-worlds-interpretation, film--back-to-the-future-1985, film--edge-of-tomorrow-2014, novel--all-you-need-is-kill-2004]
+related: [game--planescape-torment-1999, film--the-saragossa-manuscript-1965, novel--the-tatami-galaxy-2004, tv--dark-2017, tv--dark-matter-2024, tv--for-all-mankind-2019, tv--doctor-who-1963, novel--dark-matter-2016, idea--many-worlds-interpretation, film--back-to-the-future-1985, film--edge-of-tomorrow-2014, novel--all-you-need-is-kill-2004, film--groundhog-day-1993]
 status: new
 promoted_to: ""
 notes: "Original title: Yojōhan Shinwa Taikei (四畳半神話大系). Wikipedia dates the novel to December 2004; the Encyclopedia of Science Fiction gives 2008, the year of the paperback. The queue hook says he 'relives' the years: until the end he does not know it, and each episode is told as a parallel life. Uniqueness re-checked on 2026-12-03 under the rule that an adaptation is rated as a work in its own right: it stays at 3, because reviewers of the series itself place it in the time-loop family and credit its freshness to form and style."

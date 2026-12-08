@@ -2,7 +2,7 @@
 id: I0167
 title: "The grandfather paradox"
 kind: idea
-year: ""
+year: "1927"
 creator: "No single author; raised in readers' letters to the magazine Amazing Stories in the 1920s, first used in a novel by René Barjavel (1944), and later debated by philosophers, among them David Lewis (1976), and by physicists"
 origin: "United States (the magazine letters) and France (the first novel); the later debate is international"
 uniqueness: 3
@@ -11,10 +11,10 @@ one_liner: "If someone could travel into the past and stop their own grandparent
 tags: [time-travel, loops, free-will, fate, choice, the-past, contested-science]
 touches: [backdrop, portals, whisp, dark-future]
 roots: []
-related: [idea--bootstrap-paradox, film--back-to-the-future-1985, idea--many-worlds-interpretation, film--the-terminator-1984, film--the-call-2020, tv--signal-2016, film--dont-let-go-2019, tv--bodies-2023]
+related: [idea--bootstrap-paradox, film--back-to-the-future-1985, idea--many-worlds-interpretation, film--the-terminator-1984, film--the-call-2020, tv--signal-2016, film--dont-let-go-2019, tv--bodies-2023, idea--counterfactual-history, novel--11-22-63-2011]
 status: new
 promoted_to: ""
-notes: "The root of I0134 Back to the Future (1985); agrees with that entry, which cites Wikipedia's Temporal paradox page. Also called the consistency paradox; variants include killing one's younger self and the 'Hitler paradox'. Year left empty: Wikipedia says both the grandfather and the retro-suicide versions appeared in letters to Amazing Stories in the 1920s but gives no year, and that Barjavel's Le Voyageur imprudent (1944; in English Future Times Three, 1958) is the first novel to present it. No page read names who first used the phrase 'grandfather paradox'. Close kin of I0117 (idea--bootstrap-paradox): see the Uniqueness and Relevance sections. Not in the research reports or the discovery file."
+notes: "The root of I0134 Back to the Future (1985); agrees with that entry, which cites Wikipedia's Temporal paradox page. Also called the consistency paradox; variants include killing one's younger self and the 'Hitler paradox'. Year: a July 1927 letter in Amazing Stories states the paradox in its shoot-your-younger-self form; the grandfather form follows in January 1928 (Historical Dictionary of Science Fiction; set 2026-12-08). Wikipedia also says that Barjavel's Le Voyageur imprudent (1944; in English Future Times Three, 1958) is the first novel to present it. No page read names who first used the phrase 'grandfather paradox'. Close kin of I0117 (idea--bootstrap-paradox): see the Uniqueness and Relevance sections. Not in the research reports or the discovery file."
 analysed: 2026-12-03
 checked: 2026-12-03
 sources:

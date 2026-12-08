@@ -11,7 +11,7 @@ one_liner: "An experience too overwhelming to be taken in splits off from the pe
 tags: [divided-self, inner-voice, hidden-knowledge, hypnosis, memory, wholeness, contested-science, real-patients, mental-distress]
 touches: [mara, shadow, transfer, whisp, older-mythology]
 roots: []
-related: [idea--hidden-observer, idea--split-brain, idea--dialogical-self, idea--hearing-voices-movement, novel--genji-rokujo-living-spirit-1008]
+related: [idea--hidden-observer, idea--split-brain, idea--dialogical-self, idea--hearing-voices-movement, novel--genji-rokujo-living-spirit-1008, idea--the-id-freud]
 status: new
 promoted_to: ""
 notes: "Date checked: Janet's first papers on the subject are from 1886 and 1887; the year given is that of his thesis, L'Automatisme psychologique (1889), the main statement. Root of idea--hidden-observer: van der Hart and Horst say Hilgard's theory was directly inspired by Janet. The queue hook is right in outline; two points to add: Janet was not the first to use the concept (Moreau de Tours, 1845), and for him the split-off part keeps an awareness of its own. Earlier users of the term are precursors, not roots worth queuing. Real patients are involved; see the caveat. Not in the research reports."

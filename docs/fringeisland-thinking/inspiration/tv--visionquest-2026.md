@@ -11,7 +11,7 @@ one_liner: "A rebuilt machine hero shares the inside of his own mind with the ol
 tags: [artificial-intelligence, made-beings, identity, memory, many-voices, inner-voice, adaptation]
 touches: [whisp, mara, shadow, transfer, backdrop]
 roots: [tv--wandavision-2021, comic--vision-2015, idea--ship-of-theseus]
-related: [tv--westworld-2016, film--upgrade-2018, film--a-i-artificial-intelligence-2001, novel--the-adventures-of-pinocchio-1883, tv--black-mirror-2011, tv--person-of-interest-2011]
+related: [tv--westworld-2016, film--upgrade-2018, film--a-i-artificial-intelligence-2001, novel--the-adventures-of-pinocchio-1883, tv--black-mirror-2011, tv--person-of-interest-2011, tv--wandavision-2021, idea--ship-of-theseus, comic--vision-2015]
 status: new
 promoted_to: ""
 notes: "Eight episodes on Disney+, 13 October to 10 November 2026; part of the Marvel Cinematic Universe and a sequel to WandaVision (2021). Very recent: the reception is still forming, and the ratings rest on the first weeks of reviews. Matalas names two scenes as the start, Vision's last talk with Ultron in Avengers: Age of Ultron (2015) and the Ship of Theseus talk in WandaVision; Tom King's Vision comic (2015-2016) is named among the inspirations. The title reuses a West Coast Avengers comic storyline of 1988-1989, but Wikipedia does not say the series adapts it, so it is not given as a root. Paul Bettany calls the series a mash-up of Pinocchio and Frankenstein; that is a description, not a stated source. Not in the research reports or the discovery file."

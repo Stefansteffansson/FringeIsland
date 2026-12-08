@@ -11,7 +11,7 @@ one_liner: "A security android that has secretly broken the module forcing it to
 tags: [artificial-intelligence, made-beings, inner-dialogue, free-will, workplace-comedy, a-lie-obeyed, adaptation]
 touches: [whisp, mara, transfer, rest]
 roots: [novel--the-murderbot-diaries-2017]
-related: [tv--westworld-2016, tv--person-of-interest-2011, tv--black-mirror-2011, film--blade-runner-2049-2017, film--ex-machina-2014, film--2001-a-space-odyssey-1968]
+related: [tv--westworld-2016, tv--person-of-interest-2011, tv--black-mirror-2011, film--blade-runner-2049-2017, film--ex-machina-2014, film--2001-a-space-odyssey-1968, novel--the-murderbot-diaries-2017]
 status: new
 promoted_to: ""
 notes: "Premiere confirmed: Apple TV+, 16 May 2025; one season of ten episodes so far, renewed for a second in July 2025. Adapts Martha Wells's The Murderbot Diaries (from 2017); the first season follows the first novella, All Systems Red. Rated on the series' own reviews; reception is still forming after one season. The related slug film--ex-machina-2014 is a draft in the same batch. Scores read on 2026-12-03."

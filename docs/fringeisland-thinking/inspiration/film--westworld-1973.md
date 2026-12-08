@@ -11,7 +11,7 @@ one_liner: "A holiday resort sells danger that cannot hurt, and when its robots 
 tags: [made-beings, theme-park, safe-danger, system-failure]
 touches: [older-mythology, backdrop, npcs, respawn, stories-seasons-episodes]
 roots: []
-related: [tv--westworld-2016, film--blade-runner-1982, film--blade-runner-2049-2017, film--total-recall-1990, film--a-i-artificial-intelligence-2001, story--supertoys-last-all-summer-long-1969, film--jurassic-park-1993, film--the-andromeda-strain-1971]
+related: [tv--westworld-2016, film--blade-runner-1982, film--blade-runner-2049-2017, film--total-recall-1990, film--a-i-artificial-intelligence-2001, story--supertoys-last-all-summer-long-1969, film--jurassic-park-1993, film--the-andromeda-strain-1971, novel--jurassic-park-1990, novel--the-andromeda-strain-1969]
 status: new
 promoted_to: ""
 notes: "Root of tv--westworld-2016 (I0002). The scout's hook said the robots 'turn on the guests'; the film shows a spreading malfunction with no motive, and it calls them robots, not hosts."

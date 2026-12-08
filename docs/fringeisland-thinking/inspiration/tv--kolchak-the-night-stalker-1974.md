@@ -11,7 +11,7 @@ one_liner: "A shabby news reporter finds something impossible behind an ordinary
 tags: [the-unknowable, lone-witness, disbelief, monster-of-the-week, anthology, hidden-layer, cult-following]
 touches: [stories-seasons-episodes, near-side, shimmer, backdrop, older-mythology, marath]
 roots: [film--the-night-stalker-1972]
-related: [tv--the-x-files-1993, tv--the-twilight-zone-1959, film--the-night-stalker-1972]
+related: [tv--the-x-files-1993, tv--the-twilight-zone-1959, film--the-night-stalker-1972, novel--the-night-stalker-1973]
 status: new
 promoted_to: ""
 notes: "One season of twenty episodes on ABC, 1974-1975. Root of tv--the-x-files-1993 (I0105). Root: the television film The Night Stalker (first shown 11 January 1972), which Richard Matheson adapted from Jeff Rice's then unpublished novel The Kolchak Papers (published in 1973 as The Night Stalker); a second film, The Night Strangler (1973), came before the series. The series is rated here as a work in its own right. Not in the research reports."

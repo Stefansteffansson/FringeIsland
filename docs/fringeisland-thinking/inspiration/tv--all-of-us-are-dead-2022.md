@@ -11,7 +11,7 @@ one_liner: "A school zombie siege whose virus was made by a father to toughen hi
 tags: [monsters, coming-of-age, survivors, adaptation, sealed-place, enemy-within, transformation]
 touches: [mara, shadow, transfer, marath]
 roots: [comic--all-of-us-are-dead-2009]
-related: [film--train-to-busan-2016]
+related: [film--train-to-busan-2016, comic--all-of-us-are-dead-2009]
 status: new
 promoted_to: ""
 notes: "Korean title 지금 우리 학교는 (Jigeum uri hakgyoneun), literally Now at Our School."

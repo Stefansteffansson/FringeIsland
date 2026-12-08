@@ -11,7 +11,7 @@ one_liner: "A dead race's machine that makes thought real gives a man's own unse
 tags: [shadow-self, inner-material-made-visible, left-behind-things, unknown-cause, cautionary-tale, made-beings, adaptation]
 touches: [mara, shadow, marath, transfer, gimbal, finder, older-mythology, backdrop]
 roots: [idea--the-id-freud]
-related: [tv--star-trek-1966, film--2001-a-space-odyssey-1968, novel--solaris-1961, novel--a-wizard-of-earthsea-1968, tv--the-twilight-zone-1959]
+related: [tv--star-trek-1966, film--2001-a-space-odyssey-1968, novel--solaris-1961, novel--a-wizard-of-earthsea-1968, tv--the-twilight-zone-1959, idea--the-id-freud]
 status: new
 promoted_to: ""
 notes: "The root of I0118 Star Trek (1966). Wide release 23 March 1956 after a premiere on 3-4 March, per Wikipedia; the year agrees with I0118. The Tempest: Rotten Tomatoes' consensus, the Encyclopedia of Science Fiction and TCM all call the film a free version of Shakespeare's play, and Wikipedia says many consider it a loose adaptation; no page read records the writers saying so, and the play supplies the cast and the island, not the key idea, so it is named in the text and not in roots. The Library has no kind for a play in any case. The root named is Freud's id (structural model 1920-1923), which the film names in its own dialogue as the source of the monster; Block and Adler's first draft had neither the Krell nor the id, per Wikipedia. The Criterion Collection's essay refused an automated fetch (HTTP 403) and is not used. Not in the research reports or the discovery file; the portal-fantasy report treats The Tempest itself (research--worlds--portal-fantasy.md), not this film."

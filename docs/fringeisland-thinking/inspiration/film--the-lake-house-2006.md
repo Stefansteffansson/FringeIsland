@@ -11,7 +11,7 @@ one_liner: "Two strangers who live in the same lake house two years apart fall i
 tags: [time-crossing, future-reaching-back, love, loneliness, letters, free-will]
 touches: [backdrop, portals, lines, home, rest]
 roots: [film--il-mare-2000]
-related: [film--frequency-2000, idea--bootstrap-paradox, film--la-jetee-1962, film--dont-let-go-2019, film--mirage-2018]
+related: [film--frequency-2000, idea--bootstrap-paradox, film--la-jetee-1962, film--dont-let-go-2019, film--mirage-2018, film--il-mare-2000, tv--frequency-2016]
 status: new
 promoted_to: ""
 notes: "Released in Australia as The Magic Postbox (Wikipedia). US release 16 June 2006; year 2006 confirmed. A remake of the South Korean film Il Mare (2000), directed by Lee Hyun-seung; the remake names its restaurant Il Mare as a nod to the original (Wikipedia, Il Mare). Il Mare was also adapted in Kannada as Minchagi Nee Baralu (2015). Timeline type: mostly one self-consistent loop (the paw prints and the box of letters in the attic are both foretold and then made), broken at the end by a change that saves a life. Close in device to the drafts film--dont-let-go-2019 and film--mirage-2018, and to the published Frequency, though here the crossing carries a romance, not a crime. Not in the research reports or the discovery file."

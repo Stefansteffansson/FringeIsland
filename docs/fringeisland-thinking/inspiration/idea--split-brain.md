@@ -11,7 +11,7 @@ one_liner: "When the link between the brain's halves is cut, tests can show one 
 tags: [inner-voice, consciousness, divided-self, confabulation, contested-science, real-patients]
 touches: [whisp, mara, transfer]
 roots: []
-related: [idea--bicameral-mind, idea--dissociation-pierre-janet, tv--severance-2022]
+related: [idea--bicameral-mind, idea--dissociation-pierre-janet, tv--severance-2022, idea--ghost-in-the-machine, idea--triune-brain]
 status: new
 promoted_to: ""
 notes: "Year is the first published human study (Gazzaniga, Bogen and Sperry, 1962). Root of idea--bicameral-mind. The hook's 'each half acts as its own mind' is the classic reading; research since 2017 has questioned it."

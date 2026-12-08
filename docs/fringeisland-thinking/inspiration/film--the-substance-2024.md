@@ -11,7 +11,7 @@ one_liner: "A fading star splits into a younger, perfect self who shares her one
 tags: [doubles, self-hatred, ageing, beauty-standards, body-horror, split-self]
 touches: [mara, whisp, transfer, backdrop]
 roots: []
-related: [idea--the-double]
+related: [idea--the-double, novel--the-picture-of-dorian-gray-1890]
 status: new
 promoted_to: ""
 notes: "Premiered at the Cannes Film Festival on 19 May 2024; released in the United Kingdom and the United States on 20 September 2024. Rated on its own reviews; the reception is recent and its long-term standing is still forming. Not in the research reports or the discovery file."

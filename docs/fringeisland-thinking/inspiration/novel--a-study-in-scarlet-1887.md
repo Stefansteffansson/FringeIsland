@@ -11,7 +11,7 @@ one_liner: "A private consulting detective reads a murder from the smallest phys
 tags: [detective, breadcrumbs, observation, revenge, hidden-knowledge, nested-stories]
 touches: [backdrop, finder, older-mythology]
 roots: [story--the-murders-in-the-rue-morgue-1841]
-related: [film--sherlock-holmes-2009]
+related: [film--sherlock-holmes-2009, story--the-murders-in-the-rue-morgue-1841]
 status: new
 promoted_to: ""
 notes: "The root of I0148 Sherlock Holmes (2009); agrees with that entry (Holmes and Watson first appear here, 1887). First printed in Beeton's Christmas Annual for 1887; first book edition July 1888 (Ward, Lock). Rated as a novel on its own reception, not on Holmes's later fame. Root named: Edgar Allan Poe's 'The Murders in the Rue Morgue' (1841), whose detective Dupin Wikipedia calls the prototype for Holmes; Doyle praised Poe's detective tales as the root of the whole form, and the novel itself has Watson compare Holmes to Dupin. Not in the library. Joseph Bell, Doyle's Edinburgh teacher, is a model for Holmes's habits of observation (a source of parts, not a root); Henry Littlejohn and Henry Cauvain's Maximilien Heller (1871) are also proposed, the latter never acknowledged by Doyle. Goodreads refused an automated fetch (empty page) and is not used. Project MUSE asked for verification and was not used. Not in the research reports or the discovery file."

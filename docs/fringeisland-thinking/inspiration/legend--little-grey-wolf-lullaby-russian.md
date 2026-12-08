@@ -14,7 +14,7 @@ roots: []
 related: [film--tale-of-tales-1979, legend--the-old-hag-newfoundland]
 status: new
 promoted_to: ""
-notes: "A traditional Russian cradle song with no known author or date; none of the sources read gives a first record, so `year` is empty. It is known by its opening lulling syllables. Root of film--tale-of-tales-1979. No words of the song are reproduced here; everything is paraphrase. Two of the pages cited (the Dartmouth archive and the ITMO article) print the verse in full. The queue row calls it a cradle song and the root of Tale of Tales; both hold. Not in the research reports or the discovery file."
+notes: "A traditional Russian cradle song with no known author. It is known by its opening lulling syllables. Root of film--tale-of-tales-1979. No words of the song are reproduced here; everything is paraphrase. Two of the pages cited (the Dartmouth archive and the ITMO article) print the verse in full. The queue row calls it a cradle song and the root of Tale of Tales; both hold. Not in the research reports or the discovery file. No year can be sourced: searches in English and Russian found no first collection of the lullaby (2026-12-08)."
 analysed: 2026-12-03
 checked: 2026-12-03
 sources:

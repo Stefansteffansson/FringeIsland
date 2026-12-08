@@ -11,7 +11,7 @@ one_liner: "Consciousness is a learned invention only about 3,000 years old, and
 tags: [inner-voice, consciousness, gods, obedience, voice-hearing, contested-science]
 touches: [whisp, mara, shadow, transfer, older-mythology]
 roots: [idea--homeric-psychology, idea--split-brain]
-related: [tv--westworld-2016, game--disco-elysium-2019, novel--a-wizard-of-earthsea-1968, idea--homeric-psychology, idea--split-brain, myth--dispute-of-a-man-with-his-ba-egyptian, event--philip-experiment-1972, idea--dialogical-self, idea--hidden-observer, idea--hearing-voices-movement, film--upgrade-2018]
+related: [tv--westworld-2016, game--disco-elysium-2019, novel--a-wizard-of-earthsea-1968, idea--homeric-psychology, idea--split-brain, myth--dispute-of-a-man-with-his-ba-egyptian, event--philip-experiment-1972, idea--dialogical-self, idea--hidden-observer, idea--hearing-voices-movement, film--upgrade-2018, idea--ghost-in-the-machine, idea--triune-brain]
 status: new
 promoted_to: ""
 notes: ""

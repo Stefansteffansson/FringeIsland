@@ -11,7 +11,7 @@ one_liner: "A war in the future is fought in the past by sending one killer back
 tags: [time-travel, loops, future-at-stake, future-reaching-back, artificial-intelligence, fate, hunter, monster]
 touches: [backdrop, dark-future, portals]
 roots: [idea--bootstrap-paradox]
-related: [tv--dark-2017, tv--battlestar-galactica-2004, tv--person-of-interest-2011, film--terminator-2-judgment-day-1991, game--wasteland-1988, idea--grandfather-paradox, film--la-jetee-1962, film--the-creator-2023]
+related: [tv--dark-2017, tv--battlestar-galactica-2004, tv--person-of-interest-2011, film--terminator-2-judgment-day-1991, game--wasteland-1988, idea--grandfather-paradox, film--la-jetee-1962, film--the-creator-2023, story--soldier-from-tomorrow-1957]
 status: new
 promoted_to: ""
 notes: "Harlan Ellison believed the film drew on his story Soldier from Tomorrow (1957) and the Outer Limits episode Soldier (1964); the distributor settled in 1986 and added a credit, and James Cameron objected. The story is not listed in roots because the sources support a credit after a settlement, not descent. First release confirmed as 1984 (Wikipedia's lead). Named reviews are taken from Wikipedia's reception sections. Rotten Tomatoes' own page shows 90% from 135 reviews; Wikipedia gives 129."

@@ -11,7 +11,7 @@ one_liner: "Romero's mall siege is remade as a fast, lean action-horror film who
 tags: [zombies, contagion, siege, refuge, survival, remake]
 touches: [rest, lines, community, shadow, mara, marath, whisp]
 roots: [film--dawn-of-the-dead-1978]
-related: [film--train-to-busan-2016]
+related: [film--train-to-busan-2016, film--dawn-of-the-dead-1978]
 status: new
 promoted_to: ""
 notes: "Released in the United States on 19 March 2004; Zack Snyder's first feature film. A remake of George A. Romero's Dawn of the Dead (1978), named as the root and not in the library. Rated on its own reviews. Three actors from the 1978 film appear in small parts. Not in the research reports or the discovery file."

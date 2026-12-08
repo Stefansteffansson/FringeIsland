@@ -11,7 +11,7 @@ one_liner: "The recently dead rise to eat the living, ordinary people barricaded
 tags: [zombies, siege, fear, community, misrecognition, independent-film]
 touches: [shadow, mara, marath, whisp, zones, cord, community]
 roots: [novel--i-am-legend-1954]
-related: [film--28-days-later-2002, tv--the-walking-dead-2010, film--shaun-of-the-dead-2004]
+related: [film--28-days-later-2002, tv--the-walking-dead-2010, film--shaun-of-the-dead-2004, game--the-last-of-us-2013, myth--the-zombi-haitian, novel--i-am-legend-1954, film--dawn-of-the-dead-1978, comic--the-walking-dead-2003]
 status: new
 promoted_to: ""
 notes: "Premiered in Pittsburgh on 1 October 1968; Romero's first feature, shot in black and white on a very small budget. The first of Romero's Dead films; its sequels include Dawn of the Dead (1978) and Day of the Dead (1985). Romero called his creatures ghouls and never used the word zombie in the film; the word, from Haitian folklore (`myth--the-zombi-haitian`), was applied to them later, so the zombi is the background of the word rather than a root of this film's idea. The film lost its copyright notice when it was retitled and is in the public domain in the United States. Not in the research reports or the discovery file."

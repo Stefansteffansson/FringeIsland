@@ -11,7 +11,7 @@ one_liner: "The players are not characters but a whole community, and they tell 
 tags: [community, map-making, shared-authoring, seasons, no-game-master]
 touches: [community, village-tree-drips, seeds, lines, authoring, stories-seasons-episodes, rest, dark-future]
 roots: []
-related: [tv--firefly-2002, game--eve-frontier-2024]
+related: [tv--firefly-2002, game--eve-frontier-2024, game--eve-online-2003]
 status: new
 promoted_to: ""
 notes: "A tabletop role-playing game; second edition 2019. The scout's hook said the ending cannot be changed: the arrival of the Frost Shepherds is fixed and its week is unknown, but sources differ on whether the players then decide the community's fate. BoardGameGeek refused the fetch, so no score from that site is given."

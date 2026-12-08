@@ -11,10 +11,10 @@ one_liner: "Each person has a second self that can be met apart from the body, a
 tags: [double, omen, forerunner, following-spirit, fate, shadow-self]
 touches: [whisp, mara, shadow, backdrop, dark-future, older-mythology]
 roots: []
-related: [myth--the-fylgja-norse, novel--a-wizard-of-earthsea-1968, novel--genji-rokujo-living-spirit-1008, tv--dark-matter-2024, tv--counterpart-2017, tv--fringe-2008, tv--the-prisoner-1967, novel--dark-matter-2016, film--looper-2012, film--the-prestige-2006, novel--the-prestige-1995, film--annihilation-2018, film--the-substance-2024, tv--orphan-black-2013]
+related: [myth--the-fylgja-norse, novel--a-wizard-of-earthsea-1968, novel--genji-rokujo-living-spirit-1008, tv--dark-matter-2024, tv--counterpart-2017, tv--fringe-2008, tv--the-prisoner-1967, novel--dark-matter-2016, film--looper-2012, film--the-prestige-2006, novel--the-prestige-1995, film--annihilation-2018, film--the-substance-2024, tv--orphan-black-2013, novel--the-picture-of-dorian-gray-1890]
 status: new
 promoted_to: ""
-notes: "A family of beliefs, not one theory, so no single year. The German word Doppelgänger dates from 1796 (Jean Paul, Siebenkäs). Not a root of the fylgja but the family it belongs to."
+notes: "The German word Doppelgänger dates from 1796 (Jean Paul, Siebenkäs). Not a root of the fylgja but the family it belongs to. No year can be sourced: the family's earliest members (the Egyptian ka among them) are ancient and cannot be pinned to one year, and Stanyhurst's 1583 fetch is a guide of souls, not a double (2026-12-08)."
 analysed: 2026-12-02
 checked: 2026-12-02
 sources:

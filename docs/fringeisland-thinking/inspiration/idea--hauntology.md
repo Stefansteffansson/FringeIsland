@@ -11,7 +11,7 @@ one_liner: "The present is shaped by things that are not there: for Derrida a gh
 tags: [lost-futures, ghosts, time, memory, future-reaching-back, cultural-theory]
 touches: [backdrop, dark-future, whisp, older-mythology, nalome, marath]
 roots: []
-related: [event--british-premonitions-bureau-1967, tv--dark-2017, tv--foundation-2021, tv--for-all-mankind-2019, film--blade-runner-1982, idea--simulacra-and-simulation]
+related: [event--british-premonitions-bureau-1967, tv--dark-2017, tv--foundation-2021, tv--for-all-mankind-2019, film--blade-runner-1982, idea--simulacra-and-simulation, idea--counterfactual-history]
 status: new
 promoted_to: ""
 notes: "Two different claims share the word. The queue hook (the present haunted by futures that never happened) is Fisher's and Reynolds's later use, not Derrida's 1993 claim."

@@ -11,7 +11,7 @@ one_liner: "The same murdered man turns up on the same London street in four dif
 tags: [time-crossing, future-reaching-back, causal-loop, detective, dark-future, love, choice]
 touches: [backdrop, dark-future, marath, mara, portals, whisp]
 roots: [comic--bodies-2014]
-related: [tv--dark-2017, idea--bootstrap-paradox, idea--grandfather-paradox, film--cloud-atlas-2012]
+related: [tv--dark-2017, idea--bootstrap-paradox, idea--grandfather-paradox, film--cloud-atlas-2012, comic--bodies-2014]
 status: new
 promoted_to: ""
 notes: "Eight-episode miniseries, premiered on Netflix on 19 October 2023 (Wikipedia); year 2023 confirmed. Adapts the Vertigo graphic novel Bodies (2014-2015) by Si Spencer, drawn by Dean Ormston, Tula Lotay, Meghan Hetrick and Phil Winslade; the comic's eras are 1890, 1940, 2014 and 2050 (Wikipedia, Bodies (comics)). Spencer died in 2021, before the series was made (Film Stories). Timeline type: a closed causal loop (the villain fathers his own line and so causes his own birth), broken at the end by a choice that erases him and the future he built. Reviewers compare it with Dark (Paste and others) and, for its recurring names and phrases, with Cloud Atlas (Irish Independent, as Wikipedia reports). Not in the research reports or the discovery file."

@@ -11,7 +11,7 @@ one_liner: "A vampire is tracked through a modern city as a matter of logic, by 
 tags: [lone-witness, disbelief, hidden-layer, conspiracy, detective, monsters, city, adaptation]
 touches: [ordinary-world, near-side, shimmer, older-mythology, backdrop]
 roots: [novel--the-night-stalker-1973]
-related: [tv--kolchak-the-night-stalker-1974, tv--the-x-files-1993, film--invasion-of-the-body-snatchers-1956]
+related: [tv--kolchak-the-night-stalker-1974, tv--the-x-files-1993, film--invasion-of-the-body-snatchers-1956, novel--the-night-stalker-1973]
 status: new
 promoted_to: ""
 notes: "A television film, first shown on ABC on 11 January 1972; some listings give 1971, the year of production, but the broadcast date is consistent. The root of I0124 (Kolchak: The Night Stalker); facts agree with that entry. Root: Jeff Rice's novel, unpublished when the film was made (as The Kolchak Papers) and published in 1973 as The Night Stalker, per Wikipedia; the slug uses the published title and year. Followed by The Night Strangler (1973), the series (1974-1975) and a short-lived remake series, Night Stalker (2005). Not in the research reports or the discovery file."

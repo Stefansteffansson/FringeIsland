@@ -11,7 +11,7 @@ one_liner: "On a dying Earth where owning a living animal is the mark of a decen
 tags: [made-beings, empathy, shared-suffering, false-messiah, animals, detective, dying-earth]
 touches: [marath, near-side, lines, gimbal, transfer, dark-future]
 roots: []
-related: [film--blade-runner-1982, film--blade-runner-2049-2017, tv--westworld-2016]
+related: [film--blade-runner-1982, film--blade-runner-2049-2017, tv--westworld-2016, idea--turing-test]
 status: new
 promoted_to: ""
 notes: "The root of film--blade-runner-1982 (I0127). Rated on the novel's own reception, not the film's. Mercerism first appeared in Dick's 1964 story 'The Little Black Box', and Gregg Rickman reads the novel as a sequel to Dick's earlier android novel We Can Build You; both are Dick's own earlier work, so they are named in the text, not in roots. Wikipedia names Theodore Sturgeon's More Than Human as an influence on Dick, not as the source of the key idea. Britannica, Nature and the Galvan essay on depauw.edu refused or failed an automated fetch and are not used. The bible already has androids guarding a road on Marath's near side (the near-side coupling); the novel is not in the research reports or the discovery file."

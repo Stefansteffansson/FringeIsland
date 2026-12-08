@@ -11,7 +11,7 @@ one_liner: "A zombie plague that begins when the powerful refuse to let a dead k
 tags: [monsters, post-apocalypse, hunger, tyranny, genre-mix, adaptation, unseen-cause]
 touches: [marath, nalome, shadow]
 roots: [comic--the-kingdom-of-the-gods-2014]
-related: [film--train-to-busan-2016]
+related: [film--train-to-busan-2016, comic--the-kingdom-of-the-gods-2014]
 status: new
 promoted_to: ""
 notes: "Korean title 킹덤 (Kingdeom)."

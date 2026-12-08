@@ -11,7 +11,7 @@ one_liner: "Someone raised in a sealed shelter is sent out into the ruined world
 tags: [post-apocalypse, sealed-place, leaving-home, moral-ambiguity, many-solutions, satire, return-refused]
 touches: [zones, home, marath, dark-future, older-mythology, finder, npcs]
 roots: [game--wasteland-1988, film--a-boy-and-his-dog-1975]
-related: [tv--fallout-2024, tv--pluribus-2025, novel--roadside-picnic-1972, game--wasteland-1988, film--a-boy-and-his-dog-1975]
+related: [tv--fallout-2024, tv--pluribus-2025, novel--roadside-picnic-1972, game--wasteland-1988, film--a-boy-and-his-dog-1975, story--a-boy-and-his-dog-1969]
 status: new
 promoted_to: ""
 notes: "Full title: Fallout: A Post Nuclear Role Playing Game. Root of tv--fallout-2024 (I0087). Roots: Wasteland (1988), the game it was made to succeed, and the film A Boy and His Dog (1975), which Wikipedia gives as an influence on the vaults. Named by the designers as sources of look and tone only, and so not roots: the films Mad Max (1979) and Mad Max 2 (1981), Forbidden Planet (1956) and The City of Lost Children (1995), the novel A Canticle for Leibowitz (1959), and the atomic-age media of the 1950s. One point differs from I0087's notes: the Wikipedia article on this first game does not mention the Vaults as secret experiments; the earliest mention found is in the article on Fallout 2 (1998). The game names real countries and a nuclear war; see the caveat. Not in the research reports."

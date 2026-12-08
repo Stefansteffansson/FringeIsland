@@ -11,7 +11,7 @@ one_liner: "The Room is said to grant not the wish a visitor speaks but the one 
 tags: [true-desire, forbidden-zone, guide, thresholds, unmapped]
 touches: [ordinary-world, near-side, beyond, marath, whisp, older-mythology]
 roots: [novel--roadside-picnic-1972]
-related: [novel--roadside-picnic-1972, legend--peach-blossom-spring-chinese, event--wipp-nuclear-waste-markers-1991, film--the-navigator-1988, film--tale-of-tales-1979, film--annihilation-2018]
+related: [novel--roadside-picnic-1972, legend--peach-blossom-spring-chinese, event--wipp-nuclear-waste-markers-1991, film--the-navigator-1988, film--tale-of-tales-1979, film--annihilation-2018, novel--annihilation-2014]
 status: new
 promoted_to: ""
 notes: ""

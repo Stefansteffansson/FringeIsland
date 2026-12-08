@@ -11,7 +11,7 @@ one_liner: "The deadliest early months of a zombie outbreak shot as close, breat
 tags: [monsters, survivors, strangers, prequel, post-apocalypse]
 touches: [mist, near-side, stories-seasons-episodes]
 roots: [tv--z-nation-2014]
-related: [tv--the-walking-dead-2010]
+related: [tv--the-walking-dead-2010, tv--z-nation-2014]
 status: new
 promoted_to: ""
 notes: ""

@@ -11,7 +11,7 @@ one_liner: "A weekly adventure series sends one ship through a hopeful future to
 tags: [good-future, exploration, space-exploration, episodic, moral-tale, optimistic-future, cult-following]
 touches: [nalome, backdrop, stories-seasons-episodes, beyond, community]
 roots: [film--forbidden-planet-1956]
-related: [tv--star-trek-the-next-generation-1987, tv--star-trek-deep-space-nine-1993, tv--the-orville-2017, tv--doctor-who-1963, tv--the-twilight-zone-1959, film--forbidden-planet-1956]
+related: [tv--star-trek-the-next-generation-1987, tv--star-trek-deep-space-nine-1993, tv--the-orville-2017, tv--doctor-who-1963, tv--the-twilight-zone-1959, film--forbidden-planet-1956, film--flash-gordon-1936]
 status: new
 promoted_to: ""
 notes: "The root of I0095 (The Next Generation), I0096 (Deep Space Nine) and I0104 (The Orville). Three seasons, 79 episodes, on NBC from 8 September 1966 to 3 June 1969; later given the name Star Trek: The Original Series. Roddenberry named several sources (see the Uniqueness section); the root slug takes the one that is a single dated work, the film Forbidden Planet (1956). The others are A. E. van Vogt's Space Beagle tales, Eric Frank Russell's Marathon stories, C. S. Forester's Hornblower novels and the western series Wagon Train. Not in the research reports or the discovery file."

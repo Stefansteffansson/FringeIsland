@@ -11,7 +11,7 @@ one_liner: "Minds are stored on a disc in the spine and moved from body to body,
 tags: [body-left-behind, identity, immortality, mind-upload, copies, detective, cyberpunk, class, dystopia]
 touches: [respawn, whisp, cord, ordinary-world, ball, older-mythology]
 roots: [novel--altered-carbon-2002]
-related: [novel--neuromancer-1984, film--ghost-in-the-shell-1995, film--blade-runner-1982]
+related: [novel--neuromancer-1984, film--ghost-in-the-shell-1995, film--blade-runner-1982, novel--altered-carbon-2002]
 status: new
 promoted_to: ""
 notes: "Two seasons, 18 episodes (February 2018 and February 2020); cancelled by Netflix in August 2020. Spin-off anime film Altered Carbon: Resleeved (2020). Season 2 recast the lead (Anthony Mackie for Joel Kinnaman), which the premise allows."

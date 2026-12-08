@@ -11,7 +11,7 @@ one_liner: "One small change in 1969, a rival landing on the Moon first, is foll
 tags: [alternate-history, lost-futures, parallel-lives, space-race, optimism, rivalry]
 touches: [backdrop, nalome, marath, dark-future, stories-seasons-episodes]
 roots: [idea--counterfactual-history]
-related: [idea--hauntology, tv--the-tatami-galaxy-2010]
+related: [idea--hauntology, tv--the-tatami-galaxy-2010, idea--counterfactual-history]
 status: new
 promoted_to: ""
 notes: "Five seasons so far, from 1 November 2019; the writers have spoken of about seven seasons covering at least 70 years. An original story, not an adaptation; by Moore's account it began in a conversation with a former astronaut. The root named here is the method, not a work: counterfactual ('what if') history, which historians also practise and argue over. The series names real countries, agencies and people throughout; see the caveat. Not in the research reports or the discovery file."

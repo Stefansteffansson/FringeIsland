@@ -2,7 +2,7 @@
 id: I0033
 title: "Marshall Islands stick charts"
 kind: idea
-year: ""
+year: "1862"
 creator: "Marshallese navigators"
 origin: "Marshall Islands"
 uniqueness: 4
@@ -14,7 +14,7 @@ roots: []
 related: []
 status: new
 promoted_to: ""
-notes: "A traditional practice with no single year; first reported in writing in 1862 and described in detail in 1898. Queue hook corrected: only the mattang type is abstract; the rebbelib and meddo types do show where islands are, with shells. 'Memorised, not carried' is confirmed."
+notes: "A traditional practice with no single year; first reported in writing in 1862 and described in detail in 1898. Queue hook corrected: only the mattang type is abstract; the rebbelib and meddo types do show where islands are, with shells. 'Memorised, not carried' is confirmed. Year: a missionary's notice of 1862 is the first written record by outsiders, not the age of the practice (set 2026-12-08)."
 analysed: 2026-12-02
 checked: 2026-12-02
 sources:

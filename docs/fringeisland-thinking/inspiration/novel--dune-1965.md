@@ -11,7 +11,7 @@ one_liner: "A desert planet is built as a working ecology, and the young duke wh
 tags: [engineered-myth, a-lie-obeyed, fate, future-at-stake, empire, ecology, seeding, living-tradition]
 touches: [mara, shadow, seeds, dark-future, backdrop, community]
 roots: []
-related: [film--dune-2021, novel--foundation-1951, idea--heros-journey]
+related: [film--dune-2021, novel--foundation-1951, idea--heros-journey, film--star-wars-1977]
 status: new
 promoted_to: ""
 notes: "First published as two serials in Analog: Dune World (December 1963 to February 1964) and The Prophet of Dune (January to May 1965); the reworked book came out from Chilton Books in August 1965, so the slug keeps 1965. Root of film--dune-2021 (I0126); the facts shared with that entry agree. No root named: Herbert's models are recorded in the text as sources of parts, not of the key idea. They are T. E. Lawrence and the Arab Revolt (a model for the hero in an early draft), Lesley Blanch's history The Sabres of Paradise (1960), the Arthurian legend (for the messiah figure) and Asimov's Foundation stories, to which Tim O'Reilly reads the book as a reply. Wikipedia says more than twenty publishers turned the book down, JSTOR Daily says twenty, and Lev Grossman in Time says twenty-three. The Goodreads score is taken from a search-result snippet of Goodreads' own page. Not in the research reports or the discovery file."

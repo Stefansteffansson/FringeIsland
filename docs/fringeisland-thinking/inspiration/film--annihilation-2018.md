@@ -11,7 +11,7 @@ one_liner: "A shimmering zone spreading over a real coastline refracts everythin
 tags: [zones, mutation, doubles, self-destruction, expedition, cosmic-horror]
 touches: [shimmer, near-side, nalome, marath, mara, shadow, whisp, transfer, cord, older-mythology]
 roots: [novel--annihilation-2014]
-related: [film--stalker-1979, novel--roadside-picnic-1972, idea--the-double]
+related: [film--stalker-1979, novel--roadside-picnic-1972, idea--the-double, novel--annihilation-2014]
 status: new
 promoted_to: ""
 notes: "Released in the United States on 23 February 2018; streamed by Netflix in other countries from 12 March 2018. Loosely adapts Jeff VanderMeer's novel Annihilation (2014). Rated on its own reviews. Not in the research reports or the discovery file."

@@ -14,7 +14,7 @@ roots: []
 related: [myth--the-fylgja-norse]
 status: new
 promoted_to: ""
-notes: "Spellings and terms differ by region (atiq, ateq; atitsiak for 'namesake' in Labrador). Year left empty: an oral tradition with no first attestation verified. A living Inuit tradition that colonial administration damaged; see the caveat."
+notes: "Spellings and terms differ by region (atiq, ateq; atitsiak for 'namesake' in Labrador). A living Inuit tradition that colonial administration damaged; see the caveat. No year can be sourced: no source dates the first written record of the name-soul, and any such record would be by outsiders, not the age of the tradition (2026-12-08)."
 analysed: 2026-12-02
 checked: 2026-12-02
 sources:

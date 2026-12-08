@@ -11,7 +11,7 @@ one_liner: "Clones woken without memory rebuild a dead civilisation's ruins as a
 tags: [left-behind-things, deep-time, amnesia, death-as-loop, post-apocalypse, shared-authoring]
 touches: [older-mythology, finder, backdrop, respawn, transfer, seeds, whisp, authoring]
 roots: [game--eve-online-2003]
-related: [game--halo-2001, game--planescape-torment-1999, game--the-quiet-year-2013, novel--gateway-1977]
+related: [game--eve-online-2003, game--halo-2001, game--planescape-torment-1999, game--the-quiet-year-2013, novel--gateway-1977]
 status: new
 promoted_to: ""
 notes: ""

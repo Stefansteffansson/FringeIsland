@@ -11,7 +11,7 @@ one_liner: "A found police walkie-talkie links a profiler in the present with a 
 tags: [time-crossing, detective, loops, free-will, regret, old-device]
 touches: [backdrop, portals, whisp, gimbal, nalome, marath]
 roots: []
-related: [film--frequency-2000, tv--dark-2017, film--12-monkeys-1995, film--looper-2012, film--back-to-the-future-1985, idea--grandfather-paradox, film--the-call-2020, film--dont-let-go-2019, film--mirage-2018]
+related: [film--frequency-2000, tv--dark-2017, film--12-monkeys-1995, film--looper-2012, film--back-to-the-future-1985, idea--grandfather-paradox, film--the-call-2020, film--dont-let-go-2019, film--mirage-2018, film--il-mare-2000, tv--frequency-2016]
 status: new
 promoted_to: ""
 notes: "Original title 시그널 (Sigeuneol). Sixteen episodes on tvN, 22 January to 12 March 2016. A second season is due to premiere on 7 December 2026; this file rates the first season only. Remade in Japan (2018, with a film in 2021), China (Unknown Number, 2019), Thailand (23:23, 2023) and India (Gyaarah Gyaarah, 2024). No root is given: viewers and a blogger find the premise close to Frequency (2000, film--frequency-2000), but no page read says the makers drew on it, so it is a related entry, not a root. The Monash Korean Studies review page refused the fetch (403) and was not used. Not in the research reports or the discovery file."

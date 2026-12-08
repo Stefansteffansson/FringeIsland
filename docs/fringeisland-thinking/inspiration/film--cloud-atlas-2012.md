@@ -11,7 +11,7 @@ one_liner: "Six stories in six centuries are cut together as one, with the same 
 tags: [reincarnation, nested-stories, deep-time, message-to-the-future, future-at-stake, many-selves, genre-mix, adaptation, breadcrumbs]
 touches: [backdrop, dark-future, stories-seasons-episodes, seeds, lines, respawn]
 roots: [novel--cloud-atlas-2004]
-related: [myth--myth-of-er, novel--the-manuscript-found-in-saragossa-1805, event--human-interference-task-force-1980, novel--cloud-atlas-2004, tv--bodies-2023]
+related: [myth--myth-of-er, novel--the-manuscript-found-in-saragossa-1805, event--human-interference-task-force-1980, novel--cloud-atlas-2004, tv--bodies-2023, film--intolerance-1916]
 status: new
 promoted_to: ""
 notes: "First release confirmed: premiere at the Toronto International Film Festival in September 2012 (Wikipedia gives the 8th in its lead and the 9th in its reception section). slantmagazine.com refused an automated fetch (403), so Calum Marsh's verdict is taken from Wikipedia's reception section. Rotten Tomatoes' own page shows 65% from 288 reviews; Wikipedia gives 66% of 293. Intolerance (1916) is a model for the film's cross-cutting, not the source of its key idea, so it is named in the text and not in roots."

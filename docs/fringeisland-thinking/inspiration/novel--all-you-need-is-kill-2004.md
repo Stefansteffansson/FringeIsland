@@ -11,7 +11,7 @@ one_liner: "Every time a soldier is killed in his first battle the day starts ov
 tags: [loops, death-as-loop, war, coming-of-age, sacrifice, video-game-logic]
 touches: [respawn, whisp, zones, lines, stories-seasons-episodes]
 roots: []
-related: [film--edge-of-tomorrow-2014, tv--the-tatami-galaxy-2010, game--planescape-torment-1999]
+related: [film--edge-of-tomorrow-2014, tv--the-tatami-galaxy-2010, game--planescape-torment-1999, film--groundhog-day-1993]
 status: new
 promoted_to: ""
 notes: "The root of I0143 Edge of Tomorrow (2014); facts agree with that entry (Wikipedia calls the film loosely based on this light novel). First published 18 December 2004 by Shueisha. Rated as a novel on its own reception. No root named, but one candidate for the lead: Wikipedia reports that before writing, Sakurazaka consulted time-loop fiction such as the film Groundhog Day (1993); the idea itself came from a video-game player's online account of restarting after each death, which has no slug. Groundhog Day is not in the library or the queue. Other adaptations: a manga by Takeshi Obata (2014), an American graphic novel (2014) and an anime film by Studio 4°C (2025-2026). The discovery file treats Edge of Tomorrow as a combat-training loop (trained loops against discovered loops); the novel itself is not named there or in the research reports. Goodreads figure read on 2026-12-03."

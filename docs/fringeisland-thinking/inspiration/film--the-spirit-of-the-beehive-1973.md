@@ -11,7 +11,7 @@ one_liner: "A small girl takes a film monster for a real spirit she can call by 
 tags: [childhood, monsters, imagination, calling-a-spirit, reflection, silence, allegory]
 touches: [whisp, mara, shadow, marath, backdrop]
 roots: []
-related: [tv--over-the-garden-wall-2014]
+related: [tv--over-the-garden-wall-2014, novel--frankenstein-1818, film--frankenstein-1931]
 status: new
 promoted_to: ""
 notes: "Original title: El espíritu de la colmena. Queue hook partly unconfirmed: the pages read say Ana ends at the window silently calling the spirit; none of them confirms that she says her own name. Frankenstein (1931) is treated as a source of parts, not a root: it supplies the monster and one scene, not the film's key idea."

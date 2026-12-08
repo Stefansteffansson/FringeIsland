@@ -11,7 +11,7 @@ one_liner: "An old phone links two young women in the same house twenty years ap
 tags: [time-crossing, double, shadow-self, family, free-will, remake, old-device]
 touches: [backdrop, shadow, mara, portals, whisp, nalome, marath]
 roots: [film--the-caller-2011]
-related: [film--frequency-2000, tv--dark-2017, idea--grandfather-paradox, film--looper-2012, tv--signal-2016, film--dont-let-go-2019, film--mirage-2018]
+related: [film--frequency-2000, tv--dark-2017, idea--grandfather-paradox, film--looper-2012, tv--signal-2016, film--dont-let-go-2019, film--mirage-2018, film--the-caller-2011, tv--frequency-2016]
 status: new
 promoted_to: ""
 notes: "Original title 콜 (Kol). Released on Netflix worldwide on 27 November 2020, after its cinema release was cancelled because of the COVID-19 pandemic. Wikipedia lists it as based on The Caller (2011), a British supernatural horror film written by Sergio Casci and directed by Matthew Parkhill, so that film is named in roots. The same device appears in Frequency (2000, film--frequency-2000) and in the Korean series Signal (2016), so the three titles are best read together. The Bangkok Post review loaded without its body and the South China Morning Post review refused the fetch (403); neither is used. Not in the research reports or the discovery file."

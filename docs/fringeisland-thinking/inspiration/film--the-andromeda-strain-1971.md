@@ -11,7 +11,7 @@ one_liner: "A microbe from space wipes out a desert town, and the whole fight ag
 tags: [contagion, secret-project, hard-science, containment, biological-weapons]
 touches: [older-mythology, finder, gimbal, marath, stories-seasons-episodes]
 roots: [novel--the-andromeda-strain-1969]
-related: [film--westworld-1973, film--jurassic-park-1993]
+related: [film--westworld-1973, film--jurassic-park-1993, novel--the-andromeda-strain-1969, novel--jurassic-park-1990]
 status: new
 promoted_to: ""
 notes: "Released in the United States on 12 March 1971. Adapts Michael Crichton's novel The Andromeda Strain (1969); rated on the film's own reviews. A 2008 television miniseries adapts the same novel. Not in the research reports or the discovery file."

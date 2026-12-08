@@ -11,7 +11,7 @@ one_liner: "A ring world that looks like paradise is the last-resort weapon of a
 tags: [forerunner, left-behind-things, deep-time, sealed-place, misread-relic, made-beings, war, long-running]
 touches: [backdrop, older-mythology, finder, gimbal, village-tree-drips]
 roots: [novel--ringworld-1970, game--marathon-1994, novel--consider-phlebas-1987]
-related: [story--the-sentinel-1951, idea--ancient-astronauts, novel--gateway-1977, film--2001-a-space-odyssey-1968, novel--roadside-picnic-1972, game--eve-frontier-2024]
+related: [story--the-sentinel-1951, idea--ancient-astronauts, novel--gateway-1977, film--2001-a-space-odyssey-1968, novel--roadside-picnic-1972, game--eve-frontier-2024, novel--ringworld-1970, game--marathon-1994, novel--consider-phlebas-1987]
 status: new
 promoted_to: ""
 notes: ""

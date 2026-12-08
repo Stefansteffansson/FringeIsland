@@ -11,7 +11,7 @@ one_liner: "A caste system built not on what people do but on what their genes f
 tags: [genetic-caste, prediction, borrowed-identity, discrimination, surveillance, limits]
 touches: [mara, whisp, transfer, privacy, gimbal]
 roots: [novel--brave-new-world-1932]
-related: []
+related: [novel--brave-new-world-1932]
 status: new
 promoted_to: ""
 notes: "Released in the United States on 24 October 1997; Stefan's list gave 1998, the year of a later local release. Rated on its own reviews. Not in the research reports or the discovery file."
