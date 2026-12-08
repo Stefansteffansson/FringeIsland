@@ -43,7 +43,7 @@ A proposal that leaves a field empty is returned unscored.
 | **G1 Canon** | Does it contradict any true sentence of the Bible? Name the sentence if it strains one | the whole |
 | **G2 Never a whip** | Is it a truth that by its nature would hurry, guilt or pace the person: a fixed doom date, a cost for not engaging? The dark future is a stake, never a whip | §5.3, §5.7 |
 | **G3 Candidates only** | Does it settle an open question by the back door instead of offering a candidate answer? | ch. 8 |
-| **G7 Translated, not copied** | Would it read as the source work's own world: its names, characters, places or plot carried over? An idea is taken for what it means, never lifted whole | §5.9, its lineage note |
+| **G7 Translated, not copied** | Would it read as the source work's own world: its names, characters, places or plot carried over? An idea is taken for what it means, never lifted whole. It concerns ideas taken from other works. Real problems are never hidden; they are told by the bible's rule in §5.6, *Real problems, honestly told* (S124–S125) | §5.9, its lineage note |
 | **G8 Concrete, not vague** | Can every truth sentence be drawn, filmed or tested? A sentence that rests on abstractions (essence, energy, resonance, "in a sense") without a concrete example fails, and the cornerstone is returned unscored, as with an empty field. | — |
 
 **Pass with a condition.** A gate may pass on a condition only if the condition is written into the cornerstone's truth itself. A condition left outside the truth fails the gate.
