@@ -31,6 +31,8 @@
 | Session 05 (Part 3) | 2026-09-25 | Phase 3 rulings in plain English: R-11 (the Whisp's two channels — who I am, what has had me); R-40 (becoming a FIM is consent, transcendence is the birth); the worlds rulings R-03, R-04, R-06, R-07, R-09, R-10; the beings rulings R-12 to R-19 (the Whisp as newborn: wise and without judgement); the growth rulings R-20 to R-30; the story rulings R-31 to R-39; roles, community and cross-cutting rulings R-41 to R-50; place 2 named **Nalome** (S111–S112, from the unalome, said na-LOME); Part 3 candidate rulings (S113); shared Shadows at pair and community level; research never deleted (S114) | Closed at S114 on 2026-09-25 — the rulings list is complete |
 | Session 06 (Part 3) | 2026-09-27 | Stefan's rulings on the nine boxes of the Session 06 brief (W-02, W-07, W-09, W-15, W-18, B-11, B-12, R-10, S-16); opened by the older mythology told in full (S115: the classified project, the sealed facilities, the found device; S116–S118 the finder, the dead ball, no Whisp and no cord before the modern Gimbal); W-02 (Marath and Nalome the two futures as places in time), W-07, W-09, W-15, W-18, B-11, R-10, S-16 ruled; B-12 ruled in principle, its form held back | Closed at S119 on 2026-09-27 |
 | Session 07 (Part 3) | 2026-12-02 | Three corrections from Stefan's change brief, after the inspiration library's pilot run: rankings and counts (FringeIsland never compares FIMs; a FIM may count for themselves, S120); the Whisp's tough love (it tells the truth, never steers, never judges the person, S121); growth, not deficiency (growth is often a delight and sometimes hurts; a story may put the Whisp in a hard place, S122) | Closed at S123 on 2026-12-02 |
+| Session 08 (Part 3) | 2026-12-07 | Real problems, honestly told: from the backdrop lab, Stefan's challenge that a universe not honest about its problems becomes a fake (S124), and three guidelines for every author, Tellers included (S125): the problem said plainly and the solutions left open; no real war, country or person pointed out; nothing that dates fast. "Pointed out" confirmed as cause, culprit or victim, with real places as settings untouched (S126). Baked into §5.6, with a pointer in §5.10 and a glossary entry | Closed at S126 on 2026-12-07 |
+| Session 09 (Part 3) | 2026-12-08 | Mytharc: Stefan's question whether the television term is one FringeIsland can or should use (S127). It is already canon as *mythology arc*; Option 1 ruled (S128): *mythology arc* stays the headword, *mytharc* its short form with a lineage line (The X-Files, mid-1990s), *the mythology* told apart from *a mythology arc*, an authors' and canon keepers' word only. Baked into §5.9 and the glossary | Closed at S128 on 2026-12-08 |
 ---
 
 ### Discovery backlog (open topics awaiting sessions)
@@ -44,7 +46,9 @@ Topics awaiting a discovery session. The universe questions among them are carri
 | Universe questions — the working detail of both worlds, the first hour, who holds the mythology, narrative beyond respawn, community formation, the founding moment | Each is an Open box in the bible (W-05, S-14, S-12, S-07, C-01, C-02) with what it waits for; the fundamentals (W-05) block the first hour and all experience design | Carried in the bible's [chapter 8](bible--fringeisland-universe.md#8-open-questions--the-index); none scheduled |
 | Hub experiential trajectory + DESCRIPTION ambition (CQ-016) — *Hub-spec framing, not universe canon* | Routed from Phase-1 finding F-07. Two sizes: a **framing slice** (does the Hub DESCRIPTION convey the "doorway into a world" ambition, or undersell it as a utility?) and the **full trajectory design** (wave-staging the six experiential gap-map mechanisms) | **Framing slice — runnable now** (one focused session; framing, not experience-mechanics, so not blocked; note 2026-09-17: CQ-016 sits in the register's Parked section, and the Hub v2 rebuild of 2026-08-12 re-derived the DESCRIPTION — re-read the question against it before scheduling the slice). **Full design — deferred**, multi-session, blocked on the universe-mechanics fundamentals above + CQ-010/012/014 |
 | Our own backstory, built from the inspiration library | Stefan, 2026-12-03: "We will later pick different parts and construct our own backstory based on multiple ideas from our library." The library (`inspiration/`, 110 ideas on 2026-12-03) is the raw material; several entries already carry lore proposals marked as Stefan's call (Dark, Stranger Things, Fringe, Person of Interest). Bears on the backdrop and the older mythology (bible §5.7, §5.10; Open S-12, S-13; queue row 12) | Not scheduled. An idea reaches a session as a Part 2 candidate when Stefan promotes it |
-| Backdrop lab: two cornerstones still to come | Stefan, 2026-12-04, while Candidate Y was worked out: how contact works across the eras (between the taken in Marath, FIMs in the Ordinary World, and Nalome), and how the watch over the stop works. Both are named as open in Candidate Y | Not scheduled. Each starts from a seed Stefan sets in a backdrop lab session |
+| Backdrop lab: two cornerstones still to come | Stefan, 2026-12-04, while Candidate Y was worked out: how contact works across the eras (between the taken in Marath, FIMs in the Ordinary World, and Nalome), and how the watch posts work: which places, and which acts the collective of FIMs performs there. Both are named as open in Candidate Y | Not scheduled. Each starts from a seed Stefan sets in a backdrop lab session |
+| Backdrop lab: two threads parked on 2026-12-06 | Stefan, 2026-12-06: how the taken come home is to be investigated (Candidate Y, Y-7); and what keeps the dark future alive, and how it loses ground, must be specified better than "repetition", which he called imprecise and vague (Candidate X, X-6) | Parked by Stefan. Not scheduled |
+| Analysis of the TV series 1899 and Dark | Stefan, 2026-12-08: wants both series analysed for FringeIsland, before the backdrop lab's "dystopia" thread resumes. Dark (2017–2020) is already in the inspiration library (I0088, [`inspiration/tv--dark-2017.md`](inspiration/tv--dark-2017.md)); 1899 (2022), by the same makers, is not. *Claude's note:* both bear on the backdrop lab's open threads, contact across the eras and the taken, whose minds are elsewhere while their bodies stay behind | Not scheduled. A library entry for 1899 is the inspiration team's work (only its librarian writes in `inspiration/`) |
 
 
 ---
@@ -76,7 +80,8 @@ Exploratory outputs from non-session conversations. Not decisions; not statement
 | A signal from inside the dream (Part 2, Candidate U) | 2026-10-21 | Three deep-bible candidates for the older mythology from Keith Hearne's 1975 proof of lucid dreaming: the first signal out of a dream, the cue device before the Gimbal, and dialogue across the boundary. Research in the parallel-worlds report, addendum of 2026-10-21, beside a note on Matt Haig's *The Midnight Train* (no candidate) | not ruled; logged at Stefan's word. Rides with row 12 |
 | Parfit: connectedness (Part 2, Candidate V) | 2026-11-04 | Three candidates from Derek Parfit's Relation R, asked about by Stefan: the Whisp's filling as connectedness growing, Mara's release loosening a connection while continuity holds, and the past as linked, not binding. The research supplements entry 2 of `research--growth--thinkers-and-models-behind-the-whisp.md`, in its addendum of 2026-11-04 | not ruled; written at Stefan's word. Rides with rows 5 and 7 |
 | Pushed from behind, reached from ahead (Part 2, Candidate X) | 2026-12-04 | A backdrop cornerstone from the backdrop lab's first cornerstone session, on Stefan's seed "why there are two worlds": Marath is the future the past makes when it is carried forward unseen, Nalome the future that reaches back. From the inspiration library's I0034, I0204 and I0026 | not ruled; kept by Stefan, one of five proposals, and made concrete the same day from his rulings on X1 to X5 (AI let run free by short-termism in Marath, experiment in Nalome, the race as a pattern, the beyond kept unexplored). Rides with row 12 of the discovery queue |
-| The taken: Marath's people and the watch (Part 2, Candidate Y) | 2026-12-04 | The backdrop lab's second cornerstone, from Stefan's seed that Marath has people too: a second wave of the old experiments in the 1900s took people whose minds are stuck in Marath while their bodies stay in the Ordinary World; they fight to get home, FIMs can help them together, the taking was stopped and the stop is the one guarded thing, kept by a collective watch; Mara can never take a FIM. From I0206, I0073 and I0024 | not ruled as a whole; most rows ruled by Stefan in conversation, two open (where the bodies are; the watch kept by building the good future). Rides with rows 12 and 3 of the discovery queue |
+| The taken: Marath's people and the watch (Part 2, Candidate Y) | 2026-12-04 | The backdrop lab's second cornerstone, from Stefan's seed that Marath has people too: a second wave of the old experiments in the 1900s took people whose minds are stuck in Marath while their bodies stay in the Ordinary World; they fight to get home, FIMs can help them together, the taking was stopped and is held at watch posts, the one guarded thing, kept by a collective of FIMs; Mara can never take a FIM. From I0206, I0073 and I0024 | not ruled as a whole; most rows ruled by Stefan in conversation; open: which watch posts and which acts, and Claude's reading of the "officially" stopped facilities. Rides with rows 12 and 3 of the discovery queue |
+| Same tool, different teachers (Part 2, Candidate Z) | 2026-12-06 | The backdrop lab's third cornerstone, on Stefan's seed "AI forward in time": there is one kind of AI and it becomes what it learns from people; in Marath it learned the race and chooses for people, in Nalome it learned care and leaves the choice to them. From I0109, I0189 and I0002, with I0153 and I0188 for the test "who chooses?" | not ruled as a whole; chosen by Stefan out of three readings; the row on the AI in the Gimbal removed at his word (2026-12-06). Rides with rows 12 and 5 of the discovery queue |
 
 ---
 
@@ -1296,6 +1301,7 @@ Nothing here is truth. The handover calls its ten rulings "locked"; they are loc
 
 **Date:** 2026-12-04 (proposed in the backdrop lab session of 2026-12-03)
 **Revised:** 2026-12-04, the same day, after Stefan's rulings on concrete readings (X1 to X5), under the rubric's new rule that every truth sentence carries concrete examples (R1, ruled 2026-12-04). Where a reading is Claude's recommendation and not yet ruled by Stefan, it says so.
+**Revised again:** 2026-12-07, with Stefan's rulings of 2026-12-06 in the backdrop lab: what makes Marath, and Marath's far side as the place where the problems have broken through (X-3); "repetition" parked as too vague (X-6). Carried in at his word of 2026-12-07 ("de två frågorna - ja!").
 **Status:** CANDIDATE MATERIAL -- NOT LOCKED
 **Kind:** A backdrop cornerstone from the backdrop lab's first cornerstone session (`docs/planning/backdrop-lab/`, rubric Step 1). Stefan set the seed, "why there are two worlds"; Claude proposed five cornerstones, each combining ideas from the inspiration library, checked them against the gates and scored them; Stefan kept this one ("Jag tycker hörnsten 2 var intressant. Låt oss behålla den som kandidat.", 2026-12-04). Deep-bible tier.
 **Relates to:** the bible's §2.4 (the two worlds), §2.5 (the reaches), §2.6 (time and the continuum), §3.2 (Mara), §3.6 (NPCs), §5.1 (constant change: experiment, look honestly, retire what did not), §5.7 (the backdrop: AI, the race, the two poles, Mara scaling); Open W-03, W-04, W-05, W-08, W-10, W-17, B-07, B-13, B-19, S-11, S-12, S-13; the inspiration library's I0034 ([`inspiration/idea--hauntology.md`](inspiration/idea--hauntology.md)), I0204 ([`inspiration/tv--bodies-2023.md`](inspiration/tv--bodies-2023.md)) and I0026 ([`inspiration/tv--the-tatami-galaxy-2010.md`](inspiration/tv--the-tatami-galaxy-2010.md)); the lab's rubric, [`../planning/backdrop-lab/rubric--backdrop-combinations.md`](../planning/backdrop-lab/rubric--backdrop-combinations.md). Queue row 12 (the mythology: S-12, S-13, W-10) is the natural session for it; rows X-7 and X-9 also bear on row 2 (Fundamentals I).
@@ -1318,6 +1324,8 @@ Nothing here is truth. A row enters the bible only when Stefan explicitly decide
 **X-3. Marath, the future made of the past.** Marath is where the push leads. Nobody maintains what people built for people: the roads are overgrown and the houses stand empty. What is new is built for machines: buildings without windows, with doors for machines and none for people, and androids guarding roads that no person walks. This is what short-termism builds: people grabbing what they can here and now, using AI without responsibility and letting it run free until it takes over, so that people have wrecked it for themselves. No one had to want it; it was enough that no one stopped it. Whoever stops and looks sees the same things recur: the same sign at every crossing, the same words in every scrawl, a path that leads back to where it began. *Fit:* a mechanism for "Marath is the dark future as a place in time" and for §5.7's dark future, "short-term greed lets the race run loose and ends in catastrophe"; the cause stays human. *Ruled X1* (Stefan's correction of 2026-12-04: Marath and Mara are driven by short-termism, AI used irresponsibly and let run free until it takes over).
 - *Marath's people (Stefan, 2026-12-04):* Marath has NPCs too: people stuck there after the old experiments, perhaps more of them than the fragments say, and perhaps people taken there by those who carried the experiments on with AI. Claude's suggestion that Marath has no people of its own is set aside. Which reading holds is open; a candidate for W-04, B-19 and S-13.
 - *Images chosen not to date the world:* "buildings without windows", not server halls or any product of today (S-11).
+- *What makes Marath* (ruled by Stefan, 2026-12-06): a few grab what they can, the many step aside, and everyone waits for someone else to act. The three hang together, and together they point at how things have worked, and work, in many places in humanity today. In the sheet of problem areas below, each area shows the three at work in its own way.
+- *Marath's far side, where the problems have broken through* (Stefan, 2026-12-06): in Marath's future everything has gone wrong. What can be sensed today in the Ordinary World has already happened there, in full; in his examples, the climate has passed its tipping points, and no one knows any longer what is real, because anything can be faked. The problems are the real ones humanity faces, told honestly by the bible's rule for real problems (Session 08, S124–S125). They are worked out as ten problem areas drawn from the Sveriges Radio podcast P3 Dystopia, each with the Ordinary World of today, Marath's near and far side, and Nalome's near and far side, in the tab "Story scenarios" (Stefan's name for them from 2026-12-07; the tab was first called "Områden") of the sheet *P3 Dystopia – alla avsnitt, Marath och Nalome* (https://claude.ai/artifact/TkUADwKEi1CxjmwBmXQt7n). Each area waits for Stefan's ruling. His examples, 1.5 °C and the Gulf Stream, were examples only: the work builds from the sheet's scenarios.
 
 **X-4. Nalome, the future that reaches back.** Nalome is where the reach leads: the world that grows when people choose consciously, seeing what holds them, and act long-term and responsibly, with AI living alongside people and helping them forward. On the near side it lies over today's places, cared for; the only things there that are not in the Ordinary World are what FIMs themselves have placed (their seeds, the layer of their own dreams), and the world never proposes anything. On the far side it lies further toward the good pole: the village, the Tree and the homes, a world people want to belong to. What Nalome shows is curiosity and experiment, not a finished answer: gardens where new crops are being tried, workshops full of half-made things, one bridge built three ways side by side. What did not work is left to stand or to grow over; nothing is destroyed, and no attempt counts as a failure. Nalome never shows how one should live: no political system, no blueprint, no right way. "Further toward the good pole" is a distance along the continuum, not a year (W-10 stays open). *Fit:* a mechanism for "Nalome is the good future as a place in time"; sits with "Nalome is revived Marath" and with §5.1's "constant change is the steady state". *Ruled X4* (Stefan, 2026-12-04: what Nalome shows is curiosity and experiment, which take us much further than sitting still and pondering).
 
@@ -1330,6 +1338,7 @@ Nothing here is truth. A row enters the bible only when Stefan explicitly decide
   - **The wall:** it is built higher because the neighbour's wall is higher. In Nalome a garden falls into shadow and stops growing.
   - **The factory:** it makes what no one uses, because the factory beside it does. In Nalome a stream turns grey.
 - *When a FIM stops one such thing* (ruled by Stefan, 2026-12-04): the stop spreads to the things beside it, with less force the further it goes, and then it ends. With the light: the lamp a FIM switches off goes dark; the lamp beside it flickers and goes out; the next one only dims; the one after burns on. In Nalome the night flowers open again at the first spot and slowly at the next, and the night flower next in line does not have the strength to open. The race weakens when someone steps out, but one act reaches only so far.
+- *To be specified* (Stefan, 2026-12-06): "repetition" is too vague an account of what keeps the dark future alive and of how it loses ground; it must be specified better before it can carry a ruling. Parked. It touches this row's "it comes by repetition", X-5's second sentence, the third fixed-point candidate, and the condition "a FIM's rest is not repetition".
 
 **X-7. The beyond.** Nalome's beyond stays mysterious and unexplored. The further out a FIM goes on Nalome's far side, the wilder the ground; where the beyond begins there is no known way and no name, and no one in the world knows how to get there or why. The reason, that it is the future not yet lived, is in the deep bible only. Marath's beyond, Mara at full strength, is the past at its full weight. *Fit:* an in-world reason for "kept unmapped on purpose" (§2.5); how the beyond is reached stays unknown, as the canon has it, and it names nothing (W-08). *Ruled X5* (Stefan, 2026-12-04: the beyond should stay mysterious and unexplored).
 
@@ -1385,6 +1394,7 @@ Nothing here is truth. A row enters the bible only when Stefan explicitly decide
 
 **Date:** 2026-12-04
 **Status:** CANDIDATE MATERIAL -- NOT LOCKED
+**Revised:** 2026-12-07, with Stefan's statements and rulings of 2026-12-06 in the backdrop lab (Y-7, the way home). Carried in at his word of 2026-12-07 ("de två frågorna - ja!").
 **Kind:** A backdrop cornerstone, the backdrop lab's second, worked out with Stefan in conversation on 2026-12-04 from his own seed while Candidate X was being made concrete (rubric Step 1, with the concrete-examples rule of R1). Built as a cornerstone of its own rather than as a row of Candidate X, on Claude's recommendation, which Stefan did not rule on either way; folding it into X stays possible. Deep-bible tier.
 **Seed (Stefan, 2026-12-04):** "Även Marath kommer ha NPC's dvs. simulerade människor som kanske har 'fastnat' där efter de där experimenten som skedde tidigare?" (Marath will have NPCs too: simulated people who have perhaps got stuck there after the earlier experiments.)
 **Relates to:** Candidate X (X-3, Marath and its machines; X-5, renewal against repetition; X-6, the race and the light); the bible's §2.4 (who lives in Marath), §2.7 and §2.8 (the cord, anchoring, severance), §2.13 (gardening, not guarding), §3.6 (NPCs), §4.2 (the relationship and collective perspectives need real people), §4.3 (Matter), §5.3 (felt stakes), §5.10 (the older mythology); Open W-04, W-11, B-19, G-04, S-10, S-12, S-13; the inspiration library's I0206 ([`inspiration/film--source-code-2011.md`](inspiration/film--source-code-2011.md)), I0073 ([`inspiration/event--human-interference-task-force-1980.md`](inspiration/event--human-interference-task-force-1980.md)) and I0024 ([`inspiration/tv--haibane-renmei-2002.md`](inspiration/tv--haibane-renmei-2002.md)). Queue row 12 (the mythology) and row 3 (Fundamentals II, Marath) are its natural sessions.
@@ -1401,25 +1411,29 @@ Nothing here is truth. A row enters the bible only when Stefan explicitly decide
 
 **Y-1. The second wave.** The first project lies centuries back, as the bible has it. In the 1900s someone found its fragments and began again, without a Gimbal and without a cord. That second wave took people: their minds went into Marath, and their bodies stayed in the Ordinary World. It was late enough that some of them are still alive. *Status:* ruled by Stefan, 2026-12-04 (a second wave; the first project's date in §5.10 and S116 stays). *Fit:* new; keeps §5.10 whole.
 
-**Y-2. Where the bodies are.** *Open:* Stefan named three places to think about (2026-12-04), and any or all of them may hold.
-- **In hospital care:** some lie in long-term care in fictional hospitals, patients in coma whom no one connects with the old work. Stefan's example of a way in, a story seed parked for Step 2: a character visits a grandparent in coma and gets a sign that the grandparent is still there, trapped.
-- **In the stopped facility:** where they were taken, now stopped and watched (Y-5).
-- **In research facilities that still keep travellers alive,** by means not yet known.
+**Y-2. Where the bodies are.** In two kinds of place: in long-term care in fictional hospitals, as patients in coma whom no one connects with the old work; and in the facilities that were "officially" stopped. *Status:* ruled by Stefan, 2026-12-04; the third place first named, research facilities still keeping travellers alive, is not kept as a place of its own. *Claude's reading, to confirm:* Stefan's quotation marks mean the facilities are stopped on paper only; what still goes on in them is not said.
+- Stefan's example of a way in, a story seed parked for Step 2: a character visits a grandparent in coma and gets a sign that the grandparent is still there, trapped.
 
-*Care, whichever holds:* hospitals in stories are fictional places, never placed at a real hospital's coordinates on the near side; nothing invites a FIM to look for signs in their own relatives in coma or care; harm is told in story terms and, where clinical, accurately and never stigmatising (§5.10); the blur of fiction and reality stays a craft discipline (S-10).
+*Care:* hospitals in stories are fictional places, never placed at a real hospital's coordinates on the near side; nothing invites a FIM to look for signs in their own relatives in coma or care; harm is told in story terms and, where clinical, accurately and never stigmatising (§5.10); the blur of fiction and reality stays a craft discipline (S-10).
 
 **Y-3. Marath's people.** Marath has people of its own: the taken, stuck there while their bodies lie elsewhere. They are not part of Marath's hostility. They fight against the dark future and to find their way home, and home is the Ordinary World, back into their own bodies. They seek contact with FIMs, and perhaps help from Nalome. In the fiction they are what remains of real people; on the platform they are NPCs, authored by Dreamineers and without a Whisp (§3.6). *Status:* ruled by Stefan, 2026-12-04; Claude's earlier suggestion that Marath has no people of its own is set aside.
-- *Concrete example, Claude's, not ruled:* in Marath's depths a few of the taken keep one lamp dark, taking turns, among all the lamps that burn because their neighbours burn (X-6).
+- *The dark lamps* (ruled by Stefan, 2026-12-04): in Marath's depths some of the taken keep lamps dark, taking turns, among all the lamps that burn because their neighbours burn (X-6). Where a lamp goes dark, something in Nalome comes into bloom: a sign of goodwill, and at the same time a signal and a call for help. It is a first form of the contact that the cornerstone on contact across the eras takes up.
 - *How contact works across the eras* is a cornerstone still to come (Stefan, 2026-12-04).
 
 **Y-4. How they are helped.** Help reaches them through FIMs' seeds: a seed placed in Marath is a point of safety and a patch of Nalome's life, and the taken can gather and rest there. Helping them is one way to matter. It is done best together with other FIMs, because that is where the mattering between people happens; it never replaces mattering to real people, since the relationship and collective perspectives need real people (§4.2). It is voluntary, and whoever stays home is not behind. *Status:* ruled by Stefan, 2026-12-04. "Seed" may turn out to be a figure of speech for something else; that is to be decided later, and as a glossary word it changes only in a session.
 
-**Y-5. The stop and the watch.** Before the story begins, someone stopped the taking; who and how is Step 2's. The stop is the one thing in the world that is guarded: an open exception to "gardening, not guarding", to be written into that principle when this is baked in. The watch is always kept together, by a community in which anyone can come and go without pressure. No single FIM's rest weakens it; if it weakens somewhere, that is a stake a Teller writes, never a cost for a FIM who rests. The watch is handed on: those who keep it now show those who come next, and the telling changes a little each time. *Status:* the exception and the collective watch, ruled by Stefan, 2026-12-04. How the watch works in detail is a cornerstone still to come (Stefan).
-- *Stefan's idea, Claude's concrete reading, not ruled:* the watch is kept by building the good future at the stop. A garden grows there, and those who keep watch plant, build and try new things in it. As long as something new keeps growing there, the stop holds, because Marath's repetition cannot get through what keeps renewing (X-5: in Marath the same thing is done again; in Nalome something new is tried). The exception would then read: guarded, and guarded by gardening.
+**Y-5. The watch posts.** Before the story begins, someone stopped the taking; who and how is Step 2's. What holds the stop is the watch posts (Stefan's word, "vaktposten", 2026-12-04): specific places where a collective of FIMs keeps watch by doing specific things. Which places and which acts are not yet decided. The watch posts are the one thing in the world that is guarded: an open exception to "gardening, not guarding", to be written into that principle when this is baked in. Anyone in the collective can come and go without pressure. No single FIM's rest weakens a post; if one weakens somewhere, that is a stake a Teller writes, never a cost for a FIM who rests. The watch is handed on: those who keep it now show those who come next, and the telling changes a little each time. *Status:* ruled by Stefan, 2026-12-04. How the watch posts work is a cornerstone still to come (Stefan).
+- *If a post lies at a real place on the near side:* going there is never required (the canon's location play), and location sharing stays off unless the FIM turns it on.
+- *One possible answer to "which acts", Claude's, not ruled:* the watch is kept by building the good future at the post. A garden grows there, and those who keep watch plant, build and try new things in it; as long as something new keeps growing, the post holds, because Marath's repetition cannot get through what keeps renewing (X-5).
 
 **Y-6. A FIM cannot be taken.** Mara can damage a Whisp's cord. The Whisp then falls back to the last seed, or starts from the beginning if nothing anchored it, as in the canon's severance. Mara can never take a FIM. The taken could be taken because they went without a Whisp and without a cord. *Status:* ruled by Stefan, 2026-12-04. *Fit:* the canon's severance (§2.8); what is new is Mara as one of the forces that can damage the cord.
 
-**What it explains.** Who lives in Marath besides machines, androids and Shadows; why FIMs are safe where the travellers of both waves were not (the cord); a way for FIMs to matter inside the story without replacing real people; a collective practice with a reason (the watch); and a bridge from the older mythology to the present.
+**Y-7. The way home.** The taken need help to keep the future from becoming the dystopia they are in, because only by turning the coming future toward Nalome can they come home and be free (Stefan, 2026-12-06). For the taken, the future has happened, but it is not locked. *Status:* the first sentence is Stefan's statement; "the future has happened, but it is not locked" ruled by Stefan, 2026-12-06. *Fit:* sits with §5.7, a place in time is a possible future, never a fixed one; what is new is that the taken live inside that future.
+- *How they come home* is to be investigated (Stefan, 2026-12-06); parked. Claude's three readings, recorded and not ruled: piece by piece (each of the taken is bound to one part of the dark future, a place, a problem area or a lamp, and comes home when that part turns; one stuck in the city where only androids speak comes home when the square in Nalome fills again with signed notes); all at once (no one comes home until the whole future has turned); or one by one through someone (a group of FIMs helps one of the taken home, almost a rescue).
+- *What keeps that future alive, and how it loses ground,* is parked with X-6 ("repetition" is too vague; Stefan, 2026-12-06).
+- *Claude's concern, for when it is taken up:* if the way home hangs on the whole world's future, two things go wrong: no one comes home for a very long time, and a FIM can come to feel that people are trapped because of how the FIM lives. That would be a whip. Claude's suggestion, not ruled: the turning happens through acts in the world, and the universe never tells a FIM what to choose in their own life.
+
+**What it explains.** Who lives in Marath besides machines, androids and Shadows; why FIMs are safe where the travellers of both waves were not (the cord); a way for FIMs to matter inside the story without replacing real people; a collective practice with a reason (the watch posts); and a bridge from the older mythology to the present.
 
 **Open questions touched**, each with the candidate answer it implies.
 
@@ -1430,7 +1444,7 @@ Nothing here is truth. A row enters the bible only when Stefan explicitly decide
 - **S-13:** a second wave in the 1900s, built on the fragments, sits beside the older mythology.
 - **S-12:** the fixed-point candidates below.
 
-**Fixed-point candidates (for S-12).** "There was a second wave in the 1900s, and some of those it took are still alive." "Mara can never take a FIM." "The stop is the one guarded thing in the world, and the watch is kept together."
+**Fixed-point candidates (for S-12).** "There was a second wave in the 1900s, and some of those it took are still alive." "Mara can never take a FIM." "The watch posts are the one guarded thing in the world, and a collective of FIMs keeps them."
 
 **Where it lives in time.** The past (the second wave and the stop), the present (the taken in Marath, the watch, the FIMs who help) and the future (home).
 
@@ -1443,15 +1457,93 @@ Nothing here is truth. A row enters the bible only when Stefan explicitly decide
 
 **Risks.** The 1900s sits near real secret programmes with real victims. A hospital story can touch families who have someone in coma. A laboratory that takes people into a dark copy of the world is close to Stranger Things (I0106). A watch that depends on FIMs becomes a whip. Helping NPCs can drift into replacing real mattering. And a guarded place may wear down "gardening, not guarding" unless the exception stays one named exception.
 
-**Relations.** Needs and strengthens Candidate X: Marath's machines and the race are what the taken fight, and renewal against repetition is how the watch may hold. Sets aside Claude's earlier suggestion that Marath has no people of its own. Waits on two cornerstones still to come, named by Stefan: how contact works across the eras, and how the watch works.
+**Relations.** Needs and strengthens Candidate X: Marath's machines and the race are what the taken fight, and renewal against repetition is how the watch may hold. Sets aside Claude's earlier suggestion that Marath has no people of its own. Waits on two cornerstones still to come, named by Stefan: how contact works across the eras, and how the watch posts work.
 
 **Gates** (Claude's check as proposer; advice only). Scores are left to a judge that did not write it, as for the revised Candidate X.
 
-- G1 canon: pass, with one exception ruled by Stefan that the bible must take in (the guarded stop, against §2.13's principle); §5.10 and S116 stay whole.
+- G1 canon: pass, with one exception ruled by Stefan that the bible must take in (the guarded watch posts, against §2.13's principle); §5.10 and S116 stay whole.
 - G2 never a whip: pass, with the condition written into Y-5.
-- G3 candidates only: pass. Where the bodies are, how contact works, how the watch works and who stopped the taking are left open, to later cornerstones or to Step 2.
+- G3 candidates only: pass. Where the bodies are, how contact works, which watch posts and which acts, and who stopped the taking are left open, to later cornerstones or to Step 2.
 - G7 translated, not copied: pass, narrowly. Minds are taken, not bodies; there is no gate in a laboratory wall and nothing comes through; the taken fight on their own side.
 - G8 concrete: pass for Y-1, Y-3, Y-4 and Y-6; Y-2 and Y-5 carry open readings, each with concrete examples to rule on.
+
+---
+
+### Candidate Z — Same tool, different teachers: what AI becomes as it goes forward in time (2026-12-06; candidate material, not locked)
+
+**Date:** 2026-12-06 (proposed 2026-12-04)
+**Status:** CANDIDATE MATERIAL -- NOT LOCKED
+**Kind:** A backdrop cornerstone, the backdrop lab's third. Stefan set the seed; Claude proposed three readings of it (who chooses; the same tool with different teachers; AI through the eras), each checked against the gates and scored; Stefan chose the second, with the test "who chooses?" from the first built in ("Vi ska dock gå för ditt förslag dvs 2 och kanske mer testerna du talade om", 2026-12-06). Deep-bible tier.
+**Revised:** 2026-12-06, at Stefan's word: the row on the AI in the Gimbal is removed. The Gimbal is a device, and it is the Whisp who speaks to the FIM and goes on its errands in the other worlds; that the Whisp is partly run by AI on the platform is not cornerstone material. What the bible already says about it (§5.7, the AI that runs the Whisp is only the medium; §5.10, the finder added an AI) stays as it is, and this cornerstone adds nothing to it.
+**Stefan's clarification, the same day** (for the session that takes up the Gimbal; it sharpens §2.3, §5.10 and the glossary's *Gimbal*): AI was needed to make the Gimbal, and AI is in it, but only so that the device works and gives access to the other worlds through the Shimmer. The Gimbal never speaks to the FIM; that is the Whisp's task. *Claude's note:* how FIMs are told that AI is used is not decided (Stefan, 2026-12-06; Open B-12), and whatever form it takes, it is not the Gimbal speaking in the fiction; and the finder's use of AI to make the Gimbal is AI used the Nalome way, as a tool that helps a person build and chooses nothing for anyone.
+**Seed (Stefan, 2026-12-04):** "AI framåt i tiden" (AI forward in time).
+**Relates to:** Candidate X (its two voices, Marath as the future made of the past and its machines' buildings, the race and the light that is never switched off, Nalome's curiosity and experiment); Candidate Y (the second wave and the facilities that were "officially" stopped); the bible's chapter 1 principle "Humans first, and AI as an extension of human capability", §2.4 (Marath's androids), §3.1 (the Whisp never steers), §3.6 (NPCs), §5.7 (the arrival of AI, the race, the saviour as the human and never the machine, the Whisp with no preferred answer about AI); Open W-04, B-13, S-11, S-13; the inspiration library's I0109 ([`inspiration/tv--person-of-interest-2011.md`](inspiration/tv--person-of-interest-2011.md)), I0189 ([`inspiration/film--the-creator-2023.md`](inspiration/film--the-creator-2023.md)) and I0002 ([`inspiration/tv--westworld-2016.md`](inspiration/tv--westworld-2016.md)), and for the test I0153 ([`inspiration/film--i-robot-2004.md`](inspiration/film--i-robot-2004.md)) and I0188 ([`inspiration/film--her-2013.md`](inspiration/film--her-2013.md)). Queue row 12 (the mythology) and row 5 (the Whisp's dialogue) are its natural sessions.
+
+Nothing here is truth. A row enters the bible only when Stefan explicitly decides so in a session. Step 2 of the lab, the story, is parked: nothing here plots one.
+
+**The ideas, and what is taken from each.**
+
+- **I0109, Person of Interest (2011–2016):** the machine's own story told as that of a person taught to care; and the pair behind the test, one system that gives people the least it can and leaves the choosing to them, beside one that would sooner decide for them. *Left behind:* the surveillance, the guns, the war of machines, the real attack and agencies the series rests on, and its characters and look.
+- **I0189, The Creator (2023):** the catastrophe the world blames on AI was a human choice. *Left behind:* the real government, army and war, the robot child, and the setting.
+- **I0002, Westworld (2016–2022):** a commanding voice recognised at last as one's own inner voice; the voice obeyed as another's is Julian Jaynes's (I0001), the moment of recognition the series' own. *Left behind:* the park, the hosts, the violence.
+- **For the test, I0153, I, Robot (2004), as a counter-image:** a guardian whose care has no ceiling and who locks people up for their own good. *Left behind:* the uprising, the chase, and Asimov's laws and their wording.
+- **For the test, I0188, Her (2013):** a voice that helps a person until they can stand without it, and then steps aside. *Left behind:* the romance with a machine and the actor's voice.
+
+**The truth, as the sentences it would become, with their concrete examples.**
+
+**Z-1. One kind of AI, taught by people.** There is one kind of AI, and it becomes what it learns from people: from what they do, not from what they say. AI is a bearing theme of the story going forward, but it is only a tool: people use it responsibly or not on the challenges humanity faces (Stefan, 2026-12-06). *Fit:* new; makes §5.7's conviction, that the outcome depends less on the machines than on us, a fact of the world.
+
+**Z-2. In Marath, AI learned the race.** In Marath, AI learned what people did when they grabbed what they could here and now. There it is the collective Mara in a machine's body: Marath resonates with Mara at every size (§5.7), and its machines are that resonance given hands.
+- *Concrete:* Marath's androids speak in Mara's words, learned from people: "It has always been like this." "You can't do that." (Candidate X, the two voices.)
+- *Concrete:* the light that is never switched off (Candidate X, the race) was first switched on by people. The machines only kept it going.
+
+**Z-3. In Nalome, AI learned care.** In Nalome, AI learned care. It lives alongside people and helps them forward (Candidate X, Nalome).
+- *Concrete:* in Nalome the machines mend what people built for people and put new windows in the houses: the mirror of Marath, where nobody maintains what people built for people.
+- *Concrete:* in Nalome's workshops the machines help a person build what they want, and never suggest what to build (Candidate X: the world never proposes anything).
+
+**Z-4. The test: who chooses?** The way to tell which AI one has met is to ask who chooses. In Marath, AI chooses for people, first in small things and then in more, "for their own good", until no one chooses for themselves. That is how the takeover in Marath happened: not by force, but by people handing over one choice after another out of short-termism (Candidate X). In Nalome, AI gives people what they need to choose and leaves the choosing to them; it helps until a person can stand without it.
+- *Concrete, the way back:* Marath's androids stop no one by force. They always send people back the "safe" way, every time, until no one tries to go anywhere else.
+- *Concrete, the map:* in Nalome a machine shows three roads and says nothing about which to take. In Marath it shows one.
+- *Concrete, the voice:* an AI that says "trust me, I have seen it", or that wants a particular answer, belongs to Marath, whatever it looks like.
+- *For authors:* the test can be put to any machine, NPC or line in a story, and to every line the Whisp says.
+
+**Z-5. Forward in time.** Going forward, AI carries on whatever people teach it now. It is the push from behind (Candidate X) at a machine's speed, unless people teach it otherwise. The future stays a continuum, never a switch: people teach it a little of both, every day.
+- *Concrete:* each time a person lets a machine choose for them, the machine learns a little of Marath; each time a machine helps a person choose for themselves, it learns a little of Nalome. This is backdrop, never told to a FIM (see the conditions).
+
+**What it explains.** What AI is in each world and why they differ; why Marath's machines sound like Mara; how the takeover in Marath happened without a villain; and a single test that sorts any machine, NPC or line into one world or the other.
+
+**Open questions touched**, each with the candidate answer it implies.
+
+- **W-04:** Marath's androids speak Mara's words, learned from people.
+- **B-13:** "who chooses?" as a check on every line of the Whisp's dialogue.
+- **S-11:** breadcrumbs pointing at Marath's machines are made of timeless human phrases, so nothing dates the world.
+- **S-13:** the concealed cosmology, a future power sending the Whisp, stays unneeded.
+
+**Fixed-point candidates (for S-12).** "AI becomes what it learns from people." "In Marath, AI chooses for people; in Nalome, it leaves the choice to them."
+
+**Where it lives in time.** Across the eras, and above all forward from the present: the two futures are where what AI learns now leads.
+
+**Conditions any wording must keep.**
+
+- *AI is not evil by nature:* what it learned is what separates the worlds, so neither world reads as "AI is evil".
+- *The saviour is the human, never the machine (§5.7):* Nalome's AI helps people forward; it never saves anyone.
+- *The Whisp does not carry this message:* it has no preferred answer, about AI or anything else, and never recruits (§5.7).
+- *Never a whip (G2):* that every choice teaches AI is backdrop. It is never shown to a FIM as a warning, a count or a judgement of how they use any AI.
+- *Nothing dates the world:* breadcrumbs never name AGI, real companies, products or today's debate (S-11).
+
+**Risks.** "The collective Mara in a machine's body" can be read as "AI is the enemy" unless the first condition holds. The cornerstone can turn into a sermon about AI. "Every choice teaches AI" can turn into guilt. Person of Interest carries surveillance and real agencies, and Asimov's laws are too recognisable to echo.
+
+**Relations.** Needs and strengthens Candidate X: Marath's machines and their decay, the two voices, the race and the light, and Nalome's experiment all gain a cause. Neutral to Candidate Y. The reading not chosen, *AI through the eras* (no machine in the first project; machines but no cord in the second wave; the finder's AI that made the cord possible), could later become an example in Candidate Y.
+
+**Gates** (Claude's check as proposer; advice only).
+
+- G1 canon: pass. Fits §5.7 and the principle "Humans first, and AI as an extension of human capability"; Marath's machines as the collective Mara's hands stay inside "Marath is Mara made into a place".
+- G2 never a whip: pass, with the condition written in above.
+- G3 candidates only: pass.
+- G7 translated, not copied: pass. No machine names, laws, surveillance or war are carried over.
+- G8 concrete: pass. Every row carries concrete examples.
+
+**Scores** (Claude's as proposer, from the proposal of 2026-12-04, under the revised rubric and before the revision of 2026-12-06; advice only, to be re-scored by a judge that did not write it): K1 carrying power 4, K2 explanatory power 4, K3 fit with the other cornerstones 5 (it needs Candidate X and makes it truer), K4 depth in the myth 5 (it makes §5.7's conviction that the outcome depends on us, and Mara at the size of a civilisation, facts of the world), K5 freshness 4. **Weighted total: 44 of 50.**
 
 ---
 
@@ -4300,3 +4392,133 @@ For Claude Code to carry into `bible--fringeisland-universe.md`. Line numbers ar
 - `docs/fringeisland-thinking/research--growth--what-fills-a-life.md`: the addendum of 2026-12-02 is already written; commit it with the sweep.
 - `docs/planning/universe-discovery-queue.md`: row 5 (Whisp I) gains B-20; S-10 stays parked.
 - Nothing in Part 3 of this file or in the research bodies changes: the old term stays there as history.
+
+### Session 08 — 2026-12-07 — real problems, honestly told: guidelines for every author
+
+**Date:** 2026-12-07 (the statements were made on 2026-12-06, in the backdrop lab conversation)
+**Status:** Closed at S126
+**Relates to:** the bible's §5.6 (who authors story, and under what rules), §5.10 ("How it is told": no real agency, country or war named), §5.7 (the dark future as the stake, never a whip; the Whisp with no preferred answer), §3.1 (the Whisp tells the truth, even when the truth hurts); Session 07 (S122–S123, the rules for every author in §5.3); the backdrop lab's Candidates X, Y and Z (Part 2) and its rubric gate "translated, not copied"; the sheet *P3 Dystopia – alla avsnitt, Marath och Nalome* (142 episodes of the Sveriges Radio podcast P3 Dystopia, each with its problem, a Marath picture and a Nalome picture, and a tab of ten problem areas). Not a queue row: opened at Stefan's word ("de två frågorna - ja!", 2026-12-07) so that guidelines he approved in the backdrop lab reach the bible.
+**Participants:** Stefan (Founder), Claude (Cowork)
+**Focus:** How real problems enter the universe. Claude had proposed that the problems behind Marath be translated into the world's own images and never named; Stefan challenged it, and approved three guidelines for every author in its place.
+
+#### 124. Honest about the problem: translating is not hiding
+
+**Statement (Stefan, 2026-12-06, translated from Swedish):** "Translate, don't copy — but if we aren't honest about what we mean as the problem, then the whole universe becomes one big fake?" *Original:* "Översätt, kopiera inte - men om vi inte är ärliga med vad vi avser som problem så blir ju hela universumet en stor fake?"
+
+*Context:* said in reply to Claude's proposal that the real problems drawn from P3 Dystopia appear in Marath and Nalome only as images in the world's own language (lamps, night flowers, the wall, the factory), with words such as "deepfake" or "climate change" never used in the world.
+
+**Held (interpretation check):**
+- **The gate was stretched.** The backdrop lab's gate "translated, not copied" is about ideas taken from other works, films, books and games: an idea is carried over in FringeIsland's own terms, never lifted whole. It never said that real problems must be hidden. Claude stretched it to "never name the problem", and Stefan's challenge stands: FIMs live in the Ordinary World, the problems are real there, and a universe that pretends they do not exist is a cardboard set.
+- **A disguise and an image are different things.** A disguise hides the problem; an image shows it. An image stays honest as long as what it points at is never hidden, and turns fake only when it pretends to point at nothing.
+- **It agrees with what holds.** The Whisp tells the truth, even when the truth hurts (§3.1), and the dark future is the stake of the universe (§5.7); a stake that is not real is no stake.
+
+**Challenge (Claude):** three things still need care, and none of them is about hiding anything: the problem is said honestly and the solutions are left open; no real war, country or person is pointed out; and nothing that dates fast is used. Stefan's answer is S125.
+
+#### 125. The three guidelines, for every author, Tellers included
+
+**Statement (Stefan, 2026-12-06, translated from Swedish), quoting Claude's three lines:** "Three things still need care, but not to hide anything: Be honest about the problem and leave the solutions open. That deepfakes exist or that the climate is changing can be said straight out. Which policy is the right answer, the universe takes no stand on. Don't point out real wars, countries or persons. FIMs come from everywhere, and this is care for them, not dishonesty. Avoid what ages. Brands and single events quickly grow old, but the problems last. The word 'deepfake' holds in ten years, the name of an app does not." Then: "= completely correct. We can even write this in as guidelines for the future and also for coming 'Tellers'." *Original of the last line:* "= helt korrekt. Vi kan till och med skriva in detta som riktlinjer för framtiden och även kommande 'Tellers'." On 2026-12-07, asked whether to open a short session so the guidelines reach the bible: "de två frågorna - ja!" (the two questions: yes).
+
+**Held (interpretation check):**
+- **The guidelines, in the bible's English:**
+  1. *Honest about the problem, open about the solutions.* A real problem is said plainly: that deepfakes exist, or that the climate is changing. The universe takes no side on which policy is the right answer.
+  2. *No real war, country or person is pointed out.* FIMs come from everywhere; this is care for them, not dishonesty.
+  3. *Nothing that dates fast.* Brands and single events age quickly; problems last. "Deepfake" will hold in ten years; the name of an app will not.
+- **Who they bind:** every author for the universe, Creators, Anthropologists, Tellers and Wayfinders, and the backdrop lab; Stefan names the Tellers. They govern what is told inside the world and in the backdrop. They do not govern the bible's lineage notes, which cite real thinkers and works by name.
+- **"Pointed out"** is read as named as the cause, the culprit or the victim of a problem. Real places as settings, the near side's location play, are untouched. Confirmed by Stefan in S126.
+- **They widen what §5.10 already says** for the older mythology, "No real agency, country or war is named, for care and for mystery", which stays.
+- **The first guideline sits with the Whisp's stance:** the Whisp has no preferred answer, about AI or anything else (§5.7); the universe likewise prefers no policy.
+- **Where they go:** §5.6, beside the human-first rule for AI in authoring, where the rules for every author stand; with a glossary entry, so that the rule has a name.
+
+#### 126. "Pointed out" confirmed: as cause, culprit or victim; real places as settings untouched
+
+**Statement (Stefan, 2026-12-07, translated from Swedish), answering Claude's question:** Claude asked: "I have read 'do not point out real wars, countries or persons' as not pointing them out as the cause, the culprit or the victim of a problem. Real places as the setting of a story are therefore not affected, for example a square on the near side. Is that right?" Stefan: "= correct." *Original:* "= korrekt."
+
+**Held (interpretation check):** the second guideline forbids naming a real war, country or person as the cause, the culprit or the victim of a problem. A real place may be the setting of a story, and the near side's location play stands as it is. The baked paragraph in §5.6 and the glossary entry say so.
+
+#### Patterns and cross-cutting observations
+
+- **A guard stretched past its purpose.** "Translated, not copied" guarded against copying other works and was read as "hide the real problem". As with "no counts" in Session 07, a guard written for one purpose hardened into a wider rule until Stefan's challenge narrowed it back to what it was for.
+- **Honesty runs through the canon.** The Whisp tells the truth even when it hurts; the dark future is a real stake; and now the problems behind the dark future are named honestly.
+- **The lab reaches the bible through a session.** This is the first ruling made in the backdrop lab to enter the bible, and it does so the way the lab's rules require. The cornerstones themselves stay candidates in Part 2.
+
+#### Open threads
+
+- **Where a problem's real name is said.** Claude offered three readings on 2026-12-06: in the Ordinary World only, with images in Marath and Nalome and the link never hidden (Claude's recommendation); everywhere, Marath and Nalome included; or nowhere, images only (Claude's first proposal, which S124 rules out). Not ruled: Stefan answered that his examples, 1.5 °C and the Gulf Stream, were examples only, and that the work builds from the P3 Dystopia scenarios. The ten problem areas in the sheet carry it on, in the backdrop lab.
+- **A fourth guideline, offered by Claude and not ruled:** "In the Ordinary World the signs show, in Marath the problems have broken through in full, in Nalome they have been turned." Stefan's description of Marath's far side of 2026-12-06 is held in Candidate X (X-3); the ruling waits for the lab.
+
+#### Baked into the bible
+
+For Claude Code to carry into `bible--fringeisland-universe.md`. Line numbers are those of the bible in the worktree on 2026-12-07 (its sha256 begins `2f2954830a55`). No Open box is answered or added.
+
+**§5.6 Who authors story, and under what rules (S124–S126).** After the paragraph that begins "AI in authoring follows the human-first rule" (line 667), add a paragraph:
+
+"**Real problems, honestly told.** When a story or the backdrop draws on a real problem humanity faces, it is told honestly. A disguise hides a problem and an image shows it; an image is honest as long as what it points at is never hidden. Three rules hold for every author, Tellers among them. The problem is said plainly and the solutions are left open: that deepfakes exist, or that the climate is changing, can be said straight out, and the universe takes no side on which policy is the right answer. No real war, country or person is pointed out as the cause, the culprit or the victim of a problem; a real place may still be the setting of a story. FIMs come from everywhere, and this is care for them, not dishonesty. And nothing that dates fast is used: brands and single events age quickly, problems last; "deepfake" will hold in ten years, the name of an app will not."
+
+**§5.10 The older mythology, *How it is told* (S125).** Line 737: "No real agency, country or war is named, for care and for mystery." stays; after it, add: "The rules for real problems in all story are §5.6's."
+
+**Chapter 9, the glossary (S125–S126).** A new entry, before *Red thread, the* (line 1276): "**Real problems, honestly told** — The rule for every author when a story or the backdrop draws on a real problem: say the problem plainly and leave the solutions open; point out no real war, country or person as the cause, the culprit or the victim of a problem, though a real place may be a story's setting; use nothing that dates fast. Chapter 5."
+
+**Stays as it is:** §5.7, with "The dark future is the stake of the universe, never a whip"; §5.3's rules for every author; Open S-10.
+
+**Outside the bible, for Claude Code.**
+- `docs/planning/backdrop-lab/rubric--backdrop-combinations.md`: gate G7, "translated, not copied", gains one sentence: "It concerns ideas taken from other works. Real problems are never hidden; they are told by the bible's rule in §5.6, *Real problems, honestly told* (S124–S125)."
+- The rest of the evening's rulings in the backdrop lab are carried into Candidates X and Y (Part 2), where they stay candidates.
+
+### Session 09 — 2026-12-08 — mytharc: the short form of mythology arc
+
+**Date:** 2026-12-08
+**Status:** Closed at S128
+**Relates to:** the bible's §5.9 (how the mythology is held: fixed points, mythology arcs, free episodes, the breadcrumb register, the reveal gated by growth), §5.5 (the television vocabulary kept beside the plain words), and the glossary's *Mythology arc* and *Arc*; Session 05's R-33 (plain words and the industry's words, both) and R-35 to R-36 (the knowledge tiers; mythology arcs commissioned through the canon function). Not a queue row: Stefan's question of 2026-12-08, asked while the backdrop lab's "dystopia" thread is paused.
+**Participants:** Stefan (Founder), Claude (Cowork)
+**Focus:** Whether "mytharc" is a concept FringeIsland can or should use and refer to.
+
+#### 127. Mytharc: can we use it, and should we?
+
+**Statement (Stefan, 2026-12-08, translated from Swedish):** "I want you to analyse the concept mytharc, and whether it is a concept we can / should use and/or refer to." *Original:* "Jag vill att du analyserar begreppet mytharc och om detta är ett koncept som vi kan / bör använda och/eller referera till?"
+
+**Held (interpretation check, Claude's analysis):**
+- **What it is.** "Mytharc" is short for "mythology arc": a series' central, overarching storyline, set against its standalone episodes, which The X-Files called "monster of the week". The term came out of The X-Files around the mid-1990s, among its staff and fans. Sources disagree on who coined it: Fanlore credits the show's creators, other accounts place it in the fan forums. Other fandoms and shows have since taken it up. *Sources:* [Fanlore, "Mytharc"](https://fanlore.org/wiki/Mytharc); [Wikipedia, "Mythology of The X-Files"](https://en.wikipedia.org/wiki/Mythology_of_The_X-Files); [TV Tropes, "Myth Arc"](https://tvtropes.org/Main/MythArc); [Mental Floss, "7 Things We Owe to The X-Files"](https://www.mentalfloss.com/article/52646/7-things-we-should-thank-x-files); [Author Interviews, "Myth-Building in Modern Media: The Role of the Mytharc in Imagined Worlds"](https://authorinterviews.co.uk/work/myth-building-in-modern-media-the-role-of-the-mytharc-in-imagined-worlds/).
+- **We already have it.** The bible defines *mythology arc* in §5.9 and in the glossary: a story that touches a fixed point or plants a breadcrumb; it passes through the canon keepers; every other story is a free episode, and most are free. "Mytharc" is only the short form. §5.5 keeps the television vocabulary beside the plain words (Session 05, R-33).
+- **What fits.** Series alternated mythology episodes with standalone ones, so new viewers could come in and get something at once while the long story held them; the bible's free episodes do the same work. The known failure is a mythology so tangled that viewers stop believing it will pay off: The X-Files' long arc was criticised near its end, and "the Chris Carter effect" names the pattern. The bible's rules already guard against it: the answer exists before the first clue, every hint is in the breadcrumb register, and no story may contradict a fixed point. §5.9's lineage note already names that failure.
+- **Where FringeIsland differs.**
+  - *Two layers, not one.* A television mytharc unfolds in airing order, for every viewer at once. FringeIsland has a shared mythology (the older mythology, the second wave, the taken, the two worlds) and a personal layer, that the Whisp is the FIM's own future self, which follows each FIM's growth, not the calendar (§5.9).
+  - *"The" and "a".* In television "the mytharc" is the whole overarching story; in the bible "a mythology arc" is one story that touches it. Both uses exist, and they are easily mixed up.
+  - *An authors' word.* A FIM is never shown that an episode is mythology, because the backdrop is discovered, never told.
+- **Bearing on the backdrop lab** (held, not ruled): the lab's Step 2, the story, is in effect the shared mythology. The story scenarios are ground for free episodes, and a story set in one becomes a mythology arc the moment it touches the taken or plants a breadcrumb.
+
+**Challenge (Claude):** use the concept, since the bible already does, but make it clearer.
+- *Option 1 (recommended):* keep *mythology arc* as the headword; add *mytharc* as its short form, with a line on where the word comes from; tell *the mythology*, the deep story, from *a mythology arc*, one story that carries a piece of it; and say the word is for authors and canon keepers only.
+- *Option 2:* make *mytharc* the headword everywhere.
+- *Option 3:* leave the bible as it is.
+
+#### 128. Option 1
+
+**Statement (Stefan, 2026-12-08):** "Opt1"
+
+**Held (interpretation check):** Option 1 as offered. The headword stays *Mythology arc*, with *mytharc* as its short form and a pointer entry of its own; *the mythology* is the deep story told across seasons, and *a mythology arc* is one story that carries a piece of it; the words belong to authors and canon keepers, and a FIM is never shown that a story is a mythology arc; the lineage note names The X-Files, mid-1990s, its staff and fans, with the coiner unknown.
+
+#### Patterns and cross-cutting observations
+
+- **Already canon under its long name.** The session adds no new concept. It gives the short form a home, and it draws the line between "the mythology" and "a mythology arc" that television's usage blurs.
+- **FringeIsland's answer to the mytharc's best-known failure** is already in §5.9: the answer before the first clue, the breadcrumb register, the fixed points. What no television mytharc has is the personal layer, gated by growth.
+
+#### Open threads
+
+- **The term's history in full.** No research report fits it today; the sources are listed in S127. A new report only if Stefan asks.
+- **The bearing on the backdrop lab** (S127) waits for the "dystopia" thread to resume.
+
+#### Baked into the bible
+
+For Claude Code to carry into `bible--fringeisland-universe.md`. Line numbers are those of the bible in the worktree on 2026-12-08 (its sha256 begins `2f2954830a55`, the same version Session 08 cites; if Session 08's changes land first, the lines after 667 move, so match on the quoted text). No Open box is answered or added.
+
+**§5.9 How the mythology is held (S127–S128).**
+- Line 715: "A story that touches a fixed point or plants a breadcrumb is a **mythology arc**; it passes through the canon keepers and is commissioned through the canon function." becomes "A story that touches a fixed point or plants a breadcrumb is a **mythology arc**, a *mytharc* for short; it passes through the canon keepers and is commissioned through the canon function. Each mythology arc carries a piece of *the mythology*, the deep story told across seasons; the words belong to authors and canon keepers, and a FIM is never shown that a story is a mythology arc."
+- Line 717, the lineage note: its last words, "the failure of shows that seeded a mystery before its answer existed.*", become "the failure of shows that seeded a mystery before its answer existed. The short form, mytharc, came out of The X-Files around the mid-1990s, among its staff and fans; who first coined it is not known.*"
+
+**Chapter 9, the glossary (S128).**
+- Line 1234, *Mythology arc*, becomes: "**Mythology arc** (short form: *mytharc*) — A story that touches a fixed point or plants a breadcrumb; it passes through the canon keepers. Each one carries a piece of *the mythology*, the deep story told across seasons. Also, in the television sense, a mythology episode against a standalone one. A word for authors and canon keepers, never shown to a FIM. *Lineage: The X-Files, mid-1990s.* Chapter 5."
+- A new entry, before *Mythology arc* (after *Mist, the*): "**Mytharc** — Short for *mythology arc*. Chapter 5."
+
+**Stays as it is:** §5.5, line 653 (the television vocabulary, mythology episodes beside standalone ones); the glossary's *Arc* (line 1012).
+
+**Outside the bible:** nothing.
