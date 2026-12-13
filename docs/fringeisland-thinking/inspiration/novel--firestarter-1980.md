@@ -11,7 +11,7 @@ one_liner: "A secret drug trial leaves two volunteers with small gifts and their
 tags: [secret-project, psychic-child, father-and-daughter, hunted, drug-trial, false-friend, inheritance]
 touches: [mara, transfer, older-mythology]
 roots: [novel--carrie-1974]
-related: [tv--stranger-things-2016, novel--carrie-1974]
+related: [tv--stranger-things-2016, novel--carrie-1974, novel--the-institute-2019, tv--the-institute-2025, event--project-mkultra-1953]
 status: new
 promoted_to: ""
 notes: "Stephen King's novel, published September 1980; filmed in 1984 and 2022, with a television sequel in 2002. Named as a root of Stranger Things (I0106). Its germ, by Grady Hendrix's account, was the thought of Carrie White passing her gift to a daughter, so Carrie (1974) is in roots. John Farris's The Fury (1976 novel, 1978 film) is an earlier work with the same agency and is named in the text only, as no source shows King drew on it."

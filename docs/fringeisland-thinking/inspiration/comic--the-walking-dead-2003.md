@@ -11,7 +11,7 @@ one_liner: "A zombie survival story planned as a film that never ends, carried m
 tags: [zombies, post-apocalypse, survivors, community, long-running, serial-story, enemy-within]
 touches: [mara, shadow, marath, respawn, community, stories-seasons-episodes]
 roots: [film--night-of-the-living-dead-1968]
-related: [tv--the-walking-dead-2010, film--night-of-the-living-dead-1968, film--28-days-later-2002]
+related: [tv--the-walking-dead-2010, film--night-of-the-living-dead-1968, film--28-days-later-2002, comic--daybreak-2006, comic--sweet-tooth-2009]
 status: new
 promoted_to: ""
 notes: "193 issues, October 2003 to July 2019, mostly in black and white; a full-colour reprint began in 2020. The source of I0208 (the AMC series, 2010-2022), which follows it loosely; facts agree with that entry, except that the comic makes Rick a Kentucky deputy. Not in the research reports or the discovery file."

@@ -11,7 +11,7 @@ one_liner: "A name is itself a kind of soul: given to a child, it brings a named
 tags: [true-names, identity, guardian, living-tradition, reincarnation, kinship, memory]
 touches: [lines, whisp, becoming-a-fim, community]
 roots: []
-related: [myth--the-fylgja-norse]
+related: [myth--the-fylgja-norse, novel--a-memory-called-empire-2019]
 status: new
 promoted_to: ""
 notes: "Spellings and terms differ by region (atiq, ateq; atitsiak for 'namesake' in Labrador). A living Inuit tradition that colonial administration damaged; see the caveat. No year can be sourced: no source dates the first written record of the name-soul, and any such record would be by outsiders, not the age of the tradition (2026-12-08)."

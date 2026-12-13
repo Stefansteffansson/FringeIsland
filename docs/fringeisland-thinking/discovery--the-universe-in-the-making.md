@@ -33,6 +33,7 @@
 | Session 07 (Part 3) | 2026-12-02 | Three corrections from Stefan's change brief, after the inspiration library's pilot run: rankings and counts (FringeIsland never compares FIMs; a FIM may count for themselves, S120); the Whisp's tough love (it tells the truth, never steers, never judges the person, S121); growth, not deficiency (growth is often a delight and sometimes hurts; a story may put the Whisp in a hard place, S122) | Closed at S123 on 2026-12-02 |
 | Session 08 (Part 3) | 2026-12-07 | Real problems, honestly told: from the backdrop lab, Stefan's challenge that a universe not honest about its problems becomes a fake (S124), and three guidelines for every author, Tellers included (S125): the problem said plainly and the solutions left open; no real war, country or person pointed out; nothing that dates fast. "Pointed out" confirmed as cause, culprit or victim, with real places as settings untouched (S126). Baked into §5.6, with a pointer in §5.10 and a glossary entry | Closed at S126 on 2026-12-07 |
 | Session 09 (Part 3) | 2026-12-08 | Mytharc: Stefan's question whether the television term is one FringeIsland can or should use (S127). It is already canon as *mythology arc*; Option 1 ruled (S128): *mythology arc* stays the headword, *mytharc* its short form with a lineage line (The X-Files, mid-1990s), *the mythology* told apart from *a mythology arc*, an authors' and canon keepers' word only. Baked into §5.9 and the glossary | Closed at S128 on 2026-12-08 |
+| Session 10 (Part 3) | 2026-12-09 | The FringeIsland Universe blueprint: Stefan's new term (S129), Option 1 ruled (S130): the drawing of the backdrop, the plan all stories are built from; it lives in the bible, never as a separate document, and an artifact can be lifted out of it. The clash in Candidate X (X-4) corrected to "no finished plan". Which parts belong, where in the bible, and who sees the artifact are still to be settled. The parts reviewed one at a time, starting with the load-bearing walls and the cornerstone on why there are two worlds (S131 onward). Cornerstone 1 locked and reordered (S181, S182); Cornerstone 2 under review row by row from 2026-12-10 (S183 onward), with the back-story of the sleepers, the three generations of the Gimbal and the orb (S184 to S197) | In progress |
 ---
 
 ### Discovery backlog (open topics awaiting sessions)
@@ -79,9 +80,9 @@ Exploratory outputs from non-session conversations. Not decisions; not statement
 | Overfunctioning and the drama triangle (Part 2, Candidate T) | 2026-10-21 | Seven candidates: the Whisp never does what the FIM could do, never rescues or persecutes; one's own stance, the dance, the triangles across the three perspectives; cord healing that strengthens and never replaces; the inner triangle; role switches in stories. Research in the Kegan and thinkers reports, addenda of 2026-10-15 | not ruled; logged at Stefan's word. Rides with rows 3, 5, 10 and 11 |
 | A signal from inside the dream (Part 2, Candidate U) | 2026-10-21 | Three deep-bible candidates for the older mythology from Keith Hearne's 1975 proof of lucid dreaming: the first signal out of a dream, the cue device before the Gimbal, and dialogue across the boundary. Research in the parallel-worlds report, addendum of 2026-10-21, beside a note on Matt Haig's *The Midnight Train* (no candidate) | not ruled; logged at Stefan's word. Rides with row 12 |
 | Parfit: connectedness (Part 2, Candidate V) | 2026-11-04 | Three candidates from Derek Parfit's Relation R, asked about by Stefan: the Whisp's filling as connectedness growing, Mara's release loosening a connection while continuity holds, and the past as linked, not binding. The research supplements entry 2 of `research--growth--thinkers-and-models-behind-the-whisp.md`, in its addendum of 2026-11-04 | not ruled; written at Stefan's word. Rides with rows 5 and 7 |
-| Pushed from behind, reached from ahead (Part 2, Candidate X) | 2026-12-04 | A backdrop cornerstone from the backdrop lab's first cornerstone session, on Stefan's seed "why there are two worlds": Marath is the future the past makes when it is carried forward unseen, Nalome the future that reaches back. From the inspiration library's I0034, I0204 and I0026 | not ruled; kept by Stefan, one of five proposals, and made concrete the same day from his rulings on X1 to X5 (AI let run free by short-termism in Marath, experiment in Nalome, the race as a pattern, the beyond kept unexplored). Rides with row 12 of the discovery queue |
-| The taken: Marath's people and the watch (Part 2, Candidate Y) | 2026-12-04 | The backdrop lab's second cornerstone, from Stefan's seed that Marath has people too: a second wave of the old experiments in the 1900s took people whose minds are stuck in Marath while their bodies stay in the Ordinary World; they fight to get home, FIMs can help them together, the taking was stopped and is held at watch posts, the one guarded thing, kept by a collective of FIMs; Mara can never take a FIM. From I0206, I0073 and I0024 | not ruled as a whole; most rows ruled by Stefan in conversation; open: which watch posts and which acts, and Claude's reading of the "officially" stopped facilities. Rides with rows 12 and 3 of the discovery queue |
-| Same tool, different teachers (Part 2, Candidate Z) | 2026-12-06 | The backdrop lab's third cornerstone, on Stefan's seed "AI forward in time": there is one kind of AI and it becomes what it learns from people; in Marath it learned the race and chooses for people, in Nalome it learned care and leaves the choice to them. From I0109, I0189 and I0002, with I0153 and I0188 for the test "who chooses?" | not ruled as a whole; chosen by Stefan out of three readings; the row on the AI in the Gimbal removed at his word (2026-12-06). Rides with rows 12 and 5 of the discovery queue |
+| Why there are two worlds (Part 2, Cornerstone 1, first Candidate X and named "Pushed from behind, reached from ahead") | 2026-12-04 | A backdrop cornerstone from the backdrop lab's first cornerstone session, on Stefan's seed "why there are two worlds": Marath is the future the past makes when it is carried forward unseen, Nalome the future that reaches back. From the inspiration library's I0034, I0204 and I0026 | not ruled; kept by Stefan, one of five proposals, and made concrete the same day from his rulings on X1 to X5 (AI let run free by short-termism in Marath, experiment in Nalome, the race as a pattern, the beyond kept unexplored). Rides with row 12 of the discovery queue |
+| The taken: Marath's people and the watch (Part 2, Cornerstone 2, first Candidate Y) | 2026-12-04 | The backdrop lab's second cornerstone, from Stefan's seed that Marath has people too: a second wave of the old experiments in the 1900s took people whose minds are stuck in Marath while their bodies stay in the Ordinary World; they fight to get home, FIMs can help them together, the taking was stopped and is held at watch posts, the one guarded thing, kept by a collective of FIMs; Mara can never take a FIM. From I0206, I0073 and I0024 | not ruled as a whole; most rows ruled by Stefan in conversation; open: which watch posts and which acts, and Claude's reading of the "officially" stopped facilities. Rides with rows 12 and 3 of the discovery queue |
+| Same tool, different teachers (Part 2, Cornerstone 3, first Candidate Z) | 2026-12-06 | The backdrop lab's third cornerstone, on Stefan's seed "AI forward in time": there is one kind of AI and it becomes what it learns from people; in Marath it learned the race and chooses for people, in Nalome it learned care and leaves the choice to them. From I0109, I0189 and I0002, with I0153 and I0188 for the test "who chooses?" | not ruled as a whole; chosen by Stefan out of three readings; the row on the AI in the Gimbal removed at his word (2026-12-06). Rides with rows 12 and 5 of the discovery queue |
 
 ---
 
@@ -1297,103 +1298,150 @@ Nothing here is truth. The handover calls its ten rulings "locked"; they are loc
 
 ---
 
-### Candidate X — Pushed from behind, reached from ahead: why there are two worlds (2026-12-04; candidate material, not locked)
+### Cornerstone 1 — Why there are two worlds (Candidate X; 2026-12-04; renamed 2026-12-09; locked by Stefan 2026-12-10)
 
-**Date:** 2026-12-04 (proposed in the backdrop lab session of 2026-12-03)
-**Revised:** 2026-12-04, the same day, after Stefan's rulings on concrete readings (X1 to X5), under the rubric's new rule that every truth sentence carries concrete examples (R1, ruled 2026-12-04). Where a reading is Claude's recommendation and not yet ruled by Stefan, it says so.
-**Revised again:** 2026-12-07, with Stefan's rulings of 2026-12-06 in the backdrop lab: what makes Marath, and Marath's far side as the place where the problems have broken through (X-3); "repetition" parked as too vague (X-6). Carried in at his word of 2026-12-07 ("de två frågorna - ja!").
-**Status:** CANDIDATE MATERIAL -- NOT LOCKED
-**Kind:** A backdrop cornerstone from the backdrop lab's first cornerstone session (`docs/planning/backdrop-lab/`, rubric Step 1). Stefan set the seed, "why there are two worlds"; Claude proposed five cornerstones, each combining ideas from the inspiration library, checked them against the gates and scored them; Stefan kept this one ("Jag tycker hörnsten 2 var intressant. Låt oss behålla den som kandidat.", 2026-12-04). Deep-bible tier.
-**Relates to:** the bible's §2.4 (the two worlds), §2.5 (the reaches), §2.6 (time and the continuum), §3.2 (Mara), §3.6 (NPCs), §5.1 (constant change: experiment, look honestly, retire what did not), §5.7 (the backdrop: AI, the race, the two poles, Mara scaling); Open W-03, W-04, W-05, W-08, W-10, W-17, B-07, B-13, B-19, S-11, S-12, S-13; the inspiration library's I0034 ([`inspiration/idea--hauntology.md`](inspiration/idea--hauntology.md)), I0204 ([`inspiration/tv--bodies-2023.md`](inspiration/tv--bodies-2023.md)) and I0026 ([`inspiration/tv--the-tatami-galaxy-2010.md`](inspiration/tv--the-tatami-galaxy-2010.md)); the lab's rubric, [`../planning/backdrop-lab/rubric--backdrop-combinations.md`](../planning/backdrop-lab/rubric--backdrop-combinations.md). Queue row 12 (the mythology: S-12, S-13, W-10) is the natural session for it; rows X-7 and X-9 also bear on row 2 (Fundamentals I).
+**Date:** 2026-12-04; reviewed row by row with Stefan on 2026-12-09 and 2026-12-10 (Session 10, S131 to S180); locked on 2026-12-10 (S181).
+**Status:** LOCKED BY STEFAN, 2026-12-10 (S181) -- waiting to be baked into the bible with the FringeIsland Universe blueprint; its fixed points are still to be marked
+**Kind:** A cornerstone of the FringeIsland Universe blueprint, first proposed in the backdrop lab (`docs/planning/backdrop-lab/`). Seed (Stefan): "why there are two worlds".
+**Relates to:** the bible's §2.4 and §2.5 (the two worlds and their reaches), §2.6 (time and the continuum), §3.1 (the Whisp), §3.2 (Mara), §5.7 (the backdrop); Cornerstones 2 and 3; Candidate AA; the chronicles.
 
-Nothing here is truth. A row enters the bible only when Stefan explicitly decides so in a session; its fixed-point candidates then go to S-12 (the rubric's "Where results go"). Step 2 of the lab, the story, is parked: nothing here plots one.
+Its rows are settled. They enter the bible when the blueprint is baked in at the close of a session; until then the bible does not hold them. Which sentences are fixed points is Stefan's to mark (S-12); the candidates are listed below. Step 2 of the lab, the story, is parked: nothing here plots one.
 
-**The ideas, and what is taken from each.**
+**The ideas it rests on** *(agreed by Stefan, 2026-12-09, S164)*.
 
-- **I0034, hauntology (in Mark Fisher's sense):** a future presses on the present as a possibility before it happens, and a present that keeps recycling its past is a cancelled future. The sign is turned: here nothing is lost, and both futures stay possible. *Left behind:* the word, Derrida's argument, the politics, the mood of mourning.
-- **I0204, Bodies (2023):** a dark future grown from one person's unhealed wound; an older self reaching back, and a younger self who then chooses by himself. *Left behind:* the street, the four eras, the cult and its motto, the bomb, the erasing of the self, and the older self's pleading for one answer (the Whisp never steers).
-- **I0026, The Tatami Galaxy (2010):** every new start ends in the same place, because the one thing carried into each start is unchanged. *Left behind:* the room, the clubs, the characters, the clock winding back.
+The cornerstone began from three ideas in the inspiration library. After the review of 2026-12-09 little of them remains, and it rests mostly on research:
+
+- **Immunity to change (Robert Kegan and Lisa Lahey), the bible's own substrate:** Mara as a protection that keeps a person the same, and choosing well as choosing while seeing what holds one (1.2, 1.4).
+- **The Dark Triad and the dark core of personality** (addendum of 2026-12-09): one can choose only for one's own sake and know it (1.2).
+- **Quantum change, posttraumatic growth, and Scrooge** (addendum of 2026-12-09): how one who chooses only for his own sake can still change (1.5).
+- **The mean inner voice: Ethan Kross, Paul Gilbert, Kristin Neff** (entry 26 and addendum of 2026-12-09): Mara can be harsh, protective in origin and cruel in how it feels (1.4).
+- **Thresholds and tipping points: Mark Granovetter, Damon Centola** (addendum of 2026-12-09): one act fades; many pass a threshold and it snowballs (1.6).
+- **From the library, what survives:** from I0034, hauntology, the thought that a possible future presses on the present before it happens (1.1). I0204, *Bodies*, and I0026, *The Tatami Galaxy*, no longer carry any row; what they gave (a self reaching back; the same start ending in the same place) is either canon already or parked with "repetition".
+- *Ruled by Stefan, 2026-12-09 (S164):* research counts as a source on equal footing with the library's ideas; the rubric's field "The ideas" changes accordingly (for Claude Code).
 
 **The truth, as the sentences it would become, with their concrete examples.**
 
-**X-1. Two directions.** A future can be made from two directions. It can be pushed out of the past: what has had people, carried forward unseen and repeated in every new setting. Or it can reach back from ahead: a self that has already grown, calling the present toward it. *Fit:* new; gives "the future that reaches back" (§5.7) its counterpart.
+**1.1 Marath and Nalome are the two futures.** Marath is the future where most people do not choose, choose without knowing why, or choose only for their own sake, and where today's problems have broken through in full. Nalome is the future where more and more people choose knowingly, with others in mind, and where the problems were turned. On each world's near side, signs of that future show over today's places; on its far side, that future has come. Both are possible, and neither is fixed. What they look like, each chronicle shows. *Ruled by Stefan, 2026-12-09 (Session 10, S150 to S152): rows 3 and 4 merged into one row at a higher level, without pictures.*
+- **A chronicle of the earth and the climate:** in Marath, heat has destroyed large parts of the earth, and people have taken refuge underground, in the mountains or under the sea (Stefan's example). In Nalome, people turned it in time.
+- **A chronicle of voices and truth:** in Marath, no one can tell a real voice from a fake one. In Nalome, every message can be traced to its source.
 
-**X-2. Mara and the Whisp in time.** Mara is the push from behind, full of what experience wrote. The Whisp is the reach from ahead, the FIM's own future, whole self. *Fit:* canon in a new pairing; not all of Mara is the past, since it also guards something in the present, the competing commitment.
-- *Concrete (ruled X2, as a candidate for the Whisp's specification, B-13, and for the encounter, B-07):* where Mara's voice is heard, it speaks of what has been, in *always*, *never* and *last time* ("Last time it went wrong." "You're not the kind of person who …"). The Whisp asks from what has not happened yet ("What would you like to be able to say about this in a year?"), and the question has no preferred answer. Mara's hidden rules are absolute in form, as Big Assumptions are in Immunity to Change.
+*Notes to 1.1.* The chronicles (named so by Stefan on 2026-12-10, first called story scenarios) are worked out in the tab "Chronicles" of the sheet *P3 Dystopia – alla avsnitt, Marath och Nalome* (https://claude.ai/artifact/TkUADwKEi1CxjmwBmXQt7n), each with today's Ordinary World and both worlds' near and far sides, and each waiting for Stefan's ruling. The problems are the real ones, told by the bible's rule for real problems (§5.6). *Moved:* Marath's people to Cornerstone 2 (Candidate Y), row Y-3; the AI that people used without responsibility and let run free, to Cornerstone 3 (Candidate Z) and the bible's §5.7; the pictures of Marath (overgrown roads, buildings without windows, androids) to the chronicles, while the bible's own picture of Marath's near side (§2.4) stays where it is. *Held for review:* what Nalome shows, curiosity and experiment and no finished plan (ruled 2026-12-04), and that Nalome's near side holds only what FIMs have placed and never proposes anything; these may be rules for the fourth way rather than pictures. The sentence on the near and far sides was proposed by Claude and confirmed by Stefan (S152).
 
-**X-3. Marath, the future made of the past.** Marath is where the push leads. Nobody maintains what people built for people: the roads are overgrown and the houses stand empty. What is new is built for machines: buildings without windows, with doors for machines and none for people, and androids guarding roads that no person walks. This is what short-termism builds: people grabbing what they can here and now, using AI without responsibility and letting it run free until it takes over, so that people have wrecked it for themselves. No one had to want it; it was enough that no one stopped it. Whoever stops and looks sees the same things recur: the same sign at every crossing, the same words in every scrawl, a path that leads back to where it began. *Fit:* a mechanism for "Marath is the dark future as a place in time" and for §5.7's dark future, "short-term greed lets the race run loose and ends in catastrophe"; the cause stays human. *Ruled X1* (Stefan's correction of 2026-12-04: Marath and Mara are driven by short-termism, AI used irresponsibly and let run free until it takes over).
-- *Marath's people (Stefan, 2026-12-04):* Marath has NPCs too: people stuck there after the old experiments, perhaps more of them than the fragments say, and perhaps people taken there by those who carried the experiments on with AI. Claude's suggestion that Marath has no people of its own is set aside. Which reading holds is open; a candidate for W-04, B-19 and S-13.
-- *Images chosen not to date the world:* "buildings without windows", not server halls or any product of today (S-11).
-- *What makes Marath* (ruled by Stefan, 2026-12-06): a few grab what they can, the many step aside, and everyone waits for someone else to act. The three hang together, and together they point at how things have worked, and work, in many places in humanity today. In the sheet of problem areas below, each area shows the three at work in its own way.
-- *Marath's far side, where the problems have broken through* (Stefan, 2026-12-06): in Marath's future everything has gone wrong. What can be sensed today in the Ordinary World has already happened there, in full; in his examples, the climate has passed its tipping points, and no one knows any longer what is real, because anything can be faked. The problems are the real ones humanity faces, told honestly by the bible's rule for real problems (Session 08, S124–S125). They are worked out as ten problem areas drawn from the Sveriges Radio podcast P3 Dystopia, each with the Ordinary World of today, Marath's near and far side, and Nalome's near and far side, in the tab "Story scenarios" (Stefan's name for them from 2026-12-07; the tab was first called "Områden") of the sheet *P3 Dystopia – alla avsnitt, Marath och Nalome* (https://claude.ai/artifact/TkUADwKEi1CxjmwBmXQt7n). Each area waits for Stefan's ruling. His examples, 1.5 °C and the Gulf Stream, were examples only: the work builds from the sheet's scenarios.
+**1.2 How people's choices decide the future.** A person's future is always decided, also when she does not choose. There are four ways:
+1. *Not choosing.* She does not choose. It becomes whatever it happens to become: she does as she always has, others decide for her, and circumstances decide the rest.
+2. *Choosing without knowing why.* She chooses, but does not know why. Her own fear decides, or an old rule she follows without knowing it.
+3. *Choosing only for one's own sake.* He chooses and knows why, but only for himself, here and now, at others' cost.
+4. *Choosing knowingly, with others in mind.* She chooses, knows why, and chooses with others and the long term in mind.
 
-**X-4. Nalome, the future that reaches back.** Nalome is where the reach leads: the world that grows when people choose consciously, seeing what holds them, and act long-term and responsibly, with AI living alongside people and helping them forward. On the near side it lies over today's places, cared for; the only things there that are not in the Ordinary World are what FIMs themselves have placed (their seeds, the layer of their own dreams), and the world never proposes anything. On the far side it lies further toward the good pole: the village, the Tree and the homes, a world people want to belong to. What Nalome shows is curiosity and experiment, not a finished answer: gardens where new crops are being tried, workshops full of half-made things, one bridge built three ways side by side. What did not work is left to stand or to grow over; nothing is destroyed, and no attempt counts as a failure. Nalome never shows how one should live: no political system, no blueprint, no right way. "Further toward the good pole" is a distance along the continuum, not a year (W-10 stays open). *Fit:* a mechanism for "Nalome is the good future as a place in time"; sits with "Nalome is revived Marath" and with §5.1's "constant change is the steady state". *Ruled X4* (Stefan, 2026-12-04: what Nalome shows is curiosity and experiment, which take us much further than sitting still and pondering).
+Not choosing, choosing without knowing why, and choosing only for one's own sake lead toward Marath. In the first two it is Mara, the inner voice one obeys without knowing it, that decides; when one chooses only for one's own sake, it is the person himself. Only choosing knowingly, with others in mind, leads toward Nalome. The Whisp helps a person see why she chooses as she does, and never chooses for her. This holds for one person, between two people, and in a group or a society. *Ruled by Stefan, 2026-12-09 (Session 10, S131 to S141).*
+- **Not choosing:** he took the first job offered twenty years ago and has never asked himself whether he wants something else.
+- **Choosing without knowing why:** she says no every time her children ask her to sing. The no comes from being laughed at when she was twelve, and she does not know it.
+- **Choosing only for one's own sake:** a factory owner knows the emissions are killing the stream downstream, and carries on because it pays him.
+- **Choosing knowingly, with others in mind:** another factory owner knows the same, and changes the process although it costs him, because the stream is the neighbours' too.
+- **Between two people:** two siblings have the same quarrel every Christmas, not choosing or choosing without knowing why; one of them asks, "How do we want Christmas to be next year?", choosing knowingly, with the other in mind.
+- **In a society:** the street lamps burn all night on an empty street because no one has asked why, which is not choosing; the neighbours ask, find no reason, and switch them off together, which is choosing knowingly, with others in mind.
 
-**X-5. Why two.** That is why there are two worlds: time pulls from both ends, and a person, or a whole people, is always pushed by one and reached for by the other. In Marath the same thing is done again; in Nalome something new is tried. *Fit:* new; the answer to the seed.
+*Notes to 1.2.* Knowing why is needed for Nalome, but not enough: a greater capacity to see is not a guarantee of good values (§5.7). Personality research describes people who choose only for their own sake, knowingly, as the Dark Triad (addendum of 2026-12-09 in [`research--growth--thinkers-and-models-behind-the-whisp.md`](research--growth--thinkers-and-models-behind-the-whisp.md)); the universe never applies it to a FIM, never measures it, and never uses it as a label. Rest is Mara's when it is avoidance that never ends, and the Whisp's when it is chosen knowingly (§3.2); no one is labelled passive.
 
-**X-6. The race.** At the size of a civilisation the push is the race, a society's hidden commitment carried forward. In Marath it shows as things that keep going because the thing beside them keeps going, with no one steering, and each of them causes a wound in Nalome. The dark future needs no one to send it; it comes by repetition. The good future has to be reached for. *Fit:* deepens "Mara scales" and the race as a collective immunity to change; keeps "every wound in Nalome has a cause in Marath". *Ruled X3:* the cornerstone fixes the pattern, not an object; Tellers and Creators may add to the examples.
-- *Examples, an open list (the cause in Marath, the wound in Nalome):*
-  - **The light** (Stefan's choice): it is never switched off, because nothing else is switched off. In Nalome the night flowers stop opening.
-  - **The drills** (already canon): they drill because the neighbour drills. In Nalome a patch eats the flowers.
-  - **The wall:** it is built higher because the neighbour's wall is higher. In Nalome a garden falls into shadow and stops growing.
-  - **The factory:** it makes what no one uses, because the factory beside it does. In Nalome a stream turns grey.
-- *When a FIM stops one such thing* (ruled by Stefan, 2026-12-04): the stop spreads to the things beside it, with less force the further it goes, and then it ends. With the light: the lamp a FIM switches off goes dark; the lamp beside it flickers and goes out; the next one only dims; the one after burns on. In Nalome the night flowers open again at the first spot and slowly at the next, and the night flower next in line does not have the strength to open. The race weakens when someone steps out, but one act reaches only so far.
-- *To be specified* (Stefan, 2026-12-06): "repetition" is too vague an account of what keeps the dark future alive and of how it loses ground; it must be specified better before it can carry a ruling. Parked. It touches this row's "it comes by repetition", X-5's second sentence, the third fixed-point candidate, and the condition "a FIM's rest is not repetition".
+**1.3 The ways of choosing are not kinds of people.** No one always chooses in the same way. The same person, the same pair and the same society choose in different ways in different parts of life, and so the world always lies somewhere between Marath and Nalome. Both are possible, and neither is fixed. *Ruled by Stefan, 2026-12-09 (Session 10, S159 to S160): the row guards against reading the ways of choosing as kinds of people; "push", "reach" and "switch" are dropped.*
+- She knows why she says no to working overtime, but does not know why she says no to singing.
+- A company thinks long-term about its employees, but short-term about its waste.
 
-**X-7. The beyond.** Nalome's beyond stays mysterious and unexplored. The further out a FIM goes on Nalome's far side, the wilder the ground; where the beyond begins there is no known way and no name, and no one in the world knows how to get there or why. The reason, that it is the future not yet lived, is in the deep bible only. Marath's beyond, Mara at full strength, is the past at its full weight. *Fit:* an in-world reason for "kept unmapped on purpose" (§2.5); how the beyond is reached stays unknown, as the canon has it, and it names nothing (W-08). *Ruled X5* (Stefan, 2026-12-04: the beyond should stay mysterious and unexplored).
+*Notes to 1.3.* The bible's own form: the future is a continuum, with no single switch between doom and paradise (§2.6, §5.7).
 
-**X-8. The continuum.** The continuum holds. There is no switch: every moment carries some push and some reach, and a place in time is possible, never fixed. *Fit:* canon, kept as the cornerstone's guard.
+**1.4 Mara holds back; the Whisp helps people see.** Mara is the person's own inner voice. It tries to keep everything in balance. A change upsets the balance, so Mara treats every change as a possible danger, even one that is good for the person. Mara holds back with alarms, routines, words such as "always", "never" and "it has always been this way", and rules about who one is. It can also be mean, and speak to a person as she would never speak to a friend. That too often comes from trying to protect, which is why Mara is hard to see. Mara does not tell a danger that exists now from one that existed long ago.
 
-**X-9. Exploring the far side.** Past the village and the homes, Nalome's far side is uncharted at first. It is filled in as FIMs explore it: paths show for everyone, and what belongs to a FIM's own dreams shows only along their lines. The map shows paths, never who walked them or how many. Exploring is voluntary, and whoever stays home is not behind. *Fit:* builds on the canon's "uncharted reaches past them, where the ground grows wilder"; exploring them is reaching for the good future. No map of the far side exists in the canon today (the Gimbal's map shows the near side), so this is a candidate for W-05 and W-17. *Status:* the idea is Stefan's (2026-12-04, "one of the FIM's challenges is to explore this part of Nalome's far side"); the shared-and-own form ruled by Stefan the same day.
+The Whisp is the FIM's own possible future self. It never judges the person, and says what it sees. It asks about what has not happened yet, and the question has no right answer. It helps the FIM see why she chooses as she does, and never chooses for her.
 
-**What it explains.** The mechanism behind "the two worlds are the two poles of the future's continuum"; what each world looks like and why (decay and machines' buildings in Marath, experiment in Nalome); why Mara and the Whisp are a pair in time; the race made visible as a pattern with wounds; why Nalome's beyond is unmapped; and why the dark future needs no villain. It does not touch the Shimmer, the portals or the Tree.
+When the FIM tests it and what Mara predicted does not happen, Mara loses its power. Where the danger is real, Mara is right, and the FIM keeps that knowledge. This holds for one person, for a shared rule between two people, and for a group's (§3.2). *Ruled by Stefan, 2026-12-09 (Session 10, S144 to S148).*
+- **An alarm:** "They will laugh at you."
+- **A routine:** he orders the same dish every time, so as not to risk disliking something new.
+- **Absolute words:** "Last time it went wrong." "It has always been like this here."
+- **A rule about who one is:** "You're not the kind of person who sings."
+- **Mara being mean:** "Who do you think you are?" "You always mess it up."
+- **The Whisp's question:** "What would you like to be able to say about this in a year?"
+- **A shared rule between two people:** "We never argue, so we never say what matters."
+- **A group's rule:** "That's not how we do things here."
 
-**Open questions touched**, each with the candidate answer it implies.
+*Notes to 1.4.* That the Whisp is the FIM's own possible future self is the deep backdrop: it is never told in the experience, and a FIM discovers it as their Whisp fills (§5.7, §5.9). Research: Ethan Kross (entry 26), and Paul Gilbert and Kristin Neff (addendum of 2026-12-09), in [`research--growth--thinkers-and-models-behind-the-whisp.md`](research--growth--thinkers-and-models-behind-the-whisp.md).
 
-- **W-03:** yes, Marath has a collective layer, made of what a community carries forward unseen.
-- **W-04, B-19, S-13:** Marath has NPCs too, people stuck there after the old experiments (Stefan); which reading holds is open.
-- **W-05, W-17:** the far side's uncharted reaches are mapped as FIMs explore them (X-9).
-- **W-08:** a meaning for the beyond, not a name. The name stays Stefan's.
-- **B-07, B-13:** Mara speaks of what has been; the Whisp asks from what has not happened yet (X-2).
-- **S-11:** breadcrumbs pointing at Marath are made of repetition and of images that date nothing.
-- **S-13:** the concealed cosmology, a future power sending the Whisp as an unwitting instrument, is not needed: the dark future has no sender.
-- **W-10:** bears on it and settles nothing. It says which way each world faces in time, not how time is travelled.
+**1.5 How strongly the ways of choosing lead toward Marath.** Not choosing, choosing without knowing why, and choosing only for one's own sake all lead toward Marath, but with different strength. It depends on what is asked.
+- **How much does one single person affect it?** The one who chooses only for himself affects it most; the one who chooses without knowing why, less; the one who does not choose, least.
+- **How much do all who choose the same way affect it, together?** The other way round. Those who do not choose are the most, and the few who choose only for themselves can steer only because the many let them.
+- **How can it change?** The one who does not choose changes it by beginning to choose. The one who chooses without knowing why changes it by seeing why, which is what the Whisp helps with. The one who chooses only for himself does not change by seeing, since he already sees. He can change in two ways: when others stop letting him decide for them, or when something happens to him that changes what matters to him, such as a loss, a meeting with those who pay the price, or an event that shakes him. To see is not the same as to care. *Example:* the factory owner goes down to the stream for the first time in twenty years and meets the neighbours who can no longer swim there. Afterwards he does not only know what the emissions do; it matters to him.
+  *Known from:* Scrooge in Charles Dickens's *A Christmas Carol* (1843), who knows what he does and changes in one night because what matters to him changes.
+- **Stefan's three drivers of Marath (ruled 2026-12-06) in these terms:** the many who step aside and the all who wait do not choose; the few who grab choose without knowing why, or only for their own sake.
 
-**Fixed-point candidates (for S-12).** "Marath is the future the past makes when it is carried forward unseen; Nalome is the future that reaches back." "The dark future has no sender." "In Marath the same thing is done again; in Nalome something new is tried."
+Strength here is the effect on the world, never a measure of a person's worth, and no one is labelled. The universe never brings a crisis on a FIM to change them; a story may put the Whisp in a hard place, never press the person with fear or guilt (§5.3). *Ruled by Stefan, 2026-12-09 (Session 10, S141 to S142): Option 1, kept apart from 1.2 so that each row reads on its own; the headings are questions; a change of values through an event is a second way out of choosing only for one's own sake.*
 
-**Where it lives in time.** Across past, present and future by its nature; each world faces one way along the continuum.
+**1.6 Change spreads when enough people join.** When many do the same thing, each goes on because the others do. No one wants to be the first to do differently, for fear of falling behind or standing out.
 
-**Conditions any wording must keep** (from the gates and the rulings).
+Doing differently can mean stopping something, starting something new, or doing the same thing another way.
 
-- *Never a whip (G2):* the push is collective and unseen. A FIM's rest is not repetition, nothing counts down, and the dark future stays a stake.
-- *The past is not the enemy:* the transfer keeps the knowledge while Mara's authority empties.
-- *Not AI against no AI:* AI lives in Nalome too. The difference between the worlds is whether people choose long-term and responsibly, so neither world reads as "AI is evil".
-- *The Whisp does not carry the backdrop's message:* it has no preferred answer, about AI or anything else, and never recruits (§5.7). AI running loose is backdrop, never a Whisp line.
-- *Nothing dates the world:* breadcrumbs never name AGI, real companies, products or today's debate (S-11).
+When one person does differently, it affects those nearest. The effect grows weaker the further it reaches, and then it ends. But when enough people do differently, a threshold is passed, and from there the change spreads by itself, like a snowball. It works both ways: a race can also grow like a snowball as more join it. *Ruled by Stefan, 2026-12-09 (Session 10, S154 to S157): concrete, readable without the discussion, with examples from everyday life and no pictures of Marath or Nalome; the fading of one act (ruled 2026-12-04) and the snowball of many; doing differently, not only stopping.*
+- **Stopping:** a colleague starts going home at five instead of staying late.
+- **Starting:** a neighbour starts cycling to work, and a year later half the street does.
+- **Changing:** a factory owner switches to a cleaner process, and his suppliers do the same.
+- **The race:** everyone in the office stays late, because no one wants to be first to go home. Parents buy a phone for their nine-year-old, because everyone in the class has one. Companies release new AI ever faster, because their competitors do.
+- **The snowball:** when about one in four in the office goes home at five, the office's rule flips, and the rest follow.
 
-**Risks.** Misread, it says "do nothing and the doom comes". It could cast the past as the enemy. It is neat enough to harden into a rule a Teller over-uses ("Mara is the past"). The AI takeover can read as a sermon or tie the world to one decade unless the conditions above hold. Bodies carries real-world violence, prejudice and a real war; none of it crosses.
+*Notes to 1.6.* The canon's own form of this is the race as a collective immunity to change (§5.7). Research: threshold models (Granovetter) and the tipping-point experiment (Centola and colleagues), addendum of 2026-12-09 in [`research--growth--thinkers-and-models-behind-the-whisp.md`](research--growth--thinkers-and-models-behind-the-whisp.md). *Moved:* the lamp and the night flowers (ruled 2026-12-04), the drills, the wall and the factory, as pictures of the two worlds, to the chronicles and to Cornerstone 2, whose dark lamps use the lamp. *Still parked:* what keeps the dark future alive and how it loses ground ("repetition" too vague, Stefan, 2026-12-06).
 
-**Relations.** Proposed in the same session and not kept: *The laid floor* (one dark ground, Nalome a floor laid on it and kept by renewal; I0059, I0045, I0025) and *What is made without knowing* (Nalome made knowingly, Marath unknowingly; I0021, I0044, I0040), which this cornerstone would strengthen; *The door that answers both ways* (I0157, I0041, I0075), neutral to it; and *The world that does not look* (I0030, I0179, I0020). As a candidate it rules out S-13's concealed cosmology. A set needs three to seven cornerstones; in the session's comparison the most economical set around this one added *The laid floor* and *What is made without knowing*, each with one job: time here, renewal in the first, who makes in the second.
+*Former numbering.* The rows were first numbered X-1 to X-9, and on 2026-12-09 to 2026-12-10 numbered 1.1 to 1.6 in another order. Since 2026-12-10 (S182) the answer comes first: X-3 (with X-4 merged into it) is now 1.1, X-1 is 1.2, X-8 is 1.3, X-2 is 1.4, X-1b is 1.5 and X-6 is 1.6. X-5 and X-7 were struck, and X-9 moved to Candidate AA, on 2026-12-09 (Session 10, S151 to S162). Part 3 keeps the numbers as they were written.
 
-**Gates and scores** (rubric Step 1 as it stood on 2026-12-03, before R1 to R3; scored by Claude as proposer in the hand session; advice only, the ruling is Stefan's). The revision above has not been re-scored: under the revised rubric it should be re-checked against G8 and re-scored on the new K3 by a judge that did not write it.
+**What it explains** *(Claude's, from the settled rows)*. Why there are two worlds: people's choices, one person's, two people's and a society's, lead two ways, and the two worlds are the two futures (1.1, 1.2). Why the same person can choose both ways (1.3). What Mara is and what the Whisp does (1.4). Why a few can steer many, and how a change fades or snowballs (1.5, 1.6). It does not say what the worlds look like (the chronicles'), how time is travelled, or anything of the Shimmer, the portals or the Tree.
 
-- G1 canon: pass. Fits §5.7 and §2.6, and adds no second crossing in time.
-- G2 never a whip: pass, with the condition above.
-- G3 candidates only: pass. W-10 untouched; S-13 offered, not settled.
-- G7 translated, not copied: pass.
-- K1 carrying power, 5 (weight 3): past, present and future in one shape, tones from a tragic repeat to hope, personal and civilisational at once.
-- K2 explanatory power, 4 (weight 2): why two worlds, Marath's look, Mara and the Whisp in time, the race, the beyond; silent on the Shimmer, portals and the Tree.
-- K3 fit, 4 (weight 2): fits canon and would make the two neighbours above truer, but stands without them.
-- K4 depth in the myth, 5 (weight 2): gives Mara the matching half of the backdrop; the Whisp reaches back from ahead, Mara pushes from behind.
-- K5 freshness, 4 (weight 1): "a future made of the past" is in neither the canon nor any one source.
-- **Weighted total: 45 of 50**, the highest of the five (the others scored 40, 39, 31 and 30).
+**Open questions it touches** *(Claude's, from the settled rows)*, each with the candidate answer it implies.
+
+- **B-07, B-13** (the encounter with Mara; the Whisp's dialogue): Mara holds back with alarms, routines, absolute words, rules about who one is, and a mean voice; the Whisp asks about what has not happened yet, with no right answer (1.4).
+- **W-03** (a collective layer in Marath): yes; a group's shared rules and its races (1.4, 1.6).
+- **B-20** (where naming ends and labelling begins): the ways of choosing are never said of a person (1.3).
+- **S-13** (a concealed power sending the Whisp): not needed; the dark future comes from people's choices.
+- **W-10** (how time is travelled): untouched.
+
+**Fixed-point candidates (for S-12)** *(Claude's, from the settled rows)*.
+
+- "Marath is the future where people do not choose, choose without knowing why, or choose only for their own sake; Nalome is the future where people choose knowingly, with others in mind."
+- "The dark future has no sender: it comes from people's choices."
+- "Mara protects by keeping a person the same, and loses its power when what it predicted does not happen."
+- "The ways of choosing are not kinds of people."
+
+**Where it lives in time** *(Claude's, from the settled rows)*. Across past, present and future: the choices are made now, and Marath and Nalome are where they lead. Both futures are possible, and neither is fixed. It says nothing of how time is travelled (W-10).
+
+**Conditions any wording must keep** *(Claude's, from the settled rows)*.
+
+- *Never a whip:* no FIM is told that the world's future depends on them; the snowball is a hope, never a duty; nothing counts down.
+- *No labels:* the ways of choosing are never said of a person, and the Dark Triad is never applied to a FIM.
+- *The Whisp has no preferred answer,* never chooses for the FIM, and never preaches choosing with others in mind.
+- *Mara is not the enemy:* it protects; the aim is that it loses its power, not that it is destroyed.
+- *AI is a tool,* used responsibly or not (Cornerstone 3); neither world reads as "AI is evil".
+- *Real problems told honestly,* the solutions left open, no real war, country or person pointed out, and nothing that ages fast (§5.6).
+- *What the worlds look like* belongs to the chronicles.
+
+**Risks** *(Claude's, from the settled rows)*.
+
+- The ways of choosing can be read as a ranking of people ("he's one who doesn't choose").
+- Choosing with others in mind can read as a moral lesson.
+- The snowball can read as "if you do nothing, nothing changes", and turn into guilt.
+- Choosing only for one's own sake can be used to paint real groups or persons as villains.
+- Mara's mean voice touches real self-criticism and must be met with care.
+
+**Relations** *(Claude's, from the settled rows)*.
+
+- *Needs* no other cornerstone; it stands alone.
+- *Strengthens* Cornerstone 2 (the taken can come home only if the coming future is turned toward Nalome; how is parked) and Cornerstone 3 (the ways of choosing hold for how AI is used).
+- *Gave rise to* Candidate AA (exploring Nalome's far side), moved out on 2026-12-09.
+- *Works with* the chronicles: each holds one problem's past, today and two possible futures.
+- *Rules out* S-13's concealed cosmology, a power that sends the Whisp.
+
+**Gates and scores.** The scores of 2026-12-03 (45 of 50) were for the old version and no longer apply. The new version is to be checked against the gates and scored by a judge that did not write it.
 
 ---
 
-### Candidate Y — The taken: Marath's people and the watch (2026-12-04; candidate material, not locked)
+### Cornerstone 2 — The taken: Marath's people and the watch (Candidate Y; 2026-12-04; candidate material, not locked)
 
 **Date:** 2026-12-04
-**Status:** CANDIDATE MATERIAL -- NOT LOCKED
+**Status:** CANDIDATE MATERIAL -- NOT LOCKED; under review row by row with Stefan since 2026-12-10 (Session 10, S183). Reviewed rows take their new numbers in the order Claude proposed and Stefan followed, adjusted on 2026-12-11 (S185): 2.1 what happened; 2.2 why some got stuck, and a FIM cannot; 2.3 where the bodies are; 2.4 whose side the travellers are on; 2.5 the way home; 2.6 how FIMs help; 2.7 what keeps it from happening again.
 **Revised:** 2026-12-07, with Stefan's statements and rulings of 2026-12-06 in the backdrop lab (Y-7, the way home). Carried in at his word of 2026-12-07 ("de två frågorna - ja!").
 **Kind:** A backdrop cornerstone, the backdrop lab's second, worked out with Stefan in conversation on 2026-12-04 from his own seed while Candidate X was being made concrete (rubric Step 1, with the concrete-examples rule of R1). Built as a cornerstone of its own rather than as a row of Candidate X, on Claude's recommendation, which Stefan did not rule on either way; folding it into X stays possible. Deep-bible tier.
 **Seed (Stefan, 2026-12-04):** "Även Marath kommer ha NPC's dvs. simulerade människor som kanske har 'fastnat' där efter de där experimenten som skedde tidigare?" (Marath will have NPCs too: simulated people who have perhaps got stuck there after the earlier experiments.)
@@ -1409,7 +1457,20 @@ Nothing here is truth. A row enters the bible only when Stefan explicitly decide
 
 **The truth, as the sentences it would become, with their concrete examples.**
 
-**Y-1. The second wave.** The first project lies centuries back, as the bible has it. In the 1900s someone found its fragments and began again, without a Gimbal and without a cord. That second wave took people: their minds went into Marath, and their bodies stayed in the Ordinary World. It was late enough that some of them are still alive. *Status:* ruled by Stefan, 2026-12-04 (a second wave; the first project's date in §5.10 and S116 stays). *Fit:* new; keeps §5.10 whole.
+**2.1 People got stuck in Marath in the 1900s.** *(First Y-1, The second wave.)* Centuries ago, a scientist who studied dreams discovered what is now called lucid dreaming, and later linked it to out-of-body experiences. Early forms of the Gimbal existed already then. The scientist's work was forgotten, or hidden. In the 1900s, someone found it and built on it, the Gimbal too. The aim was to use travellers as spies, and to influence events far beyond their own horizon. Those who ran it chose only for their own sake, here and now, at others' cost. Some travellers got stuck in Marath's far side, where the dark future has already come. The experiments got out of control and opened something dangerous toward Marath, and the project was shut down; no one knows how. Most of those who got stuck lie in coma with their bodies alive, and some of them are still alive today. Some went by their own choice, some were deceived, and some could not choose at all. *Ruled by Stefan: a second wave, 2026-12-04; Marath's far side and the three kinds of travellers, 2026-12-10 (Session 10, S183); the three times, the Gimbal's lineage and the project's purpose, 2026-12-11 (S184, S185).*
+- **By their own choice:** a young researcher at the facility tests the device on herself in 1974, and never wakes up.
+- **Deceived:** a man who has not slept properly for years answers an advertisement for a new sleep treatment. No one tells him what the treatment is.
+- **Unable to choose:** a woman with dementia is taken from her care home to the facility several times in 1996. She never remembers it. The last time, she does not wake up. Her children and grandchildren are alive today.
+
+*Notes to 2.1.* The back-story is Stefan's (S184, S185). The present day belongs to the cornerstone "What has happened" and to §5.10: someone found the research again and extended the old Gimbal with circuits and AI, which made it safe; who is unknown, and clues point to the person having come onto something important and then dropping everything or vanishing; the full answer waits, and the idea of a temporary rollback of the software is held (S186, S187). Those with dementia travelled at the last occasions, which is why many of them have children and grandchildren alive today; they did not remember that they had travelled, once or several times, before they got stuck (S183). Whether some had a clear moment before they got stuck, or before their body died, is held as a seed for the cornerstone on contact across the eras; the real phenomenon, terminal or paradoxical lucidity, is logged in the addendum of 2026-12-10 in [`research--worlds--parallel-worlds.md`](research--worlds--parallel-worlds.md). Real programmes are history and inspiration and are never pointed at or named (S185). Who found the research in the 1900s, someone or something, is open (S185). What happens to a traveller whose body has died is taken up with row 2.3. They are called the sleepers, for all three kinds; what happened to them is said with "held": they were held by their own Mara (Stefan, S189, replacing "the taken" of S188). The care rule on dementia stands under the conditions below (Stefan, S190).
+
+**2.2 Why some got stuck, and a FIM cannot.** *(First Y-6, A FIM cannot be taken; moved up on 2026-12-11.)* The Gimbals of the 1900s held the traveller at the moment between waking and sleep, and from there she went herself. Most travellers passed through that moment quickly, came to Nalome, and always came back. Those prone to sleep paralysis could be held in Marath by their own Mara, and they had no Whisp on a cord to help them see. In our world they sleep; in Marath they are awake. They are called the sleepers. Today's Gimbal works differently: the FIM does not go herself; her Whisp travels. It goes out on a cord from the FIM's own orb, where it lives, while the FIM stays awake in the Ordinary World. Without her orb the Gimbal shows only noise. With it, no inner state decides which world receives a FIM, and a FIM can never get stuck. Mara can damage the cord, and the Whisp then falls back to the last seed. *Ruled by Stefan: a FIM can never be taken, 2026-12-04; the way in and sleep paralysis, 2026-12-11 (S184); safety holds from today's Gimbal on, not before, and the Gimbal is safe for a FIM (S185, S186); the sleepers, held by their own Mara (S189); the orb and the hard link (S192, S195); the three generations of the Gimbal and the difference between them (S196, S197). Proposed by Claude: the row's place and wording.*
+- **Most travellers:** a traveller falls asleep in the facility, is unable to move for a few seconds, and then walks a street she knows, in a light she has never seen. In the morning she wakes in her bed.
+- **One prone to sleep paralysis:** another traveller lies awake and unable to move, feels someone standing in the room, and never gets past it. Her own fear holds her in Marath.
+- **A FIM today:** Mara damages the cord while the FIM's Whisp is out. The Whisp falls back to the last seed, and the FIM is never stuck.
+- **Without the orb:** a friend installs the Gimbal and starts it. Without an orb of his own, it shows only noise.
+
+*Notes to 2.2.* Research: sleep paralysis and lucid dreaming as two states at the edge of REM sleep, the felt presence with fear and the floating with bliss, how common sleep paralysis is, and the night-mare in history and language, in the addendum of 2026-12-11 in [`research--worlds--parallel-worlds.md`](research--worlds--parallel-worlds.md) (S191). Mara's name is the bible's (§3.2), and the felt presence is the Shadow (§3.3). The canon's severance stands (§2.8); what is new is that safety holds from today's Gimbal on.
 
 **Y-2. Where the bodies are.** In two kinds of place: in long-term care in fictional hospitals, as patients in coma whom no one connects with the old work; and in the facilities that were "officially" stopped. *Status:* ruled by Stefan, 2026-12-04; the third place first named, research facilities still keeping travellers alive, is not kept as a place of its own. *Claude's reading, to confirm:* Stefan's quotation marks mean the facilities are stopped on paper only; what still goes on in them is not said.
 - Stefan's example of a way in, a story seed parked for Step 2: a character visits a grandparent in coma and gets a sign that the grandparent is still there, trapped.
@@ -1419,14 +1480,13 @@ Nothing here is truth. A row enters the bible only when Stefan explicitly decide
 **Y-3. Marath's people.** Marath has people of its own: the taken, stuck there while their bodies lie elsewhere. They are not part of Marath's hostility. They fight against the dark future and to find their way home, and home is the Ordinary World, back into their own bodies. They seek contact with FIMs, and perhaps help from Nalome. In the fiction they are what remains of real people; on the platform they are NPCs, authored by Dreamineers and without a Whisp (§3.6). *Status:* ruled by Stefan, 2026-12-04; Claude's earlier suggestion that Marath has no people of its own is set aside.
 - *The dark lamps* (ruled by Stefan, 2026-12-04): in Marath's depths some of the taken keep lamps dark, taking turns, among all the lamps that burn because their neighbours burn (X-6). Where a lamp goes dark, something in Nalome comes into bloom: a sign of goodwill, and at the same time a signal and a call for help. It is a first form of the contact that the cornerstone on contact across the eras takes up.
 - *How contact works across the eras* is a cornerstone still to come (Stefan, 2026-12-04).
+- *More of Marath's people* (Stefan, 2026-12-04; moved here from Candidate X on 2026-12-09): perhaps more were taken than the fragments say, and perhaps people were taken there by those who carried the experiments on with AI. Which reading holds is open (W-04, B-19, S-13).
 
 **Y-4. How they are helped.** Help reaches them through FIMs' seeds: a seed placed in Marath is a point of safety and a patch of Nalome's life, and the taken can gather and rest there. Helping them is one way to matter. It is done best together with other FIMs, because that is where the mattering between people happens; it never replaces mattering to real people, since the relationship and collective perspectives need real people (§4.2). It is voluntary, and whoever stays home is not behind. *Status:* ruled by Stefan, 2026-12-04. "Seed" may turn out to be a figure of speech for something else; that is to be decided later, and as a glossary word it changes only in a session.
 
 **Y-5. The watch posts.** Before the story begins, someone stopped the taking; who and how is Step 2's. What holds the stop is the watch posts (Stefan's word, "vaktposten", 2026-12-04): specific places where a collective of FIMs keeps watch by doing specific things. Which places and which acts are not yet decided. The watch posts are the one thing in the world that is guarded: an open exception to "gardening, not guarding", to be written into that principle when this is baked in. Anyone in the collective can come and go without pressure. No single FIM's rest weakens a post; if one weakens somewhere, that is a stake a Teller writes, never a cost for a FIM who rests. The watch is handed on: those who keep it now show those who come next, and the telling changes a little each time. *Status:* ruled by Stefan, 2026-12-04. How the watch posts work is a cornerstone still to come (Stefan).
 - *If a post lies at a real place on the near side:* going there is never required (the canon's location play), and location sharing stays off unless the FIM turns it on.
 - *One possible answer to "which acts", Claude's, not ruled:* the watch is kept by building the good future at the post. A garden grows there, and those who keep watch plant, build and try new things in it; as long as something new keeps growing, the post holds, because Marath's repetition cannot get through what keeps renewing (X-5).
-
-**Y-6. A FIM cannot be taken.** Mara can damage a Whisp's cord. The Whisp then falls back to the last seed, or starts from the beginning if nothing anchored it, as in the canon's severance. Mara can never take a FIM. The taken could be taken because they went without a Whisp and without a cord. *Status:* ruled by Stefan, 2026-12-04. *Fit:* the canon's severance (§2.8); what is new is Mara as one of the forces that can damage the cord.
 
 **Y-7. The way home.** The taken need help to keep the future from becoming the dystopia they are in, because only by turning the coming future toward Nalome can they come home and be free (Stefan, 2026-12-06). For the taken, the future has happened, but it is not locked. *Status:* the first sentence is Stefan's statement; "the future has happened, but it is not locked" ruled by Stefan, 2026-12-06. *Fit:* sits with §5.7, a place in time is a possible future, never a fixed one; what is new is that the taken live inside that future.
 - *How they come home* is to be investigated (Stefan, 2026-12-06); parked. Claude's three readings, recorded and not ruled: piece by piece (each of the taken is bound to one part of the dark future, a place, a problem area or a lamp, and comes home when that part turns; one stuck in the city where only androids speak comes home when the square in Nalome fills again with signed notes); all at once (no one comes home until the whole future has turned); or one by one through someone (a group of FIMs helps one of the taken home, almost a rescue).
@@ -1454,6 +1514,11 @@ Nothing here is truth. A row enters the bible only when Stefan explicitly decide
 - *Never a FIM:* no FIM can be taken, and nothing suggests otherwise.
 - *Real people first:* helping NPCs never stands in for the relationship and collective perspectives.
 - *Fiction only:* no real agency, country, war, programme or hospital is named or placed, and no real person in coma or care is implied (§5.10, S-10).
+- *Dementia is never explained by Marath (ruled by Stefan, 2026-12-11, S190):* the sleepers had dementia before they travelled, and the travelling never caused it; the universe never suggests that a real person with dementia, in a coma or who has died is in Marath or anywhere else; the sleepers and their families are always fictional characters; and nothing invites a FIM to look for signs in their own relatives.
+- *Sleep paralysis (ruled by Stefan, 2026-12-11, S185):* that a tendency to sleep paralysis led to Marath held only for the travellers without a Whisp on a cord; the universe never says that sleep paralysis in real life leads anywhere; nothing invites anyone to induce it.
+- *The person who extended the Gimbal (ruled by Stefan, 2026-12-11, S186):* whatever happened to the person, the stories never show a FIM vanishing and never invite a FIM to follow.
+- *The rollback (proposed by Claude from Stefan's hard link, for Stefan to confirm, S187, S192, S195):* a FIM's Gimbal never runs without the FIM's own orb, so a FIM never travels without a Whisp; only the person who built the prototype could roll it back to a version from before the hard link.
+- *Real programmes (ruled by Stefan, 2026-12-11, S185):* history and inspiration only; never pointed at or named.
 
 **Risks.** The 1900s sits near real secret programmes with real victims. A hospital story can touch families who have someone in coma. A laboratory that takes people into a dark copy of the world is close to Stranger Things (I0106). A watch that depends on FIMs becomes a whip. Helping NPCs can drift into replacing real mattering. And a guarded place may wear down "gardening, not guarding" unless the exception stays one named exception.
 
@@ -1469,7 +1534,7 @@ Nothing here is truth. A row enters the bible only when Stefan explicitly decide
 
 ---
 
-### Candidate Z — Same tool, different teachers: what AI becomes as it goes forward in time (2026-12-06; candidate material, not locked)
+### Cornerstone 3 — Same tool, different teachers: what AI becomes as it goes forward in time (Candidate Z; 2026-12-06; candidate material, not locked)
 
 **Date:** 2026-12-06 (proposed 2026-12-04)
 **Status:** CANDIDATE MATERIAL -- NOT LOCKED
@@ -1546,6 +1611,24 @@ Nothing here is truth. A row enters the bible only when Stefan explicitly decide
 **Scores** (Claude's as proposer, from the proposal of 2026-12-04, under the revised rubric and before the revision of 2026-12-06; advice only, to be re-scored by a judge that did not write it): K1 carrying power 4, K2 explanatory power 4, K3 fit with the other cornerstones 5 (it needs Candidate X and makes it truer), K4 depth in the myth 5 (it makes §5.7's conviction that the outcome depends on us, and Mara at the size of a civilisation, facts of the world), K5 freshness 4. **Weighted total: 44 of 50.**
 
 ---
+### Candidate AA — Exploring Nalome's far side (2026-12-04; moved out of Cornerstone 1, then Candidate X, on 2026-12-09; candidate material, not locked)
+
+**Date:** 2026-12-04 (Stefan's idea and rulings); a candidate of its own since 2026-12-09
+**Status:** CANDIDATE MATERIAL -- NOT LOCKED
+**Kind:** A rule for how the world works. First written as row X-9 of Cornerstone 1 (then Candidate X) in the backdrop lab, and moved out at Stefan's word (Session 10, S162), since it does not answer why there are two worlds.
+**Relates to:** the bible's §2.5 (the reaches: Nalome's far side holds the village, the Tree, the private homes and the uncharted reaches past them), §7.3 (lines, the bonds between FIMs), §4.9 (whoever stays home is not behind); Open W-05 and W-17; Cornerstone 1. Its natural session is the one on the working detail of both worlds (W-05).
+
+Nothing here is truth. It enters the bible only when Stefan explicitly decides so in a session.
+
+**AA-1. The far side is mapped by exploring it.** Past the village and the private homes, Nalome's far side is uncharted at first. It is filled in as FIMs explore it. A path any FIM walks shows on the map for everyone. What belongs to a FIM's own dreams shows only to those who share a line with that FIM. The map shows paths, never who walked them or how many. Exploring is voluntary, and whoever stays home is not behind. *Status:* the idea is Stefan's (2026-12-04: "one of the FIM's challenges is to explore this part of Nalome's far side"); the shared-and-own form ruled by Stefan the same day.
+- **A path shared:** a FIM's Whisp walks a new path past the last known clearing. The next day the path is on every FIM's map, with no name and no number beside it.
+- **One's own, seen along a line:** a garden a FIM has grown from her own dreams shows on the map only to the two friends she shares a line with.
+- **Staying home:** a FIM who has not left home for a month sees the same map as everyone else, and nothing on it marks her as behind.
+
+*Fit:* builds on the canon's "uncharted reaches past them, where the ground grows wilder" (§2.5). No map of the far side exists in the canon today (the Gimbal's map shows the near side), so this is a candidate for W-05 and W-17. Whether it is wholly the chronicles' to show what lies on the far side, and this row only the rule for how the map fills, is for that session.
+
+---
+
 
 ## Part 3 — The sessions (the record, S001 onward)
 
@@ -4522,3 +4605,777 @@ For Claude Code to carry into `bible--fringeisland-universe.md`. Line numbers ar
 **Stays as it is:** §5.5, line 653 (the television vocabulary, mythology episodes beside standalone ones); the glossary's *Arc* (line 1012).
 
 **Outside the bible:** nothing.
+
+### Session 10 — 2026-12-09 — the FringeIsland Universe blueprint
+
+**Date:** 2026-12-09 to 2026-12-11 (opened by Stefan's question of 2026-12-08)
+**Status:** In progress
+**Relates to:** the bible's §5.7 to §5.10 (the backdrop, where it lives, how the mythology is held: the deep bible, the story bible and the breadcrumbs; the older mythology), §2.6 (time), chapter 9 (the glossary, the vocabulary authority); the backdrop lab (`docs/planning/backdrop-lab/`) and its Candidates X, Y and Z (Part 2); the story scenarios of the sheet *P3 Dystopia – alla avsnitt, Marath och Nalome*; Stefan's standing rule that the bible is the one truth (2026-09-24). Not a queue row: brought by Stefan in the backdrop lab conversation.
+**Participants:** Stefan (Founder), Claude (Cowork)
+**Focus:** What the new term "FringeIsland Universe blueprint" holds, and where it lives.
+
+#### 129. A new term: what fits in a blueprint for our universe?
+
+**Statement (Stefan, 2026-12-08, translated from Swedish):** "We shall introduce the term 'FringeIsland Universe blueprint'. What fits suitably within the term blueprint for our universe?" *Original:* "Vi skall införa begreppet 'FringeIsland Universe blueprint'. Vad ryms lämpligen i begreppet blueprint för vårt universum?"
+
+**Held (interpretation check):**
+- **A blueprint is the drawing one builds from:** what carries the weight, how the parts fit, and the rules that hold. The furniture is not on it.
+- **Claude offered three readings.** Option 1 (recommended): the drawing of the backdrop, what the backdrop lab builds, the plan all stories are built from, from the past to the future. Option 2: the drawing of the whole universe, which in practice is the bible without its history and its stories, overlapping both the bible and the platform's specifications. Option 3: an overview map that shows how everything fits and points into the bible.
+- **Option 1's parts, as offered**, in the picture of a house drawing:
+  - *The load-bearing walls:* the cornerstones, once Stefan rules that a set works (so far: why there are two worlds; the taken in Marath; AI as a tool; contact across the eras).
+  - *What may never be torn down:* the fixed points ("Mara can never take a FIM"; "the dark future has no sender").
+  - *The floors:* the eras on a timeline: the first project centuries ago, the second wave in the 1900s, today, and Marath and Nalome as two possible futures.
+  - *The rooms:* the ten story scenarios, where the stories play.
+  - *The wiring:* how the parts reach each other: every wound in Nalome has a cause in Marath; contact across the eras through signs, places and the Whisp.
+  - *The building code:* the rules for every author: the dark future is never a whip; real problems are told honestly.
+  - *The arc of the mythology:* the deep story across the seasons (the lab's Step 2), and the map of where the breadcrumbs lie.
+  - *Left out:* the single stories (seasons, episodes, journeys), experience design (the first hour), and the platform's technology.
+
+**Challenge:**
+1. *One truth.* Stefan wants one truth, the bible. A blueprint written as a document of its own that also says what is true becomes a second truth, and the two drift apart. Proposed: the blueprint is part of the bible, at the deep bible's tier; while it is worked out in the lab it is candidate material; once ruled, the story bible for authors is cut from it, as §5.9 already says.
+2. *A word already in use.* Candidate X, row X-4, said that Nalome shows "no blueprint" for how to live, meaning a finished model. With the term introduced, the word should have one meaning only.
+
+#### 130. Option 1; the parts to be synced; the blueprint lives in the bible, and an artifact can be lifted out of it
+
+**Statement (Stefan, 2026-12-09, translated from Swedish):** "We choose opt1, but we need to sync the parts that are to be included in the blueprint, as I think some of your parts should be kept outside. The bible is the single source of truth, and our blueprint shall therefore be illustrated/described there. The blueprint shall thus not be a separate document, even though we can handle it as an artifact that can be lifted out to show only what is fundamental to the universe. We correct the clash you found and use the words 'no finished plan'." *Original:* "Vi ska välja opt1 men vi behöver synka delarna som skall ingå i blueprinten då jag anser att vissa av dina delar skall hållas utanför. Biblen är single source of truth and vår blueprint skall därför illsutreras/beskrivas där. Blueprinten skall alltså inte vara ett separat dokument även om vi kan hantera den som en artifact som kan lyftas ur för att enkom visa det grundläggande för universumet. Vi rättar den krock du hittat och använder orden 'ingen färdig plan'."
+
+**Held (interpretation check):**
+- **Option 1:** the blueprint is the drawing of the backdrop, the plan all stories are built from, from the past to the future.
+- **It lives in the bible and nowhere else.** It is described in the bible and is never a document of its own. An artifact may be lifted out of it to show only what is fundamental to the universe; the artifact is a view of the bible, never edited by itself, and redrawn from the bible whenever the bible changes.
+- **Not every part offered belongs.** Some of the parts in S129 are to stay outside (Stefan); which ones is not yet said.
+- **The clash is corrected in this session:** Candidate X, row X-4, now reads "Nalome never shows how one should live: no political system, no finished plan, no right way."
+
+**Challenge:** three things to settle before anything can be baked in.
+1. *Which parts.* Claude's view, for Stefan to rule: keep the load-bearing walls, the fixed points, the floors, the rooms and the wiring; keep outside the building code (it already stands in chapter 1 and chapter 5 and holds for all authoring, so the blueprint points to it) and the arc of the mythology (it is the story itself, and the breadcrumb map belongs to the vault).
+2. *Where in the bible.* Option 1 (recommended): a short section in chapter 5, beside §5.9, that defines the blueprint and names its parts with a pointer to where each lives in the bible; the parts stay in their chapters. Option 2: a chapter of its own that holds all the parts.
+3. *Who sees the lifted-out artifact.* Option 1 (recommended): only those who keep the canon, since the blueprint holds the backdrop, which is deep-bible tier. Option 2: also a version without the backdrop's secrets, for authors. The answer may depend on which parts are kept.
+
+#### 131. The blueprint reviewed part by part; why there are two worlds, row 1: unclear, rewritten at all three perspectives
+
+**Statement (Stefan, 2026-12-09, translated from Swedish):** "Can we take each part of the blueprint separately and discuss the parts one by one before we go to the next? I want to challenge what is already written." Then: "One thing at a time, break this down and we discuss one part at a time." Then: "We start with Part 1: Load-bearing walls and Why there are two worlds, then we go on to the next, The taken in Marath and the watch." On the cornerstone's first row, Two directions: "1. This is unclear." On Claude's three readings (both sizes, the person only, the society only): "option 1, with the addition that it holds for the single individual (1), the individual's relation with others (1+1) and larger groups/societies (1+more)." *Original of the last two:* "1. Detta är otydligt." / "option 1 och med tillägget att det gäller den ensilde individen (1), individens relation med andra (1+1) och större grupper/samhällen (1+fler)"
+
+**Held (interpretation check):**
+- **The review runs one item at a time,** in the order the blueprint's parts were offered in S129, and within each part row by row; Stefan challenges what is written, and each row is rewritten to his ruling in its candidate in Part 2. The question of what counts as a wall (only the lab's cornerstones, or also the backdrop already canon) was offered and not taken up; it stays open.
+- **Row 1, Two directions, rewritten** in Candidate X: a future comes about from behind, becoming what has been, people doing as they always have out of old habit or fear without seeing it; or from ahead, becoming what is aimed at, people asking what they want it to become and trying their way there.
+- **Stefan's three sizes are the bible's three perspectives:** Individual (1), Relationship (1+1), Collective (1+Community) (§4.2, glossary *Three Perspectives*); "1+more" is written as the glossary's 1+Community. The row now holds in all three, as the same thing at each size, which is what "Mara scales" says (§5.7).
+- **Concrete examples kept with the row,** one from behind and one from ahead for each perspective: the woman who stopped singing and the woman who joins a choir; the siblings' Christmas quarrel and the sibling who asks how they want next Christmas to be; the street lamps that burn all night and the neighbours who switch them off.
+- **The word "repetition" is not used,** as it stays parked (Candidate X, X-6).
+
+#### 132. Row 1 again: not behind and ahead, but passive and active; the boat without a rudder
+
+**Statement (Stefan, 2026-12-09, translated from Swedish):** "Back to row 1: I don't really like 'from behind' and 'from ahead'. Can we write this another way?" Then, after Claude offered three wordings (left to roll on or a direction chosen; by habit or by choice; unknowingly or knowingly): "So it is about passivity or activity... to be passive and let something or someone else steer my own future, my relations with others and the larger society. A little like 'abdicating' from steering my own life. As one usually describes a boat without a rudder, at sea, drifting with wind and wave. The sea steers and I just ride along. Many individuals perhaps live this way, but unknowingly? At the same time there is always someone else who stands at their rudder and grabs for themselves, steers individuals and the great mass in the direction they want, to profit from it. --> it is 'Mara' that steers? -----> this behaviour leads to Marath. The active part is the inverse of the earlier. I consciously steer my own life. I am aware and actively build my relations, and I contribute actively to the larger society. --> it is the 'Whisp' that helps me steer myself? ------> this behaviour leads to Nalome." *Original of the key lines:* "det handlar alltså om passivitet eller aktivitet... Som man brukar beskriva en skuta utan roder, på havet vind för våg. Havet styr och jag bara åker med." / "--> det är 'Mara' som styr?" / "--> Det är 'Whisp' som hjälper mig att styra mig själv?"
+
+**Held (interpretation check):**
+- **The row's two ways become passive and active.** Passive: not holding one's own rudder, drifting with wind and wave, so that something or someone else steers one's future, one's relations and one's part in society; an abdication, often unknowing. Active: consciously steering one's own life, consciously building one's relations, and actively contributing to the larger society.
+- **The image is the boat without a rudder:** the sea steers and the person rides along. It can be drawn and filmed, as the rubric asks.
+- **There is always someone at their own rudder** who grabs for themselves and steers individuals and the mass where it profits them: the few who grab, beside the many who step aside and the all who wait (Candidate X, X-3, ruled 2026-12-06).
+- **Stefan's two questions:** whether it is Mara who steers when a person drifts, leading to Marath; and whether it is the Whisp that helps a person steer themselves, leading to Nalome. Asked as questions, held as his proposal.
+- **All three perspectives stay** (S131).
+
+**Challenge (Claude):**
+1. *The one who grabs is active too.* He stands at his rudder and is the most active of all, yet his steering leads to Marath. The bible already says what drives him: a hidden commitment not to fall behind, to capture the gain now, the race as a collective immunity to change (§5.7). Option 1 (recommended): he too is steered by Mara; he holds a rudder, but Mara holds his hand. The line then runs between being steered (drifting or grabbing) and steering oneself while seeing what holds one, not between passive and active. Option 2: he steers freely, a figure apart, the one who profits from the passive.
+2. *The Whisp never holds the rudder.* The Whisp never steers and has no preferred answer; the human decides (§3.1, §5.7). Held: the Whisp helps the person see the wind, the current and what holds them, so that the person steers. For Stefan to confirm.
+3. *Rest is not drifting.* Rest is legitimate, whoever stays home is not behind, and the Whisp never judges the person (§3.1, §4.8, §4.9). Held: a person who chooses to rest, or to stay home for a winter, is steering, because it is chosen; drifting is not choosing, often without seeing it. No one is labelled passive. For Stefan to confirm.
+4. *The name.* The cornerstone is named for behind and ahead ("Pushed from behind, reached from ahead"), and rows 2 and 5 use the same words. If the row changes, the name and those rows change with it; proposed name: "Who holds the rudder: why there are two worlds".
+
+#### 133. The woman who stopped singing made an active choice: her own alarm steered her
+
+**Statement (Stefan, 2026-12-09, translated from Swedish):** "Let us discuss 'The examples stay: the woman who stopped singing drifts' = did she not make an active choice, based on being afraid, and let her own 'alarm' steer her?" *Original:* "Låt oss diskutera 'Exemplen finns kvar: kvinnan som slutade sjunga driver' = gjorde hon inte ett aktivt vad baserat på att hon var rätt och läs hennes eget 'larm' styra henne?" ("rätt" read as "rädd", afraid; "vad" as "val", choice; "läs" as "lät", let.)
+
+**Held (interpretation check):**
+- **Yes: her no is an act.** Each time she declines to sing, she chooses. But the one choosing is her alarm, set off at twelve to protect her from being laughed at again, and at forty it still holds the rudder without her seeing it.
+- **So passive and active is not the line.** The woman who refuses, the person who drifts and the one who grabs are all steered: by fear, by habit, by greed. The line runs between being steered without seeing it and steering oneself while seeing what pulls. This is the bible's own sense of choosing well: choosing while seeing one's immunities, defined by how a choice is made, not by what is chosen (§5.7).
+- **The alarm is not her enemy.** It once protected her, as Mara guards something real (the competing commitment); the past is not the enemy (Candidate X, conditions).
+- **Steering herself does not mean choosing the brave thing.** She notices the alarm, knows it for what it is ("this is the fear from school"), and chooses. She may join the choir, or not; what changes is that now she decides.
+- **It points to Option 1 of S132's first challenge:** the one who grabs is steered by Mara too. For Stefan to confirm.
+
+#### 134. To steer deliberately is not the same as to steer oneself with awareness
+
+**Statement (Stefan, 2026-12-09, translated from Swedish):** "'The one who steers oneself with awareness', which is different from 'the one who deliberately steers oneself'. To steer deliberately is the same as taking active decisions, which the woman who chooses not to sing does. To steer oneself with awareness is also an active decision, but the difference is that there is an awareness of why one chooses what one does." *Original:* "'den som styr medvetet själv' vilket är skillnad från 'den som medvetet styr själv'. Att medvetet styra är samma sak som att ta aktiva beslut vilkej kvinnan gör som väljer att inte sjunga. Att styra medvetet själv är också ett aktivt beslut men skillnaden är att men det finns en medvetenhet i varför man väljer det man gör"
+
+**Held (interpretation check):**
+- **Two kinds of active decision.** To steer deliberately is to take an active decision; the woman who chooses not to sing does it, and so does the one who grabs. To steer oneself with awareness is also an active decision, made knowing why one chooses what one does.
+- **The line, then, is the why.** Not whether a decision is active, nor even whether one sees that something pulls, but whether one knows why one chooses as one does. Without that awareness, what one does not see decides (old habit, fear, greed): Mara holds the rudder, and it leads toward Marath. With it, the person steers herself: the choice is her own, and it leads toward Nalome.
+- **The woman's two pictures:** steering deliberately, she says no each time her children ask her to sing, and it feels like her own choice; steering herself with awareness, she knows the no comes from the fear of being laughed at when she was twelve, and then chooses, the choir or not.
+- **The Whisp helps a person see why,** and never takes the rudder (S132, second challenge).
+
+#### 135. The two kinds of choice named: "she chooses but does not know why" and "she chooses and knows why"
+
+**Statement (Stefan, 2026-12-09):** first, translated from Swedish: "'She steers deliberately' and 'she steers herself with awareness' is unclear." *Original:* "'Hon styr medvetet' och 'hon styr medvetet själv' är otydligt". Then, on Claude's three pairs of names: "opt1".
+
+**Held (interpretation check):**
+- **Option 1 chosen:** the two kinds of active decision are named "she chooses but does not know why" and "she chooses and knows why". The row's core is the question: does one know why one chooses what one chooses? The one who chooses without knowing why has Mara at the rudder; the one who chooses and knows why holds the rudder herself.
+- **Row 1 of Candidate X is rewritten** to that core, under the working name "Who holds the rudder", with the three perspectives, Stefan's boat without a rudder for the one who drifts, and the woman, the siblings and the street lamps as examples. Whether the cornerstone's own name changes, and how rows 2 and 5 drop "behind" and "ahead", come next.
+
+#### 136. Not choosing also decides one's future
+
+**Statement (Stefan, 2026-12-09, translated from Swedish):** "But now we lost that one's future is also decided if one makes no active choices?!" *Original:* "men nu tappade vi att ens framtid även avgörs om man inte gör några aktiva val?!"
+
+**Held (interpretation check):**
+- **The row's first sentence had dropped the drifter.** By saying the future is decided by whether one knows why one chooses, it spoke only of those who choose.
+- **Three ways, now in the row:** not choosing at all (drifting: the future is decided for one, by the wind, old habit, the flow, and those who stand at their own rudders and steer others where it profits them); choosing but not knowing why (steered by what one does not see: fear, habit or greed); choosing and knowing why (holding the rudder oneself). In the first two Mara holds the rudder and it leads toward Marath; in the third the choice is one's own and it leads toward Nalome.
+- **The row opens on Stefan's point:** a future is always decided, also for the one who does not choose.
+
+#### 137. Plain language, no images
+
+**Statement (Stefan, 2026-12-09, translated from Swedish):** "Skip the metaphors. Speak in plain language." *Original:* "skippa metaforerna. tala i klarspråk"
+
+**Held (interpretation check):**
+- **Row 1 is rewritten without images:** no rudder, no drifting, no wind. It says plainly: a person's future is always decided, also when she does not choose; she does not choose, and others, old habits and circumstances decide; she chooses but does not know why, and fear, habit or greed decide without her noticing; she chooses and knows why, and decides herself. The first two are Mara deciding and lead toward Marath; the third leads toward Nalome.
+- **The examples are things that happen, not images:** the man who took the first job offered twenty years ago; the woman who will not sing; the siblings' Christmas quarrel; the feed; the street lamps on an empty street. Stefan's boat without a rudder is taken out of the row.
+- **The row's working name becomes "Why one chooses";** "Who holds the rudder" is dropped, and with it that proposal for the cornerstone's name.
+- **Held as the rule for the lab's wording from here on:** plain language, no metaphors.
+
+#### 138. Whose greed, whose habits, and the one who grabs knowing why
+
+**Statement (Stefan, 2026-12-09, translated from Swedish), on Claude's plain-language row:** on "She chooses but does not know why. Then fear, habit or greed decide for her without her noticing": "whose greed?" On "She does not choose. Then others decide for her, among them those who profit from her not choosing, and old habits and circumstances": "whose old habits and circumstances?" Then, on the revised list: "Now we are getting close. Can there be greedy people who grab through active choices and know why?" *Original of the last:* "nu närmar vi oss. kan det finnas giriga människor som roffar åt sig genom aktiva val och vet varför?"
+
+**Held (interpretation check):**
+- **Whose greed:** others' greed belongs to the first way (when she does not choose, others decide, among them those who profit from it); greed does not fit the woman who will not sing, whose own fear decides. Greed is moved to the one who grabs: he knows he wants more, but not why; what drives him is the fear of falling behind (§5.7).
+- **Whose habits and circumstances:** in the first way, her own habits (she does as she always has, without choosing), others' decisions, and circumstances she does not control (which job happened to be offered, where she happened to live). Habit leaves the second way, where she does decide, and what decides is her own fear or an old rule she follows without knowing it ("I'm not the kind of person who sings").
+
+**Challenge (Claude):** *Yes, there can be.* Someone may grab knowingly: he knows exactly why, chooses it, and does not care what it costs others. Then the row's rule, "chooses and knows why, leads toward Nalome", is wrong. The bible already says it: a greater capacity to see is not a guarantee of good values (§5.7); and Candidate X's Nalome (X-4, ruled) is the world that grows when people choose consciously *and* act long-term and responsibly. Proposed: four ways, not three. She does not choose; she chooses but does not know why; he chooses and knows why, and chooses only for himself, here and now, at others' cost (he decides himself, not Mara, and it leads toward Marath too); she chooses, knows why, and chooses with others and the long term in mind (toward Nalome). Knowing why is needed for Nalome, but not enough. The Whisp still has no preferred answer: it helps a person see, and the choice stays theirs.
+
+#### 139. The Dark Triad
+
+**Statement (Stefan, 2026-12-09, translated from Swedish), right after S138's question:** "'the Dark Triad'?" *Original:* "'den mörka triaden'?"
+
+**Held (interpretation check):**
+- **Stefan's own answer to his question:** yes, there are people who grab for themselves through active choices and know why, and personality research names them: the Dark Triad of Machiavellianism, narcissism and psychopathy (Paulhus and Williams, 2002), traits within the normal range, not diagnoses, sharing a readiness to use others for personal gain; later widened to a common Dark Factor of Personality (Moshagen, Hilbig and Zettler, 2018).
+- **Logged as a research finding:** the addendum of 2026-12-09 in [`research--growth--thinkers-and-models-behind-the-whisp.md`](research--growth--thinkers-and-models-behind-the-whisp.md), which points back here.
+- **It supports the four ways proposed in S138:** one may choose, know why, and choose only for oneself at others' cost; that leads toward Marath too. Knowing why is needed for Nalome, but not enough.
+- **The care it needs:** the universe never labels a person; no FIM is typed or measured as dark; a personality trait never opens or closes anything; the traits may shape authored NPCs and the backdrop's collective level, and no real person is pointed out.
+
+#### 140. The four ways settled; do the first three differ in strength?
+
+**Statement (Stefan, 2026-12-09, translated from Swedish):** "Now I am satisfied. We have pinned down what the Whisp helps the FIM with and how the Whisp guides the FIM into a positive future we call Nalome (the fourth way forward), and thereby also what leads toward Marath (the first three ways). Can one say that the first three ways have different strength on the way toward Marath?" *Original:* "Nu är jag nöjd. Vi har ringat in vad Whisp hjälper FIM med och hur Whisp vägleder FIM in i en positiv framtid vi kallar Nalome (det fjärde sättet framåt) och därmed även vad som leder mor Marath (de första tre sätten). Kan man säga att de tre första sätten har olika styrka i vägen mot Marath?"
+
+**Held (interpretation check):**
+- **Row 1 is settled** with four ways and written into Candidate X: she does not choose; she chooses but does not know why; he chooses and knows why, only for himself, here and now, at others' cost; she chooses, knows why, and chooses with others and the long term in mind. The first three lead toward Marath, only the fourth toward Nalome.
+- **Stefan's question** is whether the first three push toward Marath with different strength.
+
+**Challenge (Claude):**
+1. *The Whisp does not guide toward Nalome.* It helps the FIM see why they choose as they do; it has no preferred answer, never recruits and never steers, and the good future is a consequence it trusts in, never a target (§5.7). Held: the Whisp helps the FIM see, and the fourth way is the FIM's own choice. For Stefan to confirm.
+2. *Strength along which measure.* Per person, the one who knowingly chooses for himself pushes hardest and the one who does not choose least; in sum it is the other way round, since those who do not choose are the most, and the few could not steer without them. Each turns differently: not choosing turns when a person begins to choose; choosing without knowing why turns when she sees why, which is what the Whisp helps with; knowing self-interest does not turn by seeing, since he already sees, and loses its hold only when others stop letting him decide for them. Offered as Option 1 (recommended): strength per person and in sum, and how each turns; Option 2: a simple ranking, the third way strongest and the first weakest; Option 3: no ranking. In any reading, strength is about the effect on the world, never a measure of a person's worth, and no person is labelled.
+
+#### 141. Strength per person and in sum, in a row of its own; each part kept clean
+
+**Statement (Stefan, 2026-12-09, translated from Swedish):** "opt1, but perhaps separate from the first description of ways 1, 2, 3 and 4? I want us to keep each part 'clean', so that it can be read and understood without 120 university credits where everything lies nested." *Original:* "opt1 men kanske separat från den första beskrivningen av sätt 1, 2, 3 och 4? Jag vill att vi hålla respektive del 'ren' så det går att läsa och förstå utan 120 högskolepoäng där allt ligger nästlat"
+
+**Held (interpretation check):**
+- **Option 1:** the strength of the first three ways is described per person and in sum, with what turns each way.
+- **In a row of its own,** X-1b, right after X-1, so that X-1 says only the four ways and its examples.
+- **Each part kept clean,** readable on its own, nothing nested: X-1 is cut to the four ways, two sentences on where they lead, one example per way and one each for two people and a society; the history of the rulings stays in Session 10, and the side notes (knowing why is not enough; the Dark Triad; rest) stand apart after the examples. Held as the rule for every row from here on.
+- **Not answered:** whether the Whisp "guides" toward Nalome (S140, first challenge). The rows say the Whisp helps a person see why she chooses as she does, and never chooses for her.
+
+#### 142. Questions as headings; the one who chooses only for himself can also change through an event
+
+**Statement (Stefan, 2026-12-09, translated from Swedish):** "The 'heading words' for the points under 1b (per person / in sum / what turns it) are unclear." Then, quoting Claude's Option 1, the headings as questions, and its third point ("How can it change? ... The one who chooses only for himself does not change by seeing, since he already sees. He loses his power only when others stop letting him decide for them."): "--> OR if he/she through some specific event (trauma?) comes to insight and changes conviction/value?" *Original of the last:* "--> ELLER om han/hon genom någon specifik händelse (trauma?) kommer till insikt och ändrar övertygelse/värdering?"
+
+**Held (interpretation check):**
+- **Option 1 taken for the headings,** as Stefan quotes it: "How much does one single person affect it?", "How much do all who choose the same way affect it, together?", "How can it change?".
+- **A second way out of the third way:** besides others ceasing to let him decide for them, the one who chooses only for himself can change when something happens to him that changes what matters to him: a loss, a meeting with those who pay the price, an event that shakes him. Trauma is one such event, not the only one.
+- **To see is not the same as to care:** before, the factory owner knew what the emissions do; after meeting the neighbours at the stream, it matters to him. The change is in his values, not in what he knows.
+- **The care it needs:** the universe never brings a crisis on a FIM to change them; a story may put the Whisp in a hard place, never press the person with fear or guilt (§5.3). Such an event may happen to an authored NPC, or be part of the backdrop.
+- **Research, offered and not logged:** sudden, lasting changes of values are studied as quantum change (William R. Miller and Janet C'de Baca), and growth after hardship as post-traumatic growth (Richard Tedeschi and Lawrence Calhoun). Logged as an addendum only if Stefan wants it.
+
+#### 143. Quantum change and posttraumatic growth logged; Scrooge
+
+**Statement (Stefan, 2026-12-09, translated from Swedish):** "Yes please. I also wonder whether Scrooge, A Christmas Carol, is not just such an example?" *Original:* "ja tack. Undrar också om inte Scroge - en julsaga är just ett sådant exempel?"
+
+**Held (interpretation check):**
+- **Logged:** quantum change (Miller and C'de Baca) and posttraumatic growth (Tedeschi and Calhoun), with the later caution that self-reported growth often overstates the change measured, as the addendum of 2026-12-09 in [`research--growth--thinkers-and-models-behind-the-whisp.md`](research--growth--thinkers-and-models-behind-the-whisp.md).
+- **Scrooge is such an example:** he knows what he does and does it for himself; in one night what matters to him changes, not what he knows. Added to row X-1b as a one-line "Known from", and described in the addendum, with what fits (his question whether the future shown "Will be" or "May be, only", the backdrop's possible future) and what clashes (the spirits steer and frighten him; the Whisp never steers and never uses fear or guilt; fear of his own death turns him, and the dark future is never a whip).
+- **Not in the inspiration library:** *A Christmas Carol* has no idea file there. Only the inspiration team's librarian writes in it; a brief for the team can be written if Stefan wants the work catalogued.
+
+#### 144. Row 2: does Mara deliberately hold the FIM back?
+
+**Statement (Stefan, 2026-12-09, translated from Swedish), on Claude's plain-language row 2:** "Is it about Mara deliberately 'holding back' the FIM by playing on 'alarms', routines, and words like 'it has always been this way'...?" *Original:* "handlar det om att mara medvetet 'håller tillbaka' FIM genom att spela på 'larm', rutiner, och ord som 'så har det alltid varit'...?"
+
+**Held (interpretation check):**
+- **Yes, Mara holds back, and by those means:** alarms (fear that strikes), routines (doing as one always has), absolute words ("always", "never", "it has always been this way"), and rules about who one is ("you're not the kind of person who sings").
+- **Not out of ill will.** The bible says Mara is "intelligent self-protection, not weakness": it keeps a person safe by keeping them the same (§3.2). It is the person's own voice, not a being with a will of its own; that it means well is what makes it hard to see. In Marath it can look like a deliberate opponent, "at first sight hostile, deceiving and evil"; underneath it is protection (§2.4, §3.2).
+- **The aim is not to defeat it.** When the FIM sees what Mara protects and tests it, Mara's authority empties, and the knowledge of one's limits is kept: integration, not destruction (§3.2).
+- **Mara has three levels already in canon:** a person's own, a pair's shared hidden rule, and a community's (§3.2), which answers the question of whether row 2 holds in all three perspectives.
+- **The bible also settles rest (X-1's note):** rest is Mara's when it is avoidance that never ends; the Whisp's when it is chosen knowingly (§3.2).
+
+#### 145. Mara keeps the balance: a change is treated as a possible danger
+
+**Statement (Stefan, 2026-12-09, translated from Swedish):** "So Mara is about trying to keep the balance and protect the FIM from dangers, where for example changes alter the balance and in a way expose the FIM to a possible danger?" *Original:* "Handlar Mara alltså om att försöka behålla balansen och skydda FIM från faror där tex. förändringar ändrar balansen och på sätt och vis utsätter FIM för en möjlig fara?"
+
+**Held (interpretation check):**
+- **Yes.** Mara tries to keep things in balance. A change upsets the balance, so Mara treats every change as a possible danger, even a change that is good for the person. This is the bible's "keeps a person safe by keeping them the same", and the step "through what Mara predicted was catastrophic" (§3.2).
+- **Mara does not tell an old danger from a present one:** the alarm from when she was twelve still goes off at forty. When the FIM tests it and what Mara predicted does not happen, Mara's authority empties.
+- **Sometimes Mara is right:** where the danger is real, the warning holds, and that knowledge of one's limits is kept (§3.2).
+- **For row 2:** these three sentences are proposed as part of the row, in plain language.
+
+#### 146. Mara can be mean: kinder to others than to oneself
+
+**Statement (Stefan, 2026-12-09, translated from Swedish):** "But we have also said that Mara can be the person's inner 'negative' voice that is even mean? Isn't that how an inner voice sometimes acts? That one is kinder to those around one than to oneself?" *Original:* "men vi har också sagt att mara kan vara människans inre 'negativa' röst som till och med är elak? Är det intre så en inre röst ibland agerar? att man är snällare mot sin omgivning än mog sig själv?"
+
+**Held (interpretation check):**
+- **Yes.** Mara is the negative inner voice (§3.2), and it can be harsh, even cruel: it speaks to a person in a way she would never speak to a friend ("Who do you think you are?" "You always mess it up.").
+- **Both hold at once.** The harsh voice often has the same aim as the alarm: to protect. Whoever puts herself down first risks nothing; whoever believes she is not good enough does not try. Protective in origin, cruel in how it feels.
+- **Mara judges the person; the Whisp never does.** The Whisp never judges the person, and names what it sees (Session 07, S121 to S123). The contrast belongs in row 2.
+- **Already in the research:** Ethan Kross on the inner voice as tool and liability (entry 26 of the thinkers report). Kristin Neff's self-compassion research (people are often kinder to a friend than to themselves) and Paul Gilbert's work on self-criticism as a threat-protection system are offered, not logged; an addendum only if Stefan wants it.
+
+#### 147. Research added; is the Whisp the FIM's own future self?
+
+**Statement (Stefan, 2026-12-09, translated from Swedish):** "Add the research. Question: the Whisp is the FIM's own future self — is it?" *Original:* "Lägg till forskningen. fråga: Whispen är FIMs eget framtida jag - är den?"
+
+**Held (interpretation check):**
+- **Research added:** Gilbert on the forms and reasons of self-criticism, and Neff on self-compassion, as the addendum of 2026-12-09 in [`research--growth--thinkers-and-models-behind-the-whisp.md`](research--growth--thinkers-and-models-behind-the-whisp.md).
+- **The bible's answer:** yes, at the deep bible's tier. "The Whisp is the FIM's own future, whole self reaching back to the FIM of now"; "the Whisp is the human" and "the Whisp comes from the future" are one fact (§5.7). Three qualifications stand with it: the future is possible, not guaranteed; the Whisp sends back wisdom, never content; and it is backdrop, never told in the experience, which a FIM discovers as their Whisp fills (§5.7, §5.9). In the experience the Whisp is the FIM's companion and inner dialogue (§3.1).
+- **For row 2:** "the FIM's own possible future self", with a note that this is the deep backdrop and never told.
+- **Stefan's question may be a challenge to the canon itself;** asked of him in the reply.
+
+#### 148. Option 1: the row matches the bible; "possible" added; row 2 settled
+
+**Statement (Stefan, 2026-12-09):** "opt1"
+
+**Held (interpretation check):**
+- **Option 1:** the question was a check against the bible, not a challenge to it. Row 2 says "the FIM's own possible future self", with a note that this is the deep backdrop, never told.
+- **Row 2 is settled and written into Candidate X** as "Mara and the Whisp": Mara keeps the balance and treats change as possible danger, holds back with alarms, routines, absolute words and rules about who one is, can be mean, and cannot tell an old danger from a present one; the Whisp never judges the person, says what it sees, asks about what has not happened yet, and never chooses for the FIM; Mara loses its power when what it predicted does not happen, and is right where the danger is real; three levels, as in §3.2. "In time", "behind" and "ahead" are gone from the row.
+- **X-1's note on rest** now says what the bible says (§3.2) instead of asking Stefan to confirm.
+
+#### 149. Row 3: is what Marath looks like not for the story scenarios to describe?
+
+**Statement (Stefan, 2026-12-09, translated from Swedish), on the part "What Marath looks like" in Claude's breakdown of row 3:** "But isn't this up to our different coming story scenarios to describe?" *Original:* "Hur ser Marath ut: men är inte detta upp till våra olika kommande story scenarios att beskriva?"
+
+**Held (interpretation check):**
+- **Yes, the pictures belong to the story scenarios.** Each scenario shows Marath in its own way; a cornerstone that fixes the look would tie every scenario to one picture.
+- **What the row can keep** is only what holds in every scenario, said as a rule rather than a picture.
+- **The bible already has one picture of Marath's near side:** a road with warm traffic in Nalome is an overgrown dirt track under a grey sky, guarded by androids, in Marath (§2.4). It stays in the bible; this row does not repeat it.
+
+**Challenge (Claude):** Option 1 (recommended): the row keeps one rule that holds in all scenarios, "in Marath, what people built for people is not taken care of, and what is new is built for something other than people", and the pictures move to the scenarios. Option 2: the row says nothing of how Marath looks. Option 3: the pictures stay, marked as examples the scenarios may vary.
+
+#### 150. Row 3: describe Marath at all, or say something more overarching?
+
+**Statement (Stefan, 2026-12-09, translated from Swedish):** "'In Marath no one takes care of what people built for people, and what is new is built for something other than people.' But the future is not about 'building' things? The future can be about heat having destroyed large parts of the earth and people having taken refuge underground, into the mountains or down into the seas... and so on. I wonder whether we should really describe Marath at all, or whether there is something more overarching we want to bring forward? Perhaps row 3 should be removed entirely, or change level?" *Original of the last:* "Jag funderar på om vi verkligen ska beskriva Marath över huvud taget eller om det är något mer övergripande vi vill föra fram? Kanske rad 3 skall tas bort helt eller ändra nivå?"
+
+**Held (interpretation check):**
+- **Even the rule is a picture.** "Building" ties Marath to one kind of future; Stefan's own example, heat that drove people underground, into the mountains or under the sea, shows how different the story scenarios' Marath can be.
+- **The question is one of level:** whether the cornerstone should describe Marath at all, or say what is common to every Marath.
+- **What the cornerstone wants to bring forward, as Claude reads rows 1 and 2:** choices, one person's, two people's and a society's, decide which future grows; both futures exist as possibilities; the two worlds make that visible. What each future looks like is the story scenarios'.
+
+**Challenge (Claude):** three ways. Option 1 (recommended): rows 3 and 4 become one row at a higher level, "two worlds, two futures": Marath is the future where the first three ways have taken over and today's problems have broken through in full; Nalome is the future where the fourth way has grown and the problems were turned; both are possible, never fixed; what they look like is the story scenarios'. Option 2: two rows, Marath and Nalome, each at that level, without pictures. Option 3: row 3 removed; row 1 and the bible (§5.7, Marath the dark future as a place in time) carry it, and the scenarios carry the rest. With Option 1 or 2, the AI part of the old row (AI used without responsibility and let run free) belongs to Candidate Z, where it already stands, and to §5.7.
+
+#### 151. Option 1: two worlds, two futures; where Marath's people and Marath's far side go
+
+**Statement (Stefan, 2026-12-09, translated from Swedish):** "opt 1. The question is then where we describe 'Marath's people' and 'Marath's far side'?" *Original:* "opt 1. Frågan är du vart vi beskriver 'Maraths människor' och 'Maraths bortre sida'?"
+
+**Held (interpretation check):**
+- **Option 1:** rows 3 and 4 of Candidate X become one row, "Two worlds, two futures": Marath is the future where the first three ways have taken over and today's problems have broken through in full; Nalome is the future where the fourth way has grown and the problems were turned; both possible, neither fixed; what they look like, each story scenario shows. Row 4 keeps its number as a pointer.
+- **Marath's people go to Candidate Y,** whose title already names them ("The taken: Marath's people and the watch"). Y-3 says the taken are Marath's people; Stefan's further reading of 2026-12-04 (perhaps more taken than the fragments say; perhaps people taken by those who carried the experiments on with AI) is moved there as an open reading.
+- **Marath's far side** is said once, at the new row's level: there the future has come, and today's problems have broken through in full. What it looks like in each case belongs to the story scenarios, which already hold each world's near and far side.
+- **Proposed, for Stefan to confirm:** a sentence on both worlds' sides: on the near side, signs of that future show over today's places; on the far side, that future has come.
+- **Held for review:** the ruled character of Nalome (curiosity and experiment, no finished plan; only what FIMs have placed; the world never proposes anything) is kept as a note on the new row, since it may be a rule for the fourth way rather than a picture.
+
+#### 152. Both confirmed
+
+**Statement (Stefan, 2026-12-09, translated from Swedish):** "ok to both questions" *Original:* "ok till båda frågorna"
+
+**Held (interpretation check):**
+- **The sentence on the sides is confirmed:** on each world's near side, signs of that future show over today's places; on its far side, that future has come.
+- **Nalome's character stays a note on X-3** (curiosity and experiment, no finished plan; only what FIMs have placed; the world never proposes anything), to be placed when the review reaches it.
+
+#### 153. Row 5 struck
+
+**Statement (Stefan, 2026-12-09):** "opt1"
+
+**Held (interpretation check):**
+- **Option 1:** row 5, "Why two", is struck; its number stays as a pointer. It rested on "time pulls from both ends", words now dropped, and on "the same thing is done again", which rests on the parked "repetition". The answer to the seed now stands in X-1 and X-3: people's choices, one by one and together, lead two ways, and the two worlds are the two futures.
+- **Knock-on, for the fixed points part of the blueprint:** Candidate X's fixed-point candidates still read "Marath is the future the past makes when it is carried forward unseen; Nalome is the future that reaches back" and "In Marath the same thing is done again; in Nalome something new is tried"; both rest on wording now dropped, and come up when the review reaches the fixed points.
+
+#### 154. Row 6 must be concrete, readable without the discussion, and point at nothing in Marath or Nalome
+
+**Statement (Stefan, 2026-12-09, translated from Swedish), on Claude's plain-language row 6, the race:** "This is unclear and hard to understand for someone who has not taken part in discussing the text and what led up to it earlier. We must be much more concrete in what we want to say, and also not point at what is in Marath/Nalome, since that is governed by the story scenarios." *Original:* "detta är otydligt och svårt att förstå för någon som inte varit med och diskuterat texten och det som ledde fram till den tidigare. Vi måste bli mycket mer konkreta i vad vi vill säga och inte heller peka på vad som finns i marath/nalome eftersom det styrs av story scenarios"
+
+**Held (interpretation check):**
+- **The test for every row:** a reader who was not in the discussion understands it at once. No references to earlier wording, no terms explained elsewhere.
+- **No pictures of Marath or Nalome in the cornerstone's rows:** what is found in the two worlds is the story scenarios'. The examples are taken from everyday life in today's world.
+- **Row 6 then says only this:** when many do the same thing, each goes on because the others do, and no one wants to be first to stop; when one stops, it affects those nearest, weaker the further it reaches, and then it ends. Everyday examples: the office where no one goes home first; the parents who buy a phone for a nine-year-old because the whole class has one; companies releasing new AI ever faster because their competitors do; the colleague who starts going home at five, and the colleague beside her who follows.
+- **The lamp and the night flowers** (ruled 2026-12-04) leave the row: they are a picture of the two worlds, for the story scenarios and for Candidate Y, whose dark lamps use them.
+
+#### 155. What about the snowball effect?
+
+**Statement (Stefan, 2026-12-09, translated from Swedish), on row 6:** "What about the snowball effect?" *Original:* "hur är det med snöbollseffekten?"
+
+**Held (interpretation check):**
+- **Both hold, at different sizes.** One person who stops affects those nearest, weaker the further it reaches, and then it ends (ruled 2026-12-04). But when enough people stop, a tipping point is passed, and from there it spreads by itself and grows, a snowball. The race works the same way in the other direction: the more who join, the harder it is to stay out.
+- **Everyday example:** one colleague going home at five changes little; when about a quarter of the office does, the rule of the office flips and the rest follow.
+- **Research, offered and not logged:** Mark Granovetter's threshold models of collective behaviour (1978), in which each person joins once enough others have; and Damon Centola and colleagues' experiment (2018), in which a committed minority of about a quarter overturned an established social convention.
+
+**Challenge (Claude):** Option 1 (recommended): row 6 holds both: one act alone fades with distance; many together pass a tipping point and it snowballs; both ways, toward the race and out of it. Option 2: the snowball replaces the fading, so that one act can grow by itself; it changes the ruling of 2026-12-04. Option 3: the row keeps the fading only.
+
+#### 156. Not only stopping: sometimes changing
+
+**Statement (Stefan, 2026-12-09, translated from Swedish), on row 6:** "Is it always about stopping something, or sometimes 'changing'?" *Original:* "handlar det alltid om att sluta med något eller att ibland 'ändra'?"
+
+**Held (interpretation check):**
+- **Not only stopping.** Leaving a race can mean stopping something, starting something new, or doing the same thing another way. The row speaks of "doing differently", which holds all three.
+- **The fading and the snowball hold for all three:** one person who does differently affects those nearest, weaker with distance; when enough do, a tipping point is passed and it spreads by itself.
+- **Everyday examples, one of each:** stopping (a colleague goes home at five instead of staying late); starting (a neighbour starts cycling to work, and a year later half the street does); changing (a factory owner switches to a cleaner process, and the suppliers follow).
+
+#### 157. Row 6 settled; the threshold research logged
+
+**Statement (Stefan, 2026-12-09, translated from Swedish), on the row with doing differently, the fading and the snowball, and on logging Granovetter and Centola:** "yes, that will be good" *Original:* "ja det blir bra"
+
+**Held (interpretation check):**
+- **Row 6 is written into Candidate X** as proposed: when many do the same, each goes on because the others do; doing differently means stopping, starting or changing; one act fades with distance; many pass a threshold and it snowballs, both ways.
+- **The research is logged** as the addendum of 2026-12-09 on thresholds and tipping points in [`research--growth--thinkers-and-models-behind-the-whisp.md`](research--growth--thinkers-and-models-behind-the-whisp.md), read as a yes to both questions.
+
+#### 158. Row 7 struck
+
+**Statement (Stefan, 2026-12-09):** "opt1"
+
+**Held (interpretation check):**
+- **Option 1:** row 7, the beyond, is struck; its number stays as a pointer. That the beyond stays mysterious and unexplored, as Stefan ruled on 2026-12-04, already stands in the bible (§2.5: the beyond is not yet known; Nalome's is kept unmapped on purpose; Marath's is Mara at full strength). The row's own reason ("the future not yet lived", "the past at its full weight") rested on Mara as the past and the Whisp as the future, now dropped; and its "wilder ground" is a picture for the story scenarios.
+
+#### 159. Row 8 agreed, its heading not; then: "the four ways" assumes the reader remembers them
+
+**Statement (Stefan, 2026-12-09, translated from Swedish):** on Claude's row 8 (the four ways are not four kinds of people; the same person, pair or society chooses in different ways in different parts of life, so the world always lies somewhere between Marath and Nalome): "I agree with opt1, but not with the heading for row 8." On three plain headings: "opt1, but now I begin to wonder whether we use 'the four ways' just as if everyone remembers which the ways were and what they refer to. Doesn't it become unclear in our rows if we refer to 'four ways'?" *Original of the last:* "opt1 men nu börjar jag fundera över om vi inte använder 'de fyra sätten' precis som om alla kommer ihåg vilka sättan var och vad de syftar på. Blir det inte otydligt i våra rader om vi refererar till 'fyra sätt'?"
+
+**Held (interpretation check):**
+- **Row 8's content is agreed** (Option 1); its heading "No switch" is not, as an image; of three plain headings Stefan took "The four ways are not four kinds of people".
+- **Stefan's concern holds:** rows 1b, 3 and 8 say "the first three ways" and "the fourth way", which a reader cannot follow without row 1 in front of them. It is the same fault as referring to options by number.
+
+**Challenge (Claude):** Option 1 (recommended): the ways get short names that say what they are, used in every row instead of numbers: not choosing; choosing without knowing why; choosing only for oneself; choosing knowingly, with others in mind. Row 8's heading then reads "The ways of choosing are not kinds of people". Option 2: every row that refers to the ways spells them out again in short. Option 3: no row refers to the ways; each stands wholly alone.
+
+#### 160. The ways of choosing get names; the rest of the cornerstone to be checked for clarity
+
+**Statement (Stefan, 2026-12-09, translated from Swedish):** "opt1, and you now also need to see whether the other rows need clarifying." *Original:* "opt1 och du behöver nu även se om övriga rader behöver förtydligas"
+
+**Held (interpretation check):**
+- **Option 1:** the ways of choosing have names that say what they are, used instead of numbers: not choosing; choosing without knowing why; choosing only for one's own sake; choosing knowingly, with others in mind. Rows X-1, X-1b, X-3 and X-5's pointer now use the names.
+- **Row 8 is written** with the agreed content and the heading "The ways of choosing are not kinds of people", the form of Stefan's chosen heading that needs no count.
+- **Claude's check of the rest of Candidate X,** for Stefan to rule on one at a time: the cornerstone's name still uses "pushed from behind, reached from ahead"; row X-9, exploring the far side, is a rule for how the world works, in terms an outsider does not know, and does not concern why there are two worlds; and the sections after the rows (the ideas, what it explains, open questions touched, the fixed-point candidates, where it lives in time, conditions, risks, relations, gates and scores) were written for the old version and must be rewritten; the header lines carry a long history that can be cut to a few short lines.
+
+#### 161. The cornerstone renamed "Why there are two worlds"
+
+**Statement (Stefan, 2026-12-09):** "ja" (yes), to naming Candidate X "Why there are two worlds", his own seed.
+
+**Held (interpretation check):**
+- **Candidate X is renamed** "Why there are two worlds"; its first name, "Pushed from behind, reached from ahead", rested on wording now dropped. The heading in Part 2 and its row among the sounding-board notes in Part 1 carry the new name; Part 3 keeps the old name where it was written.
+- **Next in the check:** row X-9, exploring the far side.
+
+#### 162. Row 9 moved out to a candidate of its own
+
+**Statement (Stefan, 2026-12-09):** "opt1"
+
+**Held (interpretation check):**
+- **Option 1:** row X-9, exploring the far side, leaves Candidate X and becomes Candidate AA, *Exploring Nalome's far side*, with Stefan's idea and rulings of 2026-12-04 carried over whole and written in plain language: the far side is uncharted at first and filled in as FIMs explore it; paths show for everyone; what belongs to a FIM's own dreams shows only to those who share a line with them; the map never shows who walked or how many; exploring is voluntary, and staying home is not falling behind. Three everyday-plain examples added. X-9's number stays as a pointer.
+- **Its session** is the one on the working detail of both worlds (W-05), with W-17.
+- **Next in the check:** the sections after the rows of Candidate X.
+
+#### 163. The sections after the rows redrafted
+
+**Statement (Stefan, 2026-12-09):** "opt1"
+
+**Held (interpretation check):**
+- **Option 1:** Claude redrafts all the sections of Candidate X after its rows in plain language, from the settled rows, and shows them to Stefan one at a time. The draft is written into the candidate, each section marked as a draft for his review. The old sections are replaced; they stay in the file's history.
+- **Gates and scores** are not set by Claude, since no one scores their own cornerstone; the old scores (45 of 50) are marked as no longer applying.
+- **The ideas it rests on** are now mostly research rather than library ideas; the rubric's requirement that a cornerstone combine two or more library ideas is put to Stefan.
+
+#### 164. Research counts as a source, on equal footing with the library's ideas
+
+**Statement (Stefan, 2026-12-09):** "opt1"
+
+**Held (interpretation check):**
+- **Option 1:** the backdrop lab's rule that a cornerstone combines two or more ideas from the inspiration library changes, so that research (a thinker, a study, a model) counts on equal footing with a library idea. The rubric, `docs/planning/backdrop-lab/rubric--backdrop-combinations.md`, is changed by Claude Code: in §1.1 the field "The ideas" reads "The library IDs and research sources combined (two or more), what is taken from each and what is deliberately left behind", and a row is added to its Rulings table: "2026-12-09: research counts as a source on equal footing with the inspiration library's ideas (Session 10, S164)."
+- **The section "The ideas it rests on" of Candidate X is agreed** as drafted.
+
+#### 165. Are we making the blueprint too complicated?
+
+**Statement (Stefan, 2026-12-09, translated from Swedish), after Claude's overview of the blueprint, what has been settled, where things stand and what remains:** "Aren't we making the blueprint a bit too complicated now?" *Original:* "gör vi inte blueprinten lite väl komplicerad nu?" (Before it: "Now it became vague. Tell me how the blueprint is built, what we have already gone through and decided, where we stand and what therefore remains.")
+
+**Held (interpretation check):**
+- **Yes.** Two things have been mixed: the blueprint, which is to show only what is fundamental to the universe (S130), and the backdrop lab's bookkeeping for each cornerstone (the ideas, open questions, fixed-point candidates, conditions, risks, relations, gates and scores), which belongs to the lab and need not be reviewed line by line by Stefan.
+- **Seven parts are too many** for something meant to show the fundamentals at a glance.
+
+**Challenge (Claude):** Option 1 (recommended): the blueprint has three parts, each a short plain text: why there are two worlds; what has happened (the eras on a timeline); where the stories play (the story scenarios). Fixed points are marked within them. The rules for authors, the mythology's story and the lab's bookkeeping stay outside the blueprint. Option 2: one page of ten to fifteen plain sentences, nothing more. Option 3: the seven parts kept, each cut to a few sentences.
+
+#### 166. Why cornerstones, fixed points and eras side by side, when all can be read as cornerstones?
+
+**Statement (Stefan, 2026-12-09, translated from Swedish):** "Why do we have cornerstones, then fixed points (which can also be understood as cornerstones), the eras (which can also be seen as cornerstones) etc.?" *Original:* "varför har vi hörnstenar, sedan fixpunkter (som också kan förstås som hörnstenar), epokerna (som också kan ses om hörnstenar) etc."
+
+**Held (interpretation check):**
+- **They overlap, because they come from three places:** cornerstones from the backdrop lab (proposed groups of truths about the backdrop); fixed points from the bible's rules for the mythology (§5.9: an unchangeable truth no story may contradict); and the eras from Claude's own proposal for the blueprint (S129). They are three ways of looking at the same material.
+- **A fixed point is not a thing beside a cornerstone** but a mark on one of its sentences: this may never be contradicted.
+- **The eras are themselves a cornerstone:** what has happened, on a timeline.
+- **The story scenarios are not cornerstones:** they apply the cornerstones to one problem each, and stories are built on them.
+
+**Challenge (Claude):** Option 1 (recommended): the blueprint consists of cornerstones only, each a group of truths on one theme, among them "what has happened"; a fixed point is a mark on a sentence inside a cornerstone; the story scenarios stand outside the blueprint, built on it. Option 2: the word "cornerstone" stays in the lab; in the bible the blueprint is a short list of the backdrop's truths under a few headings, some marked as fixed points. Option 3: all three terms kept, each defined.
+
+#### 167. The blueprint is made of cornerstones only
+
+**Statement (Stefan, 2026-12-09):** "opt1"
+
+**Held (interpretation check):**
+- **The blueprint consists of cornerstones only.** A cornerstone is a group of truths about the backdrop on one theme. The eras become a cornerstone of their own, "What has happened".
+- **A fixed point is a mark on a sentence inside a cornerstone:** this may never be contradicted (§5.9). It is not a block of its own.
+- **The story scenarios stand outside the blueprint:** they apply the cornerstones to one problem each, and stories are built on them.
+- **This settles which parts belong** (the question left open in S130): of the seven parts offered in S129, the cornerstones remain, the eras become one of them, the fixed points become marks, and the story scenarios, the rules for authors, the mythology's story and the ways the parts reach each other stand outside, as parts of the cornerstones or of the bible elsewhere. Still open: where in the bible the blueprint stands, and who may see the lifted-out artifact.
+- **The lab's bookkeeping for each cornerstone** (the ideas it rests on, what it explains, open questions, fixed-point candidates, time, conditions, risks, relations) is Claude's to keep, from the rows Stefan settles; Stefan need not review it line by line (S165). Candidate X's bookkeeping is marked so, and its header is cut to four short lines.
+
+#### 168. The blueprint's purpose: what it is for, and what is built on it
+
+**Statement (Stefan, 2026-12-09, translated from Swedish):** "Before we go on: does it say anywhere in the blueprint that on top of it story scenarios are built, in which FIMs can engage, or choose to 'just be'? That is, the purpose of our blueprint and what it is to be used for?" *Original:* "innan vi går vidsare, står det någon stans i blueprinten att ovanpå denna så byggs story scenarios där FIM's kan engagera sig eller välja att 'bara vara'? Alltså syftet med vår blueprint och vad den ska användas till?"
+
+**Held (interpretation check):**
+- **Not yet.** The blueprint has no text of its own saying what it is and what it is for; Session 10 holds only the decisions.
+- **The blueprint opens with its purpose,** in a short plain text, which is also how the bible will introduce it. Proposed, for Stefan to confirm:
+  > **The FringeIsland Universe blueprint.** The blueprint describes what is fundamental to the universe's backdrop: why the worlds exist, what has happened, and how it hangs together. It is made of cornerstones, each a group of truths on one theme; some sentences in them are marked as fixed points, which no story may contradict.
+  >
+  > On top of the blueprint the story scenarios are built, one problem at a time: how it looks today, in Marath and in Nalome. In them, Tellers and Wayfinders write seasons, episodes and journeys.
+  >
+  > A FIM may engage in the stories, or choose just to be: to tend their home and live their life without setting out. Both are full ways of being in FringeIsland, and no one who stays home is behind.
+- **The last paragraph is the bible's own** two ways of engaging, cultivating the home or going on expeditions, with no one who cultivates behind anyone who explores (§4.9, §5.5).
+- **Still open:** how much of the blueprint is shown, and to whom (the question of the lifted-out artifact); the blueprint holds the backdrop, which is deep-bible tier and never told in the experience (§5.7, §5.9).
+
+#### 169. A better name than "story scenarios"
+
+**Statement (Stefan, 2026-12-10, translated from Swedish):** "Hmm, I don't really like the words 'story scenarios'... I think you understand what I mean when we earlier talked about larger unique background stories, such as the earth's climate becoming much warmer because of short-term gains, which has consequences for the whole population of the earth (ref. the future Marath). How can we collectively refer to these larger backgrounds (in English) that are written on top of the FringeIsland Universe blueprint?" *Original of the question:* "hur kan vi kollektivt referera till dessa större bakgrunder (på engelska) som skrivs ovanpå FringeIsland Universe blueprint?"
+
+**Held (interpretation check):**
+- **What is to be named:** the larger, unique background stories written on top of the blueprint, each about one problem humanity faces, how it looks today, and where it leads: toward Marath if people do not choose, choose without knowing why or choose only for their own sake; toward Nalome if they choose knowingly, with others in mind. Ten exist so far, in the sheet. Seasons, episodes and journeys are written inside them.
+- **The name must not clash with the glossary:** "arc" is taken (mythology arc, Arc Studio), as are "season", "episode", "journey", "backdrop" and "fixed point"; "backstory" is used in the bible for the backdrop itself.
+- **Offered:** chronicles, sagas, horizons, worldlines; Claude recommends chronicles (a large history that runs through time, plain, used nowhere in the bible). For Stefan to choose.
+
+#### 170. They are dystopian descriptions of possible futures
+
+**Statement (Stefan, 2026-12-10, translated from Swedish):** "So it is about dystopian descriptions of possible futures." *Original:* "det handlar allså om dystpoiska beskrivningar till möjliga framtider"
+
+**Held (interpretation check):**
+- **The thing to name, sharpened:** each is a dystopian description of a possible future: what happens to everyone if one problem humanity faces breaks through (the future Marath), and how it can be turned (Nalome).
+- **Offered, replacing S169's list:** *dystopias* (plain, the word the source podcast and the bible's own description of Marath use; recommended); *dark futures* (ties to the canon's "the dark future", of which each would be one face, but the plural may blur the canon's single pole); *possible futures* (neutral, but "a possible future" is already the canon's phrase for what reaches back through the Whisp, §2.6).
+
+#### 171. These are the ground of the seasons and episodes
+
+**Statement (Stefan, 2026-12-10, translated from Swedish):** "And it is these that form the basis of our Seasons & Episodes." *Original:* "och det är dessa som ligger till grund för våra Seasons & Episodes"
+
+**Held (interpretation check):**
+- **The order of building:** the blueprint; on top of it, the dystopian descriptions of possible futures; on them, the seasons and episodes the Tellers write (§5.5, §5.6), and the journeys the Wayfinders write.
+- **The blueprint's purpose text (S168) changes accordingly:** the larger backgrounds are named with the term Stefan chooses (S170), and they are the ground of the seasons and episodes.
+- **What holds still:** the dark future drives the plot, never the FIM (§5.3, §5.7); the world spans the full tonal range, warmth included (§5.2); and a FIM may engage in the stories or just be (§4.9).
+- **Asked:** whether every season rests on one of them, or whether stories may also stand outside them.
+
+#### 172. Beneath the blueprint: FringeIsland's purpose and values; all of it in English
+
+**Statement (Stefan, 2026-12-10, translated from Swedish):** "And underneath we have the 'purpose' of FringeIsland and our values? All of this must then be written in English." *Original:* "och underliggande har vi 'syftet' med FrinergIsland samt våra värderingar? allt detta måste sedan skrivas på engelska"
+
+**Held (interpretation check):**
+- **Yes, the layers from the bottom:** (1) FringeIsland's purpose and values; (2) the FringeIsland Universe blueprint, made of cornerstones with fixed points marked in them; (3) the dystopian descriptions of possible futures, under the name Stefan chooses (S170); (4) the seasons and episodes the Tellers write, and the journeys the Wayfinders write. Beside them all: a FIM may engage in the stories or just be (§4.9).
+- **The purpose and values already stand in writing, and are not rewritten:** in the bible's chapter 1 (what FringeIsland is; the principles that hold it together) and §4.1 (what the universe is for), and in `docs/ecosystem/VISION.md` (its Purpose and its Non-negotiable principles), which constrains, and `docs/ecosystem/MANIFESTO.md` (the values), which inspires. The blueprint says it rests on them and contradicts neither, and points to them.
+- **English:** everything written into the files is in English already; Claude's replies to Stefan are in Swedish, as he asked. The blueprint, its purpose text and the term for the dystopian descriptions go into the bible in English.
+- **The purpose text (S168) in English, revised:**
+  > **The FringeIsland Universe blueprint.** The blueprint describes what is fundamental to the universe's backdrop: why the worlds exist, what has happened, and how it hangs together. It rests on FringeIsland's purpose and values (chapter 1, §4.1; VISION and MANIFESTO), and contradicts neither. It is made of cornerstones, each a group of truths on one theme; some sentences in them are marked as fixed points, which no story may contradict.
+  >
+  > On top of the blueprint stand the dystopias: dystopian descriptions of possible futures. Each shows what happens to everyone if one problem humanity faces breaks through, and how it can be turned. They are the ground of the seasons and episodes the Tellers write, and of the journeys the Wayfinders write.
+  >
+  > A FIM may engage in the stories, or choose just to be: to tend their home and live their life without setting out. Both are full ways of being in FringeIsland, and no one who stays home is behind.
+- **"The dystopias" stands in the draft as a placeholder** until Stefan chooses the name.
+
+#### 173. Horizons and chronicles; a possible future also has a history
+
+**Statement (Stefan, 2026-12-10, translated from Swedish):** on more names (horizons, dystopias, futures, tipping points, stakes, turnings, fault lines, chronicles, worldlines): "I like both horizons and chronicles!" On Claude's proposal to use both, chronicles as the collective name and each chronicle's horizon as its two possible futures: "What if a possible future also has a history back in time? Remember that time can be bent in FringeIsland; everything exists at the same time: past + present + future." *Original of the last:* "om en möjlig framtid även har en historia bakåt i tiden? kom ihåg att tiden går att bända i FringeIsland, allt existerar samtidigt - dåtid+nutid-framtid"
+
+**Held (interpretation check):**
+- **Each possible future has its own history:** Marath has the years in which people let the problem run; Nalome has the years in which they turned it. Seen from inside Marath, today is the past.
+- **Everything exists at once** (§2.6: past, present and future may exist at the same time, overlaid, as the near sides overlay the Ordinary World). A chronicle is therefore not read only forward from today; a story can begin anywhere in it: in the past, today, or inside one of the futures looking back. For the taken, the future has happened but is not locked (Candidate Y, Y-7).
+- **This favours "chronicle":** it holds the past, today and both futures, each with its history, and can be entered at any point. "Horizon" looks forward from today, a viewpoint FringeIsland's time does not privilege.
+- **How one travels between a chronicle's times is not settled here** (W-10 stays open).
+- **Proposed:** chronicles as the collective name, without "horizon" as a term of its own. For Stefan to choose.
+
+#### 174. Chronicles
+
+**Statement (Stefan, 2026-12-10, translated from Swedish):** "Yes, it will be chronicles." *Original:* "ja det blir chronicles"
+
+**Held (interpretation check):**
+- **The larger background stories are called chronicles** (in English; "story scenarios" is retired). A chronicle is a dystopian description of a possible future and its history: one problem humanity faces, how it grew, how it looks today, and two possible futures, each with its own history: Marath, where it broke through, and Nalome, where it was turned. Everything in it exists at once, so a story can begin anywhere in it. Chronicles are the ground of the seasons and episodes. "Horizon" is not kept as a term.
+- **Example:** *The Heat Chronicle*: a world growing ever warmer; its past, today, and two futures, Marath, where heat has driven people underground, and Nalome, where people turned it in time.
+- **Renamed in this session:** Candidate X and Candidate AA say "chronicles"; the sheet's tab is renamed "Chronicles". Part 3 keeps "story scenarios" where it was written.
+- **The blueprint's purpose text (S172), with the name in place:**
+  > **The FringeIsland Universe blueprint.** The blueprint describes what is fundamental to the universe's backdrop: why the worlds exist, what has happened, and how it hangs together. It rests on FringeIsland's purpose and values (chapter 1, §4.1; VISION and MANIFESTO), and contradicts neither. It is made of cornerstones, each a group of truths on one theme; some sentences in them are marked as fixed points, which no story may contradict.
+  >
+  > On top of the blueprint stand the chronicles. A chronicle is a dystopian description of a possible future and its history: one problem humanity faces, how it grew, and where it can lead, to Marath if it breaks through and to Nalome if it is turned. Past, present and both futures exist in it at once, so a story can begin anywhere in it. The chronicles are the ground of the seasons and episodes the Tellers write, and of the journeys the Wayfinders write.
+  >
+  > A FIM may engage in the stories, or choose just to be: to tend their home and live their life without setting out. Both are full ways of being in FringeIsland, and no one who stays home is behind.
+- **For the glossary, at the session's close:** *Chronicle*; and *Story scenario* among the retired names.
+- **Still open:** whether every season rests on a chronicle.
+
+#### 175. Does "dystopian" clash with working toward Nalome?
+
+**Statement (Stefan, 2026-12-10, translated from Swedish):** "Challenge: we write 'dystopian future', and by it we mean Marath, and at the same time we work toward Nalome. Is there a clash there?" *Original:* "utmaning - vi skriver dystopian future och vi syftar då på marath och samtidigt jobbar vi för att no nalome. Blir det krock där?"
+
+**Held (interpretation check):**
+- **Yes, in the wording.** The definition in S174, "a dystopian description of a possible future", makes the whole chronicle dark, when it holds both futures. It puts Marath first and Nalome as an afterthought, while FringeIsland's purpose leans toward a future people want to belong to (§5.7; VISION).
+- **It also strains two principles:** the dark future is the stake of the story, never a whip (§5.3, §5.7), and the world spans the full tonal range, warmth included (§5.2). A chronicle defined as dystopian invites stories driven by fear.
+- **What is dystopian is Marath, not the chronicle.** The chronicle is the story of one problem across time; Marath is where it breaks through, Nalome where it is turned. The dark future gives the story its stake; Nalome its hope.
+
+**Challenge (Claude):** Option 1 (recommended): a neutral definition: "A chronicle is the story of one problem humanity faces, across time: how it grew, where it stands today, and the two futures it can lead to, Marath if it breaks through and Nalome if it is turned. Past, present and both futures exist in it at once." "Dystopian" then describes Marath only. Option 2: keep "dystopian" and add the turning: "a dystopian possible future, and how it can be turned". Option 3: start from Nalome: "a possible good future, and what threatens it".
+
+#### 176. A chronicle defined neutrally; "dystopian" describes Marath only
+
+**Statement (Stefan, 2026-12-10):** "opt1"
+
+**Held (interpretation check):**
+- **Option 1:** "A chronicle is the story of one problem humanity faces, across time: how it grew, where it stands today, and the two futures it can lead to, Marath if it breaks through and Nalome if it is turned. Past, present and both futures exist in it at once." "Dystopian" describes Marath, not the chronicle.
+- **The blueprint's purpose text, final draft for the bible:**
+  > **The FringeIsland Universe blueprint.** The blueprint describes what is fundamental to the universe's backdrop: why the worlds exist, what has happened, and how it hangs together. It rests on FringeIsland's purpose and values (chapter 1, §4.1; VISION and MANIFESTO), and contradicts neither. It is made of cornerstones, each a group of truths on one theme; some sentences in them are marked as fixed points, which no story may contradict.
+  >
+  > On top of the blueprint stand the chronicles. A chronicle is the story of one problem humanity faces, across time: how it grew, where it stands today, and the two futures it can lead to, Marath if it breaks through and Nalome if it is turned. Past, present and both futures exist in it at once, so a story can begin anywhere in it. The chronicles are the ground of the seasons and episodes the Tellers write, and of the journeys the Wayfinders write.
+  >
+  > A FIM may engage in the stories, or choose just to be: to tend their home and live their life without setting out. Both are full ways of being in FringeIsland, and no one who stays home is behind.
+- **For the glossary, at the session's close:** "**Chronicle** — The story of one problem humanity faces, across time: how it grew, where it stands today, and the two futures it can lead to, Marath if it breaks through and Nalome if it is turned; past, present and both futures exist in it at once. The chronicles stand on the FringeIsland Universe blueprint and are the ground of seasons, episodes and journeys."
+
+#### 177. Every season rests on a chronicle; a single episode may stand outside
+
+**Statement (Stefan, 2026-12-10):** "opt1"
+
+**Held (interpretation check):**
+- **Option 1:** every season rests on a chronicle; a single episode may stand outside one, for example a quiet episode about a FIM's own life. It sits with the bible's free episodes, which any Teller may write, bound only by canon (§5.9).
+- **The blueprint's purpose text gains one sentence,** at the end of its second paragraph: "Every season rests on a chronicle; a single episode may stand outside one."
+- **Next:** the second cornerstone, the taken in Marath and the watch (Candidate Y).
+
+#### 178. Cornerstones numbered and named
+
+**Statement (Stefan, 2026-12-10):** "can we say 'Candidate 1' instead of X, Y Z...", then "or 'Cornerstone 1'", and, on Claude's Option 1 (the cornerstones get numbers and names, their rows renumbered without gaps, the old letters kept in brackets), "opt1".
+
+**Held (interpretation check):**
+- **The cornerstones are numbered and named:** Cornerstone 1, Why there are two worlds (first Candidate X); Cornerstone 2, The taken: Marath's people and the watch (first Candidate Y); Cornerstone 3, Same tool, different teachers (first Candidate Z). To come: contact across the eras, and what has happened. Part 2's headings say "Cornerstone n — name (Candidate letter; …)", so earlier references still find them. The other candidates, Candidate AA included, keep their letters.
+- **Cornerstone 1's rows are renumbered without gaps:** 1.1 Why one chooses (X-1); 1.2 How strongly the ways of choosing lead toward Marath (X-1b); 1.3 Mara and the Whisp (X-2); 1.4 Two worlds, two futures (X-3, with X-4); 1.5 The race (X-6); 1.6 The ways of choosing are not kinds of people (X-8). The struck and moved rows leave the cornerstone, and a note on its former numbering stands after 1.6. Cornerstones 2 and 3 keep their row numbers until they are reviewed.
+- **In the conversation,** a cornerstone or a row is always named together with its number, never by the number alone.
+
+#### 179. Row 1.1 renamed; every cornerstone phrased so that it cannot be misread
+
+**Statement (Stefan, 2026-12-10):** "'Why one chooses' is unspecific - 'Why humans chooses' or something similar." Then, on Claude's three headings: "opt1 and we shall be particular about phrasing our cornerstones content in this specific way so it becomes unambiguous for future readers."
+
+**Held (interpretation check):**
+- **Row 1.1 is named "How people's choices decide the future".** The row is about how choices decide the future, and whether people know why they choose; not about their motives.
+- **A standing rule for every cornerstone:** each heading states the row's point in plain words, so that someone who reads only the heading understands it; and every sentence can be understood by a future reader who was not in the discussion: no references that need memory, no images, no codes or numbers without names. It joins the rules already ruled for this work: plain language, no metaphors (S137); concrete and readable without the discussion, no pictures of the two worlds (S154); each part kept clean, nothing nested (S141).
+- **For the rubric, at the session's close (Claude Code):** in §1.1, the field "The truth" gains: "Each row's heading states its point in plain words; each sentence can be understood by a reader who was not in the discussion, with no images and no references that need memory."
+- **The other headings of Cornerstone 1 are checked against the rule** and proposed anew where they name a topic rather than state a point.
+
+#### 180. Headings that state the point, kept short
+
+**Statement (Stefan, 2026-12-10):** "I like your challenge. Make sure sub-headings does not become long sentences."
+
+**Held (interpretation check):**
+- **Headings state the point and stay short,** a few words, never a long sentence. Added to the standing rule of S179.
+- **Cornerstone 1's headings now read:** 1.1 How people's choices decide the future; 1.2 How strongly the ways of choosing lead toward Marath; 1.3 Mara holds back; the Whisp helps people see; 1.4 Marath and Nalome are the two futures; 1.5 Change spreads when enough people join; 1.6 The ways of choosing are not kinds of people.
+
+#### 181. Cornerstone 1 locked
+
+**Statement (Stefan, 2026-12-10):** "good. lets lock that in."
+
+**Held (interpretation check):**
+- **Cornerstone 1, Why there are two worlds, is locked:** rows 1.1 to 1.6 as they now stand, with their headings and examples. Its status in Part 2 says so.
+- **Locked is not yet in the bible.** It enters the bible when the FringeIsland Universe blueprint is baked in at the close of a session, with the blueprint's purpose text; where in the bible it stands, and who may see the lifted-out artifact, are still open (S130, S167).
+- **Still to do for Cornerstone 1:** Stefan marks which of its sentences are fixed points; Claude's four candidates stand in its bookkeeping. The lab's bookkeeping stays Claude's (S167).
+- **Next:** Cornerstone 2, The taken: Marath's people and the watch.
+
+#### 182. Cornerstone 1 reordered: the answer first
+
+**Statement (Stefan, 2026-12-10):** "is there a logical order to these lines?" Then, on Claude's two orders (the answer first, then the explanation; or from the person to the worlds): "opt1".
+
+**Held (interpretation check):**
+- **The order was historical, not logical:** the answer to the cornerstone's question stood fourth, and the guard against labels stood last, far from where the ways of choosing are introduced.
+- **The new order, the answer first, then the explanation, from the worlds through the single person to many people together:** 1.1 Marath and Nalome are the two futures; 1.2 How people's choices decide the future; 1.3 The ways of choosing are not kinds of people; 1.4 Mara holds back; the Whisp helps people see; 1.5 How strongly the ways of choosing lead toward Marath; 1.6 Change spreads when enough people join.
+- **Only place and number change;** the content stays as locked (S181). References inside the cornerstone follow the new numbers; the note on its former numbering gives both earlier numberings. Statements S178 to S181 used the order before this one.
+
+#### 183. Cornerstone 2 opened; row 2.1: the far side, and three kinds of travellers
+
+**Statement (Stefan, 2026-12-10, translated from Swedish):** "cornerstone 2". Then, on Claude's proposed order of the rows and its two questions on row 2.1 (whether the travellers went willingly or were taken; whether they are on Marath's far side): "2. Yes. 1. I think we have both voluntary and involuntary travellers. The voluntary ones were probably part of the research facility, but there were also those who were recruited under false hopes, and perhaps even older people who had dementia or Alzheimer's and therefore do not remember that they travelled once or several times before they finally got stuck on the other side. This last category may be travellers who travelled on the latest occasions and who have children and grandchildren left. Perhaps these last had a clear moment before they got stuck in Marath, or before they died? I am thinking of research showing that people who are dying suddenly become clear-minded despite dementia." *Original:* "2. Ja. 1. Jag tror vi har både frivilliga och ofrivilliga resenärer. De frivilliga var förmodligen en del av forskningsanläggningen men det fanns också de som rekryterats under falska förhoppningar och kanske även äldre människor som råkat ut för demens/alzeimers och som därmed inte kommer ihåg att de rest både en och flera gånger innan de till slut fastnade på andra sidan. Denna sista kategori kan vara resenärer som reste vid de senaste tillfällena och som har barn och barnbarn kvar. Kanske att dessa sista hade ett klart ögonblick innan de fastnade i Marath eller innan de dog? Tänker på forskning som visar att personer som dör plötsligt blir klarsinta trots demens."
+
+**Held (interpretation check):**
+- **Cornerstone 2 is reviewed row by row** under the rules of S137, S141, S154, S179 and S180, its rows renumbered 2.1 to 2.7 in the order Claude proposed: what happened, where the travellers are, whose side they are on, what they need, how FIMs help, why FIMs are safe, and what keeps it from happening again. Without a ruling, Claude removes the references to rows struck in Cornerstone 1, its own unruled suggestion of a garden at the watch post (it rested on "repetition", which is parked), and the word "dystopia". The dark lamps and the bloom in Nalome are taken up with row 2.3. The cornerstone's name is settled last.
+- **The travellers went into Marath's far side,** where the dark future has already come.
+- **Three kinds of travellers:** those who went by their own choice, probably people of the research facility; those recruited under false hopes; and older people with dementia or Alzheimer's, who did not remember that they had travelled, once or several times, before they finally got stuck. The last kind travelled at the latest occasions, so many of them have children and grandchildren alive today. Row 2.1 is rewritten so, with an example of each.
+- **The clear moment:** asked as a question. Held as possible in the universe, as a seed for the cornerstone on contact across the eras rather than a truth in row 2.1. The real phenomenon is called terminal or paradoxical lucidity, and is logged as an addendum of 2026-12-10 in `research--worlds--parallel-worlds.md`: reported for some two centuries, little studied, most often within the last day or two of life, and not explained.
+- **"Before they died" opens a question:** what happens to a traveller whose body dies. Taken up with row 2.2, where the bodies are.
+
+**Challenge (Claude):**
+1. *The name.* "The taken" fits only those who were deceived or could not choose. Proposed: "the stranded travellers", for all three kinds; it keeps Stefan's own word, travellers, and says that they are stuck without saying how they came there. For Stefan to confirm.
+2. *Dementia is common, and close to many FIMs.* Two risks: the story can be read as an explanation of real dementia ("grandmother is not gone, she is in Marath"), which can give false hope or new fear to someone who grieves; and a FIM can begin to look for signs in a relative of their own. Proposed rule, for Stefan to confirm: the travellers' dementia came before their travelling and was never caused by it; the universe never suggests that a real person with dementia, in a coma or who has died is in Marath or anywhere else; the travellers and their families are always fictional characters; nothing invites a FIM to look for signs in their own relatives.
+
+#### 184. The travellers' back-story
+
+**Statement (Stefan, 2026-12-11, translated from Swedish):** "Regarding the background of the travellers: Long ago a scientist and researcher had noticed the phenomenon that today is called lucid dreaming, after researching 'dreams'. Later in the research the scientist also connected these to the phenomenon of 'out-of-body experiences'. Something happened, and the research fell into oblivion (or was hidden?) from the world. Much later, well into the 1900s, the research was found by someone or something that took over where the scientist had stopped. After many experiments in which they tried to get people to steer their consciousness knowingly beyond the physical body (that is, a combination of guided 'lucid dreaming' and 'out-of-body experience'), they found that the way 'in' to this state could go through the small window of time in which a person lies between waking and sleep. The problem was that this state lay parallel to what we today call 'sleep paralysis', a state in which the body is disconnected but the brain still registers and thinks, and so is in a way a prisoner in its own body. For most travellers this phase passed quickly, nothing special happened, and they could go on into a positive 'Unalome' world; but some who had a marked tendency to sleep paralysis could get stuck in what we in FringeIsland call... Marath. The travellers to Nalome always came back, but those who ended up in Marath came back only if they were not taken by Mara, for then they 'got stuck' there.
+
+The purpose of the later research was to try to use these travellers as spies and/or to influence events far beyond one's own horizon. The experiments got out of control, and the instruments and gases/liquids that had been developed 'opened something dangerous toward Marath'. Somehow the experiments and the research were shut down (no one today really knows what happened), but for the majority of the travellers who had got stuck in Marath, their bodies fell into coma but went on living physically. So the travellers have lain since then, in hospitals and perhaps even in secret research facilities. What no one knew was that the travellers were still in Marath, and in several different futures (ref. chronicles), where they fought to handle or reverse the dystopias they had ended up in, while they searched for a way back home to their bodies and our world. Since they got stuck, these travellers have tried to contact our ordinary world and the people here. Reflect on this back-story."
+
+*Original:* "Angående bakgrunden till travellers: För länge sedan hade en vetenskapsman och forskare uppmärksammat fenomenet som idag refereras till som lucid dreaming efter att ha forskat på "drömmar". Senare under sin forskning kopplade även vetenskapsmannen dessa till fenomenet "out of body experiences". Något hände och forskningen föll i glömska (eller gömdes?) för världen. Långt senare och en bra bit in på 1900 talet hittades forskningen av någon eller något som tig vid där vetenskapsmannen slutade. Efter många experiment där man försökte få människor att medvetet styra sitt medvetande bortanför den fysiska kroppen (dvs. en kombination mellan styrd "lucid dreaming" och "out of body experience") kom man på att vägen "in" till detta tillstånd kunde gå genom det lilla tidsfönstret där en människa ligger mellan vaket tillstång och sömn. Problemet var dock att detta tillstånd låg parallellt med det vi idag refererar till som "sömn paralys" dvs. ett tillstånd där kroppen är bortkopplad men hjärnan fortfarande registrerar och tänker. Men är på sätt och vis fången i sin egen kropp. För de flesta resenärer passerades denna fas snabbt och inget speciellt hände och man kunde kognetivt fortsätta in i en positiv "Unalome" värld men för vissa som hade en uttalad fallenhet för just sömnparalys kunde de fastna i det som vi i FringeIsland refererar till som... Marath. Resenärerna till Nalome kom alltid tillbaka men de som hamnade i Marath kom bara tillbaka om de inte blev tagna av Mara för då "fastnade" de där. Syftet med den senare forskningen var att försöka använda dessa travellers som spioner och/eller för att påverka händelser långt bortanför den egna horisonten. Experimenten gick över styr och de instrument och gaser/vätskor som forskats fram "öppnade något farligt mot Marath". På något sätt stängdes experimenten och forskningen ner (ingen vet idag riktigt vad som hände) men majoriteten av de resenärer som fastnat i Marath, deras kroppar hamnade i koma men fortsatte att fysiskt leva. Så har resenärerna legat sedan dess. På sjukhus och kanske till och med på hemliga forskningsanläggningar. Det ingen visste var att resenärerna fortfarande var kvar i Marath och i flera olika framtider (ref. chronicels) där de kämpade för att hantera / reversera de dystopier de hamnat i samtidigt som de sökte en väg tillbaka hem till sina kroppar och vår värld. Dessa resenärer har sedan de fastnade försökt kontakta vår vanliga värld och människorna här. Reflektera över denna back-story."
+
+**Held (interpretation check):**
+- **Two times of research:** centuries ago, one scientist's research into dreams, lucid dreaming and out-of-body experience, forgotten or hidden; well into the 1900s, someone or something found it and went on.
+- **The way in:** the moment between waking and sleep. Sleep paralysis lies in the same moment: the body is disconnected while the mind is awake, a prisoner in its own body. Most travellers passed it quickly, came to Nalome and always came back. Those with a marked tendency to sleep paralysis could get stuck in Marath, "taken by Mara". ("Unalome" in the statement is read as Nalome.)
+- **The purpose:** spies, and influence on events far beyond one's own horizon.
+- **The end:** the experiments got out of control; instruments and gases or liquids opened something dangerous toward Marath; the research was shut down, and no one knows how. Most of those who got stuck lie in coma with their bodies alive, in hospitals and perhaps in secret facilities.
+- **Where they are:** in Marath, in several different futures, one per chronicle, fighting to handle or reverse them while seeking the way home. They have tried to reach our world ever since.
+
+**Challenge (Claude):**
+
+*What is strong:*
+1. *The door gets a mechanism.* Sleep paralysis and lucid dreaming are both tied to REM sleep and both bring more awareness than usual, but they feel very different, and most studies find that they go together (Ableidinger and Holzinger, 2023). The experiences of sleep paralysis fall into groups: one of a felt presence in the room, fear and hallucinations, another of floating, leaving the body and bliss (Cheyne, Rueffer and Newby-Clark, 1999). Terror or bliss from the same moment: Marath and Nalome.
+2. *Mara's name gets its root.* The English "mare", the pressure on the chest at night, comes from an Old English word for crushing. The back-story ties the name, the Shadow and the door together (§3.2, §3.3, §5.10).
+3. *"Taken by Mara" fits Cornerstone 1, row 1.4.* A traveller who got stuck is held by her own Mara, like a paralysis that never ended: no one came to take her, her own alarm held her, and she had no Whisp to help her see. That is also why a FIM cannot get stuck: the Whisp on its cord is what the travellers lacked. That those who came to Nalome always came back is already in §5.10.
+4. *Travellers in several futures.* Each chronicle can have its own stranded travellers, fighting that chronicle's problem. It gives the seasons people with something at stake, and ties Cornerstone 2 to the chronicles. It also hints at an answer to the parked way home: a traveller may come home when her own chronicle's future turns. Not ruled.
+5. *They try to reach us:* for the cornerstone on contact across the eras.
+
+*Where it collides with what is written:*
+1. *The timeline.* §5.10 puts the secret project for spying behind enemy lines, the door that opened, the shutdown and the comas centuries ago; row 2.1 has a second attempt in the 1900s. The back-story has only a scientist centuries ago, and the project, the door, the shutdown and the comas in the 1900s. Option 1 (recommended): the back-story replaces §5.10's timeline; one project and one shutdown, and bodies still alive fit only the 1900s. Option 2: both kept, at the cost of telling the same story twice.
+2. *An inner state decides the world.* §5.10 says no inner state decides which world receives you. Sleep paralysis is common: about 7.6 per cent of the general population have had it at least once, 28 per cent of students and 32 per cent of psychiatric patients (Sharpless and Barber, 2011), and it goes with poor sleep, anxiety and stress (Denis and Poerio, 2017). Proposed rule in three parts: that a tendency to sleep paralysis led to Marath held only for the travellers without a Whisp and cord; the universe never says that sleep paralysis in real life leads anywhere; nothing invites anyone to induce it.
+3. *Close to real programmes.* Spies sent out with the mind lie close to the US remote-viewing programme known as Stargate, shut down in 1995 after a CIA-commissioned evaluation found it of no use in intelligence work. Gases and liquids given to people who believed they were being helped lie close to the Montreal experiments of 1957 to 1964, funded by the CIA under MKUltra (drug-induced sleep, electroshock, sensory deprivation), whose survivors have sought compensation. Claude proposed replacing the example of the deceived traveller (the man who has not slept properly for years).
+4. *"Someone or something."* If "something" is Marath itself or a power that wanted the door opened, it collides with Cornerstone 1's fixed-point candidate "the dark future has no sender". Option 1: someone, a person or a group. Option 2: left unknown, on the condition that it is never Marath or a sending power.
+
+#### 185. The rulings on the back-story
+
+**Statement (Stefan, 2026-12-11, translated from Swedish):** "1. Correct. We move what was earlier a project many hundreds of years ago to the second part of the research, that is, the one done in the 1900s. 2. An exciting detail is that the research that was shut down in the 1900s was found AGAIN by someone who, with the help of AI, could construct a safe(?) Gimbal. Note that earlier variants of Gimbals existed already several hundred years ago; this was built on during the 1900s experiments, and was then built on further by the person who in the present day extended the old Gimbal with extra circuits and AI functions. Who this person was who extended the Gimbal is shrouded in darkness, but there are puzzle pieces pointing to the person having come onto the track of something important, but that he or she for some reason then dropped everything, or vanished into thin air! What the bible says holds with today's new, extended Gimbal, but did not hold before! So the new, extended Gimbal is 'safe', and therefore your three proposed points hold, but the bible shall not say that it has always been so." On Claude's proposal to replace the example of the deceived traveller: "= no, we shall use my comparisons but not point to real experiments. This is history and inspiration, and it also builds on what we decided earlier and pointed to regarding 'short-termism' and 'grabbing', that is, the human dark side and choices made according to '3'." On "someone or something": "4. This is not decided today, and we will have to return to it later."
+
+*Original:* "1. Korrekt. Vi flyttar det som tidigare var ett projekt för många hundra år sedan till den andra delen av forskningen dvs. den som gjordes på 1900-talet. 2. En spännande detalj är att forskningen som stängdes ner på 1900-talet hittades IGEN av någon som med hjälp av AI kunde konstruera en säker(?) Gimbal. Notera att tidigare varianter av Gimbals existerade redan för flera hundra år sedan, denna byggdes vidare på under 1900-talets experiment och byggdes sedan vidare på av den person som i nutid byggde ut den gamla Gimbaln med med extra kretsar och AI funktioner. Vem denna person var som byggde ut Gimbalen är höljt i dunkel men det finns pusselbitar som pekar på att personen kommit något viktigt på spåren men att han/hon av någon anledning sedan släppte allt eller att han/hon gick upp i rök! Det bibeln säger gäller med dagens nya utbyggda Gimbal men gällde inte tidigare! Så den nya utbyggda Gimbalen är "säker" och därför gäller dina tre föreslagna punkter men bibeln ska inte säga att det alltiv varit så." / "= nej vi ska använda mina liknelser men inte peka på riktiga experiemnt. Detta är historia och inspiration och bygger också det vi tidigare bestämde och pekade på vad gäller "kortsiktighet" och "roffa åt sig" dvs. människans mörka sida och val som görs enligt "3"." / "4. Detta är idag inte bestämt och vi får återkomma till det senare."
+
+**Held (interpretation check):**
+- **Option 1, the timeline, in three times.** *Centuries ago:* a scientist studied dreams, discovered what is now called lucid dreaming, and linked it to out-of-body experience; early forms of the Gimbal existed already then; the work was forgotten or hidden. *The 1900s:* someone found the research and built on it, the Gimbal too, to use travellers as spies and to influence events far away; the door toward Marath was opened; the project was shut down; travellers lie in coma. *The present:* someone found the research again and extended the old Gimbal with extra circuits and AI, which made it safe. Who is unknown; clues point to the person having come onto something important, and then either dropping everything or vanishing without a trace.
+- **For the bible, at the session's close (§5.10, "The older mythology"):** the first opening becomes the scientist's research and the early Gimbal; the secret project, its purpose of spying and acting, the door that opened fully and what came through, the shutdown, the travellers who disappeared or fell into coma, and the fragments all move to the 1900s; the facilities were sealed for decades, not centuries; the reopening keeps the finder, who extended the old Gimbal with circuits and AI, with the clues of S185. *S116:* its ruling that the classified project was centuries ago, with its sealed facilities and the found device, is replaced: "centuries ago" now holds only for the scientist's research and the early forms of the Gimbal; the project, its facilities and the found device belong to the 1900s.
+- **Safety holds from today's Gimbal on, not always.** With today's Gimbal, no inner state decides which world receives a FIM; before it, a tendency to sleep paralysis could. The bible's sentence in §5.10 is scoped to today's Gimbal and must not say that it was always so. Claude's three points hold: that a tendency to sleep paralysis led to Marath held only for the travellers without a Whisp on a cord; the universe never says that sleep paralysis in real life leads anywhere; nothing invites anyone to induce it.
+- **The examples stay.** Real programmes are history and inspiration, and are never pointed at or named. Those who ran the 1900s project chose only for their own sake, here and now, at others' cost: the third way of choosing in Cornerstone 1, row 1.2, short-termism and grabbing. Here Cornerstone 2 rests on Cornerstone 1.
+- **"Someone or something" stays open** (Open threads).
+- **Row 2.1 is rewritten** to the three times. **Row 2.2 is proposed by Claude,** "Why some got stuck, and a FIM cannot", moving the row "A FIM cannot be taken" up, since why the travellers got stuck and why a FIM cannot are the same mechanism. The question of safety within it is answered in S186.
+
+#### 186. Today's Gimbal is safe for a FIM; the finder's disappearance
+
+**Statement (Stefan, 2026-12-11, translated from Swedish):** On Claude's question about "safe(?)" (Option 1: for a FIM the Gimbal is safe, fixed, and the doubt lives only as unease among characters in the stories; Option 2: the safety is truly uncertain in the world): "opt1, but it suggests that maybe the person who experimented with and tested the new Gimbal disappeared?" *Original:* "opt1 men det antyder att kanske personen som experimenterade och testade den nya gimbalen försvann?"
+
+**Held (interpretation check):**
+- **Option 1:** for a FIM the Gimbal is safe, and that is fixed (ruled 2026-12-04: a FIM can never be taken). The doubt lives only as unease among characters in the stories.
+- **Yes, it suggests that, and the hint may stay as a mystery.** Condition: whatever happened to the person, the stories never show a FIM vanishing and never invite a FIM to follow the person.
+- **Offered by Claude, not ruled:** three answers for the deep bible. Option 1 (recommended): the person went further than the Gimbal is built for, past the far sides into the beyond, where whether anything anchors is kept unknown (§2.5, §5.10); example: the notes end with a coordinate that is on no map. Option 2: the person vanished while testing an unfinished version, before the cord held; this collides with §5.10, where the person travelled with Whisp and cord. Option 3: the person left everything by choice, in the Ordinary World; example: one day the flat is empty and the Gimbal lies on the desk.
+
+#### 187. The full answer waits; an idea: a rollback
+
+**Statement (Stefan, 2026-12-11, translated from Swedish):** "We can wait with the full answer. But an idea could be that the Gimbal was safe, but that during an update the person happened to roll the software back, temporarily, to an earlier version?" *Original:* "vi kan vänta med det fulla svaret. men en idé kan vara att gimablen var säker men under en uppdatering råkade personen tillfälligt rulla tillbaka mjukvaran till en tidigare version?"
+
+**Held (interpretation check):**
+- **The full answer waits** for the cornerstone "What has happened".
+- **The rollback is held as an idea, not ruled:** the Gimbal was safe; during an update the person temporarily rolled the software back to an earlier version without a working cord. It keeps §5.10's sentence that the person travelled with Whisp and cord. A clue it gives: in the person's log, one night at 03:12, the version number goes from 4.2 back to 3.9, and after that there are no more lines. It sits with Cornerstone 3: the tool depends on how people use it, and here one mistake in an update was enough.
+
+**Challenge (Claude):** The app FIMs use is really updated, and a FIM may wonder what happens if her own Gimbal is rolled back. Proposed rule, for Stefan to confirm: the rollback was possible only because the person worked by hand on the one prototype; the Gimbal FIMs have can never run a version without the cord.
+
+#### 188. The name stays "the taken"
+
+**Statement (Stefan, 2026-12-11, translated from Swedish):** First: "We take one decision at a time. Start with your first question." Then, on Claude's two options for the name of the travellers who got stuck (Option 1, "the stranded travellers"; Option 2, "the taken" stays, which fits "taken by Mara" but can make Mara sound like an outside power): "Opt2. We will have to find a smart way to express this, but 'taken' creates more dynamism and can give better storytelling. We can perhaps change this later if we feel like it." *Original:* "vi tar ett beslut åt gången. börja med din första fråga" / "opt2. vi får hitta ett sätt att uttrycka detta på ett smart sätt men "taken" skapar mer dynamik och kan ge bättre storytelling. Vi kan ev. ändra detta senare om vi så känner."
+
+**Held (interpretation check):**
+- **The pending decisions are taken one at a time.**
+- **The name stays "the taken",** for all three kinds of travellers who got stuck; those who travelled and came back are simply travellers. It may change later. It goes into the glossary when Cornerstone 2 is baked in.
+- **The smart way to say it, proposed by Claude:** what took them was their own Mara. In Marath, Mara is met as a form of its own, the Shadow (§3.3), so to the travellers it seemed that something came and took them; the deep truth is that it was their own fear, given form, that held them, and they had no Whisp to help them see. The name keeps the dynamism; the backdrop keeps Mara as the person's own inner voice and not the enemy (Cornerstone 1, row 1.4). For Stefan to confirm.
+
+#### 189. The sleepers, held by their own Mara
+
+**Statement (Stefan, 2026-12-11, translated from Swedish):** On Claude's proposed wording for "the taken": "Perhaps there is some other word than 'taken' and 'stranded'?" On Claude's four names (the held, the sleepers, the unreturned, the absent): "Held and sleepers feel good. If we are to refer to these people in text and 'lore' and chronicles, which term or word can work better?" On Claude's three options (Option 1: "the sleepers" is the name, and "held by their own Mara" explains what happened; Option 2: "the held" is the name; Option 3: "the sleepers" with no explanation for now): "opt1". *Original:* "kanske finns det något annat ord än "taken" och "stranded"?" / "held och sleepers känns bra. om vi skall referera till dessa människor i text och "lore" och chronicels, vilket begrepp/ord kan fungera bättre?" / "opt1"
+
+**Held (interpretation check):**
+- **They are called the sleepers.** The name replaces "the taken" (S188) throughout Cornerstone 2, row by row as the rows are reviewed. Those who travelled and came back are simply travellers.
+- **Why the name works in text, lore and chronicles:** it takes a singular and a plural ("a sleeper", "the sleepers", "her grandmother is a sleeper"); it is what people in the stories would themselves say, seeing a body that does not wake, without knowing the truth; coming home means waking in one's own body; in our world they sleep, and in Marath they are awake and fighting; and a sleeper is also a spy waiting for their time, which is what the project wanted to make of them.
+- **What happened to them is said with "held":** "The sleepers were held by their own Mara." It belongs to the deep backdrop and ties to Cornerstone 1, row 1.4 (Mara holds back), and to sleep paralysis.
+- **Words avoided:** "the lost" (the bible's travellers who disappeared are another group, pointing toward the beyond), "the dreamers" (too close to Dreamineers), "the anchored" (anchoring is the bible's word for something else).
+- **For the glossary,** when Cornerstone 2 is baked in: *the sleepers*, the travellers of the 1900s who got stuck in Marath, their bodies in coma in the Ordinary World, held by their own Mara.
+
+#### 190. The care rule on dementia
+
+**Statement (Stefan, 2026-12-11):** On Claude's two options for the care rule on dementia proposed in S183 (Option 1: the rule in four parts; Option 2: parts two to four only, so that a story may hint that the travelling harmed memory): "opt1".
+
+**Held (interpretation check):**
+- **The care rule on dementia holds in four parts:** (1) the sleepers had dementia before they travelled, and the travelling never caused it; (2) the universe never suggests that a real person with dementia, in a coma or who has died is in Marath or anywhere else; (3) the sleepers and their families are always fictional; (4) nothing invites a FIM to look for signs in their own relatives.
+- **Why:** dementia is common and close to many FIMs. Without the rule, the story can be read as an explanation of real dementia ("grandmother is not gone, she is a sleeper in Marath"), giving false hope or new fear to someone who grieves, and a FIM can begin to look for signs in a relative of their own.
+- **The bible's rumour stands** that some travellers "lost their minds" (§5.10); it is not dementia, and the rule does not touch it.
+
+#### 191. The research on sleep paralysis logged
+
+**Statement (Stefan, 2026-12-11):** On Claude's two options for the research on sleep paralysis and lucid dreaming found in S184 (Option 1: an addendum to the report on parallel worlds, with row 2.2 pointing to it; Option 2: the sources only in the notes to row 2.2): "opt1".
+
+**Held (interpretation check):**
+- **The research is logged** as an addendum of 2026-12-11 in `research--worlds--parallel-worlds.md`, beside the addendum on Keith Hearne and lucid dreaming: sleep paralysis and lucid dreaming as two states at the edge of REM sleep; the two kinds of experience in sleep paralysis, a felt presence with fear and floating with bliss; how common sleep paralysis is, and what it goes with; and the night-mare in history and language.
+- **Row 2.2's notes point to the addendum** instead of listing the sources.
+
+#### 192. The ball: the hard link between a FIM and the Gimbal
+
+**Statement (Stefan, 2026-12-11, translated from Swedish), on Claude's question about the rule for the rollback (S187):** "A Gimbal needs a sphere or ball that is unique to each FIM. The sphere or ball is thus linked to each FIM's 'account' and individual. Without it the Gimbal does not work: it starts but shows only 'noise'. This 'hard link' between the FIM's sphere or ball and a generic Gimbal was the last update that was made. When the one who built the updated Gimbal updated (rolled back) the software and forgot their own sphere or ball (or was the sphere or ball corrupt?)... What we are after is that earlier versions of the Gimbal worked without this sphere or ball, and so without a Whisp, while the new, updated version brings the Whisp along through the sphere or ball." *Original:* "En Gimbal behöver en sfär/kula som är unik för varje FIM. Sfären/kulan är alltså kopplad till varje FIM's "konto" och individ. Utan denna fungerar inte Gimbalen. Den startar men visar bara "brus". Denna "håra koppling" mellan FIM'ens sfär/kula och en generisk Gimbal var den sista uppdateringen som gjordes. När den som byggde den uppdaterade Gimbalen uppdaterade (rullade tillbaka) mjukvaran och glömde den egna sfären/kulan (eller om sfären/kulan var korrupt?)... Det vi är ute efter är att tidigare versioner av Gimbalen funkerade utan denna sfär/kula och då utan Whisp medan den nya uppdaterade versionen tar med sig Whispen genom sfären/kulan."
+
+**Held (interpretation check):**
+- **Every FIM has their own ball,** tied to the FIM as a person and to their account. The Gimbal itself is generic: without the FIM's own ball it starts, but shows only noise.
+- **The hard link was the last update.** Earlier versions of the Gimbal worked without a ball, and so without a Whisp. Today's Gimbal brings the Whisp along through the ball.
+- **What happened to the person who extended the Gimbal, held as an idea, not ruled:** rolling the software back removed the hard link, so the Gimbal ran as an earlier version, without the ball and so without a Whisp; or the ball was corrupt. The full answer still waits for the cornerstone "What has happened" (S187).
+- **It fits the bible:** a ball works only in the hands of its true owner; anyone can build the instrument, and no one gets through without their own ball (§5.10). On the platform it reads plainly: anyone can install the app, and without one's own account it shows only noise.
+- **The rule on the rollback (S187) gets its ground,** in Claude's wording, for Stefan to confirm: a FIM's Gimbal never runs without the FIM's own ball, so a FIM never travels without a Whisp; only the person who built the prototype could roll it back to a version from before the hard link.
+- **Row 2.2 is rewritten** with the ball.
+
+**Challenge (Claude):**
+1. *The balls of the travellers of the 1900s.* §5.10 says the old travellers, now the travellers of the 1900s, had their own balls from their own drips in the Tree, and that the balls opened portals but gave no Whisp. A reading that keeps both: earlier Gimbals ran without a ball; some travellers carried one, and it opened portals, but no Whisp came through it. For Stefan to rule.
+2. *When a FIM gets her ball.* §5.11: a newcomer arrives as a Mist, sees only the near side, has their own Whisp and cord from the start, and the static clears as the founding questions are answered; §5.10: the finder found their own drip and ball after the birth. If a Gimbal without a ball shows only noise, either a FIM has her ball from the start, or the noise is the Mist's static, which clears as her ball takes shape. For Stefan to rule.
+
+#### 193. Another word than "ball"; the Whisp lives and grows in it, until it is internalized
+
+**Statement (Stefan, 2026-12-11, translated from Swedish), on Claude's wording of the rule for the rollback:** "Can we find another word than 'ball'? It feels a little childish... The sphere or ball is thus to represent the unique individual through its Whisp. It is in the physical sphere or ball that the Whisp 'lives' and grows. The ball is unique and extremely valuable to each FIM, until, they believe; but in the end they understand that they can live without FringeIsland, and then the sphere or ball with its Whisp has been internalized in the individual and has played out its role." *Original:* "kan vi hitta ett annat ord än "kula"? Det känns lite barnsligt... Sfären/kulan skall alltså representera den unika individen genom dess Whisp. Det är i den fysiska sfären/kulan som Whispen "bor" och växer. Kulan är unik och extremt värdefull för varje FIM -tills- tror dom men till slut förstår dom att de kan leva utan FringeIsland och då har sfären/kulan med dess Whisp internaliserats i individen och spelat ut sin roll."
+
+**Held (interpretation check):**
+- **The object represents the unique person through her Whisp.** It is physical; the Whisp lives in it and grows there.
+- **It is unique, and extremely valuable to the FIM, until the end:** in the end she understands that she can live without FringeIsland. Then the object, with its Whisp, has been internalized in her, and has played out its role.
+- **It fits the canon:** the key is irreducibly personal and cannot be copied or passed on, while the instrument can be built by anyone (§5.10); the Whisp's full embodiment is the completion; and the platform is a companion that a person can in the end live without.
+- **A new name is wanted;** "ball" feels childish. The bible's word today is "ball" (the glowing glass ball); a new word changes the glossary when it is baked in.
+
+**Challenge (Claude):**
+1. *The name.* Offered: Option 1 (recommended), "the pearl": it grows layer by layer inside a living being, each one is unique and valuable, and it is round and physical. Option 2, "the sphere": Stefan's own word, plain and exact; a gimbal holds a sphere steady; it says less about growth. Option 3, "the core": the innermost part of a person, and of software; abstract and common. Option 4, "the orb": less childish than "ball", but common in fantasy and games. Avoided: "seed" (the bible's anchoring seeds), "drop" (too close to the drip), "lamp" or "lantern" (the dark lamps of Cornerstone 2).
+2. *The end.* What Stefan describes, the object and its Whisp internalized and the role played out, sounds like what the bible calls the birth, the completion. Whether it is the same thing is for Stefan to rule, after the name.
+
+#### 194. The name sought from the drip in the Tree
+
+**Statement (Stefan, 2026-12-11, translated from Swedish):** Asked to try the words as two FIMs talking during play: "Try using these proposed words during play as if two FIMs are talking to each other. Which then becomes most natural and simple to say, and perhaps unique to FringeIsland's 'feel'?" On Claude's verdict for "the pearl": "The risk with pearl is that one thinks of just a pearl...?" On Claude's further offers, "the glim" and "the ember": "Doesn't feel right. The 'ball' also hangs at the very bottom of the 'drip' in the Tree before it comes loose and becomes the FIM's sphere or ball..." *Original:* "prova att använda dessa föreslagna ord under spelets gång som om två FIM's pratar med varandra. Vilken blir då mest naturlig och enkel att säga och kanske unik för FringeIslands "känsla"?" / "risken med pearl är att man tänker på just en pärla...?" / "känns inte rätt. "kulan" hänger också längst ner på "droppen" i tärdet innan den lossnar och blir till FIM'ens sfär/kula..."
+
+**Held (interpretation check):**
+- **The test for a name:** natural and simple when two FIMs talk during play, and unique to FringeIsland's feel.
+- **Set aside:** "the pearl" (it brings to mind a jewellery pearl, which neither glows nor can be seen through, unlike the bible's glowing glass ball); "the glim" and "the ember" (do not feel right). "The core" and "the orb" fell in the test: "core" reads as the stomach muscles, and "orb" sounds like games.
+- **Where the object comes from:** it hangs at the very bottom of the FIM's drip in the Tree, and when it comes loose it becomes the FIM's own (as §5.10 has it, a ball born of one's own drip). The name should come from that picture.
+
+**Challenge (Claude):** Offered, each tried in the same three lines: Option 1 (recommended), "the amber": resin drips from a tree, hardens into something that glows warmly when light passes through it, and can hold something living inside, as the Whisp lives in it. Option 2, "the drop": the most literal, what forms at the bottom of a drip and falls; plain, but the word has many everyday senses and does not glow. Option 3, "the bead": what a drip forms at its end ("a bead of resin"); round, but it brings to mind jewellery and crafts.
+
+#### 195. The orb, for now
+
+**Statement (Stefan, 2026-12-11, translated from Swedish):** "And why don't we like 'orb'?" Then: "Imagine that the ball is about 3 to 4 cm in diameter." Then: "I am thinking orb / lens / amber. Possibly amber brings to mind just an ordinary physical piece of amber, and I want to avoid the association with real objects, and that was why I set aside pearl." Then: "And the word 'ember'?" Then: "OK, we choose the word 'orb' for now." *Original:* "och varför gillar vi inte "orb"?" / "tänk dig att kulan är ca 3-4cm i diameter" / "jag tänker orb / lens / amber. Möjligen att amber för tankarna till just en vanlig fysisk bärnsten och jag vill undvika associationen med verkliga objekt och det var därför jag valde bort pärla" / "och ordet "ember"?" / "ok vi väljer ordet "orb" tills vidare."
+
+**Held (interpretation check):**
+- **The object is called the orb, for now.** It replaces "ball" and "glowing glass ball" in Cornerstone 2 and, when baked in, in the glossary and §5.10. It may change later.
+- **It is about 3 to 4 cm across,** the size of a walnut: held between thumb and finger, and set in the Gimbal.
+- **The rule behind the name:** it must not bring a real, everyday object to mind. So "pearl" and "amber" were set aside; "lens" is tied to glasses and cameras, and is a tool to see through rather than a home for the Whisp; "ember" is a piece of burning wood or coal, cannot be held, and heat is already an image of Marath. "Orb" means only a small sphere of light, fits the bible's glowing glass ball, and reads well where it hangs: "At the bottom of each drip in the Tree hangs an orb, the size of a walnut. When it comes loose, it becomes the FIM's own. Her Whisp lives and grows in it."
+- **Claude's earlier reason against "orb",** that it sounds like games, was a matter of taste, not a clash with the canon. The risk that remains is met by what already holds: the key is wholly personal and cannot be copied or passed on, so a FIM's orb is never something collected or traded.
+
+#### 196. Were there orbs for the earlier Gimbals, and how did those Gimbals work?
+
+**Statement (Stefan, 2026-12-11, translated from Swedish):** "Question: were there orbs for the earlier Gimbals too?" Then, on Claude's answer (yes, by §5.10 and S116: each old traveller had their own orb from their own drip, which opened portals but gave no Whisp, and the found Gimbal held a dead orb; Option 1, both hold: earlier Gimbals worked without an orb, and some travellers carried one that opened portals; Option 2, no orbs before the last update): "The question is how the earlier Gimbals worked.." *Original:* "fråga: fanns det orbs även till de tidigare gimbals?" / "Frågan är hur tidigare gimbals fungerade.."
+
+**Held (interpretation check):**
+- **The bible does not say how the earlier Gimbals worked,** only what the first research drew on (lucid dreaming and out-of-body experience) and what was missing (the Whisp and the cord).
+
+**Challenge (Claude):** A model in three generations, with one difference at its heart: with the earlier Gimbals the person travelled herself; with today's Gimbal the Whisp travels, and the FIM stays in the Ordinary World.
+1. *The first, centuries ago:* a small stand held in the hand, with a heavy metal sphere in a cradle. It was held while falling asleep; when the hand relaxed at the threshold, the sphere tipped and woke the holder just enough to stay there. A gimbal is a mount that holds something steady while everything around it moves; this one held the person steady at the threshold. The sphere was only a weight, and nothing personal. *Inspiration:* the story of Thomas Edison napping with a metal ball in his hand, which fell when he fell asleep and woke him in time to write down his ideas; a study in Paris (Célia Lacaux and colleagues, "Sleep onset is a creative sweet spot", *Science Advances* 7(50), 2021), in which people rested holding a light bottle, and a single minute in the onset of sleep tripled the chance of a sudden insight compared with staying awake.
+2. *The 1900s:* sensors on the body, faint signals that kept the person at the threshold longer, and gases and liquids. The traveller crossed and went herself, without a Whisp or a cord. Some reached the Tree, and their orb sat in the cradle and opened portals to the far sides, but no Whisp came through it. *Inspiration:* Keith Hearne's Dream Machine (addendum of 2026-10-21 in [`research--worlds--parallel-worlds.md`](research--worlds--parallel-worlds.md)); MIT's Dormio, a glove whose sensors follow muscle tone, heart rate and skin conductance through the threshold (Adam Haar Horowitz and colleagues, "Dormio: a targeted dream incubation device", *Consciousness and Cognition* 83, 2020).
+3. *Today's:* circuits, AI and the hard link to the orb. The Whisp goes out on a cord from the orb, where it lives, while the FIM is awake: no sleep, no threshold, and no inner state that decides. Nothing asks a FIM to induce an altered state (§5.10).
+
+The sphere in the cradle has a history of its own: first a weight that held a person at the threshold, then a traveller's orb that opened portals, now a FIM's orb where the Whisp lives. Option 1 (recommended): the difference at the heart becomes a truth in row 2.2, and the three generations become back-story for the cornerstone "What has happened". Option 2: only the difference at the heart is settled now; how the earlier Gimbals worked stays in fragments for the stories to reveal.
+
+#### 197. The three generations; the bridge between the first and the third
+
+**Statement (Stefan, 2026-12-11, translated from Swedish):** "1. Good idea. 2. Yes, the continued research built on 1 as its starting point, with the new 'technology' and the knowledge that was at hand now, much later. I think that at this stage one 'travelled' without really understanding that there are two worlds. Since it was about lucid dreaming, those were worlds too, but one travelled in a mix of our ordinary world and what lay beyond the Shimmer (Nalome and Marath). One could not, however, bring anything back from the dreams other than memories (which quickly ebbed away in those with dementia). At the end, though, one could influence what was in the dreams. 3. OK with your description. I miss something, though, in 2 above that ties 1 together with 3. What made the orb in 2 more special than in 1, and at the same time a prerequisite for what came in 3...? Or was it something the travellers found when they travelled in 2 that began to be built into the orb of 2, which then didn't really fly, or was more 'computing power' needed, or what AI offers today, to steer what had been found and built into, locked into, the orb of 2?" *Original:* "1. bra idé. 2. ja den fortsatt forskningen byggde vidare på 1 som utgångspunkt och med den nya "teknologin" och kunskapen som fanns till hands nu långt senare. Jag tror att i det här läget så "reste" man utan att riktigt förstå att det finna två världar. Eftersom det handlade om lucid dreaming så var också de världar men reste i en mixa av vår vanliga värld och det som låg bortanför the shimmer (Nalome och Marath). Man kunde dock inte ta med sig något tillbaka från drömmarna mer än minnen (som snabbt ebbade ut hos dementa). I slutet kunde man dock påverka det som fanns i drömmarna. 3. ok med din beskrivning. Jag skanar dock något i 2. ovan som kopplar ihop 1 med 3. Vad gjorde orben i 2 mer speciell än 1 och samtidigt en förutsättning för det som kom i 3...? eller var det något som resenärerna hittade när de rests i 2 som började implementeras i orben för 2 som sedan inte riktigt flög eller så behövdes mer "beräkningskraft" eller det AI idag erbjuder för att styra det man hittat och implementerat/stängt in i 2:and orb?"
+
+**Held (interpretation check):**
+- **The three generations stand:** the first, the weight in the cradle that held a person at the threshold ("a good idea"); the 1900s built on it, with the technology and knowledge of their time; the third as Claude described it.
+- **The travellers of the 1900s did not understand that there are two worlds.** They travelled in a mix of the Ordinary World and what lies beyond the Shimmer, Nalome and Marath. This is the bible's own overlay: travel at earthly coordinates with an overlay of dreams, which is the Shimmer and the near sides (§5.10).
+- **Nothing could be brought back from the dreams but memories,** and those faded quickly in the travellers with dementia.
+- **At the end of the 1900s, the travellers could influence what was in the dreams.**
+- **The difference at the heart is written into row 2.2** (Option 1 of S196, taken from Stefan's yes to all three generations): with the earlier Gimbals the person went herself; with today's the Whisp travels and the FIM stays. The three generations go to the cornerstone "What has happened".
+- **Asked:** what made the orb of the 1900s more than the weight of the first, and a prerequisite for the third.
+
+**Challenge (Claude):**
+1. *"Nothing but memories" against the bible.* §5.10 says the old travellers brought back glowing balls from their own drips, and S116 that the found Gimbal held an old traveller's ball. Both cannot hold as written.
+2. *The bridge.* Option 1 (recommended): the travellers of the 1900s found their own drip in the Tree, with an orb hanging at its bottom, but could not bring it back, only the memory of it. The project made orbs in our world, each tuned to one traveller's drip from what she remembered and what the instruments measured while she travelled. Such an orb made the traveller's own way in personal and repeatable, opened portals to the far sides, and at the end let the travellers influence what was in the dreams. The project tried to make the orb answer, a guide inside it, but it could only repeat, never listen and learn; a Whisp needs that, since it begins blank and comes to know its FIM. The finder had what the 1900s lacked: an AI that learns a person over time, and the birth, through which the finder received a true orb from the bottom of their own drip (S116). So the 1900s gave the knowledge that the way in is personal, the cradle and the tuning; the AI and the true orb made the orb a home for the Whisp. The dead orb in the found Gimbal was such a tuned copy, which glowed only in its owner's hands. The bible's "brought back glowing balls" becomes "made orbs tuned to their own drips". *Example:* in a notebook from 1988 a researcher writes: "The orb holds her pattern, but it does not answer. It is a recording, not a voice." Option 2: the orb was the one thing that could come back, because it was born of the traveller's own drip; it opened portals, but no Whisp could live in it without the AI. It keeps the bible as written, but breaks "nothing but memories".

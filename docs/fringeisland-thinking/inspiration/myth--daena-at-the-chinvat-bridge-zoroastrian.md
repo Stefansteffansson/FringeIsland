@@ -11,7 +11,7 @@ one_liner: "At the bridge of the dead the soul is met by its own inner self in t
 tags: [guide, double, inner-material-made-visible, thresholds, shadow-self, judgement, living-tradition]
 touches: [whisp, shadow, mara, portals, beyond, birth, older-mythology, ball]
 roots: []
-related: [myth--the-fylgja-norse, novel--a-wizard-of-earthsea-1968, myth--myth-of-er, myth--angels-in-islam]
+related: [myth--the-fylgja-norse, novel--a-wizard-of-earthsea-1968, myth--myth-of-er, myth--angels-in-islam, novel--a-christmas-carol-1843]
 status: new
 promoted_to: ""
 notes: "Avestan daēnā, Middle Persian dēn; the bridge is Avestan Činvatō pərətu, Middle Persian Činwad puhl. Year: the range scholars now widely give for the composition of the Avesta, whose Gathas mention the bridge and whose younger texts (the Vendidad and the Hadhokht Nask) tell of the maiden; dates for Zoroaster himself are disputed. The earliest firmly dated telling is Kerdir's inscription, second half of the 3rd century CE. Zoroastrianism is a living religion; see the caveat."

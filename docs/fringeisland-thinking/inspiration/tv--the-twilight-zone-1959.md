@@ -11,7 +11,7 @@ one_liner: "Every week a different ordinary person slips out of daily life into 
 tags: [anthology, in-between-world, thresholds, moral-tale, twist, allegory, inner-material-made-visible]
 touches: [ordinary-world, shimmer, fringe, marath, mara, shadow, stories-seasons-episodes]
 roots: []
-related: [tv--mushishi-2005, legend--the-backrooms, idea--imaginal-world, tv--the-x-files-1993, tv--star-trek-1966, tv--kolchak-the-night-stalker-1974, film--forbidden-planet-1956, tv--love-death-and-robots-2019]
+related: [tv--mushishi-2005, legend--the-backrooms, idea--imaginal-world, tv--the-x-files-1993, tv--star-trek-1966, tv--kolchak-the-night-stalker-1974, film--forbidden-planet-1956, tv--love-death-and-robots-2019, tv--the-outer-limits-the-borderland-1963]
 status: new
 promoted_to: ""
 notes: "The original series only: five seasons and 156 episodes on CBS, 2 October 1959 to 19 June 1964; not the later revivals. No root: the fantasy anthology was an existing radio and television form, and the pilot idea was Serling's own play The Time Element (1958). An anthology has no single plot, so the idea rated here is the frame. No review-site scores are given for a 1959 series; the rating rests on critics' rankings and on its recorded influence. Named as an inspiration by the maker of Pluribus (Q086 in this batch)."

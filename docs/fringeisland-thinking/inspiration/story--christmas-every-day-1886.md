@@ -11,7 +11,7 @@ one_liner: "A child's wish that the best day of the year should never stop is gr
 tags: [loops, wishes, breaking-cycles, excess, fable, comedy, children]
 touches: [stories-seasons-episodes, whisp, backdrop]
 roots: []
-related: [film--groundhog-day-1993]
+related: [film--groundhog-day-1993, novel--a-christmas-carol-1843]
 status: new
 promoted_to: ""
 notes: "First printed in St. Nicholas magazine, January 1886, with five drawings by Howells's 12-year-old daughter Mildred; collected in Christmas Every Day and Other Stories Told for Children (Harper & Brothers, 1892). Wikipedia's article on the 1996 TV film dates the story to 1892, the collection's year. Root of film--groundhog-day-1993 (I0240): the SFE's Groundhog Day entry says Danny Rubin acknowledged it. No earlier root documented: the backfiring wish (Perrault 1697, ATU 750A) is a precedent of the form, not a named source. Public domain; full text on Project Gutenberg. Not named in the research reports or the discovery file."

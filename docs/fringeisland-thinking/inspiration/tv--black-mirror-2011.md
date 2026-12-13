@@ -11,7 +11,7 @@ one_liner: "Each stand-alone story takes the present day, adds one invented devi
 tags: [anthology, cautionary-tale, near-future, screens, satire, ranking]
 touches: [gimbal, ordinary-world, near-side, far-side, stories-seasons-episodes, privacy, dark-future]
 roots: [tv--the-twilight-zone-1959]
-related: [tv--mushishi-2005, tv--denno-coil-2007, tv--serial-experiments-lain-1998, tv--person-of-interest-2011, film--ex-machina-2014, film--her-2013, tv--murderbot-2025, tv--visionquest-2026, tv--humans-2015, tv--love-death-and-robots-2019, tv--dead-set-2008]
+related: [tv--mushishi-2005, tv--denno-coil-2007, tv--serial-experiments-lain-1998, tv--person-of-interest-2011, film--ex-machina-2014, film--her-2013, tv--murderbot-2025, tv--visionquest-2026, tv--humans-2015, tv--love-death-and-robots-2019, tv--dead-set-2008, tv--years-and-years-2019]
 status: new
 promoted_to: ""
 notes: "Seven series, 33 episodes and one interactive film (Bandersnatch) on the day of writing; renewed for an eighth series in January 2026. An anthology, so the entry rates the series' shared idea, not single episodes; two episodes (Nosedive and San Junipero, both 2016) are used as examples. The Twilight Zone (1959-1964) is given as the root because Wikipedia ranks it first among the series' models."

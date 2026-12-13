@@ -11,7 +11,7 @@ one_liner: "A young woman cursed into old age finds she is freer as an old woman
 tags: [fairy-tale, shape-shifting, home, found-family, portals, time-crossing, war, moral-ambiguity, wholeness, adaptation]
 touches: [portals, home, mara, transfer, marath, backdrop]
 roots: [novel--howls-moving-castle-1986]
-related: [novel--a-wizard-of-earthsea-1968, tv--over-the-garden-wall-2014, novel--howls-moving-castle-1986]
+related: [novel--a-wizard-of-earthsea-1968, tv--over-the-garden-wall-2014, novel--howls-moving-castle-1986, novel--peter-and-wendy-1911]
 status: new
 promoted_to: ""
 notes: "Original title: Hauru no Ugoku Shiro. First release confirmed: premiere at the Venice International Film Festival on 5 September 2004; Japanese release 20 November 2004. Adapts Diana Wynne Jones's novel Howl's Moving Castle (1986), named as the root. Scores read on 2026-12-03. The Encyclopedia of Science Fiction entry and a Guardian review were not found at the addresses tried; Steven Pearce's reading and the first newspaper reviews are cited as Wikipedia reports them. The film's war was shaped by the director's anger at a real war; nothing in the suggestion carries that over."

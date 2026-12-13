@@ -11,7 +11,7 @@ one_liner: "In a future where minds can be wired to the network and bodies swapp
 tags: [artificial-intelligence, identity, body, cyberspace, consciousness, hybrid, transformation, cyberpunk]
 touches: [whisp, ordinary-world, privacy, shadow, lines, cord]
 roots: [idea--ghost-in-the-machine]
-related: [film--ghost-in-the-shell-1995, novel--neuromancer-1984, tv--serial-experiments-lain-1998, film--the-matrix-1999, idea--ghost-in-the-machine]
+related: [film--ghost-in-the-shell-1995, novel--neuromancer-1984, tv--serial-experiments-lain-1998, film--the-matrix-1999, idea--ghost-in-the-machine, film--avatar-2009]
 status: new
 promoted_to: ""
 notes: "Original title: Kōkaku Kidōtai (Mobile Armored Riot Police); Shirow wanted Ghost in the Shell, which was kept as a subtitle. Serialised in Kodansha's Young Magazine Kaizokuban from the May 1989 to the December 1990 issues (Wikipedia; MyAnimeList gives March 1989 to September 1991), collected in one volume on 2 October 1991; English edition by Dark Horse from 1995. Sequels: Ghost in the Shell 1.5: Human-Error Processor and Ghost in the Shell 2: Man-Machine Interface. Root of film--ghost-in-the-shell-1995 (I0190). Root: Arthur Koestler's book The Ghost in the Machine (1967), which Wikipedia reports Shirow drew on and paid homage to in the title; the slug idea--ghost-in-the-machine stands for Koestler's book (1967), which took its title from Gilbert Ryle's 1949 phrase (The Concept of Mind) for the dualist picture of mind and body; the documented root is the book, not Ryle's phrase. The library does not hold it yet. Neuromancer is a genre precedent, kept in related. MyAnimeList score read on 2026-12-08. Not in the research reports or the discovery file."

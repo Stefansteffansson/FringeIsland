@@ -2136,3 +2136,75 @@ He calls the two together *Relation R*.
 - Overview: [Stanford Encyclopedia of Philosophy, "Personal Identity"](https://plato.stanford.edu/entries/identity-personal/).
 
 **Bears on the universe:** yes. Candidate V in Part 2 of [`discovery--the-universe-in-the-making.md`](discovery--the-universe-in-the-making.md) points here.
+
+### 2026-12-09 — The Dark Triad, and the dark core of personality
+
+**Given by:** Stefan, 2026-12-09: "'den mörka triaden'?" ("the Dark Triad?"), in the backdrop lab, as an answer to his own question whether there can be greedy people who grab for themselves through active choices and know why.
+
+**What it is.** In 2002 Delroy Paulhus and Kevin Williams proposed that three aversive personality traits, studied apart until then, belong together: Machiavellianism (calculated manipulation of others for one's own ends), sub-clinical narcissism (grandiosity and entitlement) and sub-clinical psychopathy (low empathy, impulsivity, thrill-seeking). They are traits within the normal range of functioning, not diagnoses: the kind of person one may share an office with, not a clinical case. The three overlap but are distinct; what they share is a callous readiness to use others for personal gain. Among the Big Five, low agreeableness is their strongest correlate.
+
+**How it grew.** Short questionnaires were built to measure all three at once, among them the Dirty Dozen and the Short Dark Triad (SD3). Sadism was later proposed as a fourth member, the Dark Tetrad, after studies of everyday sadism. In 2018 Morten Moshagen, Benjamin Hilbig and Ingo Zettler argued that most such traits (egoism, Machiavellianism, narcissism, psychopathy, sadism, spitefulness and others) are flavours of one common disposition, the Dark Factor of Personality, *D*: the tendency to maximise one's own gain at others' expense, together with beliefs that justify it.
+
+**Bears on the universe:** yes. It answers whether someone can grab for themselves knowing why: such people exist, and the research has measured them. The bible already says that a greater capacity to see is not a guarantee of good values (§5.7); this gives that sentence its evidence. In Candidate X, row X-1 (Part 2 of [`discovery--the-universe-in-the-making.md`](discovery--the-universe-in-the-making.md), Session 10, S138 to S139), it supports a fourth way: one chooses, knows why, and chooses only for oneself at others' cost, which leads toward Marath too, so that knowing why is needed for Nalome but not enough.
+
+**Where it clashes, and the care it needs.** FringeIsland answers "Who am I?" with tools that illuminate, never tests that categorise (§4.2); an instrument never says who a person alone is (§4.4); the Whisp never judges the person; and a portal never opens or stays shut because of a FIM's personality traits (§2). So the Dark Triad is never applied to a FIM, never measured on one, and never used as a label. It may inform the backdrop (why some at the collective level steer others for gain knowingly) and the craft of authored NPCs, a Teller's betrayer, within the rule that no real person is pointed out (§5.6).
+
+**Sources:**
+- Delroy L. Paulhus and Kevin M. Williams, "The Dark Triad of personality: Narcissism, Machiavellianism, and psychopathy", *Journal of Research in Personality* 36(6), 2002, 556–563.
+- Adrian Furnham, Steven C. Richards and Delroy L. Paulhus, "The Dark Triad of personality: A 10 year review", *Social and Personality Psychology Compass* 7(3), 2013, 199–216.
+- Daniel N. Jones and Delroy L. Paulhus, "Introducing the Short Dark Triad (SD3)", *Assessment* 21(1), 2014, 28–41.
+- Erin E. Buckels, Daniel N. Jones and Delroy L. Paulhus, "Behavioral confirmation of everyday sadism", *Psychological Science* 24(11), 2013, 2201–2209.
+- Morten Moshagen, Benjamin E. Hilbig and Ingo Zettler, "The dark core of personality", *Psychological Review* 125(5), 2018, 656–688.
+- Overviews: [Wikipedia, "Dark triad"](https://en.wikipedia.org/wiki/Dark_triad); [British Psychological Society, Research Digest, "Understanding bad character" (2022)](https://www.bps.org.uk/research-digest/understanding-bad-character); [University of Copenhagen, "Psychologists define 'the dark core of personality'" (2018)](https://socialsciences.ku.dk/news/2018/psychologists-define-the-dark-core-of-personality/).
+
+### 2026-12-09 — When values change: quantum change, posttraumatic growth, and Scrooge
+
+**Given by:** Stefan, 2026-12-09, in the backdrop lab. Asked whether the one who knowingly chooses only for himself can change other than by others ceasing to let him decide, he said: "OR if he/she through some specific event (trauma?) comes to insight and changes conviction/value?" Claude offered quantum change and posttraumatic growth; Stefan: "Yes please. I also wonder whether Scrooge, A Christmas Carol, is just such an example?"
+
+**Quantum change.** William R. Miller, who introduced motivational interviewing, and Janet C'de Baca studied people whose lives changed suddenly, deeply and lastingly, often described as "a bolt from the blue" or "seeing the light" (*Quantum Change*, 2001). They set it against the usual, gradual kind of change, which they compare to drifting slowly downstream. They describe two types: an insightful type, a sudden new understanding, and a mystical type, an experience of something greater. Their book asks whether such changes are always positive. What changes most is what matters to the person: their values reorder.
+
+**Posttraumatic growth.** Richard Tedeschi and Lawrence Calhoun coined the term for positive psychological change that comes from struggling with highly stressful circumstances, and built an inventory to measure it (1996; overview 2004). Growth is not caused by the event itself but by the struggle afterwards to make sense of it. *A caution from later research:* when Patricia Frazier and colleagues followed people before and after a trauma (2009), what people reported as growth often did not match the change measured in them; later reviews distinguish perceived, genuine and illusory growth. Change after hardship is real for some, not for all, and self-report overstates it.
+
+**Scrooge.** Charles Dickens's *A Christmas Carol* (1843) is the best-known story of exactly this. Scrooge knows what he does and does it for himself; he is not blind, he does not care. In one night three spirits show him his past, his present and a future, and he wakes changed: what matters to him has changed, not what he knows. Two details fit FringeIsland closely. Before the last spirit's gravestone he asks whether these are "the shadows of the things that Will be, or are they shadows of things that May be, only?", the backdrop's own point that a future is possible, never fixed (§5.7). And the change shows in how he treats others, at once. Two details clash. The spirits steer him and frighten him; the Whisp never steers and never uses fear or guilt (§3.1, §5.3). And what turns him in the end is fear of his own death; in FringeIsland the dark future is a stake, never a whip.
+
+**Bears on the universe:** yes. Candidate X, row X-1b (Part 2 of [`discovery--the-universe-in-the-making.md`](discovery--the-universe-in-the-making.md); Session 10, S142 to S143): the one who knowingly chooses only for himself does not change by seeing, since he already sees, but can change when something happens to him that changes what matters to him. Within the universe such an event may happen to an authored NPC or belong to the backdrop; it is never brought on a FIM to change them.
+
+**Sources:**
+- William R. Miller and Janet C'de Baca, *Quantum Change: When Epiphanies and Sudden Insights Transform Ordinary Lives* (Guilford Press, 2001). [Publisher's page](https://www.guilford.com/books/Quantum-Change/Miller-Cde-Baca/9781572305052); [chapter 2 excerpt](https://www.guilford.com/excerpts/miller5.pdf).
+- Richard G. Tedeschi and Lawrence G. Calhoun, "The Posttraumatic Growth Inventory: Measuring the positive legacy of trauma", *Journal of Traumatic Stress* 9(3), 1996, 455–471.
+- Richard G. Tedeschi and Lawrence G. Calhoun, "Posttraumatic growth: Conceptual foundations and empirical evidence", *Psychological Inquiry* 15(1), 2004, 1–18.
+- Patricia Frazier, Howard Tennen, Margaret Gavian, Crystal Park, Patricia Tomich and Ty Tashiro, "Does self-reported posttraumatic growth reflect genuine positive change?", *Psychological Science* 20(7), 2009, 912–919. [PubMed](https://pubmed.ncbi.nlm.nih.gov/19515115/).
+- Adriel Boals, "Illusory posttraumatic growth is common, but genuine posttraumatic growth is rare", *Clinical Psychology Review* 103, 2023, 102301.
+- Charles Dickens, *A Christmas Carol* (1843), Stave Four. In the public domain.
+
+### 2026-12-09 — The mean inner voice: self-criticism and self-compassion (Paul Gilbert, Kristin Neff)
+
+**Given by:** Stefan, 2026-12-09, in the backdrop lab: "But we have also said that Mara can be the person's inner 'negative' voice that is even mean? Isn't that how an inner voice sometimes acts? That one is kinder to those around one than to oneself?" Claude offered Gilbert and Neff; Stefan: "Add the research." It supplements entry 26 (Ethan Kross, the inner voice as tool and liability).
+
+**Paul Gilbert: two kinds of self-criticism, two reasons for it.** In a study of 246 female students, Gilbert, Clarke, Hempel, Miles and Irons (2004) found that self-criticism comes in two forms: one of dwelling on mistakes and feeling inadequate, and one of wanting to hurt oneself, with self-disgust and self-hatred. Its reasons split the same way: one is to correct and improve oneself, the other to persecute oneself, a kind of revenge. Self-critical people, compared with those who reassure themselves, run a higher risk of psychological illness. In Gilbert's compassion-focused work, self-criticism belongs to the mind's system for meeting threat, and compassionate self-reassurance is its natural counterweight; training in compassion has reduced self-criticism and shame.
+
+**Kristin Neff: self-compassion.** Neff (2003) defines self-compassion by three parts: self-kindness rather than self-judgement, a sense of common humanity rather than isolation, and mindful awareness of one's pain rather than being swept up in it. Its starting observation is that many people treat a friend in trouble far more kindly than they treat themselves. Her Self-Compassion Scale is widely used; its structure has been questioned, and later work suggests it may measure a kind and a harsh side separately.
+
+**Bears on the universe:** yes. Candidate X, row X-2 (Part 2 of [`discovery--the-universe-in-the-making.md`](discovery--the-universe-in-the-making.md); Session 10, S146 to S147): Mara is the negative inner voice and can be mean, speaking to a person as she would never speak to a friend; Gilbert's two reasons show how a voice can be protective in origin and cruel in how it feels. The contrast with the Whisp, which never judges the person and names what it sees (Session 07), is the contrast between self-attack and self-reassurance. The research is a lineage, not a technique the Whisp offers.
+
+**Sources:**
+- Paul Gilbert, Mark Clarke, Susanne Hempel, Jeremy N. V. Miles and Chris Irons, "Criticizing and reassuring oneself: An exploration of forms, styles and reasons in female students", *British Journal of Clinical Psychology* 43(1), 2004, 31–50. [Record](https://www.rand.org/pubs/external_publications/EP66570.html).
+- Paul Gilbert, "The origins and nature of compassion focused therapy", *British Journal of Clinical Psychology* 53(1), 2014, 6–41.
+- Kristin D. Neff, "Self-compassion: An alternative conceptualization of a healthy attitude toward oneself", *Self and Identity* 2(2), 2003, 85–101; and "The development and validation of a scale to measure self-compassion", *Self and Identity* 2(3), 2003, 223–250.
+- Kristin Neff, *Self-Compassion: Stop Beating Yourself Up and Leave Insecurity Behind* (2011).
+- Overviews: [American Psychological Association, *Monitor on Psychology*, July/August 2011, on self-compassion](https://www.apa.org/monitor/2011/07-08/golden-rule); [Wikipedia, "Self-compassion"](https://en.wikipedia.org/wiki/Self-compassion).
+
+### 2026-12-09 — Thresholds and tipping points: why one act fades and many snowball (Granovetter, Centola)
+
+**Given by:** Stefan, 2026-12-09, in the backdrop lab, on the row about the race: "What about the snowball effect?", and then "yes, that will be good" to logging the research Claude offered.
+
+**Mark Granovetter: threshold models (1978).** Each person has a threshold: the share of others who must already act before they will act too. Whether a behaviour spreads through a group depends less on the average person than on how the thresholds are spread across it. A few people with low thresholds can start a chain that reaches everyone; remove one link, and the same group stays still. This explains why one act may fade and why, at another moment, it may set off a cascade.
+
+**Damon Centola and colleagues: a tipping point in an experiment (2018).** In an online experiment, groups first settled on a shared convention, a name for a pictured face, while paid to coordinate; then a committed minority began using another name. Below about a quarter of the group, the minority failed; at about a quarter, it consistently overturned the established convention, even when sticking to the old one paid more. The authors argue that the strength of such minorities lies in their commitment, not their authority or wealth. *A caution:* the experiment concerns an arbitrary convention in small online groups; how far the 25 per cent carries into real societies, where norms are tied to interests and identity, is disputed, and estimates of tipping points range widely.
+
+**Bears on the universe:** yes. Candidate X, row X-6 (Part 2 of [`discovery--the-universe-in-the-making.md`](discovery--the-universe-in-the-making.md); Session 10, S155 to S157): when one person does differently, the effect fades with distance; when enough do, a threshold is passed and the change spreads by itself, both out of a race and into one. It sits with the bible's race as a collective immunity to change (§5.7).
+
+**Sources:**
+- Mark Granovetter, "Threshold models of collective behavior", *American Journal of Sociology* 83(6), 1978, 1420–1443.
+- Damon Centola, Joshua Becker, Devon Brackbill and Andrea Baronchelli, "Experimental evidence for tipping points in social convention", *Science* 360(6393), 2018, 1116–1119. [Author copy](https://www.asc.upenn.edu/sites/default/files/2021-03/Experimental%20evidence%20for%20tipping%20points%20in%20social%20convention.pdf).
+- [University of Pennsylvania, Annenberg School, "Research finds tipping point for large-scale social change" (2018)](https://www.asc.upenn.edu/news-events/news/research-finds-tipping-point-large-scale-social-change).

@@ -1,0 +1,72 @@
+---
+id: I0307
+title: "Peter Klaus the goatherd"
+kind: legend
+year: "1800"
+creator: "German folk tradition of the Kyffhäuser, printed by Johann Karl Christoph Nachtigal under the pseudonym Otmar"
+origin: "Germany (the Kyffhäuser and the Goldene Aue)"
+uniqueness: 2
+relevance: 2
+one_liner: "A goatherd follows a stray goat through a crack in old walls into a hidden court inside his own pasture hill, sets up skittles for silent knights, and is welcomed home by his grown daughter and his neighbours twenty years later."
+tags: [sleeper-wakes, lost-time, way-home, thresholds, sealed-place, hidden-layer, folk-tale]
+touches: [ordinary-world, near-side, older-mythology, backdrop]
+roots: []
+related: [story--rip-van-winkle-1819]
+status: new
+promoted_to: ""
+notes: "Original title \"Der Ziegenhirt\", in Volcks-Sagen (Bremen, 1800), the earliest printing found. Edgar Taylor's 1839 revision renames the goatherd Karl Katz."
+analysed: 2026-12-10
+checked: 2026-12-10
+sources:
+  - https://de.wikisource.org/wiki/Der_Ziegenhirt
+  - https://en.wikipedia.org/wiki/Peter_Klaus
+  - https://de.wikisource.org/wiki/Volcks-Sagen
+  - https://de.wikisource.org/wiki/Der_verzauberte_Kaiser
+  - https://en.wikipedia.org/wiki/King_asleep_in_mountain
+  - https://en.wikipedia.org/wiki/Cultural_depictions_of_Frederick_Barbarossa
+  - https://projekt-gutenberg.org/authors/ludwig-bechstein/books/deutsches-sagenbuch/chapter/432
+  - https://storyoftheweek.loa.org/2019/06/rip-van-winkle.html
+  - https://en.wikisource.org/wiki/The_Sketchbook_of_Geoffrey_Crayon_(1819)/Rip_Van_Winkle
+  - https://www.encyclopedia.com/arts/culture-magazines/rip-van-winkle
+---
+
+## The idea
+
+Peter Klaus, a goatherd from the village of Sittendorf, grazes his flock on the Kyffhäuser, a hill in central Germany, and rests it each evening in a ring of ruined walls. One of his goats keeps slipping away; he squeezes after it through a crack and finds it eating oats that drop from the ceiling of a cave, while horses stamp somewhere overhead. A silent squire leads him up to a walled lawn where twelve bearded knights play at skittles without a word, sets him to standing up the pins, and leaves him a jug of wine that never empties; he drinks to keep his strength and at last falls asleep. He wakes on the old grass with a long beard, finds his goats gone, his hut in ruins and the village full of strangers, and learns that his old neighbours have moved away or died, until a young woman says her father, Peter Klaus, vanished on the hill twenty years ago, when she was seven; he cries out that he is that man, and first one voice, then another, welcomes him home. The tale belongs to the cluster of Kyffhäuser legends, the hill where the sleeping emperor waits, and Johann Karl Christoph Nachtigal printed it in 1800, under the name Otmar, as one of the legends of the Goldene Aue, the valley below the hill.
+
+**One-liner:** A goatherd follows a stray goat through a crack in old walls into a hidden court inside his own pasture hill, sets up skittles for silent knights, and is welcomed home by his grown daughter and his neighbours twenty years later.
+
+## Uniqueness: 2/5
+
+The tale's core, a night among an unearthly company that turns out to have cost decades, is one of folklore's most widespread patterns: Stith Thompson's motif index files the magic sleep as D1960.1 under the Seven Sleepers of Ephesus (tale type AT 766), and FringeIsland's report `research--worlds--parallel-worlds.md` calls time that runs otherwise in another world near-universal in myth, with the Irish Oisín as the classic case in `research--worlds--portal-fantasy.md`. Its setting ties it to a second famous pattern, the hero asleep in a mountain, which Thompson named the Kyffhäuser type (D1960.2) after this very hill, where Frederick Barbarossa and his knights are said to sleep until the ravens stop circling; a similar story was told earlier of his grandson Frederick II, and Nachtigal printed the emperor's tale straight after the goatherd's, with a footnote saying the people had told it for centuries. Even on its own hill the goatherd is not alone: Ludwig Bechstein's *Deutsches Sagenbuch* gathers it under "Bergentrückung" beside a bridal couple from Tilleda who come down after two hundred years and turn to ash on the churchyard graves, and a swineherd whose stray sow comes back fat from a cleft that a prisoner later crawls through to the emperor. What Nachtigal's telling adds is a handful of vivid touches, the oats falling from hidden stables, the silent game of skittles, the jug that never runs dry, and a homecoming completed by a daughter and the village's voices; Nachtigal claimed to retell the people's legends as faithfully as he could while smoothing their dialect and tone for readers, so the folk shape and his pen cannot be told apart. Its afterlife is large but runs mostly through Irving, whose own closing note to "Rip Van Winkle" slyly points to a German superstition about Barbarossa and the Kyffhäuser: the Library of America names the goatherd's tale as the model Irving worked from and says that "The borrowings are obvious", a Gale essay locates the originality in Irving's changes rather than in the German source, and translators from Edgar Taylor in 1826 onward kept it in print in English, Taylor among the Grimms' tales. A widely shared motif told with a few fresh details, whose fame came largely through the story built on it, matches a 2.
+
+## Relevance to FringeIsland: 2/5
+
+FringeIsland has not studied the legend; its descendant is in the library as `story--rip-van-winkle-1819` (I0306), and the reports named above cover the wider motif of time lost across a threshold. The frame, an unchosen enchanted sleep inside a mountain that costs a man twenty years, clashes with the universe's core; two strands that differ from Irving's are worth keeping.
+
+**Where it fits:**
+
+- **A court folded into the pasture.** Peter passes the ruined walls every day, yet a whole hidden household, with stables, a lawn and its own people, lies behind a crack in them, and an animal finds it first. That image of a second place laid inside a familiar landscape echoes the near sides of Nalome and Marath, which lie over the Ordinary World's coordinates and stay unseen until seen through the Shimmer.
+- **A sealed place where an older age still waits.** The knights keep up their silent game inside a closed hill, beside an emperor said to sleep there for centuries. That rhymes with the Gimbal's origin in a sealed facility, and with the smaller sealed facilities later found around the globe, as a shape for a breadcrumb toward the older mythology. It also rhymes with a non-canon thread in the discovery file, the facilities that were "officially" stopped where bodies of the taken may lie (Candidate Y, Y-2); canon says nothing about anyone still kept in a sealed place, so this would be new and is Stefan's to rule on.
+- **Coming home to a village that names you.** Unlike Rip, Peter is not settled by an old man's say-so: his daughter tells her story, he claims his name, and the neighbours' voices take him back. That texture could serve the parked thread on how the taken come home (Candidate Y, Y-7), which Stefan has set aside and which this offers no answer to; whether time runs the same in every world is also open in the discovery file, and while canon has portals to another time, what a time portal is and how a FIM crosses to another time are Open W-10.
+
+**Where it clashes:**
+
+- **A body taken into the hill.** Peter walks into the mountain in his own body and loses twenty years his family spent searching for him. In FringeIsland a FIM's body always stays in the Ordinary World, the human is never the thing at risk, and lost years as the price of crossing are the kind of threat the principles rule out.
+- **Wine and sleep as the door.** The never-empty jug and the sleep it brings carry Peter across. Entry today is chosen and seeded, through the Gimbal and the ball, nothing ever asks a FIM to induce an altered state, and altered states belong to the older mythology only.
+- **A rescuer asleep under the mountain.** The Kyffhäuser frame waits for an emperor who will wake and restore a golden age. FringeIsland's backdrop names the human, never the machine, as the saviour, and its principle that the human decides leaves no room for a king who comes back to save everyone from outside.
+
+**My suggestion:** Take two textures from Nachtigal's own text, which is in the public domain: the hidden household behind a crack in walls passed every day, as an image for a near side or a sealed place met as a breadcrumb toward the older mythology, and the homecoming that is finished only when a daughter and a village name the returner, as material for the parked thread on how the taken come home (Y-7). Take them from the German tale, not from Irving, since the village's recognition is the German tale's own and Irving's version is the one readers know. Leave the sleeping-emperor frame behind: in the 19th and early 20th centuries Barbarossa was turned into a political symbol by the Wilhelmine government and by the National Socialist movement, and his legend carries that history, while FringeIsland's fiction never names a real country, agency or war. The Seven Sleepers belong to living Christian and Islamic traditions and Oisín to living Irish heritage; mention them only as background, with respect. A long sleep in a mountain followed by a return to strangers reads at once as Rip pastiche, so borrow the feel, not the plot. If the taken's homecoming draws on this, the discovery file's care rules for bodies in long-term care apply: nothing may invite a FIM to look for signs in their own relatives in coma or care.
+
+## Sources
+
+- [Der Ziegenhirt, Otmar (J. C. C. Nachtigal), Volcks-Sagen, 1800 (German Wikisource)](https://de.wikisource.org/wiki/Der_Ziegenhirt) — the plot: Sittendorf and the Kyffhäuser, the goat through the crack, the oats and the horses, the squire, twelve silent knights at skittles, the never-empty jug, the waking, the strangers, the daughter Marie who was seven, the neighbours' welcome after twenty years; printed in Bremen in 1800
+- [Peter Klaus (Wikipedia)](https://en.wikipedia.org/wiki/Peter_Klaus) — "Der Ziegenhirt" by Nachtigal as Otmar, 1800; Sittendorf now part of Kelbra; English translations including Taylor's 1826 version in German Popular Stories, one of four tales there not by the Grimms, and his 1839 Karl Katz revision; part of the inspiration for Rip Van Winkle
+- [Volcks-Sagen, preface (German Wikisource)](https://de.wikisource.org/wiki/Volcks-Sagen) — Nachtigal's claim to retell oral tradition as faithfully as possible while adapting dialect and tone for his readers
+- [Der verzauberte Kaiser, Otmar, Volcks-Sagen, 1800 (German Wikisource)](https://de.wikisource.org/wiki/Der_verzauberte_Kaiser) — the next tale in the book: Emperor Friedrich enthroned in the Kyffhäuser, his red beard grown through a stone table; the footnote that the people told this legend for many centuries
+- [King asleep in the mountain (Wikipedia)](https://en.wikipedia.org/wiki/King_asleep_in_mountain) — motif D1960.2, which Thompson called the Kyffhäuser type; Barbarossa in the Kyffhäuser; the related Seven Sleepers motif D1960.1 and tale type AT 766
+- [Cultural depictions of Frederick Barbarossa (Wikipedia)](https://en.wikipedia.org/wiki/Cultural_depictions_of_Frederick_Barbarossa) — Barbarossa asleep with his knights until the ravens stop flying, then restoring a golden age; the earlier similar story about Frederick II; his use as a political symbol by the Wilhelmine government and the National Socialist movement
+- [Deutsches Sagenbuch, no. 430, Bergentrückung, Ludwig Bechstein (Projekt Gutenberg)](https://projekt-gutenberg.org/authors/ludwig-bechstein/books/deutsches-sagenbuch/chapter/432) — Peter Klaus retold beside the Tilleda bridal couple gone two hundred years who turn to ash, and the swineherd whose sow's cleft leads a prisoner to the emperor
+- [Story of the Week: Rip Van Winkle (Library of America)](https://storyoftheweek.loa.org/2019/06/rip-van-winkle.html) — "Peter Klaus the Goatherd" in Volkssagen (1800) as the tale Irving built his plot on; Burstein's verdict on the borrowings
+- [Rip Van Winkle, in The Sketchbook of Geoffrey Crayon (1819) (Wikisource)](https://en.wikisource.org/wiki/The_Sketchbook_of_Geoffrey_Crayon_(1819)/Rip_Van_Winkle) — Irving's closing note pointing to the German superstition about Frederick der Rothbart and the Kyffhäuser
+- [Rip Van Winkle (Gale essay, Encyclopedia.com)](https://www.encyclopedia.com/arts/culture-magazines/rip-van-winkle) — Irving borrowed and Americanized "Peter Klaus", and his substantive changes are the true source of the story's originality

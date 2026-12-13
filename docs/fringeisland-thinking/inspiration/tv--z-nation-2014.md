@@ -11,7 +11,7 @@ one_liner: "A zombie road trip played for laughs, in which the one man who survi
 tags: [zombies, post-apocalypse, survivors, journey, comedy, hybrid, cult-following, episodic]
 touches: [stories-seasons-episodes, marath, respawn]
 roots: []
-related: [tv--black-summer-2019, tv--the-walking-dead-2010, game--the-last-of-us-2013]
+related: [tv--black-summer-2019, tv--the-walking-dead-2010, game--the-last-of-us-2013, tv--daybreak-2019]
 status: new
 promoted_to: ""
 notes: "Five seasons, 68 episodes, on Syfy from September 2014 to December 2018, filmed around Spokane, Washington. Black Summer (I0211, Netflix 2019-2021) is its darker prequel with a new cast; it is set in Z Nation's world, and I0211 names this series in its roots. A revival, Z Nation: Resurrection, was confirmed in October 2026, per Wikipedia. Not in the research reports or the discovery file."

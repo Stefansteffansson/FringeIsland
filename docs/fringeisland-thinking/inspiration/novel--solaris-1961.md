@@ -11,7 +11,7 @@ one_liner: "An alien ocean answers the people studying it by sending each a livi
 tags: [inner-material-made-visible, the-unknowable, memory, guilt, first-contact, copies]
 touches: [shadow, mara, marath, beyond]
 roots: []
-related: [novel--roadside-picnic-1972, film--je-taime-je-taime-1968, novel--the-invention-of-morel-1940, novel--hard-boiled-wonderland-1985, novel--aniara-1956, novel--piranesi-2020, tv--3-body-problem-2024, tv--the-expanse-2015, novel--the-three-body-problem-2006, novel--leviathan-wakes-2011, film--2001-a-space-odyssey-1968, film--a-i-artificial-intelligence-2001, film--forbidden-planet-1956]
+related: [novel--roadside-picnic-1972, film--je-taime-je-taime-1968, novel--the-invention-of-morel-1940, novel--hard-boiled-wonderland-1985, novel--aniara-1956, novel--piranesi-2020, tv--3-body-problem-2024, tv--the-expanse-2015, novel--the-three-body-problem-2006, novel--leviathan-wakes-2011, film--2001-a-space-odyssey-1968, film--a-i-artificial-intelligence-2001, film--forbidden-planet-1956, film--avatar-2009]
 status: new
 promoted_to: ""
 notes: ""

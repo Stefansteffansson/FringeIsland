@@ -11,7 +11,7 @@ one_liner: "A case-of-the-week series about impossible science turns out to hang
 tags: [parallel-worlds, double, wound, father-and-son, future-reaching-back, forgiveness, secret-project]
 touches: [older-mythology, marath, portals, dark-future, backdrop, fringe]
 roots: []
-related: [tv--dark-2017, tv--dark-matter-2024, idea--the-double]
+related: [tv--dark-2017, tv--dark-matter-2024, idea--the-double, game--half-life-1998, tv--the-outer-limits-the-borderland-1963]
 status: new
 promoted_to: ""
 notes: "Five seasons, 100 episodes, 9 September 2008 to 18 January 2013. The shared word: in the series, Fringe is short for fringe science, the kind of research the cases involve, and names the investigating unit; in FringeIsland, the Fringe is the two worlds behind the Shimmer. No link beyond the word was found: the research reports do not mention the series, and the discovery file explains FringeIsland's name without it. The overlap is still wider than the word, since the series also has a second world beside ours and a crossing that left damage; see the suggestion. No root: the makers name Altered States (1980), The X-Files (1993) and The Twilight Zone among their models, but the key idea is the series' own. tv--the-twilight-zone-1959 is in the library."

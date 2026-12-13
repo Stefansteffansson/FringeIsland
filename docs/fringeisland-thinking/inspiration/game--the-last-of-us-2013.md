@@ -11,7 +11,7 @@ one_liner: "A fungus that steers insects is imagined steering people, and the pl
 tags: [zombies, contagion, fungus, journey, found-family, lies, choice, post-apocalypse]
 touches: [lines, whisp, shadow, stories-seasons-episodes]
 roots: [game--ico-2001, tv--planet-earth-2006]
-related: [tv--the-last-of-us-2023, film--night-of-the-living-dead-1968, tv--z-nation-2014, game--ico-2001, tv--planet-earth-2006]
+related: [tv--the-last-of-us-2023, film--night-of-the-living-dead-1968, tv--z-nation-2014, game--ico-2001, tv--planet-earth-2006, tv--sweet-tooth-2021, comic--sweet-tooth-2009, game--half-life-2-2004]
 status: new
 promoted_to: ""
 notes: "Released for PlayStation 3 on 14 June 2013; Remastered for PlayStation 4 in 2014; remade as The Last of Us Part I in 2022 (PlayStation 5) and 2023 (Windows); sequel The Last of Us Part II (2020). Root of tv--the-last-of-us-2023 (I0215). Roots, both documented on Wikipedia's development page: Ico (2001), whose character interaction the team set out to blend with the tension of Resident Evil 4, and which Druckmann's 2004 student concept already joined to a Romero-style zombie story (Night of the Living Dead is in the library, so it sits in related); and the Cordyceps segment of the BBC's Planet Earth (2006), the documented source of the infected. Reviewers' comparisons with The Road and Children of Men are precedents, not documented sources. Metacritic scores read on 2026-12-08 from the PlayStation 3 page. The Trusted Reviews review refused the fetch (HTTP 403) and is not used. Not in the research reports or the discovery file."

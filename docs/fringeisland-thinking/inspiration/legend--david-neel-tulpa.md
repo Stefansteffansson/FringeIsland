@@ -11,7 +11,7 @@ one_liner: "A traveller says she thought a monk into being by concentration unti
 tags: [thought-form, made-by-mind, concentration, seen-by-others, loss-of-control, sacred-tradition, contested-source]
 touches: [shadow, mara, whisp, lines]
 roots: []
-related: [event--philip-experiment-1972, legend--ikiryo-japanese]
+related: [event--philip-experiment-1972, legend--ikiryo-japanese, comic--promethea-1999]
 status: new
 promoted_to: ""
 notes: "From her book Mystiques et Magiciens du Tibet (1929; in English as With Mystics and Magicians in Tibet, later Magic and Mystery in Tibet). Her own text was not read for this entry, only reports of it. On the queue's question: the reports read agree that the figure escaped her control and had to be dissolved; one calls it increasingly sinister; none says it attacked or harmed anyone, and she herself allowed it may have been her own hallucination."

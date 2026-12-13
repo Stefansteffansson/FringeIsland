@@ -11,7 +11,7 @@ one_liner: "Turing set aside the question of whether a machine can think and put
 tags: [artificial-intelligence, test, thought-experiment, consciousness, appearance, judgement, philosophy]
 touches: [whisp, gimbal, npcs, backdrop, community]
 roots: []
-related: [film--ex-machina-2014, film--blade-runner-1982, novel--do-androids-dream-of-electric-sheep-1968, film--her-2013]
+related: [film--ex-machina-2014, film--blade-runner-1982, novel--do-androids-dream-of-electric-sheep-1968, film--her-2013, novel--children-of-memory-2022]
 status: new
 promoted_to: ""
 notes: "Paper published in the journal Mind in 1950 (vol. 59, no. 236). Root of film--ex-machina-2014 (I0187). No root named: Descartes (1637) and Diderot (1746) anticipate the criterion, and the SEP reports archival evidence (Abramson 2011) that Turing knew Descartes' language test, but awareness is not a documented source, so both stay in the text. The publisher's page for the paper refused the fetch (HTTP 403), so the paper's content is taken from the two Wikipedia articles and the SEP. Not in the research reports or the discovery file (searched for Turing). The bible's Open B-12 and §3 lines on the AI disclosure and on NPCs were read for the relevance section."

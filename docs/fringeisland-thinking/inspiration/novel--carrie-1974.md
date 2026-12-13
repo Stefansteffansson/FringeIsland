@@ -11,7 +11,7 @@ one_liner: "A bullied girl's hidden power to move things by thought breaks loose
 tags: [telekinesis, bullying, coming-of-age, revenge, inherited-voice, found-documents, small-town, adaptation]
 touches: [mara, older-mythology, backdrop, privacy]
 roots: []
-related: [novel--firestarter-1980, tv--stranger-things-2016]
+related: [novel--firestarter-1980, tv--stranger-things-2016, novel--the-institute-2019]
 status: new
 promoted_to: ""
 notes: "Stephen King's first published novel, 5 April 1974. Adapted as Brian De Palma's film (1976), a sequel film (1999), a television film (2002), a remake (2013), a stage musical (1988) and a television series (2026). It is the documented root of King's Firestarter (1980), which grew from the idea of a Carrie-like figure passing her gift to a daughter (Grady Hendrix, Reactor). Not in the research reports or the discovery file."

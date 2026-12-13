@@ -11,7 +11,7 @@ one_liner: "A sleeper can know, inside a dream, that it is a dream, and from the
 tags: [dreams, dream-or-waking, altered-states, thresholds, signals, consciousness, sleep]
 touches: [older-mythology, shimmer, near-side, cord, gimbal, whisp]
 roots: []
-related: [film--inception-2010, myth--king-lavanas-dream-indian, legend--the-old-hag-newfoundland, myth--the-mare-nordic]
+related: [film--inception-2010, myth--king-lavanas-dream-indian, legend--the-old-hag-newfoundland, myth--the-mare-nordic, comic--the-sandman-1989]
 status: new
 promoted_to: ""
 notes: "The root of film--inception-2010 (I0130). Already studied: research--worlds--parallel-worlds.md holds an addendum of 2026-10-21 on Keith Hearne (the 1975 eye signal, the Dream Machine cue device, LaBerge's 1981 paper, the 2021 two-way dialogue) and a row tying the dream bardo and dream yoga to the first opening; the discovery file carries it as Part 2, Candidate U (three deep-bible candidates for the older mythology). This entry adds the longer history and the naming, how common the experience is, the finding that awareness and control come apart, and the published cautions about deliberate induction. The year is that of van Eeden's paper, which named the state; the experience itself is far older. The Tibetan Buddhist and Hindu practices named are living traditions. Hearne, Worsley, LaBerge and the 2021 dreamers are real people; the entry uses only their published work."

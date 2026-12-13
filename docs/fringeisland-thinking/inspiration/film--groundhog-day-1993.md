@@ -11,7 +11,7 @@ one_liner: "A selfish man is made to live the same winter day for what may be de
 tags: [loops, death-as-loop, transformation, comedy, unexplained, love, breaking-cycles]
 touches: [respawn, transfer, whisp, backdrop, stories-seasons-episodes]
 roots: [story--christmas-every-day-1886]
-related: [novel--all-you-need-is-kill-2004, film--edge-of-tomorrow-2014, film--source-code-2011, tv--the-tatami-galaxy-2010, story--christmas-every-day-1886]
+related: [novel--all-you-need-is-kill-2004, film--edge-of-tomorrow-2014, film--source-code-2011, tv--the-tatami-galaxy-2010, story--christmas-every-day-1886, novel--a-christmas-carol-1843, novel--eversion-2022]
 status: new
 promoted_to: ""
 notes: "Queued as a precedent, not as a root: I0174 All You Need Is Kill and the Source Code entry name it, but neither work's key idea is documented as drawn from it. Root named on the lead's ruling: William Dean Howells's 'Christmas Every Day' (1886), which the Encyclopedia of Science Fiction says Rubin acknowledged, a documented source of the repeating day; disputed in part, since Wikipedia traces Rubin's first spark in 1990 to Anne Rice's The Vampire Lestat (the wish to live forever, not the repeating day). Not in the library. Not named in the research reports or the discovery file (the discovery file's loop vocabulary uses Edge of Tomorrow, Happy Death Day, Source Code and Re/Live). Rotten Tomatoes figures read on 2026-12-08."

@@ -11,7 +11,7 @@ one_liner: "A famous artist, taken for a man who turned himself into a machine, 
 tags: [made-beings, art, identity, return-to-origin, simplicity, late-reveal]
 touches: [rest, graduation, transfer]
 roots: []
-related: [tv--love-death-and-robots-2019]
+related: [tv--love-death-and-robots-2019, novel--eversion-2022]
 status: new
 promoted_to: ""
 notes: "Root of I0194 Love, Death & Robots (2019), whose episode of the same name (Robert Valley, Passion Animation Studios, 15 March 2019) adapts it; the episode renames the narrator Claire Markham. In the story the narrator is the journalist Carrie Clay, who also narrates The Real Story (2002), the collection's opening story. The plot details in The idea are confirmed only through the episode's synopsis, which follows the same arc; no full synopsis of the printed story was found. Hook confirmed. No Goodreads figure for the single story. Not in the research reports or the discovery file."

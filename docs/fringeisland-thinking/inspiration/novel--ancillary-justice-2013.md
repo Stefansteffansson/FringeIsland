@@ -11,7 +11,7 @@ one_liner: "A warship's mind that once saw and acted through many human bodies i
 tags: [artificial-intelligence, made-beings, divided-self, many-selves, free-will, obedience, revenge, empire, space-opera]
 touches: [mara, whisp]
 roots: []
-related: [novel--the-murderbot-diaries-2017]
+related: [novel--the-murderbot-diaries-2017, novel--a-desolation-called-peace-2021, novel--a-memory-called-empire-2019]
 status: new
 promoted_to: ""
 notes: ""

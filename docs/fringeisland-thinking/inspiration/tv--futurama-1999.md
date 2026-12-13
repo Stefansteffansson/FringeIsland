@@ -11,7 +11,7 @@ one_liner: "A cartoon comedy about a delivery boy frozen for a thousand years tr
 tags: [satire, comedy, sleeper-wakes, outsiders, hidden-knowledge, time-travel, cult-following]
 touches: [dark-future, backdrop, community]
 roots: []
-related: []
+related: [story--rip-van-winkle-1819]
 status: new
 promoted_to: ""
 notes: "Three runs: Fox, 28 March 1999 to 10 August 2003; Comedy Central, 23 March 2008 to 4 September 2013 (four DVD films first, then new seasons); Hulu from 24 July 2023, still running when this was written, so `year` gives the first year only. No root is listed: the sleeper who wakes in the future is an old device with many users (see the uniqueness paragraph), not one source, and Wikipedia says only that Groening and Cohen spent time reading and watching science fiction in general before the pitch. Not in the research reports or the discovery file."

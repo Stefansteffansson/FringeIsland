@@ -11,7 +11,7 @@ one_liner: "Between the world of the senses and the world of pure thought lies a
 tags: [in-between-world, imagination, thresholds, no-coordinates, sacred-tradition, contested-scholarship]
 touches: [fringe, far-side, shimmer, older-mythology]
 roots: []
-related: [idea--rilke-angels, novel--the-magicians-nephew-1955, myth--angels-in-islam, tv--the-twilight-zone-1959]
+related: [idea--rilke-angels, novel--the-magicians-nephew-1955, myth--angels-in-islam, tv--the-twilight-zone-1959, comic--promethea-1999, idea--hermetic-qabalah]
 status: new
 promoted_to: ""
 notes: "Corbin's term in Latin is mundus imaginalis; the Arabic term he renders is alam al-mithal. The year is that of his essay 'Mundus Imaginalis, or the Imaginary and the Imaginal', which is signed 'March 1964' at its end. The queue hook is right. A parallel only: the Fringe is not this."

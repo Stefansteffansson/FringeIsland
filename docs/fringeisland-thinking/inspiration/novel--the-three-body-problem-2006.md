@@ -11,7 +11,7 @@ one_liner: "A scientist who has lost faith in humanity answers a warning from an
 tags: [first-contact, deep-time, despair, secret-society, hidden-game, future-at-stake, hard-science]
 touches: [dark-future, backdrop, gimbal, becoming-a-fim, mara]
 roots: []
-related: [tv--3-body-problem-2024, novel--roadside-picnic-1972, novel--solaris-1961]
+related: [tv--3-body-problem-2024, novel--roadside-picnic-1972, novel--solaris-1961, novel--children-of-time-2015]
 status: new
 promoted_to: ""
 notes: "The root of tv--3-body-problem-2024 (I0084). Original title 三体 (Sān tǐ). Serialised in Science Fiction World in 2006 and published as a book in 2008; the slug and the year field take 2006, the first year. It is the first novel of the trilogy Remembrance of Earth's Past; this entry keeps to the first volume. The story opens on real political violence in a real country; see the caveat. No single earlier source was found for the key idea, so roots is empty. Not in the research reports or the discovery file."
