@@ -11,7 +11,7 @@ one_liner: "Strangers stranded on an island full of buried secrets are each told
 tags: [puzzle-box, island, lost-travellers, breadcrumbs, left-behind-things, memory, afterlife, community, cult-following]
 touches: [older-mythology, finder, backdrop, far-side, village-tree-drips, lines, seeds, rest, community, stories-seasons-episodes, authoring]
 roots: []
-related: [film--after-life-1998, tv--haibane-renmei-2002, tv--dark-2017]
+related: [film--after-life-1998, tv--haibane-renmei-2002, tv--dark-2017, tv--alice-in-borderland-2020]
 status: new
 promoted_to: ""
 notes: "Six seasons and 121 episodes on ABC, 22 September 2004 to 23 May 2010. No root is listed: Wikipedia says the head of ABC conceived the series as a television version of the film Cast Away (2000) crossed with the reality show Survivor, and pitched it with touches of Gilligan's Island and Lord of the Flies, but those gave the commission and the castaway setting, not the key idea (the island's buried history, the pasts told in flashback, the ending). The lead may judge otherwise. Wikipedia's page on The X-Files lists Lost among the series that one inspired. Already in the discovery file: item 75 names Lost twice, as a series that seeded its mystery before the answer existed and as one that withheld twists from its own crew. Not in the research reports."

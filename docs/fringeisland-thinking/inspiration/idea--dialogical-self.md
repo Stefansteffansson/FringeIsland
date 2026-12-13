@@ -11,7 +11,7 @@ one_liner: "The self is not one voice but a small society of positions, each abl
 tags: [inner-voice, inner-dialogue, many-selves, wholeness, contested-science]
 touches: [whisp, mara, transfer]
 roots: [idea--polyphony-bakhtin]
-related: [idea--bicameral-mind, game--disco-elysium-2019, idea--hearing-voices-movement, idea--positive-disintegration, idea--dissociation-pierre-janet, idea--polyphony-bakhtin]
+related: [idea--bicameral-mind, game--disco-elysium-2019, idea--hearing-voices-movement, idea--positive-disintegration, idea--dissociation-pierre-janet, idea--polyphony-bakhtin, comic--doom-patrol-1989, idea--multiplicity-from-inside-truddi-chase]
 status: new
 promoted_to: ""
 notes: "Year is the first paper (Hermans, Kempen and Van Loon, American Psychologist, 1992). The queue named two authors; the paper has three. The queue hook's 'it sickens when one silences the rest' is stronger than the sources read: they speak of monological relations between positions, not of sickness."

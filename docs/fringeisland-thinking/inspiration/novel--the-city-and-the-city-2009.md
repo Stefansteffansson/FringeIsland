@@ -11,7 +11,7 @@ one_liner: "Two cities lie on the same streets and are kept apart by nothing but
 tags: [overlaid-worlds, thresholds, unseeing, borders, forbidden-zone, detective, unmapped]
 touches: [ordinary-world, shimmer, near-side, gimbal, mist, mara, beyond]
 roots: []
-related: [film--wings-of-desire-1987, tv--denno-coil-2007, tv--counterpart-2017]
+related: [film--wings-of-desire-1987, tv--denno-coil-2007, tv--counterpart-2017, tv--the-outer-limits-the-borderland-1963]
 status: new
 promoted_to: ""
 notes: "The queue hook is right. One point to add: nothing magical divides the cities; the split is held by the citizens' own trained habit and by a feared authority."

@@ -11,7 +11,7 @@ one_liner: "Between all the worlds lies a quiet wood that is no world itself, wh
 tags: [other-world, thresholds, in-between-world, forgetting, portals, true-desire, experiment]
 touches: [portals, ball, cord, rest, nalome, older-mythology, far-side]
 roots: []
-related: [novel--piranesi-2020, idea--imaginal-world, legend--peach-blossom-spring-chinese]
+related: [novel--piranesi-2020, idea--imaginal-world, legend--peach-blossom-spring-chinese, novel--the-chronicles-of-narnia-1950]
 status: new
 promoted_to: ""
 notes: "Sixth of the seven Chronicles of Narnia to be published (2 May 1955, The Bodley Head), first in the story's own order. Root of novel--piranesi-2020. The queue hook is close; one correction: by the summaries read, visitors to the wood grow drowsy and feel they have always been there, and it takes them a while to recall their lives, but no one in the book loses their identity for good. The wood's name comes from William Morris's The Wood Beyond the World (1894); Wikipedia's Narnia page adds that its function stems from Morris's The Well at the World's End, and that some scholars point to Dante or Algernon Blackwood. These are sources of parts, and none is given as a root. FringeIsland has touched the book already: research--worlds--parallel-worlds.md and research--worlds--portal-fantasy.md both name it, and the second names the wood as a model for later hub worlds."

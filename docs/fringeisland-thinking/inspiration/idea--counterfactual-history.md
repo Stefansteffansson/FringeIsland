@@ -11,7 +11,7 @@ one_liner: "To understand why something happened, change one turning point on pa
 tags: [alternate-history, causation, turning-points, open-future, contested-method]
 touches: [backdrop, dark-future, nalome, marath, portals]
 roots: []
-related: [tv--for-all-mankind-2019, tv--11-22-63-2016, idea--grandfather-paradox, idea--hauntology, novel--11-22-63-2011]
+related: [tv--for-all-mankind-2019, tv--11-22-63-2016, idea--grandfather-paradox, idea--hauntology, novel--11-22-63-2011, tv--loki-2021]
 status: new
 promoted_to: ""
 notes: "The lead parked this row because counterfactual history is a method and a genre more than one idea. This entry treats only the method: the historian's way of testing a cause by imagining it away. Wikipedia keeps the method and the fiction genre it produced (alternate history) apart, and so does this entry; the genre is named only as the method's offshoot. Read that way it is one idea, and it is the root named in I0098 For All Mankind, whose entry records The Space Review placing the series in this tradition. Year: 1931 is the date of If It Had Happened Otherwise, the early collection of historians' what-ifs that Wikipedia names; Livy's digression on Alexander (Ab Urbe Condita, Book IX) is far older, so the year marks the modern form only. The parallel-worlds report (research--worlds--parallel-worlds.md) defines alternate history in its glossary but does not treat the method; no other report or the discovery file does."

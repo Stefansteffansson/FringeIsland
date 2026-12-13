@@ -11,7 +11,7 @@ one_liner: "Beings from an older, dying planet, who may be what our own evolutio
 tags: [invasion, first-contact, collapse, future-at-stake, survival, forerunner, cautionary-tale]
 touches: [marath, dark-future, older-mythology, backdrop]
 roots: []
-related: [novel--the-day-of-the-triffids-1951]
+related: [novel--the-day-of-the-triffids-1951, game--half-life-2-2004]
 status: new
 promoted_to: ""
 notes: "Serialised in Pearson's Magazine from April to December 1897; book edition 1898 (Heinemann). The year follows the serial, as the queue row and slug do. Root of novel--the-day-of-the-triffids-1951 (I0275): Wyndham often acknowledged its influence. No root in roots: Wells said the invaders came from his brother's remark about beings from another planet dropping from the sky, which is not a work; invasion literature (The Battle of Dorking, 1871) is the source of a form and is named in the text. The library holds no adaptation yet (radio 1938, films 1953 and 2005). Not named in the research reports or the discovery file."

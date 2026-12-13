@@ -11,7 +11,7 @@ one_liner: "A group wrote a ghost's life story themselves, sat down to call him,
 tags: [shared-belief, invented-being, group-mind, parapsychology, seance]
 touches: [shadow, mara, whisp, community, lines, older-mythology, authoring]
 roots: []
-related: [event--british-premonitions-bureau-1967, idea--bicameral-mind, legend--david-neel-tulpa]
+related: [event--british-premonitions-bureau-1967, idea--bicameral-mind, legend--david-neel-tulpa, comic--promethea-1999]
 status: new
 promoted_to: ""
 notes: "Sources disagree on the start: Wikipedia says 1972, the Psi Encyclopedia says 1973, with the first phenomena about a year later. The file name keeps 1972. Controls were weak; treated here as a study of shared belief, not as proof of anything paranormal."

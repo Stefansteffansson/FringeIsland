@@ -11,7 +11,7 @@ one_liner: "A young scientist gives life to a body he has built and runs from it
 tags: [made-beings, experiment, monsters, tender-monster, loneliness, double, cautionary-tale]
 touches: [older-mythology, finder, marath, shadow, mara, backdrop]
 roots: []
-related: [film--splice-2009, film--ex-machina-2014, film--blade-runner-1982, film--the-spirit-of-the-beehive-1973, film--frankenstein-1931, comic--vision-2015]
+related: [film--splice-2009, film--ex-machina-2014, film--blade-runner-1982, film--the-spirit-of-the-beehive-1973, film--frankenstein-1931, comic--vision-2015, film--prometheus-2012, film--alien-covenant-2017, myth--prometheus-greek]
 status: new
 promoted_to: ""
 notes: "The root of I0220 Splice (2009), whose roots also name the 1931 film (film--frankenstein-1931, not in the library). No single documented source for the key idea: Wikipedia records that it came to Shelley at the Villa Diodati in 1816 as a waking image of a scientist horrified by what he had made, and lists literary influences (her father William Godwin's novels, Madame de Genlis's Pygmalion et Galatée, Paradise Lost) and the subtitle's Prometheus myth, so these go in the text, not in roots. The stitched-together body and the electric spark come from James Whale's 1931 film, not from the novel. The novel is not named in the research reports or the discovery file. No Goodreads figure: the page did not load."

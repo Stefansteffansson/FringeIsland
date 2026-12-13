@@ -1,0 +1,65 @@
+---
+id: I0348
+title: "Suske en Wiske"
+kind: comic
+year: "1945"
+creator: "Willy Vandersteen, then Paul Geerts, Marc Verhaegen, Luc Morjaeu, Peter Van Gucht and others (Studio Vandersteen; Standaard Uitgeverij)"
+origin: "Belgium (Flanders)"
+uniqueness: 2
+relevance: 3
+one_liner: "A household time machine in a professor's lab, which began as a screen for watching the past, turns history and fantasy into a backyard trip that the family at home can follow on screen and end with a flash."
+tags: [adventure, time-travel, found-family, inventor, history, humour]
+touches: [portals, cord, gimbal, ball, lines]
+roots: []
+related: [comic--the-adventures-of-tintin-1929]
+status: new
+promoted_to: ""
+notes: "Known in English as Willy and Wanda, Bob and Bobette, Spike and Suzy, and Luke and Lucy; in Swedish (and Danish and Norwegian) as Finn och Fiffi / Finn & Fiffi. First strip 30 March 1945 in De Nieuwe Standaard, as Rikki en Wiske; Suske joined in Het eiland Amoras (1945-46), the first album of the regular series. Still running, past 350 albums. Rated as a series, with focus on Professor Barabas's teletijdmachine (tele-time machine). Not in the research reports or the discovery file. Dutch Wikipedia says, in its account of Jerom's arrival by the machine, that Vandersteen may have been inspired by V. T. Hamlin's Alley Oop (a machine fetching a caveman to the present, 1939), and Lambiek records that Jerom's look was modelled on Alley Oop; neither makes Alley Oop a documented source of the time machine itself, so it is a precedent, not a root."
+analysed: 2026-12-13
+checked: 2026-12-13
+sources:
+  - https://en.wikipedia.org/wiki/Suske_en_Wiske
+  - https://nl.wikipedia.org/wiki/Suske_en_Wiske
+  - https://nl.wikipedia.org/wiki/Teletijdmachine
+  - https://www.lambiek.net/artists/v/vandersteen.htm
+  - https://www.vrt.be/vrtnws/nl/2020/03/30/suske-en-wiske-vieren-hun-75ste-verjaardag/
+  - https://www.vrt.be/vrtnws/nl/2017/06/25/dalilla_hermans_ontzettendracistischeafbeeldingvanzwartemaninsus-1-3009954/
+  - https://focusonbelgium.be/en/facts/did-you-know-belgian-comic-strip-duo-known-suske-wiske-have-different-names-around-world
+  - https://en.wikipedia.org/wiki/The_Time_Machine
+---
+
+## The idea
+
+Suske, an orphan boy, and Wiske, a lively girl, live as a found family with her aunt Sidonia, the comic-relief Lambik and later the caveman strongman Jerom, in a newspaper strip that has run since 1945. Their friend Professor Barabas builds the machines that set many stories going: a supersonic flying craft, a car with a will of its own and, above all, the teletijdmachine, the "tele-time machine". In its first appearance it can only show scenes from the past on a screen; from De tuf-tuf-club (1952) it flashes people bodily, with a button and a burst of light, to another time, place or even dimension. While the friends are away, those left in the lab can often follow them on the screen, and the professor flashes them home when the adventure ends. The turn in many stories is that the machine breaks, is used in secret against the professor's orders, or takes a stowaway along, so the travellers are stranded until it is mended.
+
+**One-liner:** A household time machine in a professor's lab, which began as a screen for watching the past, turns history and fantasy into a backyard trip that the family at home can follow on screen and end with a flash.
+
+## Uniqueness: 2/5
+
+A machine that carries people through time is the premise of H. G. Wells's The Time Machine (1895); a comic-strip precedent is the American Alley Oop, where in 1939 a machine fetched a caveman into the present, and Dutch Wikipedia suggests it may have inspired the arrival of the caveman Jerom through the teletijdmachine. Lambiek's Comiclopedia values the machine as a working tool more than a fresh idea: with it, no destination was out of reach, so the series could keep surprising readers long after its creator stepped back. Lambiek ranks Vandersteen as a storyteller who could move readers as easily as he made them laugh, and names the series the top-selling Dutch-language comic in Belgium and the Netherlands. At its 75th anniversary in 2020 a VRT News article quoted a comics specialist who explained its long life by its constant updating of characters and stories. Long-time readers are less kind about that updating: Dutch Wikipedia records a common view that quality fell after Vandersteen, with later writers faulted for lacking his fantasy and humour. A much-loved family adventure strip built on a familiar device, used with flair rather than invented, makes a 2.
+
+## Relevance to FringeIsland: 3/5
+
+**Where it fits:**
+
+- **Seeing before crossing.** The teletijdmachine first only shows the past on a screen, and only later lets people go there. FringeIsland separates the two in the same way: the Gimbal sees, and the ball opens portals, some of them to another time. What a time portal is, and whether the past is a place, is open (Open W-10).
+- **Watched from home and brought back.** The friends left in the lab follow the travellers on the screen and flash them home when it is time. That partly echoes the cord, the lifeline "kept from the first moment and never severed", but in FringeIsland the FIM holds the cord's dial and reels in, while in the strip someone else decides the return.
+- **Stuck, then rescued.** When the machine breaks, the travellers are stranded until it is mended, and in some stories the friends go after them with whatever device still works. That is close to the bible's case of a Whisp stuck behind a portal that has closed: "Stuck is not lost", for the door can be reopened, and a friend can rescue along a shared line.
+
+**Where it clashes:**
+
+- **The body goes, and is at risk.** The machine sends the children bodily into the past or another world, so it is they who are stranded. In FringeIsland the body always stays in the Ordinary World and only the Whisp crosses; the human is never the thing stuck.
+- **Anyone can use it.** Lambik, a stowaway witch or a tram that rolls in by accident all travel through the same machine. In FringeIsland anyone can build the instrument, but no one gets through without their own ball, which works only in its owner's hands.
+
+**My suggestion:** Take three small mechanics, not the frame: a device that at first can only watch another time before it can open a way there; the people at home who watch the traveller; and the stranded traveller whom a friend sets out to bring back. They sit close to the Gimbal-and-ball split, to the cord and to §2.8's stuck Whisp, and could serve as homely pictures of them once Open W-10 is settled. The frame needs real change: the traveller must be the Whisp, not the body, and the return must stay in the FIM's own hands. Suske en Wiske is a well-known Flemish and Dutch franchise, so none of its names, characters or the teletijdmachine itself should appear. The series has faced criticism over race: in 2017 the writer Dalilla Hermans called a drawing of a Black man in a new album racist and stereotyped, and the publisher apologised; Lambiek also records that some early stories voiced Flemish-nationalist sympathy for wartime collaborators, later removed. Neither should be echoed.
+
+## Sources
+
+- [Suske en Wiske, Wikipedia](https://en.wikipedia.org/wiki/Suske_en_Wiske) — the English titles, first publication in De Nieuwe Standaard on 30 March 1945 as Rikki en Wiske, Suske's arrival in Het eiland Amoras, the main cast and Barabas, the move to Tintin magazine in 1948, and the series' writers
+- [Suske en Wiske, Dutch Wikipedia](https://nl.wikipedia.org/wiki/Suske_en_Wiske) — the Swedish, Danish and Norwegian title Finn & Fiffi, and readers' criticism that the series declined after Vandersteen
+- [Teletijdmachine, Dutch Wikipedia](https://nl.wikipedia.org/wiki/Teletijdmachine) — the machine's first appearance as a screen for the past, travel from De tuf-tuf-club (1952), the flash of light, travel in space and to other dimensions, watching on the screen, breakdowns and stranded travellers, friends travelling after them, secret and accidental use, Jerom's arrival by the machine and the possible Alley Oop inspiration
+- [Willy Vandersteen, Lambiek Comiclopedia](https://www.lambiek.net/artists/v/vandersteen.htm) — Vandersteen's standing, the series as the best-selling Dutch-language comic in Belgium and the Netherlands, Barabas and the time machine as a device for sending the cast anywhere, Jerom modelled on Alley Oop, and the early Flemish-nationalist controversy
+- [Suske en Wiske vieren hun 75ste verjaardag, VRT NWS (2020)](https://www.vrt.be/vrtnws/nl/2020/03/30/suske-en-wiske-vieren-hun-75ste-verjaardag/) — the first strip of 30 March 1945, good sales after 75 years, and the specialist's view that the series lasted by keeping up with its time
+- [Dalilla Hermans on a racist drawing in Suske en Wiske, VRT NWS (2017)](https://www.vrt.be/vrtnws/nl/2017/06/25/dalilla_hermans_ontzettendracistischeafbeeldingvanzwartemaninsus-1-3009954/) — Hermans's criticism of a stereotyped drawing of a Black man and the publisher's apology
+- [Suske & Wiske's names around the world, Focus on Belgium (2018)](https://focusonbelgium.be/en/facts/did-you-know-belgian-comic-strip-duo-known-suske-wiske-have-different-names-around-world) — Finn & Fiffi as the Swedish name, and the series as one of the most popular Dutch-language comics
+- [The Time Machine, Wikipedia](https://en.wikipedia.org/wiki/The_Time_Machine) — H. G. Wells's 1895 novella of a machine for travelling in time

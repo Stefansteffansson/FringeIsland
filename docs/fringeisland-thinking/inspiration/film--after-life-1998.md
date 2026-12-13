@@ -11,7 +11,7 @@ one_liner: "The dead may take just one memory with them, and the staff who help 
 tags: [memory, afterlife, choice, guide, thresholds, recording, regret]
 touches: [npcs, whisp, rest, graduation, lines, transfer, authoring, privacy]
 roots: []
-related: [tv--haibane-renmei-2002, film--je-taime-je-taime-1968, novel--the-invention-of-morel-1940, myth--myth-of-er, tv--lost-2004]
+related: [tv--haibane-renmei-2002, film--je-taime-je-taime-1968, novel--the-invention-of-morel-1940, myth--myth-of-er, tv--lost-2004, tv--alice-in-borderland-2020]
 status: new
 promoted_to: ""
 notes: "Original title: ワンダフルライフ (Wandafuru Raifu, 'Wonderful Life'). First shown at the Toronto festival on 11 September 1998; released in Japan in April 1999. The queue hook is right; two points to add: everything but the chosen memory is forgotten, and the staff are the dead who could not or would not choose. Roger Ebert's and Criterion's own pages refused the fetch, so Ebert's rating is taken from Wikipedia and Rotten Tomatoes. No root idea found. Not in the research reports or the discovery file."

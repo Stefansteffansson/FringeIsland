@@ -11,7 +11,7 @@ one_liner: "A secret project in a disused radar station is said to have opened a
 tags: [secret-project, conspiracy, urban-legends, experiment, sealed-place, thresholds, crowd-authorship, contested-source]
 touches: [older-mythology, finder, portals, backdrop]
 roots: [legend--philadelphia-experiment-american]
-related: [tv--stranger-things-2016, legend--the-backrooms, tv--the-x-files-1993, legend--philadelphia-experiment-american]
+related: [tv--stranger-things-2016, legend--the-backrooms, tv--the-x-files-1993, legend--philadelphia-experiment-american, event--project-mkultra-1953, game--half-life-1998]
 status: new
 promoted_to: ""
 notes: "The root of tv--stranger-things-2016 (I0106), which was first titled Montauk. A conspiracy legend, treated here as a story and never as fact: nothing documents any of it, and the sources read call it invention. The year is that of the book that fixed the story; Wikipedia says versions have gone round since the early 1980s. The legend names a real place, a real country's forces and real people, some of them dead; the entry names only the two authors of the published book and the place, and no real agency or country may enter FringeIsland's own fiction. The root, the Philadelphia Experiment story (from 1955), is the tale this one claims to continue. Not in the research reports or the discovery file."

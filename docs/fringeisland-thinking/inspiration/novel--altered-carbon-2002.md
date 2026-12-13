@@ -11,7 +11,7 @@ one_liner: "A hardboiled murder case hired out by the victim himself, alive agai
 tags: [body-left-behind, identity, immortality, mind-upload, copies, detective, cyberpunk, class, dystopia]
 touches: [respawn, whisp, cord, ball, stories-seasons-episodes]
 roots: []
-related: [tv--altered-carbon-2018, novel--neuromancer-1984]
+related: [tv--altered-carbon-2018, novel--neuromancer-1984, film--avatar-the-way-of-water-2022, novel--a-memory-called-empire-2019, tv--alien-earth-2025]
 status: new
 promoted_to: ""
 notes: "First of the Takeshi Kovacs trilogy, followed by Broken Angels (2003) and Woken Furies (2005). Adapted by Netflix as a series (2018-2020) and as graphic novels (from 2019)."

@@ -11,7 +11,7 @@ one_liner: "The hero's skills are voices in his head that advise, argue and misl
 tags: [inner-voice, many-voices, identity, amnesia, thought-work]
 touches: [whisp, mara, transfer]
 roots: [game--planescape-torment-1999]
-related: [idea--bicameral-mind, tv--westworld-2016, game--planescape-torment-1999, myth--dispute-of-a-man-with-his-ba-egyptian, idea--dialogical-self, idea--hidden-observer, game--oneshot-2016, idea--hearing-voices-movement, idea--polyphony-bakhtin, tv--farscape-1999]
+related: [idea--bicameral-mind, tv--westworld-2016, game--planescape-torment-1999, myth--dispute-of-a-man-with-his-ba-egyptian, idea--dialogical-self, idea--hidden-observer, game--oneshot-2016, idea--hearing-voices-movement, idea--polyphony-bakhtin, tv--farscape-1999, novel--project-hail-mary-2021]
 status: new
 promoted_to: ""
 notes: ""

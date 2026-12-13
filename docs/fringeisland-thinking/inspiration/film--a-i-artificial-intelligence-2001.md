@@ -11,7 +11,7 @@ one_liner: "A robot child built to love one person for ever is abandoned by her,
 tags: [made-beings, artificial-intelligence, fairy-tale, childhood, true-desire, loneliness, deep-time, adaptation]
 touches: [mara, transfer, rest, dark-future, backdrop, whisp]
 roots: [story--supertoys-last-all-summer-long-1969, novel--the-adventures-of-pinocchio-1883]
-related: [tv--westworld-2016, film--westworld-1973, novel--solaris-1961, story--supertoys-last-all-summer-long-1969, novel--the-adventures-of-pinocchio-1883, film--ex-machina-2014, film--her-2013, film--the-creator-2023, tv--visionquest-2026, tv--humans-2015]
+related: [tv--westworld-2016, film--westworld-1973, novel--solaris-1961, story--supertoys-last-all-summer-long-1969, novel--the-adventures-of-pinocchio-1883, film--ex-machina-2014, film--her-2013, film--the-creator-2023, tv--visionquest-2026, tv--humans-2015, novel--klara-and-the-sun-2021, tv--alien-earth-2025]
 status: new
 promoted_to: ""
 notes: "First release confirmed: 29 June 2001 (United States). Source verified: Brian Aldiss's short story Supertoys Last All Summer Long (Harper's Bazaar, December 1969), which Wikipedia says underlies the first act, with parts of two later Supertoys stories; Carlo Collodi's The Adventures of Pinocchio (book form 1883) is the second root, given to the writers by Kubrick as the model. Scores read on 2026-12-03."

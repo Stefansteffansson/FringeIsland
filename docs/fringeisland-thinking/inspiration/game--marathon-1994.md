@@ -11,7 +11,7 @@ one_liner: "A shooter tells its story only through texts on wall terminals, wher
 tags: [artificial-intelligence, rival-voices, unreliable-guide, breadcrumbs, voices, made-beings, slavery-and-freedom]
 touches: [whisp, mara, gimbal, backdrop, dark-future, npcs, stories-seasons-episodes]
 roots: []
-related: [game--halo-2001, film--2001-a-space-odyssey-1968, tv--person-of-interest-2011, novel--i-robot-1950]
+related: [game--halo-2001, film--2001-a-space-odyssey-1968, tv--person-of-interest-2011, novel--i-robot-1950, game--half-life-1998, game--portal-2007]
 status: new
 promoted_to: ""
 notes: ""

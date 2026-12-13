@@ -11,7 +11,7 @@ one_liner: "A cyborg guard that has secretly disabled the device built to punish
 tags: [artificial-intelligence, made-beings, inner-dialogue, free-will, a-lie-obeyed, masking]
 touches: [mara, transfer, rest, whisp]
 roots: []
-related: [tv--murderbot-2025, tv--westworld-2016, film--ex-machina-2014, novel--ancillary-justice-2013]
+related: [tv--murderbot-2025, tv--westworld-2016, film--ex-machina-2014, novel--ancillary-justice-2013, novel--klara-and-the-sun-2021]
 status: new
 promoted_to: ""
 notes: "A series of novellas and novels from Tor.com: All Systems Red (2017), Artificial Condition, Rogue Protocol and Exit Strategy (all 2018), Network Effect (2020), Fugitive Telemetry (2021), System Collapse (2023) and Platform Decay (2026), with short stories. Rated as a series, from the first novella on. Adapted by Apple TV+ as Murderbot (2025). Not in the research reports or the discovery file."

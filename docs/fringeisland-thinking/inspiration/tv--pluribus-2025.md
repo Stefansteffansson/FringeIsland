@@ -11,7 +11,7 @@ one_liner: "The invaders have already won and they are kind: nearly all of human
 tags: [hive-mind, happiness, consent, loneliness, grief, first-contact, choice]
 touches: [nalome, whisp, becoming-a-fim, community, lines, privacy, dark-future]
 roots: [film--invasion-of-the-body-snatchers-1956]
-related: [tv--serial-experiments-lain-1998, film--upstream-color-2013, film--invasion-of-the-body-snatchers-1956, game--fallout-1997, film--invasion-of-the-body-snatchers-1978, novel--the-body-snatchers-1955, film--colony-2026]
+related: [tv--serial-experiments-lain-1998, film--upstream-color-2013, film--invasion-of-the-body-snatchers-1956, game--fallout-1997, film--invasion-of-the-body-snatchers-1978, novel--the-body-snatchers-1955, film--colony-2026, novel--a-desolation-called-peace-2021, novel--children-of-ruin-2019]
 status: new
 promoted_to: ""
 notes: "One season so far (nine episodes, from 7 November 2025); Apple gave it a two-season order. Root: Gilligan names the 1956 film Invasion of the Body Snatchers as his model for the assimilated humans, together with The Twilight Zone (Q092 in this batch), which gives tone more than premise. The 1956 film was adapted from Jack Finney's novel The Body Snatchers (serialised in Collier's in 1954, in book form 1955), which is the film's own root (it would be novel--the-body-snatchers-1955) and is recorded here only; the film stays the root of this entry because it is the model Gilligan names. Critics read the series as an allegory of AI; Gilligan says the story was conceived more than eight years before and was not written about AI."
