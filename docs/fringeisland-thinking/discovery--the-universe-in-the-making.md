@@ -1549,7 +1549,7 @@ A sleeper lies in dreaming sleep: every sign of dreaming is there, the body is s
 - *Sleep paralysis (ruled by Stefan, 2026-12-11, S185; 2026-12-14, S240):* it is told only as what the second era's project looked for, in the past; the step into Marath, never the tendency, decided who got stuck; the universe never says that sleep paralysis in real life leads anywhere, nor that people who have it are more at risk; nothing invites anyone to induce it.
 - *Death:* a death on either side is told with care, never as a countdown or a spectacle (2.4, 2.5).
 - *The person who extended the Gimbal (ruled by Stefan, 2026-12-11, S186):* whatever happened to the person, the stories never show a FIM vanishing and never invite a FIM to follow.
-- *The rollback (proposed by Claude from Stefan's hard link, for Stefan to confirm, S187, S192, S195):* a FIM's Gimbal never runs without the FIM's own orb, so a FIM never travels without a Whisp; only the person who built the prototype could roll it back to a version from before the hard link.
+- *The rollback (proposed by Claude from Stefan's hard link, S187, S192, S195; confirmed by Stefan, 2026-12-14, S262):* a FIM's Gimbal never runs without the FIM's own orb, so a FIM never travels without a Whisp; only the person who built the prototype could roll it back to a version from before the hard link.
 - *Real programmes (ruled by Stefan, 2026-12-11, S185):* history and inspiration only; never pointed at or named.
 
 **Risks.** The 1900s sits near real secret programmes with real victims. A hospital story can touch families who have someone in coma or long-term care. A laboratory whose closing stops something from coming out is close to Stranger Things (I0106): nothing has come through, and any telling that lets something through must be decided openly. Helping NPCs can drift into replacing real mattering. A threat to the Tree can become a whip unless it stays in the story.
@@ -5477,7 +5477,7 @@ For Claude Code to carry into `bible--fringeisland-universe.md`. Line numbers ar
 ### Session 10 — 2026-12-09 — the FringeIsland Universe blueprint
 
 **Date:** 2026-12-09 to 2026-12-14 (opened by Stefan's question of 2026-12-08)
-**Status:** Closed at S261 (2026-12-14)
+**Status:** Closed at S261 (2026-12-14); S262 and an addendum to its Baked list after the sweep
 **Relates to:** the bible's §5.7 to §5.10 (the backdrop, where it lives, how the mythology is held: the deep bible, the story bible and the breadcrumbs; the older mythology), §2.6 (time), chapter 9 (the glossary, the vocabulary authority); the backdrop lab (`docs/planning/backdrop-lab/`) and its Candidates X, Y and Z (Part 2); the story scenarios of the sheet *P3 Dystopia – alla avsnitt, Marath och Nalome*; Stefan's standing rule that the bible is the one truth (2026-09-24). Not a queue row: brought by Stefan in the backdrop lab conversation.
 **Participants:** Stefan (Founder), Claude (Cowork)
 **Focus:** What the new term "FringeIsland Universe blueprint" holds, and where it lives.
@@ -6911,7 +6911,7 @@ Written in: rows 2.1, 2.4, 2.5 and 2.7 corrected.
 
 **Statement (Stefan, 2026-12-14, translated from Swedish), on Claude's "the next step is to lock Cornerstone 2, if you wish, and then close Session 10":** "Yes, then we go on." *Original:* "ja då går vi vidare"
 
-**Held (interpretation check):** Cornerstone 2, "The taken: Marath's people and the way home", is locked, rows 2.1 to 2.7 in the order of S259. Like Cornerstone 1, it waits to be baked into the bible with the FringeIsland Universe blueprint; its fixed points are still to be marked (S-12). What stays open inside the rows (how hard it is to find a body; who took up the work in the third era; what is in Marath; the threat to the Tree; the rollback condition from S187) stays open, marked where it stands.
+**Held (interpretation check):** Cornerstone 2, "The taken: Marath's people and the way home", is locked, rows 2.1 to 2.7 in the order of S259. Like Cornerstone 1, it waits to be baked into the bible with the FringeIsland Universe blueprint; its fixed points are still to be marked (S-12). What stays open inside the rows (how hard it is to find a body; who took up the work in the third era; what is in Marath; the threat to the Tree) stays open, marked where it stands; the rollback condition was confirmed after the sweep (S262).
 
 #### 261. Where the blueprint stands in the bible, and who sees it; Session 10 closed
 
@@ -6999,3 +6999,34 @@ In chapter 8 (line 979), S-13's row stays as it is.
 **Stays as it is:** §2.13, "gardening, not guarding", with no exception (the watch posts of 2026-12-04 were never baked in, and are struck); §2.8, the seeds, whose life-patch reading stands for the world (only the seed as a resting place for the taken is struck); §3.2, Mara.
 
 **Outside the bible:** CQ-024 in `questions--ecosystem-open-questions.md` (written in this session). In the separate repository `FringeIsland-inspiration`, the inspiration team's files changed on 2026-12-14 (`CLAUDE.md`, `prompts/experience.md`, `templates/fields.md`, `templates/idea.md`) wait for their own commit.
+
+#### 262. After the sweep: the rollback confirmed; §5.13 cleaned of the lab's bookkeeping
+
+**Statement (Stefan, 2026-12-14, translated from Swedish), after Claude Code's report on the sweep, on Claude's question whether the rollback condition (S187, S192) is confirmed:** "The condition on rolling back the Gimbal: right." *Original:* "villkoret om att rulla tillbaka Gimbaln = rätt"
+
+**Held (interpretation check):**
+- **Ruled:** the rollback condition stands, confirmed: a FIM's Gimbal never runs without the FIM's own orb, so a FIM never travels without a Whisp; only the person who built the prototype could roll it back to a version from before the hard link. Cornerstone 2's conditions say so.
+- **At Stefan's word (Claude's step-by-step plan, accepted):** §5.13 as baked in by Claude Code carries some of this file's bookkeeping, through Claude's list. The addendum below takes it out.
+
+#### Addendum to Session 10's Baked into the bible (2026-12-14, after the sweep)
+
+For Claude Code, after commit 5383ee76. Line numbers are those of the bible in the worktree after that commit (its sha256 begins `8947ecba5edf`); match on the quoted text. The bible holds no history, so labels of the lab ("Held for now", "Open", "Struck", "Stefan's example", "for Stefan to confirm") come out of §5.13; what is open moves to an Open box.
+
+**1. §5.13, row 2.2 (line 842).** From "*Held for now:* why they went in" to the end of the row, replace with:
+
+> What tried to come out is the same as what keeps the dark future alive (2.5): something in Marath that wants out into our time. What it is is secret; it is the universe's great counterforce. Whatever it may yet try, four rules hold: no FIM can ever get stuck (2.3); no FIM's rest weakens the Tree; the answer to any threat to the Tree is that the Tree is tended and grows, never walled or guarded; and the Tree is threatened only in the story, never in the platform's own working, so no FIM ever loses her orb. Nothing in the world is guarded: no FIM can be taken (2.3), the portals into Marath are closed to all without a Whisp and an orb, no one keeps watch, and "gardening, not guarding" holds without exception (§2.13).
+
+**2. A new Open box, S-16, at the end of §5.13** (after "How Cornerstone 2 is told", before line 895, "## 6. Roles and governance"):
+
+> > <a id="open-s-16"></a>**Open S-16 — Cornerstone 2's open parts.** Who the researcher who pulled the brake was, and who the loved one among the sleepers; whether that researcher is the one who took up the work in the third era, which is left unsaid; how the closing works; why the going-in of those who ran the project made what is in Marath want out, which is secret (one thought, held and not ruled: to make sure the present could not change the future); whether those who ran the project are among those who keep the dark future alive; what would happen if what is in Marath tried to destroy the Tree, and how it would reach it, a seed for a later season; and how hard it is to find a sleeper's body. *Waits for:* Stefan, the cornerstones still to come, and Step 2 of the backdrop lab.
+
+In chapter 8, after S-15's row (line 1117), add: "| [S-16](#open-s-16) | Cornerstone 2's open parts | 5. Story | Stefan, the cornerstones still to come, and Step 2 |". Check the index against the boxes again.
+
+**3. §5.13, "Stefan's" out of the rows.**
+- Line 772: "…or under the sea (Stefan's example). In Nalome…" becomes "…or under the sea. In Nalome…".
+- Line 812: "**Stefan's three drivers of Marath in these terms:**" becomes "**The three drivers of Marath in these terms:**".
+- Line 857: "- Stefan's example of a way in, a story seed parked for Step 2: a character visits…" becomes "- **A way in, kept as a story seed:** a character visits…".
+
+**4. §5.13, the rollback (line 890).** "*The rollback (for Stefan to confirm):*" becomes "*The rollback:*".
+
+**Outside the bible:** nothing more. The inspiration team's folder became a repository of its own on 2026-12-14 (Claude Code, at Stefan's word); the files of point "Outside the bible" above are committed there.
