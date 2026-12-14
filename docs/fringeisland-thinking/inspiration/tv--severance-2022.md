@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "Ongoing: two seasons (2022 and 2025), 19 episodes; renewed for a third season in March 2025. No root: the premise comes from Erickson's own office job. The many named influences (The Backrooms, The Stanley Parable, Eternal Sunshine of the Spotless Mind, Being John Malkovich, Brazil, No Exit and others) supply parts and look, not the key idea. Nearest precedent, not named among the influences: Philip K. Dick's novelette Paycheck (1953), a precedent and not a root."
 analysed: 2026-12-03
-checked: 2026-12-03
+checked: 2026-12-13
 sources:
   - https://en.wikipedia.org/wiki/Severance_(TV_series)
   - https://peabodyawards.com/stories/severance-is-lost-meets-the-office/
@@ -25,6 +25,28 @@ sources:
   - https://en.wikipedia.org/wiki/Paycheck_(novelette)
   - https://www.metacritic.com/tv/severance/season-2/
   - https://www.theringer.com/2025/03/25/severance/severance-season-2-felt-off-lost-comparisons-reddit-theories
+  - https://www.techradar.com/streaming/apple-tv-plus/i-hate-to-say-it-apple-tv-but-severance-season-2-has-a-pacing-problem
+  - https://www.nme.com/news/tv/severance-fans-react-to-the-devastating-finale-choice-god-the-tragedy-of-it-all-3848203
+  - https://www.rottentomatoes.com/tv/severance/s02
+  - https://www.dazeddigital.com/life-culture/article/66431/1/half-of-gen-z-want-to-be-severed-research-finds-severance-finale
+confidence: medium
+experience:
+  freshness_today: {peak: 5, peak_at: "the first episodes' split between innie and outie", whole: 5}
+  suspense: {peak: 5, peak_at: "the second-season finale, Cold Harbor", whole: 4}
+  mystery: {peak: 5, peak_at: "what the department's work is for", whole: split, split_high: 5, share_high: "3 in 4", split_low: 3, share_low: "1 in 4", divides: "whether the second season's answers satisfy"}
+  character_bond: {peak: 5, peak_at: "Gemma's episode, Chikhai Bardo", whole: 4}
+  emotional_depth: {peak: 5, peak_at: "innie Mark's choice in the finale", whole: 4}
+  weight: {peak: 5, peak_at: "innie Mark's choice in the finale", whole: 4}
+  absorption: {peak: 5, peak_at: "the second-season finale", whole: split, split_high: 4, share_high: "3 in 4", split_low: 2, share_low: "1 in 4", divides: "whether the second season holds them"}
+  awe: {peak: 4, peak_at: "the question of which self is real", whole: 3, confidence: low}
+  wish_fulfilment: {peak: 3, peak_at: "the promise of never remembering work", whole: 2, confidence: low}
+  freedom: {mode: lived, peak: 4, peak_at: "innie Mark choosing his own love", whole: 2, confidence: low}
+  competence: {mode: lived, peak: none, whole: none, confidence: low}
+  connectedness: {mode: lived, peak: 4, peak_at: "Mark and Helly running together", whole: 3, confidence: low}
+  afterglow: {peak: 5, peak_at: "the wait between seasons", whole: 4}
+  talk_value: {peak: 5, peak_at: "theories during the second season", whole: 5}
+techniques: [mystery-box, planted-clues, irreversible-choice, question-to-audience]
+experience_rated: 2026-12-13
 ---
 
 ## The idea
@@ -55,6 +77,54 @@ Critics met the first season as something new: it holds 97% on Rotten Tomatoes f
 
 **My suggestion:** Don't take the frame. A person cut in two by a machine, owned by a company and unable to leave runs against the cord, the consent and the principle that the human is never the thing at risk. Take two strands, and take them from the series itself, since they are its own invention. The first is a warning image for the older mythology or the dark future: what a crossing looks like without a cord, where the one who travels and the one who stays stop being the same person. Canon says the older travellers had no Whisp and no cord; what that did to them is not stated, so this would be new lore and Stefan's call. The second is the smaller, warmer one: the two halves of one person getting messages through to each other for the first time, as when Mark's outie records videos for his innie in the second-season finale. Two parts of one self learning to speak across a wall is close in feeling to the transfer. Caveats: the series is recent, hugely popular and unfinished, and its words ("innie", "outie", "severed", "reintegration") are instantly recognisable, so none of its vocabulary or office imagery should be used.
 
+## Experience
+
+**Confidence: medium.** The evidence is present-day by nature: second-season coverage from 2025 (the Ringer, TechRadar, NME's round-up of viewers' posts), Rotten Tomatoes' season 2 page with critics' reviews up to January 2026 and audience reviews up to November 2026, and a 2025 survey reported by Dazed. Most dimensions have one or two sources; awe, wish fulfilment, freedom and connectedness are thin, and nothing found speaks to competence.
+
+**Wear.** Historical originality 4, freshness today 5: there is no wear yet. The series is recent, and its audience still meets it as unlike anything else on television, even though critics traced its parts to older works.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 5 | the first episodes' split between innie and outie | 5 | A TechRadar critic who faults the second season's pacing still calls the show "wholly unique in today's TV landscape" (TechRadar, 2025); critics on Rotten Tomatoes kept praising the second season into 2026 (Rotten Tomatoes). |
+| Suspense | 5 | the second-season finale, Cold Harbor | 4 | Viewers posting after the finale describe a reunion followed at once by a painful choice, and one says it made them feel sick (NME, 2025). TechRadar found the two episodes before the finale slow, with few revelations (TechRadar, 2025). |
+| Mystery | 5 | what the department's work is for | split: 5 (3 in 4) / 3 (1 in 4) | The Ringer reports a season dogged by comparisons with *Lost* and a fan base of theorists (The Ringer, 2025). About a quarter of audience ratings for season 2 are negative (74% positive), and several recent ones call it hard to follow or dull next to season 1's mystery (Rotten Tomatoes). |
+| Character bond | 5 | Gemma's episode, Chikhai Bardo | 4 | Kristen Maldonado names the Gemma episode a high point of season 2 and the one that let Dichen Lachman show what she can do (Rotten Tomatoes); viewers after the finale grieve for Gemma and side with innie Mark (NME, 2025). |
+| Emotional depth | 5 | innie Mark's choice in the finale | 4 | One fan calls the finale a masterpiece while mourning what it cost Gemma; others say they cannot take it in (NME, 2025). One recent audience reviewer stopped watching after the dark turn of the seventh episode (Rotten Tomatoes). |
+| Weight | 5 | innie Mark's choice in the finale | 4 | Choosing Gemma would have ended innie Mark's existence, so he leaves her behind, and viewers feel the cost on both sides (NME, 2025). |
+| Absorption | 5 | the second-season finale | split: 4 (3 in 4) / 2 (1 in 4) | A December 2025 critic says nothing that year held them more (Rotten Tomatoes); about a quarter of season 2's audience ratings are negative, and recent ones call it tedious or say they could hardly keep watching (Rotten Tomatoes). |
+| Awe | 4 | the question of which self is real | 3 (low confidence) | Critics in 2025 write that the second season turned to questions about the self and found no neat true self at the end (Rotten Tomatoes). The awe is a shaken idea of the self, not a large world. |
+| Wish fulfilment | 3 | the promise of never remembering work | 2 (low confidence) | A 2025 survey found that 46% of young British workers would choose to be severed if they could (Dazed, 2025); Dazed itself stresses that the show does not endorse severance, and living the wish through the innies is no pleasure. |
+| Freedom (lived) | 4 | innie Mark choosing his own love | 2 (low confidence) | The innies cannot leave the office, and one fan respects innie Mark for finally choosing for himself in the finale (NME, 2025). |
+| Competence (lived) | none | none found | none (low confidence) | No present-day source speaks of the characters growing able. |
+| Connectedness (lived) | 4 | Mark and Helly running together | 3 (low confidence) | A viewer is moved by Mark running Lumon's halls alone at the season's start and with Helly beside him at its end (NME, 2025). |
+| Afterglow | 5 | the wait between seasons | 4 | Critics' reviews of season 2 were still being added in late 2025 and January 2026, and audience reviews in November 2026 (Rotten Tomatoes); the Ringer notes its subreddit had just overtaken *The Bachelor*'s in size (The Ringer, 2025). |
+| Talk value | 5 | theories during the second season | 5 | The Ringer counts more than 700,000 members in one fan subreddit, where hidden details and theories are traded, and notes Ben Stiller's own part in the talk (The Ringer, 2025); its premise prompted surveys asking workers whether they would be severed (Dazed, 2025). |
+
+**Splits.**
+- Absorption: about three in four stay held through both seasons (4); about one in four, recent audience reviewers of season 2, found it tedious and hard to keep watching (2). What divides them is whether the second season holds them.
+- Mystery: about three in four, mostly critics and theorists, rate the mystery at its height (5); about one in four, recent audience reviewers of season 2, find it hard to parse or dull, closer to 3. What divides them is whether the second season's answers satisfy.
+
+**Anchors.**
+- Freshness today: set above Journey (4); no other filled cell at 5, so 5, matching Severance's own cell.
+- Suspense: set at 11/22/63 (4); the finale is a peak, but two slow episodes before it pull the whole down.
+- Mystery: the larger share sits at Severance's own cell (5), the smaller at Ico (3); a split, not an average.
+- Character bond: set at Ico (4), below Up (5).
+- Emotional depth: set at Up (4), below After Life (5); devastating peaks, but a lighter office comedy between them.
+- Weight: set at Up (4), below 11/22/63 (5).
+- Absorption: the larger share at Journey (4), the smaller at Klara (2); the same quarter of season 2 viewers who lost the mystery also lost interest, so it is split like mystery.
+- Awe: set at Up (3), below Ico (4); thin.
+- Wish fulfilment: set at Ico (2), below After Life (3).
+- Freedom (lived): set at Ant-Man (2), below Narnia (3); the innies' world is a cage.
+- Connectedness (lived): set at Narnia (3), below Up (4); thin.
+- Afterglow: set at Elite and Journey (4), below Up (5); a long wait for season 3 is still untested.
+- Talk value: above Up (4); the largest theorising audience among the anchors, so 5, matching Severance's own cell.
+
+**Techniques.**
+- `mystery-box` — the purpose of the department's work and of Lumon is held back season after season, which drives its mystery and its talk, and for some viewers drains absorption (The Ringer, 2025).
+- `planted-clues` — viewers hunt Easter eggs and build theories in a large online community (The Ringer, 2025), which drives its talk value.
+- `irreversible-choice` — innie Mark must choose between Gemma and his own existence, and cannot take it back (NME, 2025), which drives the finale's weight.
+- `question-to-audience` — whether to split work from life is put to viewers as well as characters, and surveys asked them (Dazed, 2025), which drives talk value.
+
 ## Sources
 
 - [Severance (TV series) — Wikipedia](https://en.wikipedia.org/wiki/Severance_(TV_series)) — premise, plot, cast and makers; the list of influences; Erickson's door-factory job and his quoted wish; Rotten Tomatoes and Metacritic scores for both seasons; awards; viewership; renewal for a third season
@@ -64,3 +134,7 @@ Critics met the first season as something new: it holds 97% on Rotten Tomatoes f
 - [Paycheck (novelette) — Wikipedia](https://en.wikipedia.org/wiki/Paycheck_(novelette)) — Philip K. Dick's 1953 story of a work contract that ends with the worker's memory erased, and its 2003 film
 - [Severance season 2 — Metacritic](https://www.metacritic.com/tv/severance/season-2/) — the season's Metascore, 87 from 46 critic reviews
 - [Did 'Severance' Season 2 Feel a Little Off to You? — The Ringer](https://www.theringer.com/2025/03/25/severance/severance-season-2-felt-off-lost-comparisons-reddit-theories) — the divided reaction to season 2 and the comparisons with Lost
+- [I hate to say it Apple TV+, but Severance season 2 has a pacing problem (TechRadar, 2025)](https://www.techradar.com/streaming/apple-tv-plus/i-hate-to-say-it-apple-tv-but-severance-season-2-has-a-pacing-problem) — the show still unlike anything else on television; episodes 8 and 9 slow, with few revelations
+- [Severance fans react to the devastating finale choice (NME, 2025)](https://www.nme.com/news/tv/severance-fans-react-to-the-devastating-finale-choice-god-the-tragedy-of-it-all-3848203) — viewers' posts after the finale: innie Mark's choice between Gemma and Helly, grief for Gemma, Mark and Helly running the halls together
+- [Severance, Season 2 (Rotten Tomatoes)](https://www.rottentomatoes.com/tv/severance/s02) — 94% from 227 critics and 74% from over 2,500 audience ratings, read on 2026-12-13; critics' reviews into 2026 on the self, the Gemma episode and captivation; recent audience reviews calling the season tedious, hard to parse or too dark
+- [Half of young people want to be severed (Dazed, 2025)](https://www.dazeddigital.com/life-culture/article/66431/1/half-of-gen-z-want-to-be-severed-research-finds-severance-finale) — the Unmind survey: 46% of Gen Z and 35% of British workers would choose to be severed

@@ -16,12 +16,32 @@ status: new
 promoted_to: ""
 notes: "The root of tv--stranger-things-2016 (I0106), which was first titled Montauk. A conspiracy legend, treated here as a story and never as fact: nothing documents any of it, and the sources read call it invention. The year is that of the book that fixed the story; Wikipedia says versions have gone round since the early 1980s. The legend names a real place, a real country's forces and real people, some of them dead; the entry names only the two authors of the published book and the place, and no real agency or country may enter FringeIsland's own fiction. The root, the Philadelphia Experiment story (from 1955), is the tale this one claims to continue. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-03
+checked: 2026-12-14
 sources:
   - https://en.wikipedia.org/wiki/Montauk_Project
   - https://en.wikipedia.org/wiki/The_Montauk_Project:_Experiments_in_Time
   - https://skeptoid.com/episodes/757
   - https://en.wikipedia.org/wiki/Philadelphia_Experiment
+  - https://www.goodreads.com/book/show/404093
+confidence: low
+experience:
+  freshness_today: {peak: 4, peak_at: "the beast called up from a subject's mind onto the base", whole: 3}
+  suspense: {peak: 3, peak_at: "the tunnel's collapse on 12 August 1983", whole: 2, basis: reading, confidence: low}
+  mystery: {peak: 4, peak_at: "the tunnel locking onto the 1943 experiment", whole: 2, confidence: low}
+  character_bond: {peak: 2, peak_at: "Nichols recovering his memories of the base", whole: 1, confidence: low}
+  emotional_depth: {peak: 2, peak_at: "the account of the project's toll on its subjects", whole: 1, basis: reading, confidence: low}
+  weight: {peak: 3, peak_at: "the tunnel's collapse ending the project", whole: 2, basis: reading, confidence: low}
+  absorption: {peak: 4, peak_at: "the chain of portals, time travel and the meeting with Tesla", whole: 2, confidence: low}
+  awe: {peak: 4, peak_at: "the time tunnel opened by a trained mind", whole: 2}
+  wish_fulfilment: {peak: 3, peak_at: "Nichols learning that he took part in the project", whole: 2, basis: reading, confidence: low}
+  freedom: {mode: lived, peak: 2, peak_at: "Nichols choosing to dig into the base and his lost memories", whole: 1, basis: reading, confidence: low}
+  competence: {mode: lived, peak: 3, peak_at: "Nichols working out the base's equipment", whole: 2, confidence: low}
+  connectedness: {mode: lived, peak: 2, peak_at: "Nichols meeting others who say they remember the base", whole: 2, basis: reading, confidence: low}
+  afterglow: {peak: 3, peak_at: "the closing account of the tunnel's collapse", whole: 2}
+  talk_value: {peak: 4, peak_at: "the tunnel locking onto the 1943 experiment", whole: 3}
+techniques: [fiction-dressed-as-record]
+experience_rated: 2026-12-14
+experienced_through: "Preston B. Nichols and Peter Moon's book The Montauk Project: Experiments in Time (1992)"
 ---
 
 ## The idea
@@ -52,9 +72,40 @@ The parts are older than the legend. Its starting point is the Philadelphia Expe
 
 **My suggestion:** Take nothing by name, and treat this mainly as a warning with two useful lessons inside it. Canon already holds the shape that makes the legend work: a hidden project, a way opened by the mind, a sudden shutdown, a place left behind. The first lesson is how much such a story gains from a real, visitable ruin and from stopping short of an explanation; the older mythology can have its own sealed place and its own unexplained ending without borrowing this one, and canon's unknown cause is stronger than the legend's explanations. The second lesson is what to avoid: the book blurs fiction and fact on purpose, and its readers include people who believe it. FringeIsland must do the opposite and keep the older mythology plainly inside the fiction. Caveats: this is a conspiracy theory about a real place and a real country's forces, with real named people, some of them dead, and with unevidenced claims of harm to children; none of that belongs in FringeIsland, and the place, the names and the events should never be echoed. It is also the acknowledged source of a very well-known series, so any likeness would be read as borrowing from that.
 
+## Experience
+
+**Confidence: low.** The block rates the legend through the 1992 book by Preston B. Nichols and Peter Moon, the text that fixed the story and the one readers still seek out, many of them now because Stranger Things drew on it. The evidence is 16 dated Goodreads reviews from 2021 to 2026 on the book's page as served on 2026-12-14 (two in Romanian). That page shows Goodreads' default, popular-first order, and no present-day critic was found, so no split can be counted. Two more 2021–2026 reviews were left out: one only summarises the book, one only quotes it. One more review (2026) describes the author in terms of mental illness; it is counted in the Splits line but not cited. Several readers mock the book; the record cites them for how the telling reads, never to judge anyone named in the legend. The record does not endorse any of the legend's claims. It concerns a real place and real people, some now dead, and it carries unevidenced claims of harm to children; the block rates how readers meet the book, never those people.
+
+**Wear.** Historical originality 2, freshness today 3 (whole): freshness sits one step above originality; its mix of motifs was not new in 1992, but readers arriving now find its pile of wild claims startling.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 4 | the beast called up from a subject's mind onto the base | 3 | Gigi's whole review is a stunned "Ok what the hell" (2026-02-04); Readingfunclub, in Romanian, calls it a strange and fascinating account (2024-06-17); Robin Burton finds it reads more like science fiction (2021-09-30) |
+| Suspense | 3 | the tunnel's collapse on 12 August 1983 | 2 (low confidence) | Reading, no present-day source: the book is a first-person account told after the fact, and readers speak of its claims, not of wanting to know what happens next |
+| Mystery | 4 | the tunnel locking onto the 1943 experiment | 2 (low confidence) | Natalie wants to believe but cannot (2022-07-24); Lori Downs suspects research of this kind does go on in secret (2022-07-24); Stephen Ward finds it laughable (2021-05-21) and Ryan finds it impossible (2025-07-17) |
+| Character bond | 2 | Nichols recovering his memories of the base | 1 (low confidence) | Jay Nichols admires only the author's nerve in telling it as his own story (2023-04-29); Stephen Ward doubts anyone who was there would write like this (2021-05-21); no reader speaks of caring for the narrator |
+| Emotional depth | 2 | the account of the project's toll on its subjects | 1 (low confidence) | Reading, no present-day source: the harm is stated in passing and technical matter takes the space; no reader reports being moved |
+| Weight | 3 | the tunnel's collapse ending the project | 2 (low confidence) | Reading, no present-day source: the project's end is told as an event, with little sense of what it cost anyone |
+| Absorption | 4 | the chain of portals, time travel and the meeting with Tesla | 2 (low confidence) | Sunni found it entertaining despite its winding course (2026-02-08) and Heidi enjoyed it (2025-08-11); vincent alexis finds it shoddy and confusing (2022-07-02), Kevin Glock found it hard to follow (2026-02-21) and Fatima A. stopped at 50 pages (2022-07-07) |
+| Awe | 4 | the time tunnel opened by a trained mind | 2 | Readingfunclub was struck by its account of time travel through physics (2024-06-17); The_lucanator finds the ideas fun to imagine but badly expressed (2024-12-20); Kevin Glock found the technical matter a slog (2026-02-21) |
+| Wish fulfilment | 3 | Nichols learning that he took part in the project | 2 (low confidence) | Reading, no present-day source: the hidden-insider role could appeal, but the narrator is a victim of the project, not its master |
+| Freedom (lived) | 2 | Nichols choosing to dig into the base and his lost memories | 1 (low confidence) | Reading, no present-day source: in the telling Nichols was used by the project and lost his memories to it; his one free act is the later inquiry |
+| Competence (lived) | 3 | Nichols working out the base's equipment | 2 (low confidence) | Readingfunclub credits the author with explaining the physics well, though it was beyond the reader (2024-06-17); Natalie finds it too technical where it need not be (2022-07-24) |
+| Connectedness (lived) | 2 | Nichols meeting others who say they remember the base | 2 (low confidence) | Reading, no present-day source: the narrator's links to others are reported as sources for claims, not as bonds |
+| Afterglow | 3 | the closing account of the tunnel's collapse | 2 | Heidi means to go on investigating and remembers it as the book behind a great series (2025-08-11); The_lucanator wishes its ideas had become real fiction (2024-12-20); Stephen Ward dismisses it outright (2021-05-21) |
+| Talk value | 4 | the tunnel locking onto the 1943 experiment | 3 | Sunni came to it from Stranger Things and warns against trusting "TikTok history" (2026-02-08); Fatima A. jokes that it proves the series real (2022-07-07); Aubree Deimler finds it ties together conspiracies heard in pieces (2025-12-29) |
+
+**Splits.** None rated, but two may exist. Absorption: of 14 reviews that speak to whether the book held them, 4 were gripped or entertained (Readingfunclub, Aubree Deimler, Sunni, Heidi), 4 sit in the middle (Robin Burton, Lori Downs, Natalie, The_lucanator) and 6 found it badly written, confusing or unfinishable (Stephen Ward, vincent alexis, Fatima A., Jay Nichols, Kevin Glock, and the uncited review described under Confidence). Mystery: of 11 reviews that speak to whether it might be true, 5 are intrigued (Natalie, Lori Downs, Readingfunclub, Aubree Deimler, and the uncited review) and 6 dismiss it (Stephen Ward, Robin Burton, vincent alexis, Jay Nichols, Ryan, Sunni). The page shows Goodreads' popular-first order, so the shares cannot be counted as a split; both lines are rated at the larger visible camp, with low confidence.
+
+**Anchors.** Freshness today: set at Avatar's 3, below Journey's 4; it startles newcomers, but many read it as stale science fiction. Mystery: set at The Matrix's 2, the larger visible camp, though a near-equal camp wants to know. Awe: set at Klara's 2; one reader is struck, most find the ideas buried in jargon. Talk value: set at Narnia's 3, below Up's 4; it lives on as the book behind a famous series, and readers argue over its truth.
+
+**Techniques.**
+- `fiction-dressed-as-record`: the book presents invented events as a first-hand report mixed with a real base, real history and real names, and the authors invite readers to take it as either (Wikipedia; Sunni notes the real history mixed with wild claims, 2026-02-08); it drives the talk over whether any of it is true.
+
 ## Sources
 
 - [Montauk Project — Wikipedia](https://en.wikipedia.org/wiki/Montauk_Project) — the legend as a conspiracy theory, versions since the early 1980s, Vallée's tracing of its origin, the two authors, the claim of recovered memories, the phrase quoted, the work classed as fiction, the 2015 film, Stranger Things and its first title
 - [The Montauk Project: Experiments in Time — Wikipedia](https://en.wikipedia.org/wiki/The_Montauk_Project:_Experiments_in_Time) — the 1992 book as the start of the legend, its contents (the strengthened psychic powers, the tunnel, the creature as one item, the link with the 1943 experiment and the collapse of the tunnel about 12 August 1983 as another, the claims about children), its framing as a continuation of the Philadelphia Experiment
 - [The Montauk Project, by Brian Dunning — Skeptoid](https://skeptoid.com/episodes/757) — the phrase quoted, the station's Cold War radar role, its closure in 1981 and opening as a park in 2002, the sequels and later tales by other hands, the open site as an argument against the story
 - [Philadelphia Experiment — Wikipedia](https://en.wikipedia.org/wiki/Philadelphia_Experiment) — the 1943 tale, its first appearance in 1955, its standing as a hoax
+- [The Montauk Project: Experiments in Time, Goodreads community reviews (page as served on 2026-12-14, default order)](https://www.goodreads.com/book/show/404093) — the dated reader reviews named in the Experience table and the Splits line (Stephen Ward 2021-05-21, Robin Burton 2021-09-30, vincent alexis 2022-07-02, Fatima A. 2022-07-07, Lori Downs and Natalie 2022-07-24, Jay Nichols 2023-04-29, Readingfunclub 2024-06-17 in Romanian, The_lucanator 2024-12-20, Ryan 2025-07-17, Heidi 2025-08-11, Aubree Deimler 2025-12-29, Gigi 2026-02-04, Sunni 2026-02-08, Kevin Glock 2026-02-21); the phrases quoted from Gigi and Sunni

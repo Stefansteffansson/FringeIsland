@@ -16,13 +16,34 @@ status: new
 promoted_to: ""
 notes: "Also written Twelve Monkeys. First release confirmed: premiere 8 December 1995 (New York). Scores read on 2026-12-03."
 analysed: 2026-12-03
-checked: 2026-12-03
+checked: 2026-12-13
 sources:
   - https://en.wikipedia.org/wiki/12_Monkeys
   - https://en.wikipedia.org/wiki/La_Jet%C3%A9e
   - https://www.rottentomatoes.com/m/12_monkeys
   - https://www.metacritic.com/movie/twelve-monkeys/
   - https://www.rogerebert.com/reviews/12-monkeys-1996
+  - https://www.metacritic.com/movie/twelve-monkeys/user-reviews/
+  - https://www.inverse.com/entertainment/12-monkeys-30-year-anniversary
+  - https://playtech.ro/2025/la-30-de-ani-de-la-lansare-12-monkeys-ramane-unul-dintre-cele-mai-nelinistitoare-filme-sf-despre-viitor/
+confidence: low
+experience:
+  freshness_today: {peak: 4, peak_at: "Cole and Railly watching Vertigo in the cinema", whole: split, split_high: 4, share_high: "1 in 2", split_low: 2, share_low: "1 in 2", divides: "whether its humanism and its mirror of a pandemic age outweigh a dated, campy 1990s tone"}
+  suspense: {peak: 4, peak_at: "the run through the airport", whole: 3, confidence: low}
+  mystery: {peak: 5, peak_at: "whether Cole is mad or telling the truth", whole: 4}
+  character_bond: {peak: 4, peak_at: "Cole and Railly bickering at the car after the party", whole: 4}
+  emotional_depth: {peak: 5, peak_at: "the boy at the airport watching Cole die", whole: 3}
+  weight: {peak: 5, peak_at: "the boy at the airport watching Cole die", whole: 4}
+  absorption: {peak: 4, peak_at: "the underground world of 2035", whole: 3}
+  awe: {peak: 4, peak_at: "Cole and Railly watching Vertigo in the cinema", whole: 3}
+  wish_fulfilment: {peak: 3, peak_at: "Cole wishing to stay in 1996 with Railly", whole: 2, confidence: low}
+  freedom: {mode: lived, peak: 3, peak_at: "Cole deciding he wants to stay and be mad", whole: 1}
+  competence: {mode: lived, peak: 3, peak_at: "Cole tracking the Army of the Twelve Monkeys", whole: 2, confidence: low}
+  connectedness: {mode: lived, peak: 4, peak_at: "Railly fleeing with Cole", whole: 3}
+  afterglow: {peak: 5, peak_at: "the boy at the airport watching Cole die", whole: 4}
+  talk_value: {peak: 5, peak_at: "the airport ending", whole: 4}
+techniques: [world-resists-change, ending-returns-to-start]
+experience_rated: 2026-12-13
 ---
 
 ## The idea
@@ -52,6 +73,38 @@ The core is borrowed and credited: the film is based on Chris Marker's short fil
 
 **My suggestion:** Take two things and change the frame's central rule. The first is the childhood image: a picture a person has always carried, which turns out late to be a view of their own later self. It is a strong model for the personal reveal, whose design is open (Open S-11), and the place to take it from is Marker's La Jetée, named as the root and not in the library, where it is told in its purest form. The second is the mission that only gathers knowledge: someone from the dark future who comes to understand, not to fix. What cannot be kept is the closed loop, because in FringeIsland the future stays open; the library's entry `idea--bootstrap-paradox` covers that kind of loop and its limits. Leave the psychiatric hospital alone: it shows mental distress as spectacle, and real patients deserve better. The pandemic is invented, but after recent history a plague story touches real loss and should be handled with care. The names, the monkey emblem and the airport ending are recognisably this film's. The entry sits near `tv--dark-2017` and `film--je-taime-je-taime-1968`, which also send a person into a past that will not bend. The film does not appear in the research reports.
 
+## Experience
+
+**Confidence: low.** Present-day evidence is two 30th-anniversary pieces from December 2025, Ryan Britt's rewatch for Inverse and Iulia Kelt's essay in Romanian for Playtech, and about ten dated Metacritic user reviews from 2022 to 2026, most of them short (one in Polish). One long 2024 Metacritic review (cyrax_36) was set aside because it reads as machine-written; famfacat was skipped by the team's rule. Letterboxd had refused fetches earlier in this batch, and the 25th-anniversary pieces of January 2021 fall outside the five-year window. Most lines rest on two sources, several on one.
+
+**Wear.** Historical originality 3, freshness today split 4 and 2: for half of today's viewers in the sample the film is untouched by time, and for the other half its 1990s tone and familiar time-travel tropes have dated it; Inverse itself grants that the paradox tropes are now familiar (2025).
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 4 | Cole and Railly watching Vertigo in the cinema | split: 4 (1 in 2) / 2 (1 in 2) | Inverse says its idea of a film that seems different every time you watch it keeps it from ever feeling dated (2025); Playtech, in Romanian, says that after COVID-19 it reads less as fantasy than as a mirror of today (2025); aauner finds a dated, campy quality and tonal whiplash (Metacritic, 14 Mar 2026); Voodoo123 finds it trips into 90s silliness in an oversaturated genre (Metacritic, 3 May 2022) |
+| Suspense | 4 | the run through the airport | 3 (low confidence) | Broker2022 finds the narrative calm and yet exciting (Metacritic, 7 Feb 2023); Playtech says the missing answers build an air of uncertainty (2025) |
+| Mystery | 5 | whether Cole is mad or telling the truth | 4 | Playtech says Gilliam leaves the audience caught between conflicting hypotheses, a collage of clues and rumours (2025); MatePolcz calls it very interesting but confusing (Metacritic, 24 Jun 2025); drlowdon finds it hard to follow but full of twists (Metacritic, 1 Jun 2022); Inverse finds it startlingly straightforward on a rewatch (2025) |
+| Character bond | 4 | Cole and Railly bickering at the car after the party | 4 | Inverse finds the dynamic between Willis and Stowe tender and "strangely believable" (2025); Playtech says Cole's fear and fragility give the story its emotional weight (2025); JeBjBo and Broker2022 praise the leads (Metacritic, 5 Jan 2023; 7 Feb 2023) |
+| Emotional depth | 5 | the boy at the airport watching Cole die | 3 | Inverse calls it a tragic love story that is oddly uplifting (2025); Playtech on the fragility that gives it emotional weight (2025); aauner found the camp distracting (Metacritic, 14 Mar 2026) |
+| Weight | 5 | the boy at the airport watching Cole die | 4 | Playtech says Cole is sent only to observe, which deepens the sense of futility and fatalism (2025); Inverse on its almost doggedly deterministic message that the past cannot be changed (2025) |
+| Absorption | 4 | the underground world of 2035 | 3 | FilmLove praises Gilliam's magical world building (Metacritic, 11 Sep 2023); Playtech says the crowded, near-grotesque sets heighten the chaos (2025); aauner and Voodoo123 are pulled out by the camp and silliness (Metacritic, 14 Mar 2026; 3 May 2022) |
+| Awe | 4 | Cole and Railly watching Vertigo in the cinema | 3 | Inverse says the cinema scene uses film itself to say something about memory and the human condition (2025); Playtech reads it as a meditation on disorientation and the fragility of perception (2025) |
+| Wish fulfilment | 3 | Cole wishing to stay in 1996 with Railly | 2 (low confidence) | Inverse reads the film on a rewatch as a lovelorn traveller who hates the future and tries to stay in 1996 with his one true love (2025) |
+| Freedom (lived) | 3 | Cole deciding he wants to stay and be mad | 1 | Inverse on the film's message that you probably cannot escape your destiny (2025); Playtech says Cole is sent only to observe, never to change (2025) |
+| Competence (lived) | 3 | Cole tracking the Army of the Twelve Monkeys | 2 (low confidence) | Playtech finds Cole vulnerable, frightened and often overwhelmed, unlike Willis's action heroes (2025) |
+| Connectedness (lived) | 4 | Railly fleeing with Cole | 3 | Inverse says that in all its versions the story is about Cole and Railly (2025); Playtech notes that the relationships are rebuilt over time as Cole jumps between eras (2025) |
+| Afterglow | 5 | the boy at the airport watching Cole die | 4 | Inverse says you see something new every time you watch, and calls it a cult classic (2025); Playtech's title calls it one of the most unsettling science-fiction films about the future, 30 years on (2025); Broker2022 keeps it in a personal best-of series (Metacritic, 7 Feb 2023) |
+| Talk value | 5 | the airport ending | 4 | Inverse notes retrospectives often dwell on Cole's fractured reality and hallucinations (2025); Playtech on viewers left between hypotheses and a story told as fragments, like news today (2025); MatePolcz and drlowdon find it confusing or hard to follow (Metacritic, 2025; 2022) |
+
+**Splits.** Freshness today: of 4 present-day responses that speak to how the film feels now, 2 find it fresh, at about Journey's 4 (Inverse 2025, Playtech 2025), and 2 find it dated, at about Elite's 2 (aauner 2026, Voodoo123 2022). No middle group. The sample is small, and the split rests on it.
+
+**Anchors.** Mystery: set at 4, between Ico's 3 and Severance's 5; the question of Cole's sanity holds viewers to the end and they still read it differently, but one rewatcher finds it simple. Character bond: set at Ico's 4, below Up's 5. Emotional depth: set at Narnia's 3, below Up's 4; the ending's peak is high, but the camp keeps some viewers at a distance. Weight: set at Up's 4, below 11/22/63's 5. Freedom (lived): set at Klara's 1, below Ant-Man's 2; Cole is a prisoner sent, pulled back and unable to change anything, and his one choice, to stay, is denied. Afterglow: set at Elite's 4, below Up's 5.
+
+**Techniques.**
+
+- `world-resists-change` — Everything Cole does is already part of the past, and the plague comes anyway (Inverse, Playtech, 2025), which drives weight and the film's fatalism.
+- `ending-returns-to-start` — The airport dream that opens the film is the scene that ends it, with the boy watching, which drives afterglow and the talk about the ending.
+
 ## Sources
 
 - [12 Monkeys (Wikipedia)](https://en.wikipedia.org/wiki/12_Monkeys) — plot, source, premiere date, allusions, reviews, box office, awards, the television series
@@ -59,3 +112,6 @@ The core is borrowed and credited: the film is based on Chris Marker's short fil
 - [12 Monkeys (Rotten Tomatoes)](https://www.rottentomatoes.com/m/12_monkeys) — critic and audience scores
 - [Twelve Monkeys (Metacritic)](https://www.metacritic.com/movie/twelve-monkeys/) — Metascore and user score
 - [12 Monkeys (Roger Ebert)](https://www.rogerebert.com/reviews/12-monkeys-1996) — the comparison with Blade Runner and Brazil
+- [Twelve Monkeys user reviews (Metacritic)](https://www.metacritic.com/movie/twelve-monkeys/user-reviews/) — dated user reviews, newest first, read on 2026-12-13; those from 2022 to 2026 are cited by name and date in the Experience table
+- [Terry Gilliam's '90s Cult Classic Is A Once-In-A-Lifetime Sci-Fi Epic, by Ryan Britt (Inverse)](https://www.inverse.com/entertainment/12-monkeys-30-year-anniversary) — a 30th-anniversary rewatch, 29 December 2025: the love story, the Willis and Stowe dynamic, the cinema scene, the determinism, a cult classic
+- [La 30 de ani de la lansare, „12 Monkeys" rămâne unul dintre cele mai neliniștitoare filme SF despre viitor, by Iulia Kelt (Playtech, in Romanian)](https://playtech.ro/2025/la-30-de-ani-de-la-lansare-12-monkeys-ramane-unul-dintre-cele-mai-nelinistitoare-filme-sf-despre-viitor/) — a 30th-anniversary essay, 30 December 2025: the film after COVID-19, the missing answers, Cole's fragility, the futility of observing, the crowded sets

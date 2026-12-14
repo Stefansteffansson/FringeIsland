@@ -83,6 +83,7 @@ Exploratory outputs from non-session conversations. Not decisions; not statement
 | Why there are two worlds (Part 2, Cornerstone 1, first Candidate X and named "Pushed from behind, reached from ahead") | 2026-12-04 | A backdrop cornerstone from the backdrop lab's first cornerstone session, on Stefan's seed "why there are two worlds": Marath is the future the past makes when it is carried forward unseen, Nalome the future that reaches back. From the inspiration library's I0034, I0204 and I0026 | not ruled; kept by Stefan, one of five proposals, and made concrete the same day from his rulings on X1 to X5 (AI let run free by short-termism in Marath, experiment in Nalome, the race as a pattern, the beyond kept unexplored). Rides with row 12 of the discovery queue |
 | The taken: Marath's people and the watch (Part 2, Cornerstone 2, first Candidate Y) | 2026-12-04 | The backdrop lab's second cornerstone, from Stefan's seed that Marath has people too: a second wave of the old experiments in the 1900s took people whose minds are stuck in Marath while their bodies stay in the Ordinary World; they fight to get home, FIMs can help them together, the taking was stopped and is held at watch posts, the one guarded thing, kept by a collective of FIMs; Mara can never take a FIM. From I0206, I0073 and I0024 | not ruled as a whole; most rows ruled by Stefan in conversation; open: which watch posts and which acts, and Claude's reading of the "officially" stopped facilities. Rides with rows 12 and 3 of the discovery queue |
 | Same tool, different teachers (Part 2, Cornerstone 3, first Candidate Z) | 2026-12-06 | The backdrop lab's third cornerstone, on Stefan's seed "AI forward in time": there is one kind of AI and it becomes what it learns from people; in Marath it learned the race and chooses for people, in Nalome it learned care and leaves the choice to them. From I0109, I0189 and I0002, with I0153 and I0188 for the test "who chooses?" | not ruled as a whole; chosen by Stefan out of three readings; the row on the AI in the Gimbal removed at his word (2026-12-06). Rides with rows 12 and 5 of the discovery queue |
+| Reading the inspiration library as an audience would (Part 2, Candidate AB) | 2026-12-13 | A method for the inspiration library from Stefan's question on end-consumer parameters: ten experience dimensions (freshness, suspense, mystery, character bond, emotional depth, absorption, awe, afterglow, agency, talk value), a controlled vocabulary of story techniques, today's uniqueness kept as historical originality, anchored scales, and a FringeIsland target profile | pilot run on 12 works (P1–P12) and the scale consolidated in AB-5 (2026-12-13); dimensions and rules agreed by Stefan one by one. Not yet handed to the inspiration team; the target profile (AB-4) is for a session, after the mechanics it depends on |
 
 ---
 
@@ -1626,6 +1627,502 @@ Nothing here is truth. It enters the bible only when Stefan explicitly decides s
 - **Staying home:** a FIM who has not left home for a month sees the same map as everyone else, and nothing on it marks her as behind.
 
 *Fit:* builds on the canon's "uncharted reaches past them, where the ground grows wilder" (§2.5). No map of the far side exists in the canon today (the Gimbal's map shows the near side), so this is a candidate for W-05 and W-17. Whether it is wholly the chronicles' to show what lies on the far side, and this row only the rule for how the map fills, is for that session.
+
+---
+
+
+### Candidate AB — Reading the inspiration library as an audience would: experience dimensions, techniques, and a target profile (2026-12-13; candidate material, not locked)
+
+**Date:** 2026-12-13
+**Status:** CANDIDATE MATERIAL -- NOT LOCKED
+**Kind:** A method proposal for the inspiration library, from a sounding-board conversation. Stefan asked which parameters the library's records could be analysed on from the end consumer's point of view, beyond today's single uniqueness rating, so that a later step can judge what FringeIsland should take up. He chose the recommended path: a pilot together with a FringeIsland target profile (Options 1 and 3 below).
+**Relates to:** [`inspiration/README.md`](inspiration/README.md) (the two scales today) and [`inspiration/catalogue.md`](inspiration/catalogue.md); the inspiration team's `templates/fields.md` (in its workshop folder, outside this repo: the schema change is the team's to make); [`research--growth--what-fills-a-life.md`](research--growth--what-fills-a-life.md) §1.3 (hedonic and eudaimonic); the standing sequencing rule (mechanics before experience design) and CQ-010 (the first hour).
+
+Nothing here is truth, and nothing here changes the inspiration team's template. The template changes when Stefan hands this to the team; the target profile (AB-4) is ruled in a session.
+
+**Stefan's words (2026-12-13, translated from Swedish).** "If we start from an end consumer's perspective, which different parameters could we specify to analyse all our records in our inspiration library? I'm thinking, for example, that a film, a game, a book or whatever it may be can feel 'fresh', innovative, create a 'wow!!' feeling because it perhaps takes the end consumer somewhere new and unexpected. The same work can also be considered exciting from how the characters in it are portrayed and drive the story forward. Perhaps a work is considered super interesting because one or more different techniques are used for a role- or character-driven story where the end consumer 'feels' a lot. I guess there are many tricks for a story to be considered exciting and worth seeing. Perhaps our rows in the library should identify more aspects than 'just' today's uniqueness? How do we go on so that, as a later step, we can make a better analysis of which parts our own FringeIsland should take up to become as wonderful as possible?" On the concern that ratings have crept up: "but at the same time I have deliberately chosen to give you works that I believe may be more unique and exciting than the great mass." *Original:* "om vi utgår ifrån en slutkonsuments perspektiv, vilka olika parametrar skulle vi kunna specificera för att analyser alla våra records i vårt inspirationsbibliptek? … Hur går vi vidare för att som senare steg kunna göra en bättre analys av vilka olika delar vårt eget FringeIsland skall anamma för att bli så underbar som möjligt?" / "lager 3 och fallgropar: betygsinflation - men samtidigt har jag medvetet valt att ge dig verk som jag tror kan vara mer unika och spännande än den stora massan. Vi kör sedan din rekommendation"
+
+**AB-1. Layer 1: the experience, what the audience feels.** Each record would carry ten ratings, 1 to 5, each on an established line of audience-response research:
+
+| Dimension | The question | Grounded in |
+|---|---|---|
+| Freshness ("wow") | Does it take me somewhere I did not expect, as an audience *today*? | Berlyne (novelty and surprise) |
+| Suspense | Do I want to know *how it turns out*? | Brewer and Lichtenstein's structural-affect theory: suspense, curiosity and surprise as three distinct effects |
+| Mystery | Do I want to know *what is really true*? | Loewenstein (the information gap) |
+| Character bond | Do I care about someone, and see the world through their eyes? | Cohen (identification); parasocial bonds |
+| Emotional depth | Am I moved, touched, shaken? | Oliver and Bartsch (appreciation, being moved, as distinct from enjoyment) |
+| Absorption | Do I forget the room I am sitting in? | Green and Brock (narrative transportation) |
+| Awe | Do I feel something larger than me, something I have to rethink? | Keltner and Haidt (vastness and the need to accommodate) |
+| Afterglow | Does it stay, do I return to it, think about it afterwards? | Eudaimonic response (What Fills a Life §1.3) |
+| Agency: freedom | Can I choose my own way? | Self-determination theory in games (PENS): autonomy |
+| Agency: competence | Do I grow able, and feel it? | PENS: competence |
+| Agency: connectedness | Am I bound to others, and do I matter to them? | PENS: relatedness |
+| Weight | Does what happens have consequences that matter to someone, and does the work let me feel them? | Added at Stefan's word (2026-12-13, "opt1"), after his statement on the turn to spectacle; sources to be found with the others |
+| Talk value | Do I want to talk about it, theorise, share it? | Fandom and word of mouth; weighs for a FIM community |
+
+The source references are to be checked and given in full in a research report before the template uses them.
+
+**Peak and whole (Stefan, 2026-12-13, "ja!", after pilot P2).** Each dimension is rated twice: the **peak**, the strongest moment, with a few words on where it lies, and the **whole**, the work taken as a whole. A work's peak and its whole can lie far apart (Up's first ten minutes against its second half), and a single number hides which one the analysis is drawing on.
+
+**Freshness is rated for today's audience (Stefan, 2026-12-13, "ja", after pilot P5).** Freshness asks how new the work feels to an audience meeting it now, the audience FringeIsland meets. How new it was in its time is historical originality (AB-3), so it is not rated twice. The evidence comes from present-day responses (recent reviews, re-releases, what newcomers say), not from Claude's guess. **Wear** is read from the gap between historical originality and freshness today: a wide gap means a technique has become standard, usable as a foundation but no longer a source of wonder; a narrow gap means it still surprises, and those are the techniques FringeIsland looks for.
+
+**Split works (Stefan, 2026-12-13, "opt1", after pilot P7).** When the audience divides, the dimension is rated *split*: two ratings, each with the rough share of the audience behind it (for example "5 for about six in ten, 2 for about three in ten"), and a line on what divides them. A work counts as split on a dimension when at least a quarter of the evidence lies two or more steps from the rest. Averages are never used for a split dimension, since they describe an audience that does not exist.
+
+**Anchors (2026-12-13, built from pilots P1 to P7, whole ratings; updated with each later pilot).** Each step of each scale is anchored by a pilot work, so that a rating means the same across the library. A dash is a step no pilot has filled yet; the next pilot works are chosen partly to fill them. Peaks are rated against the same anchors.
+
+| Dimension | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| Freshness today | – | Elite | Avatar | Journey | Severance |
+| Suspense | Journey | Klara | Narnia | 11/22/63 | – |
+| Mystery | Up | Avatar | Ico | – | Severance |
+| Character bond | Elite | Avatar | Narnia | Ico | Up |
+| Emotional depth | Elite | – | Narnia | Up | After Life |
+| Absorption | – | Klara | Narnia | Journey | Avatar |
+| Awe | – | Klara | Up | Ico | Journey |
+| Wish fulfilment | Klara | Ico | – | Narnia | The Matrix |
+| Afterglow | Ant-Man | – | Narnia | Elite | Up |
+| Talk value | – | Avatar | Narnia | Up | Severance |
+| Weight | Ant-Man | Elite | Avatar | Up | 11/22/63 |
+| Freedom, played | – | Journey | – | – | Elite |
+| Freedom, lived | Klara | – | Narnia | Avatar | – |
+| Competence, played | Journey | Ico | – | – | Elite |
+| Competence, lived | – | Up | Narnia | – | The Matrix |
+| Connectedness, played | Elite | – | – | Journey | – |
+| Connectedness, lived | – | – | Narnia | Up | – |
+
+The gaps sit mostly at 1 and 5: no anchor yet for suspense, mystery or emotional depth at 5 as a whole, nor for freshness today at 5.
+
+**Agency in three (Stefan, 2026-12-13, "ja dela upp agens", after pilot P4).** Agency is rated as three dimensions: freedom, competence and connectedness. For interactive works they are rated as *played*. For films and books they are rated as *lived through the hero* and marked so, since the audience acts on nothing; the two kinds are never compared as if equal.
+
+**AB-2. Layer 2: the techniques, how the work does it.** Each record would be tagged from one controlled vocabulary of story techniques (for example: unreliable narrator, a reveal that recasts everything, dramatic irony, the mentor's death, a ticking clock, an ensemble with many points of view, a world shown and not explained, a gap the audience fills), each technique with one line on which Layer 1 experience it drives. This layer is what lets the analysis answer "which techniques create awe for us?".
+
+**AB-3. Layer 3: today's uniqueness stays,** renamed *historical originality*: how new the work was in its time and field, judged against reviewers, audiences and scholars, as now.
+
+**Cautions.**
+
+- **Evidence, not guesswork.** The rater is an AI that has not felt the work. Each rating carries audience evidence (reviews, audience scores, what people say they felt), kept apart from the team's own judgement.
+- **Anchors.** Every step of every scale gets an anchor example, so that a 4 means the same across the library. Today 162 of 374 ideas (43 %) stand at uniqueness 4 or 5. Stefan's point holds: he chose the works because they stand out, so a high average is expected on an absolute scale. The anchors are there so the scale still separates the works inside the library, not to push the average down.
+
+**AB-4. A target profile for FringeIsland (for a session).** Which Layer 1 experiences FringeIsland means a FIM to have, and how strongly: for example awe, afterglow and talk value high, suspense lower. The profile decides which dimensions the pilot tests, and later which records and techniques the analysis looks at. This is experience design: by the sequencing rule it is ruled after the mechanics it depends on, unless Stefan pulls it forward. Rating the library can start now.
+
+**The path chosen (Stefan, 2026-12-13): Option 1 together with Option 3.**
+
+- **Option 1 (chosen): a pilot first.** Define the dimensions, the anchors and a first technique vocabulary; rate 20 to 30 works Stefan knows well; Stefan checks whether the ratings match his own feeling; adjust; only then run all records.
+- Option 2 (not chosen): the whole library at once, which risks 374 analyses on an uncalibrated scale.
+- **Option 3 (chosen): start from FringeIsland,** with the target profile (AB-4) steering which dimensions matter most.
+
+**Pilot record P1 — Avatar (2009), I0312 (2026-12-13).** Run at Stefan's word ("kör avatar (första filmen)"). Library today: uniqueness 2, relevance 4. Ratings are Claude's, each with its audience evidence; Stefan checks them against his own feeling.
+
+| Dimension | Rating | Evidence |
+|---|---|---|
+| Freshness | 4 | Viewers at release wrote that they had never seen anything like it and felt they were on Pandora, not in a cinema (Metacritic user reviews, Dec 2009). The world is fresh, the story is not, so this differs from historical originality (2). |
+| Suspense | 3 | Audiences call the plot predictable; the battle set pieces carry the tension (Metacritic user reviews; RT critics consensus ranks craft above storytelling). |
+| Mystery | 2 | Little is hidden: the template is known (Dances with Wolves, Pocahontas). Eywa is the one open question. |
+| Character bond | 2 | The standing complaint: people cannot name the characters; reviewers call them one-dimensional (Slashfilm, Rotten Tomatoes editorial, Metacritic user reviews). |
+| Emotional depth | 3 | Some critics note moments that bring audiences to tears (Metacritic critic reviews); it rests on the world's loss (Hometree), not on the people. |
+| Absorption | 5 | "Pandora blues": fans in 2010 kept a forum thread of over a thousand replies on coping with the dream of Pandora being out of reach (CNN, via the Arizona Daily Wildcat and the McGill Daily); its box office rested on repeat viewing (Yahoo, 2020). |
+| Awe | 5 | Critics called it visionary, of great sensory power (RT critics consensus); audiences write of being awed by the imagined world despite a predictable plot (Metacritic user reviews). |
+| Afterglow | split: 5 in a small core, 2 in the wide public (no share figure found) | Very strong in a core (Na'vi learned and sung by fans: Know Your Meme), weak in the wider public: a much-cited "no pop culture footprint" (Forbes 2014, NYT 2022, Slate 2026). |
+| Wish fulfilment *(proposed, see below)* | 5 | The first minutes in the avatar body: a man who cannot walk wiggles his toes, then runs out barefoot against the doctors' warnings. Stefan's reading (below). |
+| Agency (lived through the hero) | see below | Film: rated as lived through Jake. |
+| Talk value | 2 | Little everyday talk; its legacy has become the claim that it has none (Escapist). |
+
+**Peak / whole (added after the peak-and-whole rule):** freshness 5 (first sight of Pandora) / 4; suspense 4 (the final battle) / 3; mystery 2 / 2; character bond 3 (Jake's first run) / 2; emotional depth 4 (the fall of Hometree) / 3; absorption 5 / 5; awe 5 (the floating mountains, the Tree of Souls) / 5; wish fulfilment 5 (the first run) / 4; afterglow 3 / 3; talk value 2 / 2. Agency, lived through Jake (added after the agency rule): freedom 5 (the first flight on the banshee) / 4; competence 4 (taming the great leonopteryx) / 3; connectedness 4 (the bond with the banshee and with Neytiri, taken into the clan) / 3.
+
+**Techniques (draft vocabulary):** an outsider as the audience's eyes, learning a culture from inside (drives absorption); the world shown through the senses before it is explained, with an apprenticeship (riding the banshee) as the way in (awe); the contrast of a broken body and a free one (longing, emotional depth); the destruction of something sacred (emotional depth); a familiar story as the carrier for an unfamiliar world (lowers mystery and suspense, frees attention for the world); a one-way final crossing into the other body (afterglow, as longing).
+
+**Stefan on P1 (2026-12-13, translated from Swedish).** "Yes, the rating is okay. One thing I thought of is that it is a guy in a wheelchair who can now walk and run again. A bit like a dream coming true. That was surely something many found fantastically exciting and innovative." *Original:* "ja betygsäöttningen är okay. en sak jag tänkte på är att det är en kille i rullstol som nu kan gå och springa igen. lite som en dröm som går i uppfyllelse. det var säkert en sak som många tyckte var fantastiskt spännande och nyskapande."
+
+**Held.** The ratings stand. Stefan names an experience the ten dimensions do not hold: seeing someone get what they long for, and getting it alongside them. Proposed as an eleventh Layer 1 dimension, **wish fulfilment** ("Do I get to live something I long for, through someone else?"; grounded in uses-and-gratifications research on escapism and vicarious experience, to be checked with the other sources). The matching technique: **the impossible made possible through a second body**, staged as a first moment of discovery (the toes, the run). Historically not new (Poul Anderson's "Call Me Joe", 1957, has the same hero), yet fresh to most of the audience: a clean case of freshness and historical originality parting ways.
+
+**Challenge.** Wish fulfilment pulls the same way as the "Pandora blues": the stronger the dream, the harder the way back. For FringeIsland it is double-edged. The Fringe can let a FIM do what they cannot yet do in the Ordinary World, which is close to the Whisp's whole point; but the bible's direction is that what is lived out there is drawn back into the person, not escaped into. Suggested for the target profile: wish fulfilment high where it is *rehearsal* (a first taste of what the FIM can grow into at home), low where it is *replacement*. **Stefan agreed (2026-12-13: "ja").** The line between rehearsal and replacement goes into the target profile (AB-4) as a test; the profile itself is still ruled in a session.
+
+**What the pilot shows.** (1) The dimensions separate: historical originality 2, freshness 4, awe 5, character bond 2. One number would have hidden this. (2) World-awe and absorption without a character bond give intense longing in a core and little talk in the wider public. (3) For FringeIsland: the "Pandora blues" is the risk of a world one wants to live in and cannot. The bible already answers it from the other side, since the Whisp is drawn back into the person and the FIM in the end lives without FringeIsland. Worth carrying into the target profile (AB-4) as a test: high absorption, with the way back built in.
+
+**Pilot record P2 — Up (2009, Pixar; not yet in the library) (2026-12-13).** Run at Stefan's word ("up!"). Chosen by Stefan as the second pilot work; it lies close to the contrast case suggested (strong on characters, light on world). Not in the catalogue: the librarian may add it.
+
+| Dimension | Rating | Evidence |
+|---|---|---|
+| Freshness | 4 | A family animation that opens on a whole marriage, childlessness and a death, with a 78-year-old hero; Cannes critics in 2009 singled out its daring to differ from family fare (Rotten Tomatoes, Cannes report). The flying house is its one great image. |
+| Suspense | 3 | The adventure half is looser: Empire finds it lacks Pixar's tight plotting and has one of the studio's weakest villains; GamesRadar finds the second half never reaches the first. |
+| Mystery | 1 | Nothing is hidden from the audience; Muntz's turn is the only reveal. |
+| Character bond | 5 | Carl, Ellie, Russell and Dug are remembered by name; GamesRadar calls Carl Pixar's first human hero as memorable as Woody or Nemo; Dug's lines ("Squirrel!") are quoted. The opposite of Avatar. |
+| Emotional depth | 5 | The wordless "Married Life" montage is treated as a cultural milestone and a key to the film's success (Wikipedia, Up opening sequence); critics describe being reduced to tears (Den of Geek, GQ); Empire: it breaks your heart in five minutes. |
+| Absorption | 3 | Engaging, but critics do not describe losing themselves in its world. |
+| Awe | 3 | The lift-off of the house and Paradise Falls; awe is present but not the point. |
+| Wish fulfilment | 4 | An old man who had given up his dream ties balloons to his house and goes. Rehearsal, not replacement: he comes home changed. |
+| Afterglow | 5 | People cry again at the music alone (TV Tropes, Tear Jerker page); "Married Life" won a Grammy for its composer, Michael Giacchino. |
+| Agency (lived through the hero) | see below | Film: rated as lived through Carl. |
+| Talk value | 4 | "The first ten minutes of Up" is shorthand in everyday talk for a story that makes you cry; Dug is quoted. |
+
+**Peak / whole (added after the peak-and-whole rule):** freshness 5 (the opening montage) / 4; suspense 4 (the airship finale) / 3; mystery 1 / 1; character bond 5 / 5; emotional depth 5 ("Married Life") / 4; absorption 4 (the opening) / 3; awe 4 (the house lifting off) / 3; wish fulfilment 5 (the lift-off) / 4; afterglow 5 / 5; talk value 4 / 4. Agency, lived through Carl (added after the agency rule): freedom 4 (the house lifts off) / 3; competence 2 / 2 (an old man who mostly endures); connectedness 5 (Carl and Ellie; Carl and Russell at the end) / 4. The gap between peak and whole is wider in Up than in Avatar: Avatar is even, Up is front-loaded.
+
+**Techniques (added to the draft vocabulary):** a whole life told without words in a montage (emotional depth, character bond); one musical theme that changes key with the life it carries (emotional depth, afterglow); an object that holds the past, which the hero literally drags behind him (emotional depth; the house); small motifs planted early and paid off late (the adventure book, the badge, the two chairs) (afterglow); the dark mirror, a hero's own possible future met as another person (Muntz, the boyhood idol who never let go); a message from the dead that recasts the goal (Ellie's book, which thanks Carl for the adventure and sends him on a new one); a comic companion defined by one line (Dug); grief followed by slapstick, the genre switched mid-film (lifts afterglow, costs suspense).
+
+**What the pilot shows.** (1) Up is Avatar turned inside out: character bond 5 against 2, awe 3 against 5. Together the two works mark both ends of the scale for the target profile. (2) A work is not even: Up's peak is its first ten minutes and its second half is weaker. A rating may need to say where the peak lies, or to rate peak and average apart. (3) For FringeIsland: letting go of the house is release, not loss, and Carl comes home to live, the rehearsal side of the line Stefan agreed. Muntz, the man who never let go and turned bitter, is a clean image of what holding on makes of a life. Both are worth testing against the bible's Mara and Marath in a session; neither is ruled.
+
+**Pilot record P3 — The Chronicles of Narnia: The Lion, the Witch and the Wardrobe (2005 film; the novel series is in the library as `novel--the-chronicles-of-narnia-1950`) (2026-12-13).** Run at Stefan's word ("Narnia den första filmen"). Rated as the film, not the book. Peak / whole.
+
+| Dimension | Peak / whole | Evidence |
+|---|---|---|
+| Freshness | 4 (Lucy's first step into the snowy wood) / 2 | Critics found it a faithful adaptation and "no Lord of the Rings" (Rotten Tomatoes weekly consensus, 2005); Film Threat thought viewers over ten unlikely to find it groundbreaking. |
+| Suspense | 4 (the Stone Table and the battle) / 3 | A plain good-against-evil plot with a known outcome; the battle carries the tension. |
+| Mystery | 3 (is Lucy telling the truth? the wardrobe opens only sometimes) / 2 | The early doubt among the siblings is the one real mystery; Narnia's rules are then laid out. |
+| Character bond | 4 (Lucy and Tumnus; Edmund's fall and return) / 3 | Reviewers single out the Lucy–Tumnus and Witch–Edmund scenes (Decent Films); Tilda Swinton's Witch praised for restraint (Christianity Today), though Empire finds her not quite memorable. |
+| Emotional depth | 5 (Aslan's death) / 3 | Empire calls the sacrifice at the Stone Table the film's highlight, with a weight the rest never matches; Christian Century finds the Witch's cruelty there deeply upsetting. |
+| Absorption | 4 / 3 | The early Narnia scenes absorb; some effects look cheap to critics (Austin Chronicle). |
+| Awe | 5 (the lamppost in the snow) / 3 | Lucy's reaction is real: the actor was led onto the set blindfolded and saw it for the first time on camera (IMDb trivia; Decent Films press interview). |
+| Wish fulfilment | 5 (four ordinary evacuees crowned kings and queens) / 4 | A door to another world in a wardrobe in a house like one's own. |
+| Afterglow | 4 / 3 | Carried mostly by the books; audiences rate it below critics (Rotten Tomatoes 61% audience against 76% critics). |
+| Agency (lived through the hero) | freedom 4 (stepping into another world) / 3; competence 4 (Peter knighted and leading; Lucy's cordial) / 3; connectedness 4 (the siblings reunited, Edmund forgiven) / 3 | Film: rated as lived through the four children. |
+| Talk value | 3 / 3 | The wardrobe and the lamppost are an image everyone knows; the film itself is less talked about than the books. |
+
+**Techniques (added to the draft vocabulary):** the portal in an everyday object at home (wish fulfilment: it could be in my house); a real first reaction filmed as the character's (awe passed on through a child's face); the tempter who offers a small sweet and what you lack (Turkish Delight, and being more than one's brother) (suspense, character bond); a traitor among us who is forgiven and returns (character bond); sacrifice and return (emotional depth); a land frozen while the wrong ruler holds it, thawing as hope comes back (the world mirrors the inner state) (awe, emotional depth); years lived in the other world and no time passed at home, the children returning as children but changed (afterglow).
+
+**What the pilot shows.** (1) The clearest peak-and-whole case so far: four peaks at 5 against a whole that is mostly 3. Narnia lives on its moments; the film's afterglow is borrowed from the book. (2) Freshness and historical originality part ways again, in the opposite direction from Avatar: a source with uniqueness high in its time (the 1950 novel codified the wardrobe portal, per the portal-fantasy report) delivered in 2005 with little freshness. (3) For FringeIsland: the return with no time passed and the children changed is the rehearsal side of Stefan's line in its purest form, and close to the bible's FIM who never leaves the Ordinary World in body; the world that thaws as hope returns is an image worth testing against Nalome and Marath; the tempter who offers what you lack is worth testing against Mara's voice. Aslan's death and return read as Christian allegory; FringeIsland would take the shape, if anything, never the theology. None of this is ruled.
+
+**Pilot record P4 — Journey (2012), I0060 (2026-12-13).** Run at Stefan's word ("ok vi tar journey"), as the first game in the pilot, to test agency. Library today: uniqueness 4, relevance 3. Peak / whole.
+
+| Dimension | Peak / whole | Evidence |
+|---|---|---|
+| Freshness | 5 (meeting the stranger) / 4 | Players write that it gave them something never experienced in a game (Metacritic user reviews, 2012); critics singled out its online play as what sets it apart from other art games. |
+| Suspense | 3 (the guardians in the tunnels) / 1 | No enemies to fight, and no losing or dying (Game Developer, "The end of the Journey"). |
+| Mystery | 4 (who is the companion; what happened to the fallen civilisation, told in murals) / 3 | Some players were unsure whether the companion was a person or the computer, and found that thrilling (Metacritic user reviews). |
+| Character bond | 5 (the stranger) / 4 | A bond with someone who has no name, no face and no words: players describe growing attached to the stranger and racing to meet them again (Metacritic user reviews; DualShockers). |
+| Emotional depth | 5 (the fall in the snow, and the rising) / 4 | Many players say they cried at the end (Metacritic user reviews); Push Square calls the final payoff one of the most evocative moments in games. A minority felt nothing. |
+| Absorption | 5 / 4 | Short (about two hours); the main complaint is that it ends too soon (GameSpot and Metacritic user reviews). |
+| Awe | 5 (the sliding descent through the sunlit sand; the summit) / 5 | The makers aimed at a sense of smallness and wonder (Wikipedia); reviewers agree. |
+| Wish fulfilment | 3 (gliding, flight) / 2 | Not the point. |
+| Agency: freedom (played) | 3 (gliding down the sand) / 2 | A strictly linear road, and a sandstorm pushes the player back if they stray (Vice; Hooded Utilitarian). |
+| Agency: competence (played) | 2 / 1 | Nothing can be lost; the scarf grows, but the game values nothing the player does (Game Developer). |
+| Agency: connectedness (played) | 5 (keeping close to a stranger, singing, refilling each other's scarves) / 4 | The stranger can only help, never hinder. |
+| Afterglow | 5 / 5 | Players call it unforgettable and replay it to meet new strangers (Metacritic user reviews). |
+| Talk value | 4 / 4 | People tell their companion stories; the standing debate is whether it is a game at all (NYU News). |
+
+**Techniques (added to the draft vocabulary):** a companion with no name, face or words, named only after the end (character bond, mystery); harm removed, so another person can only help (character bond, agency as connectedness); one shared sound as the only language (character bond); nearness that refills both (agency as connectedness); a history told only in pictures on walls (mystery); a soft fence that turns the player back without a wall or a "no" (keeps the path, costs freedom); a collapse before the summit, then being lifted (emotional depth); the ending that returns to the start and offers the road again (afterglow).
+
+**What the pilot shows.** (1) **Agency is three things, not one.** Journey has freedom low, competence low and connectedness 5. A single agency number hides this. Split into its three self-determination parts (freedom, competence, connectedness): agreed by Stefan the same day (see AB-1). (2) **Character bond does not need a character.** A nameless stranger with one note bonds more deeply than Avatar's named heroes: the bond comes from shared effort and need, not from a portrait. (3) For FringeIsland it is the closest work so far: anonymous meeting (the bible's Mist), help that can never become harm, and names shown only afterwards (lines seen by those who share them; no rankings or counts) are all worth testing in a session. The soft fence, turning someone back without saying "you are not allowed", echoes the bible's sequenced portals that appear when ready. None of this is ruled.
+
+**Re-reading P1 to P4 with agency in three (2026-12-13, at Stefan's word: "gör en ny analys av våra tidigare piloter").**
+
+| Agency (peak / whole) | Avatar *(lived)* | Up *(lived)* | Narnia *(lived)* | Journey *(played)* |
+|---|---|---|---|---|
+| Freedom | 5 / 4 | 4 / 3 | 4 / 3 | 3 / 2 |
+| Competence | 4 / 3 | 2 / 2 | 4 / 3 | 2 / 1 |
+| Connectedness | 4 / 3 | 5 / 4 | 4 / 3 | 5 / 4 |
+
+What the re-reading shows. (1) The films give freedom and competence through the hero; Journey, the one work where the audience acts, gives them least, and connectedness most. (2) The two works with the deepest afterglow (Up and Journey, both 5) are the two with the highest connectedness; the work with the highest freedom (Avatar) has the weakest afterglow of the four. Four works prove nothing, but it is the first pattern worth testing across the library: afterglow follows connectedness more than freedom. (3) For FringeIsland's target profile: connectedness and afterglow may matter more than freedom and wish fulfilment, which fits the rehearsal-not-replacement line. For a session, not ruled.
+
+**Pilot record P5 — Elite (1984), I0235 (2026-12-13).** Run at Stefan's word ("opt1"), as the counterweight to Journey: freedom and competence at the top, connectedness at the bottom. Library today: uniqueness 5, relevance 2. Peak / whole; agency as played.
+
+| Dimension | Peak / whole | Evidence |
+|---|---|---|
+| Freshness | 5 (the first launch from the station into 3D space) / 4, *for its own audience* | Open play was unheard of at the time (Giant Bomb); players recall it as a revelation (GameSpot retrospective). Today: 2, since its open world is now the norm. |
+| Suspense | 4 (pirates while carrying a full hold; docking) / 3 | Players describe hauling cargo through danger only to crash into the station on docking (MobyGames player review). |
+| Mystery | 3 (what lies in the other galaxies; the novella's hints) / 2 | No plot; the game left much to the imagination (MobyGames). |
+| Character bond | 1 / 1 | The commander has no face, no story and no one to meet; the only people are in the novella. |
+| Emotional depth | 2 (losing a ship and hours of trading) / 1 | |
+| Absorption | 5 / 4 | Retrospectives recall sleepless nights spent playing (GameSpot). |
+| Awe | 4 (eight galaxies, 2,048 planets in 22 kilobytes) / 3 | Wireframe gave just enough detail for a sense of scale and left the rest to imagination (GamesRadar, via the Elite wiki). |
+| Wish fulfilment | 4 / 4 | To be a free starship captain. |
+| Agency: freedom (played) | 5 / 5 | Trade, mine, hunt bounties or turn pirate; no ending. |
+| Agency: competence (played) | 5 (docking at last; the rank "Elite") / 5 | Docking without a docking computer was notoriously hard ("docking is difficult" became a book title); reaching Elite took, in one player's words, virtually infinite time (MobyGames). |
+| Agency: connectedness (played) | 1 / 1 | Single player only. |
+| Afterglow | 4 / 4 | Remembered and nostalgic forty years on; the 2012 crowdfunding for a sequel was carried by its first players (Game Studies, Gazzard 2013). |
+| Talk value | 5 (the race to reach Elite first; the creators named like pop stars) / 4 | Jimmy Maher likens Bell and Braben to Lennon and McCartney for a generation of British players (The Digital Antiquarian). |
+
+**Techniques (added to the draft vocabulary):** a start with almost nothing and no ending (freedom); goals the player sets alone (freedom); a rank earned over a very long time (competence); a hard skill that turns into pride (competence: docking); a vast world grown from a few seeds (awe); a sketch that leaves the gaps to imagination (absorption, awe); a companion text outside the work that plants a legend the work never shows (mystery, talk value: the novella *The Dark Wheel*); real loss as the stake (suspense).
+
+**What the pilot shows.** (1) **The pattern from the re-reading does not hold as stated.** Elite has connectedness 1 inside the work and still afterglow 4. What carries it is competence earned over a long time and a community *around* the work (talk value 5): players were bound to each other in the playground, not in the game. Revised pattern to test: afterglow follows connectedness *or* hard-won competence, and connectedness can lie outside the work. (2) **Freshness needs a vantage point.** Elite is 5 for its own audience and 2 today. Proposed: rate freshness for the work's own first audience, and note today's in the evidence, for Stefan's ruling. (3) For FringeIsland: the seeded world and a map filled by exploring are close to Candidate AA; a legend planted outside the work touches the quotes collection's breadcrumbs. Elite's rank clashes with the bible's line of no rankings or counts (Session 07): competence in FringeIsland would need to be felt without a ladder against others. None of this is ruled.
+
+**Freshness today, P1 to P5 (re-rated under the rule above; supersedes the freshness ratings in each pilot record).**
+
+| Work | Historical originality | Freshness today (peak / whole) | Wear | Present-day evidence |
+|---|---|---|---|---|
+| Elite (1984) | 5 | 2 / 2 | Wide: worn | Open worlds, wireframe 3D and generated worlds are the norm it founded (Vice retrospective). |
+| Avatar (2009) | 2 | 4 (Pandora) / 3 | Narrow, but carried by the world alone | The 2022 4K re-release topped the global weekend box office (GamesRadar, Deadline figures). |
+| Narnia (2005 film) | 2 (the novel: 5) | 2 / 2 | The film adds nothing new; the novel's portal is worn | Audience score below critics (Rotten Tomatoes 61% against 76%); low confidence, little present-day evidence. |
+| Up (2009) | not in the library | 4 (the opening) / 3 | Narrow | The opening is still named among the greatest film openings (WhatCulture; The Ringer, 2022). |
+| Journey (2012) | 4 | 4 (the stranger) / 4 | Narrow: not worn | Newcomers on PC in 2019 and later still single out the anonymous companion (Game Chronicles; PlayStation Blog, 2020); Kotaku calls it as relevant as ever. One 2019 player notes having met its ideas first in a newer game. |
+
+What it shows: the one technique in the pilot that has not worn is Journey's nameless companion, who can only help. Up's wordless life is close behind. Both are bonds, not worlds.
+
+**Pilot record P6 — Ico (2001), I0291 (2026-12-13).** Run at Stefan's word ("nästa spel? ico?"). Chosen as the test of a bond with a made companion: Journey's companion is a real person, Ico's is a character the game drives. Library today: uniqueness 5, relevance 3. Peak / whole; agency as played; freshness for today's audience.
+
+| Dimension | Peak / whole | Evidence |
+|---|---|---|
+| Freshness today | 3 (taking Yorda's hand) / 2 | Players today find the controls, camera and combat dated, and a long escort mission tiring (WhatCulture; GameSpot user review of the HD version). The bond still lands. |
+| Suspense | 4 (the shadows dragging Yorda toward the black pools) / 3 | Combat is clumsy and frustrating, which some read as fitting the powerlessness (Backloggd; GameSkinny). |
+| Mystery | 4 (Yorda's language; the Queen; the open ending) / 3 | Wordless; nothing explained. |
+| Character bond | 5 (Yorda's hand) / 4 | A GamesRadar writer felt more compassion for the two children than for any later game hero; the game is built around holding a hand, as touch through a button (Vice). |
+| Emotional depth | 5 (the ending: Yorda sends Ico away alone) / 4 | |
+| Absorption | 4 / 3 | Captivating castle, broken by getting stuck and by combat (Push Square; Backloggd). |
+| Awe | 5 (the scale of the castle) / 4 | GamesRadar: frustration and spellbinding beauty side by side. |
+| Wish fulfilment | 2 / 2 | |
+| Agency: freedom (played) | 2 / 2 | Linear; progress only through the doors Yorda opens. |
+| Agency: competence (played) | 3 (a puzzle solved together) / 2 | Puzzles well made, combat tedious (GameSkinny). |
+| Agency: connectedness (played) | 5 (the hand; resting together on the bench to save) / 4 | With a made companion, not a person. Each needs the other: he protects her, only she opens the doors (Game Rant; Vice). |
+| Afterglow | 5 / 4 | A cult classic, called one of the greatest games made (Wikipedia); a writer for TheGamer has a tattoo from Ueda's later game. |
+| Talk value | 3 / 3 | Poor sales; talked about by designers and critics far more than by players (Cubed3; AV Club). |
+
+**Techniques (added to the draft vocabulary):** design by subtraction, everything removed that does not serve the bond (all dimensions; Ueda's own term); a bond made by touch, held as a button (character bond, connectedness); friction as intimacy, holding the hand slows you down and you do it anyway (character bond; Vice); mutual need, each one unable to go on without the other (connectedness; it turns the escort mission's one-way rescue into a two-way need); rest together as the save point (afterglow); the companion who saves you at the end by letting you go (emotional depth).
+
+**What the pilot shows.** (1) **A bond with a made companion works.** Connectedness 5 with a character the game drives, as with Journey's real stranger. What makes it is shared action and mutual need, not who is behind the companion. (2) **Wear lies in the mechanics, not the bond.** Historical originality 5, freshness today 2 as a whole: the controls and combat have aged, and the bond has been copied so widely that it is now smoothed out in larger games (AV Club). The hand itself still lands at its peak. (3) **The pattern holds again:** connectedness 5, afterglow 5. (4) For FringeIsland this bears straight on the Whisp, a made companion: mutual need, rest together, and the companion who in the end lets go (close to the bible's Whisp drawn back into the person, and to Up's release). The escort shape is the warning: Ico is the rescuer of a helpless companion, and the Whisp must never be rescued nor rescue (Candidate T). Mutual need is the way past that. None of this is ruled.
+
+**Pilot record P7 — Klara and the Sun (Kazuo Ishiguro, 2021), I0310 (2026-12-13).** Run at Stefan's word ("opt1"), as the pilot's first book and the inside view of a made companion. Stefan has not read it: the ratings rest on evidence alone, and he checks them against the story as described. Library today: uniqueness 3, relevance 2. Peak / whole; agency lived through Klara; freshness for today's audience.
+
+| Dimension | Peak / whole | Evidence |
+|---|---|---|
+| Freshness today | 4 (the world seen through an AI companion's eyes) / 3 | Book-club guides now ask whether "Artificial Friend" resonates for readers living with AI (BookBrowse reading guide); the film adaptation of 2026 keeps it current. |
+| Suspense | 3 (Klara's bargain with the Sun; the machine destroyed) / 2 | Readers call it slow-paced (StoryGraph reviews). |
+| Mystery | 4 (what the "portrait" of Josie is for; what "lifting" is) / 3 | The set-up is revealed by a slow drip of small details; some readers miss them (StoryGraph). |
+| Character bond | 4 (Klara) / split: 5 for about six in ten readers, 2 for about three in ten (Goodreads star shares used as a proxy) | The Booker committee singles out Klara's innocent, egoless voice; other readers find the voice unengaging and the vagueness irritating (Goodreads). |
+| Emotional depth | 4 (Klara in the yard of discarded Friends) / split: 4 for about six in ten, 2 for about three in ten (same proxy); what divides them is whether Klara's flat, observing voice draws the reader in or keeps them out | Readers describe the climax as devastating and feeling helpless for Klara (StoryGraph; Goodreads status, 2026); others say the narration drains the ending of impact (Goodreads). |
+| Absorption | 3 / 2 | Slow; one critic calls it a one-sitting read, many readers do not (publisher's review page; StoryGraph). |
+| Awe | 2 / 2 | |
+| Wish fulfilment | 1 / 1 | |
+| Agency, lived through Klara | freedom 1 / 1 (she is bought, placed, and set aside); competence 3 (her observation; the bargain that saves Josie) / 2; connectedness 4 (her devotion to Josie) / 3, one-way | |
+| Afterglow | 4 / split: 4 for about six in ten, 2 for about three in ten (same proxy) | Readers sit with it afterwards, unsure what to feel; others call the ending unsatisfying or senseless (StoryGraph; Goodreads). |
+| Talk value | 4 / 4 | A Booker nominee, a book-club pick, read and argued over as a book about AI (Penguin Random House; BookBrowse). |
+
+**Techniques (added to the draft vocabulary):** a narrator who sees everything and understands too little, so the reader knows more than she does (mystery, dramatic irony); a world revealed by a slow drip of details, never explained (mystery); a private faith of the companion (Klara's Sun) (emotional depth); the threat of replacement, a copy prepared to continue a person (suspense, mystery); the devoted companion set aside at the end (emotional depth, afterglow).
+
+**What the pilot shows.** (1) **The scale needs a split marker.** This is the first work where readers divide sharply (Goodreads: about six in ten give four or five stars, three in ten give three). A single number averages two audiences into one that does not exist. Proposed: when the evidence divides, rate *split* and give both sides, for Stefan's ruling. (2) **One-way devotion bonds less than mutual need.** Klara's connectedness is one-way: she serves, nobody needs her back, and she ends in a yard. Readers either ache for her or find her servile. Ico's mutual need scored higher on both bond and afterglow. (3) For FringeIsland this is the Whisp's sharpest warning so far: a made companion with no needs of its own and no boundaries reads as servile and sad, not warm; and a companion that "learns" a person in order to continue her is exactly what the bible's Whisp is not (not a copy). The book's closing thought, that a person's uniqueness lives in the bonds around her, echoes the bible's "equal in worth, not the same in person". None of this is ruled.
+
+**Pilot record P8 — 11/22/63 (Stephen King, 2011), I0267 (2026-12-13).** Run at Stefan's word ("ja kör 11/22/63"), chosen to fill the empty top of the suspense and mystery scales. Stefan has not read it; he may know the 2016 series. Library today: uniqueness 3, relevance 3. Peak / whole; agency lived through Jake; freshness for today's audience.
+
+| Dimension | Peak / whole | Evidence |
+|---|---|---|
+| Freshness today | 3 (a past that pushes back, harder the bigger the change) / 3 | Critics single out the obdurate past as the book's strength (Bookmarks); time travel to undo a historical event is itself familiar. |
+| Suspense | 5 (Dallas, the race against the date) / 4 | Reviewers call it a devastating exercise in escalating suspense and say the pages fly (Kirkus; Janet Maslin, New York Times); many readers find the middle in small-town Texas drags (Kirkus; StoryGraph). |
+| Mystery | 3 (the Yellow Card Man; the rules of the passage) / 3 | Readers name the slow build of doom around the past's guardians (Goodreads). |
+| Character bond | 5 (Jake and Sadie) / 4 | Readers love the romance; a minority who came for a thriller skip it (Goodreads discussion threads). Below the split threshold on present evidence. |
+| Emotional depth | 5 (the last dance) / 4 | Readers report crying at the end; Publishers Weekly calls the ending bittersweet, apt and surprising. |
+| Absorption | 5 / 4 | Long (849 pages); compared to a slow liner that is magnificent once it turns (Tor.com reread). |
+| Awe | 2 / 2 | |
+| Wish fulfilment | 5 (going back to put right what went wrong; a second, better life in 1958) / 4 | |
+| Agency, lived through Jake | freedom 4 (a whole new life in the past) / 4; competence 4 (he stops the shooting) / 3; connectedness 5 (Sadie; the town of Jodie) / 4 | |
+| Afterglow | 5 / 4 | The ending divides opinion: for many it is perfect, others feel let down (Slashfilm; Goodreads). Below the split threshold. |
+| Talk value | 4 / 4 | King's biggest bestseller in over a decade (Tor.com); a television series in 2016. |
+
+**Techniques (added to the draft vocabulary):** a passage that always opens on the same minute and wipes the last visit (mystery, suspense); a world that resists change, harder the bigger the change (suspense); a fixed date counted toward (suspense); a long, slow building of a life and a love before the climax (character bond, at the cost of absorption in the middle); giving up the one you love so that she can live (emotional depth); meeting again, old, for one dance (afterglow).
+
+**What the pilot shows.** (1) It fills the scale: suspense 5 at the peak and 4 as a whole, now the suspense anchor at 4. Mystery 5 is still empty. (2) **A third release at the peak.** In Up, Ico and now 11/22/63 the strongest moment is letting go: Carl lets the house go, Yorda sends Ico away, Jake gives up Sadie. All three reach emotional depth 5 and afterglow 5 or close. Pattern to test across the library: release, chosen out of love, is the surest peak of emotional depth. (3) **The bond costs time.** The slow middle where the love is built is where some readers drop out, and it is what makes the end land. (4) For FringeIsland: release out of love is the shape of the bible's saga-terminus, where the FIM lets go of FringeIsland and the Whisp is drawn back into the person; three works now show audiences finding that shape the most moving. A past that pushes back fits the older mythology and Mara. FringeIsland would never use a real assassination or a real person. None of this is ruled.
+
+**Pilot record P9 — Severance (2022–, two seasons so far), I0082 (2026-12-13).** Run at Stefan's word ("opt1"), chosen to fill mystery 5 and freshness today 5. Library today: uniqueness 4, relevance 2. Peak / whole; agency lived through the "innies" (the work selves); freshness for today's audience.
+
+| Dimension | Peak / whole | Evidence |
+|---|---|---|
+| Freshness today | 5 (the premise: a work self and a home self who never meet) / 5 | Called the most original show its reviewer had ever seen (TechRadar, 2025); critics call season 2 remarkable, unique and mind-bending (GamesRadar). Historical originality 4: no wear. |
+| Suspense | 5 (the season 1 finale, played almost in real time) / 3 | The finale is widely called one of the best in years (Digital Trends; A.V. Club); the start is a slow burn some nearly abandon (FlixChatter). |
+| Mystery | 5 (what Lumon does; what the numbers are) / 5 | Built as a mystery box; critics praise it for refusing to spoon-feed answers (TechRadar). |
+| Character bond | 4 (Mark and Helly; Irving and Burt) / 4 | |
+| Emotional depth | 4 (Irving and Burt; Mark's grief) / 3 | Roger Ebert's site finds too much brain and not enough heart (Gold Derby round-up). |
+| Absorption | 5 / split: 4 for about three in four, 2 for about one in four | Season 2: critics 94%, audiences 74% on Rotten Tomatoes; the complaints are pacing and withheld answers (Rotten Tomatoes audience reviews; TechRadar). The audience score used as a proxy. |
+| Awe | 3 (the endless white corridors) / 3 | The mood is uncanny rather than awed. |
+| Wish fulfilment | 2 / 2 | A dark wish: never having to feel the working day, or one's grief, at work. |
+| Agency, lived through the innies | freedom 1 / 1 (they can never leave); competence 3 (learning to break Lumon's rules) / 2; connectedness 5 (the four of the team) / 4 | |
+| Afterglow | 4 / 4 | |
+| Talk value | 5 / 5 | A subreddit of over 700,000 members poring over theories and hidden clues (The Ringer, 2025); memes and theory round-ups (Inverse; TechRadar). |
+
+**Techniques (added to the draft vocabulary):** one person split into two who cannot reach each other (mystery, emotional depth); the mystery box, answers withheld across seasons (mystery, talk value; costs absorption for some); a corporate ritual made uncanny (the waffle party, the four tempers) (mystery, freshness); clues planted for viewers to hunt (talk value); the cliffhanger played in real time (suspense); a team bound by being trapped together (connectedness).
+
+**What the pilot shows.** (1) **It fills three anchors at 5:** freshness today, mystery and talk value. (2) **Mystery drives talk value.** The theorists' community around the work is the connectedness Elite also had outside the work: a puzzle gives people something to do together. (3) **Mystery without answers splits the audience.** The gap between critics and audiences in season 2 is about pacing and withheld answers; the Lost comparisons began there (The Ringer). The scale catches it as a split in absorption, not in mystery. (4) For FringeIsland: Severance is the dark mirror of the Whisp. Two selves of one person who never meet is the horror the bible's design avoids: there the FIM and the Whisp are one person, and what the Whisp lives is drawn back in. A Whisp with no access to the FIM's life would be an innie. The four tempers echo Candidate Q's feelings as signals; viewers hunting clues together touches the breadcrumbs in the quotes collection and the FIM community. None of this is ruled.
+
+**Stefan on what loses him (2026-12-13, translated from Swedish).** "I usually always like the openings of Marvel and DC Comics, but always fall asleep when the mysterious and exciting starts turn into pure action and a million gunshots, quick scene changes and lots of people dying. It feels completely meaningless in my world." *Original:* "jag brukar alltid gilla marvel och dc comics öppning men somnar alltid när det mystiska och spännande starterna blir till ren action och 1.000.000 pistolsskott, snabba scenbyten och massa människor som dör. Känns helt meningslöst i min värld."
+
+**Held.** This is the pilot's missing "work I did not like", and it names a technique with a negative effect rather than a work: **the turn to spectacle**, where an opening built on mystery and suspense gives way to action at scale. What it costs, in the pilot's terms: mystery falls (answers come by force, not discovery), emotional depth falls (many deaths, none of them weighed), connectedness falls (a crowd replaces the few the audience cares for), and absorption breaks for viewers like Stefan. What he calls meaningless is close to a dimension the scale does not hold: **weight**, whether what happens has consequences that matter to someone. Ruled by Stefan the same day ("opt1"): weight is added as a Layer 1 dimension (AB-1); the turn to spectacle also enters the technique vocabulary, with its negative effect. A Marvel work in the library that shows the turn plainly would make a fitting pilot (see the chat of 2026-12-13).
+
+**Weight, P1 to P9 (2026-12-13, added after the weight rule).** These are Claude's first reading, drawn from each pilot's evidence on deaths, losses and consequences; they need present-day audience evidence before they count, like every other rating.
+
+| Work | Weight, peak / whole | Where the weight lies, or leaks |
+|---|---|---|
+| 11/22/63 | 5 (Sadie's death; the ruined future) / 5 | Consequence is the book's subject: every change costs, and the past pushes back. |
+| Up | 5 (Ellie's death; letting the house go) / 4 | Every loss is one person's, and felt. |
+| Ico | 5 (Yorda gives herself up) / 4 | Two lives only; each matters. |
+| Journey | 4 (falling in the snow) / 4 | No death, yet losing the stranger is felt. |
+| Severance | 4 (a dead wife; whether an innie may exist) / 4 | Losses are personal; the stakes are selves. |
+| Klara and the Sun | 4 (Klara set aside) / 3 | Quiet, and real for those it reaches. |
+| Avatar | 4 (Hometree falls; Grace dies) / 3 | The final battle kills many and weighs few. |
+| Narnia | 5 (Aslan's death) / 3 | The battle's dead go unweighed, and Aslan's return softens his death. |
+| Elite | 3 (a ship and hours of trade lost) / 2 | Loss of property, not of anyone. |
+
+Anchors for weight: 5 = 11/22/63, 4 = Up, 3 = Avatar, 2 = Elite, 1 = Ant-Man (filled by pilot P10).
+
+What it shows: weight runs with emotional depth and afterglow, and it leaks exactly where Stefan said, in the mass battle (Avatar, Narnia). The works that keep weight whole keep the cast small.
+
+**Pilot record P10 — Ant-Man (2015; not in the library) (2026-12-13).** Run at Stefan's word ("ok jag gillade inte filmen ant man"): the pilot's first work Stefan did not like. Peak / whole; agency lived through Scott Lang; freshness for today's audience.
+
+| Dimension | Peak / whole | Evidence |
+|---|---|---|
+| Freshness today | 2 (fighting inside everyday objects at ant size) / 2 | Critics call it a formulaic origin story (Screen Rant) and bland (Time Out). |
+| Suspense | 3 (the heist) / 2 | One critic: a heist only works when the stakes are high, and here they are not even low but non-existent (Flickering Myth, second opinion). |
+| Mystery | 2 (the lost Janet; the quantum realm) / 1 | |
+| Character bond | 3 (Scott and his daughter; Luis) / 3 | The cast's chemistry is what reviewers enjoy (Trakt reviews). |
+| Emotional depth | 3 (Hank's loss of Janet) / 2 | |
+| Absorption | 3 / 2 | |
+| Awe | 4 (the fall into the quantum realm) / 2 | Reviewers single out the subatomic sequence as a gorgeous, Escher-like highlight (IMDb user review). |
+| Wish fulfilment | 3 (to shrink, to command ants) / 3 | |
+| Agency, lived through Scott | freedom 3 / 2; competence 4 (learning the suit) / 3; connectedness 3 (the crew; his daughter) / 3 | |
+| **Weight** | 2 / 1 | Stakes called non-existent (Flickering Myth); a viewer: the film fails for lack of any real stakes (Trakt). The villain is called among the worst in Marvel's films (ScreenCrush). |
+| Afterglow | 2 / 1 | Called entertaining but forgettable (City A.M.), the start of Marvel's most forgettable trilogy (Trakt). |
+| Talk value | 2 (the Thomas the Tank Engine fight) / 2 | The one moment nearly every review names (City A.M.; Flickering Myth; Contactmusic). |
+
+Audiences liked it more than critics (CinemaScore A; Metacritic 64), so Stefan's dislike sits with the critics' minority view.
+
+**Techniques (added to the draft vocabulary):** the joke that cancels the moment, where every serious beat is deflated by a quip (lowers weight and emotional depth; a review of it is titled "I ruined the moment, didn't I?", Tor.com, 2019); the villain as the hero's evil mirror, with no inner life (lowers weight); the shrunken finale, the big fight made small and funny (talk value, at the cost of weight).
+
+**What the pilot shows.** (1) **Weight 1 is filled:** Ant-Man is the anchor, and afterglow 1 with it. (2) **Stefan's dislike is about weight, not only spectacle.** Ant-Man has no mass battle; its finale is a fight on a toy train. What it shares with the spectacle finales Stefan described is that nothing that happens costs anything. Two techniques drain weight: the turn to spectacle (many deaths, none weighed) and the joke that cancels the moment (every serious beat deflated). (3) Weight, afterglow and emotional depth now move together across all ten pilots. (4) For FringeIsland: what a FIM goes through is allowed to weigh, which fits the bible's honesty about real problems (Session 08) and the Whisp's tough love. Corrected below at Stefan's word: this is not a rule against humour. None of this is ruled.
+
+**Stefan's correction (2026-12-13, translated from Swedish).** "Hmm, perhaps we shouldn't write in stone that humour may not be used for hard moments... I can think that humour sometimes has its place." *Original:* "Hmmm vi kanske inte ska skriva i sten att humor inte får användas för svåra ögonblick.. jag kan tycka tt humor ibland har sin plats."
+
+**Held.** Right, and the pilot itself shows it: Up is full of jokes (Dug, Carl's grumpiness) and still has weight 5. What drains weight is not humour but humour that *dodges* the moment: a quip that tells the audience the hard thing did not really matter. Humour that sits *beside* the weight, as relief after it, as the way people really cope, or as warmth between those who share it, can even deepen it. The technique is renamed accordingly: **the joke that cancels the moment** (lowers weight) stands beside **humour that carries the moment** (relief, gallows humour, warmth; can raise weight and bond, as in Up). For FringeIsland the open question is when, not whether: humour has its place, and the line is whether it lets the hard thing weigh. For Stefan's ruling in a session.
+
+**Pilot record P11 — After Life (Hirokazu Kore-eda, 1998), I0065 (2026-12-13).** Run at Stefan's word ("opt1"), chosen to fill emotional depth 5 as a whole. Library today: uniqueness 4, relevance 3. Peak / whole; agency lived through the newly dead; freshness for today's audience.
+
+| Dimension | Peak / whole | Evidence |
+|---|---|---|
+| Freshness today | 4 (the question: one memory, kept forever) / 4 | Still sold and discussed through that one question (Criterion Channel; BFI); historical originality 4, narrow wear. |
+| Suspense | 1 / 1 | |
+| Mystery | 3 (why the staff are there; the counsellor's own past) / 3 | |
+| Character bond | 5 (the counsellor and the old man whose memory he helps find) / 4 | Real people telling their real memories sit beside actors, hard to tell apart (Onderhond; PopMatters). |
+| Emotional depth | 5 (the counsellor learns he was someone's chosen memory) / 5 | Criterion's essay calls the slow revelation deeply moving; viewers describe laughter and a lump in the throat, with no emotional cues pushed at them (MyDramaList). Ebert: four stars, a film that reaches out gently to the audience. |
+| Absorption | 4 / split: 4 for most, 2 for some (no share figure found) | Long, and some will find it difficult (film reference review quoted by Willamette University); others call it calm and pleasant (Onderhond). |
+| Awe | 2 / 2 | |
+| Wish fulfilment | 3 (to live inside one's happiest moment) / 3 | |
+| Weight | 5 / 5 | The choice is final: everything else is forgotten. |
+| Agency, lived through the newly dead | freedom 3 (each chooses) / 3; competence 2 / 2; connectedness 4 (helped to choose, never chosen for) / 4 | |
+| Afterglow | 5 / 5 | Its unhurried pace may linger in the memory long afterwards (Jonathan Crow, via Wikipedia); viewers and critics alike end asking which memory they would choose (Roger Ebert; Criterion). |
+| Talk value | 4 (the question itself) / 3 | The question travels; the film, as arthouse, reaches fewer. |
+
+**Techniques (added to the draft vocabulary):** a question put to the audience as well as the characters (afterglow, talk value); real people's real memories mixed with actors (emotional depth, character bond); restraint, no music or cues telling the audience what to feel (emotional depth, weight; the opposite of the turn to spectacle); the helper who could not choose for himself (character bond, mystery); discovering one was part of someone else's chosen memory (emotional depth; the self found in the bonds); the memory remade with care by others (connectedness).
+
+**What the pilot shows.** (1) **Emotional depth 5 as a whole is filled:** After Life is the anchor. It reaches it with suspense 1 and awe 2: depth does not need spectacle, speed or a world. (2) **Restraint is the counter-technique to the turn to spectacle.** Where spectacle adds and weighs nothing, restraint leaves room and lets each small thing weigh. (3) **The deepest peak is relational again:** finding that one mattered in another's life, as in Klara's closing thought and Up's adventure book. (4) For FringeIsland it may be the closest work so far: a helper who helps a person choose and never chooses for them (the Whisp's stance, Candidate T), a question that stays with the person afterwards (Candidate Q: asked, not told), the helpers who could not choose and so stay (worth testing against the bible's people stuck in Marath, Cornerstone 2), and finding oneself in someone else's chosen memory (lines). After Life is set after death; FringeIsland is not, and would take the shape, not the afterlife. None of this is ruled.
+
+**Pilot record P12 — The Matrix (1999), I0139 (2026-12-13).** Run at Stefan's word ("opt1"), chosen to fill wish fulfilment 5 and to test the turn to spectacle inside a well-loved work. Library today: uniqueness 4, relevance 2. Peak / whole; agency lived through Neo; freshness for today's audience.
+
+| Dimension | Peak / whole | Evidence |
+|---|---|---|
+| Freshness today | 4 (bullet time; the red pill) / 3 | First-time viewers today find most of it holds up, though some effects look dated (InsideHook, 2019; Morbidly Beautiful, 2024); widely copied since (Den of Geek). Historical originality 4: some wear. |
+| Suspense | 5 (the agents closing in; the rescue of Morpheus) / 4 | |
+| Mystery | 5 (what is the Matrix?) / 2 | The question drives the first act and is answered early; after that the film is action. |
+| Character bond | 3 / 3 | Characterisation at comic-book level (Kim Newman, Sight and Sound, 1999). |
+| Emotional depth | 3 (waking in the pod) / 2 | |
+| Absorption | 5 / 4 | |
+| Awe | 5 (the fields of pods) / 4 | |
+| Wish fulfilment | 5 ("I know kung fu"; being the One) / 5 | A critic recalls envying Neo for learning kung fu without years of dawn training (RogerEbert.com, 2019); Reason notes he learns it by download, not by sweat. |
+| Weight | 3 (Morpheus taken; Neo's death and return) / 2 | Roger Ebert in 1999: it is cruel to put tantalising ideas on the table and then ask the audience to be satisfied with a shoot-out and a martial-arts duel; he wanted a third act. |
+| Agency, lived through Neo | freedom 5 (bending the rules) / 4; competence 5 (skills downloaded, then mastered) / 5; connectedness 3 / 3 | |
+| Afterglow | 4 / 4 | |
+| Talk value | 5 / 5 | Quoted more than ever 25 years on (Motion Picture Association, 2024); "red pill" has entered the language, and has been taken up by groups far from the film's intent (Reason; Spectrum Culture). |
+
+**Techniques (added to the draft vocabulary):** the chosen one (wish fulfilment; clashes with equal worth); skill downloaded, competence without effort (wish fulfilment; costs weight); the red pill, a choice that cannot be undone (mystery, weight); bullet time, the moment stretched (awe, freshness); the world explained in one scene, after which mystery gives way to action (mystery peak, then the turn to spectacle).
+
+**What the pilot shows.** (1) **Wish fulfilment 5 as a whole is filled:** The Matrix is the anchor, and competence lived 5 with it. Every Layer 1 dimension now has an anchor at 5. (2) **Unearned wish fulfilment costs weight.** Neo gets everything without paying for it; the film's weight falls to 2. Compare Elite, where competence is earned over hundreds of hours. (3) **Stefan's complaint has a famous precedent:** Ebert's 1999 review makes the same point about this film, ideas traded for a shoot-out. (4) **Mystery answered early:** peak 5, whole 2, the reverse of Severance (5 and 5). (5) For FringeIsland: the chosen one clashes with the bible's "equal in worth"; downloaded competence clashes with growth that is earned, close to Candidate F (what cannot be reached by trying) and Candidate O (goods internal to a practice); and a strong metaphor can be taken over by others, a caution for FringeIsland's own words. The pods and the self living elsewhere echo the Whisp, with the bible's difference: the body is never at risk. None of this is ruled.
+
+**AB-5. The scale, consolidated after the pilot (2026-12-13).**
+
+Written at Stefan's word ("ja gör det"), after pilots P1 to P12, as the single place the inspiration team can build its template from. It gathers the rules ruled one by one above; where this section and an earlier line differ, this section stands. Still candidate material: the template changes when Stefan hands this to the team.
+
+**What each record gets.**
+
+1. **Historical originality** (today's `uniqueness`, renamed): how new the work was in its time and field, against reviewers, audiences and scholars. 1 to 5, as now.
+2. **Fourteen experience dimensions**, each rated twice: the **peak** (1 to 5, with a few words on where it lies) and the **whole** (1 to 5, or *split*).
+
+| Dimension | The question, for the audience |
+|---|---|
+| Freshness today | Does it take me somewhere I did not expect, meeting it now? |
+| Suspense | Do I want to know how it turns out? |
+| Mystery | Do I want to know what is really true? |
+| Character bond | Do I care about someone, and see through their eyes? |
+| Emotional depth | Am I moved, touched, shaken? |
+| Weight | Do the things that happen have consequences that matter to someone, and does the work let me feel them? |
+| Absorption | Do I forget the room I am in? |
+| Awe | Do I feel something larger than me, that makes me rethink? |
+| Wish fulfilment | Do I get to live something I long for, through someone? |
+| Freedom | Can I (or the hero) choose my own way? |
+| Competence | Do I (or the hero) grow able, and feel it? |
+| Connectedness | Am I (or the hero) bound to others, and do I matter to them? |
+| Afterglow | Does it stay, do I come back to it, think about it afterwards? |
+| Talk value | Do I want to talk about it, theorise, share it? |
+
+3. **Wear**, read from the gap between historical originality and freshness today (not a rating of its own).
+4. **Techniques**: tags from the controlled vocabulary below, each with the dimension it drives.
+5. **Evidence** for every rating: present-day audience and critic responses, cited. Claude's own reading is marked as such and counts only once evidence supports it.
+
+**The rules.**
+
+- **Peak and whole.** Every dimension gets both. A work's peak and whole can lie far apart (Up's first ten minutes; The Matrix's mystery, 5 and 2).
+- **Freshness is for today's audience**, the audience FringeIsland meets. How new the work was in its time is historical originality; it is not rated twice.
+- **Wear.** A wide gap between historical originality and freshness today means a technique has become standard (Elite, 5 and 2): usable as a foundation, no longer a source of wonder. A narrow gap means it still surprises (Journey, 4 and 4): those are the techniques FringeIsland looks for.
+- **Agency in three, played or lived.** Freedom, competence and connectedness are rated as *played* for interactive works and as *lived through the hero* for films and books, and marked so. The two kinds are never compared as if equal.
+- **Split.** When at least a quarter of the evidence lies two or more steps from the rest, the dimension is rated *split*: two ratings, each with the rough share of the audience behind it, and a line on what divides them. Never an average.
+- **Anchors.** Ratings are set against the anchor works below, whole ratings. Peaks use the same anchors. A dash is a step no pilot has filled.
+
+| Dimension | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| Freshness today | – | Elite | Avatar | Journey | Severance |
+| Suspense | Journey | Klara | Narnia | 11/22/63 | – (peak: 11/22/63) |
+| Mystery | Up | The Matrix | Ico | – | Severance |
+| Character bond | Elite | Avatar | Narnia | Ico | Up |
+| Emotional depth | Elite | Ant-Man | Narnia | Up | After Life |
+| Weight | Ant-Man | Elite | Avatar | Up | 11/22/63 |
+| Absorption | – | Klara | Narnia | Journey | Avatar |
+| Awe | – | Klara | Up | Ico | Journey |
+| Wish fulfilment | Klara | Ico | After Life | Narnia | The Matrix |
+| Freedom, played | – | Journey | – | – | Elite |
+| Freedom, lived | Klara | Ant-Man | Narnia | Avatar | – |
+| Competence, played | Journey | Ico | – | – | Elite |
+| Competence, lived | – | Up | Narnia | – | The Matrix |
+| Connectedness, played | Elite | – | – | Journey | – |
+| Connectedness, lived | – | – | Narnia | Up | – |
+| Afterglow | Ant-Man | – | Narnia | Elite | Up |
+| Talk value | – | Avatar | Narnia | Up | Severance |
+
+The gaps are where the next anchors should come from; filling them is the first task of the full run.
+
+**Techniques, the draft vocabulary (from P1 to P12).** Each with what it drives (+) or drains (−).
+
+- *Ways in:* an outsider as the audience's eyes (+ absorption); the portal in an everyday object at home (+ wish fulfilment); a real first reaction filmed as the character's (+ awe); the world shown through the senses before it is explained (+ awe); a sketch that leaves the gaps to imagination (+ absorption, awe).
+- *Bonds:* a companion with no name, face or words (+ character bond, mystery); mutual need, each unable to go on without the other (+ connectedness); harm removed, so another can only help (+ connectedness); friction as intimacy (+ character bond); a whole life told without words (+ emotional depth, character bond); one-way devotion (+ emotional depth for some; − afterglow for others).
+- *Mystery and suspense:* the mystery box, answers withheld (+ mystery, talk value; − absorption for some); a narrator who sees everything and understands too little (+ mystery); a world revealed by a slow drip of details (+ mystery); clues planted for viewers to hunt (+ talk value); a fixed date counted toward (+ suspense); a world that resists change (+ suspense); the red pill, a choice that cannot be undone (+ mystery, weight); the world explained in one scene (− mystery after the peak).
+- *Weight and depth:* release chosen out of love, letting go of the house, the friend, the one you love (+ emotional depth, afterglow); discovering one mattered in another's life (+ emotional depth); restraint, no cues telling the audience what to feel (+ emotional depth, weight); a message from the dead that recasts the goal (+ emotional depth); real people's real memories beside actors (+ emotional depth).
+- *What drains weight:* **the turn to spectacle**, mystery giving way to action at scale, many deaths none weighed (− weight, mystery, connectedness, absorption for some); **the joke that cancels the moment** (− weight, emotional depth). Beside it, **humour that carries the moment**, relief, gallows humour, warmth (+ weight, character bond): humour has its place, the line is whether it lets the hard thing weigh.
+- *Competence and freedom:* a start with almost nothing and no ending (+ freedom); a rank or skill earned over a long time (+ competence, afterglow); skill downloaded, competence without effort (+ wish fulfilment; − weight); the chosen one (+ wish fulfilment; clashes with equal worth); a soft fence that turns the player back without a "no" (− freedom, keeps the path).
+- *After the end:* a question put to the audience as well as the characters (+ afterglow, talk value); the ending that returns to the start and offers the road again (+ afterglow); a companion text that plants a legend the work never shows (+ mystery, talk value); years lived elsewhere and no time passed at home, returning changed (+ afterglow).
+
+**Patterns to test across the library** (twelve works prove nothing; these are what the full run should check).
+
+1. Afterglow follows connectedness, or competence earned over a long time; and connectedness can lie outside the work, in its community (Up, Journey, Ico; Elite, Severance).
+2. Release chosen out of love is the surest peak of emotional depth (Up, Ico, 11/22/63).
+3. Weight goes with emotional depth and afterglow; the turn to spectacle and the joke that cancels the moment drain it (Ant-Man, the Matrix's finale, Avatar's and Narnia's battles).
+4. Restraint is the counter-technique to spectacle (After Life).
+5. Bonds wear slower than worlds (Journey, Up against Elite, Narnia, Avatar).
+6. Mystery drives talk value; mystery left unanswered splits the audience (Severance).
+7. Mutual need bonds more than one-way devotion (Ico against Klara).
+8. Unearned wish fulfilment costs weight (The Matrix against Elite).
+
+**What comes next.**
+
+- **Sources.** The research behind the dimensions (Berlyne, Brewer and Lichtenstein, Loewenstein, Cohen, Oliver and Bartsch, Green and Brock, Keltner and Haidt, self-determination theory and PENS) is to be checked and written up in a research report before the template relies on it; weight and afterglow need sources found.
+- **The template.** Stefan hands this section to the inspiration team; its `templates/fields.md` is the team's to change. A sketch of the fields, for the team to adapt:
+
+```yaml
+uniqueness: 4                 # historical originality, as now
+experience:
+  freshness_today: {peak: 5, peak_at: "the stranger", whole: 4}
+  weight:          {peak: 5, peak_at: "the last dance", whole: 5}
+  absorption:      {peak: 5, whole: split, split: [{rating: 4, share: "3 in 4"}, {rating: 2, share: "1 in 4"}], divides: "pacing"}
+  freedom:         {mode: played, peak: 3, whole: 2}   # or mode: lived
+  # ... one entry per dimension
+techniques: [mutual-need, release-out-of-love]
+evidence: { freshness_today: ["source, year"], ... }
+```
+
+- **The full run.** The 374 records are re-rated in batches, the anchor gaps filled first. A record with thin present-day evidence is marked low confidence rather than guessed.
+- **The target profile (AB-4)** is ruled in a session, after the mechanics it depends on (the standing sequencing rule). The pilot's patterns are its starting material: high weight, connectedness and afterglow; release out of love; restraint; humour that carries rather than cancels; competence that is earned and never ranked against others.
+
+**The later step.** Lay the target profile against the library, find the records strong where FringeIsland wants to be strong, and draw out their techniques. Each technique worth keeping becomes a Part 2 candidate of its own, ruled in a session.
 
 ---
 

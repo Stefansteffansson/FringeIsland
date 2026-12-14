@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "Original title of Snell's book: Die Entdeckung des Geistes (Hamburg, 1946). The English translation, The Discovery of the Mind, followed in 1953. Dodds's The Greeks and the Irrational appeared in 1951."
 analysed: 2026-12-02
-checked: 2026-12-02
+checked: 2026-12-13
 sources:
   - https://de.wikipedia.org/wiki/Bruno_Snell
   - https://www.cambridge.org/core/journals/classical-review/article/greece-and-europe-bruno-snell-die-entdeckung-des-geistes-studien-zur-entstehung-des-europaischen-denkens-bei-den-griechen-pp-264-hamburg-claassen-und-goverts-1946-cloth-and-boards/98D0077CBBF2047D251B2F4A976B4B61
@@ -32,6 +32,26 @@ sources:
   - https://bmcr.brynmawr.edu/?p=20674
   - https://scholarship.haverford.edu/classics_facpubs/95
   - https://en.wikipedia.org/wiki/Bicameral_mentality
+  - https://www.artofmanliness.com/character/knowledge-of-men/podcast-943-the-lesser-known-philosophy-of-the-iron-age-greeks/
+confidence: low
+experience:
+  freshness_today: {peak: 4, peak_at: "Agamemnon's apology: Zeus took his wits", whole: 3, basis: reading, confidence: low}
+  suspense: {peak: 2, peak_at: "the turn to the closing chapter, The Fear of Freedom", whole: 1, basis: reading, confidence: low}
+  mystery: {peak: 3, peak_at: "why sudden folly is put down to ate and daemons", whole: 2, basis: reading, confidence: low}
+  character_bond: {peak: 2, peak_at: "Agamemnon's apology", whole: 1, basis: reading, confidence: low}
+  emotional_depth: {peak: 2, peak_at: "The Fear of Freedom", whole: 1, basis: reading, confidence: low}
+  weight: {peak: 3, peak_at: "The Fear of Freedom", whole: 2, basis: reading, confidence: low}
+  absorption: {peak: 3, peak_at: "Agamemnon's apology", whole: 2, basis: reading, confidence: low}
+  awe: {peak: 4, peak_at: "a man's own folly met as a god's visit", whole: 3, basis: reading, confidence: low}
+  wish_fulfilment: {peak: 2, peak_at: "the Greek shamans' journeys of the soul", whole: 1, basis: reading, confidence: low}
+  freedom: {mode: lived, peak: 3, peak_at: "Agamemnon still offers amends", whole: 2, basis: reading, confidence: low}
+  competence: {mode: lived, peak: 3, peak_at: "god-sent strength in battle", whole: 2, basis: reading, confidence: low}
+  connectedness: {mode: lived, peak: 3, peak_at: "the hero living by public esteem, in From Shame-Culture to Guilt-Culture", whole: 2, basis: reading, confidence: low}
+  afterglow: {peak: 3, peak_at: "Agamemnon's apology", whole: 3, basis: reading, confidence: low}
+  talk_value: {peak: 4, peak_at: "the claim that the self came later than Homer", whole: 3, confidence: low}
+techniques: []
+experience_rated: 2026-12-13
+experienced_through: "E. R. Dodds's book The Greeks and the Irrational (1951)"
 ---
 
 ## The idea
@@ -62,6 +82,33 @@ The idea grew from word studies that Snell and other German scholars began in th
 
 **My suggestion:** Take the image, not the thesis. The useful picture is the one in the poems themselves: a person's own impulse arriving as a visitor with a face, and a man who says "a god did it" and still makes it right. Use that for Mara and the Shadow, and for the moment in the transfer when a FIM sees that the visitor was theirs. Take it from Dodds's first chapter and from Homer rather than from Jaynes, because this version carries no claim about brains, hallucination or illness. It is the older root of the bicameral mind (`idea--bicameral-mind`) and, through it, of *Westworld* (`tv--westworld-2016`). Caveats: this is contested scholarship and must not be presented as fact. Gaskin sums up Snell's view as one where "choices are made for them rather than by them", and argues Snell put the difference between Homer and tragedy in the wrong place. Williams holds that Homer left out only an extra mental act of will, which he calls "the invention of bad philosophy". Gill shows that Snell and Adkins measured Homer against a modern, subject-centred idea of the self. A 2001 review in *Times Higher Education* warns that Snell should not be followed without facing the criticism of Albin Lesky, Hugh Lloyd-Jones, Kenneth Dover and Williams. Joseph Russo returned to the debate in 2012, so it is not closed. Two points of care. The reading can make an ancient people look primitive, so never use it that way. And the gods of the poems belonged to a real religion; treat them as figures in a story, not as errors to be explained away. A note on dates: Snell's first edition is 1946 (Claassen und Goverts, Hamburg), confirmed by the German Wikipedia list of his works and by a *Classical Review* notice of that edition; the English Wikipedia article on Homeric psychology gives 1953, which is the year of the English translation. Snell, Dodds and Homeric psychology do not appear in the research reports or in the discovery file.
 
+## Experience
+
+**Confidence: low.** The block rates meeting the idea through Dodds's *The Greeks and the Irrational*, the version still in print and most read in English; Snell's book is its companion. Present-day responses are very thin. Goodreads, where the book's reader reviews sit, returned only empty pages on 2026-12-13 and could not be read; LibraryThing's reviews are from 2011 and earlier; the scholarly reassessments found, Russo's of 2012 among them, fall outside the five-year window. The one present-day source is a November 2023 podcast in which Adam Nicolson retells the idea's picture of the self for a general audience. Thirteen lines are a reading.
+
+**Wear.** Historical originality 4, freshness today 3 (whole): a narrow gap, since the picture of a man's folly arriving as a god's visit still surprises a reader meeting it now, even though the thesis behind it is mostly argued against.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 4 | Agamemnon's apology: Zeus took his wits | 3 (low confidence) | Reading, no present-day source: the opening chapter turns a familiar epic into a strange mind, where a king blames a god for his folly; later chapters on dreams, maenads and shamans are more familiar ground for a reader now. |
+| Suspense | 2 | the turn to the closing chapter, The Fear of Freedom | 1 (low confidence) | Reading, no present-day source: a set of lectures with no plot; the only pull is where the long arc from Homer to late antiquity will end. |
+| Mystery | 3 | why sudden folly is put down to ate and daemons | 2 (low confidence) | Reading, no present-day source: each chapter poses a puzzle about Greek belief and answers it within the chapter, so the question rarely stays open. |
+| Character bond | 2 | Agamemnon's apology | 1 (low confidence) | Reading, no present-day source: heroes, poets and philosophers appear as examples, not as people the reader follows. |
+| Emotional depth | 2 | The Fear of Freedom | 1 (low confidence) | Reading, no present-day source: a cool scholarly voice; the closing reflection on a culture turning away from reason is the one passage with feeling. |
+| Weight | 3 | The Fear of Freedom | 2 (low confidence) | Reading, no present-day source: the book's stakes are a culture's whole way of seeing itself, set beside Dodds's own century, but they are argued rather than felt. |
+| Absorption | 3 | Agamemnon's apology | 2 (low confidence) | Reading, no present-day source: the prose is clear, but dense notes and Greek terms keep pulling the reader back to the desk. |
+| Awe | 4 | a man's own folly met as a god's visit | 3 (low confidence) | Reading, no present-day source: the idea that inner impulses were once lived as outside powers is the kind that makes a reader rethink their own mind, though the book states it soberly. |
+| Wish fulfilment | 2 | the Greek shamans' journeys of the soul | 1 (low confidence) | Reading, no present-day source: nothing in the book is a life to long for; the shamans' soul-travel is the nearest thing. |
+| Freedom (lived) | 3 | Agamemnon still offers amends | 2 (low confidence) | Reading, no present-day source: the hero at the centre is moved by gods and *ate*, yet chooses to make amends; the book's whole point is how little the hero is the author of his acts. |
+| Competence (lived) | 3 | god-sent strength in battle | 2 (low confidence) | Reading, no present-day source: a hero's surges of strength are given by a god, not earned, so the hero's ability is felt as on loan. |
+| Connectedness (lived) | 3 | the hero living by public esteem, in From Shame-Culture to Guilt-Culture | 2 (low confidence) | Reading, no present-day source: the shame-culture chapter binds the hero to what others think of him, as pressure more than as belonging. |
+| Afterglow | 3 | Agamemnon's apology | 3 (low confidence) | Reading, no present-day source: the opening chapter is the part a reader carries away, a way of rereading Homer, while the later chapters fade. |
+| Talk value | 4 | the claim that the self came later than Homer | 3 (low confidence) | Nicolson (Art of Manliness podcast, November 2023) retells the picture for a general audience: Homer's heroes are "hugely accompanied", and the self comes to the surface with the lyric poets, though he grants Achilles a large self. One source only. |
+
+**Anchors.** Freshness today: Avatar (3) rather than Journey (4) for the whole, since only the first chapter surprises. Awe: Up (3) for the whole, the peak at Ico (4). Talk value: Narnia (3) for the whole, with the peak at Up (4) for the open argument over whether the self is a later invention.
+
+**Techniques.** None. Homer's own device, a hero's impulses staged as gods who step in, is close to `inner-voices-as-cast`, but the telling rated here is Dodds's analysis, which describes that device rather than using it.
+
 ## Sources
 
 - [Bruno Snell (German Wikipedia)](https://de.wikipedia.org/wiki/Bruno_Snell) — the first edition of *Die Entdeckung des Geistes*: Claassen & Goverts, Hamburg, 1946; Snell's career
@@ -78,3 +125,4 @@ The idea grew from word studies that Snell and other German scholars began in th
 - [Robin Waterfield, review of Gill, *Personality in Greek Epic, Tragedy, and Philosophy* (Bryn Mawr Classical Review, 1996)](https://bmcr.brynmawr.edu/?p=20674) — Gill's case that Snell and Adkins took a modern idea of the self as the norm
 - [Joseph Russo, "Re-thinking Homeric Psychology: Snell, Dodds, and their Critics" (2012), Haverford record](https://scholarship.haverford.edu/classics_facpubs/95) — the debate was still being reassessed in 2012
 - [Bicameral mentality (Wikipedia)](https://en.wikipedia.org/wiki/Bicameral_mentality) — Jaynes citing Dodds, Snell and Adkins for his reading of the *Iliad*
+- [Podcast #943: The Lesser-Known Philosophy of the Iron Age Greeks (The Art of Manliness, 13 November 2023)](https://www.artofmanliness.com/character/knowledge-of-men/podcast-943-the-lesser-known-philosophy-of-the-iron-age-greeks/) — Adam Nicolson, in the transcript, on Homer's heroes as accompanied rather than alone and the self rising with Sappho and the lyric poets

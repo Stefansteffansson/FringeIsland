@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "A traditional Russian cradle song with no known author. It is known by its opening lulling syllables. Root of film--tale-of-tales-1979. No words of the song are reproduced here; everything is paraphrase. Two of the pages cited (the Dartmouth archive and the ITMO article) print the verse in full. The queue row calls it a cradle song and the root of Tale of Tales; both hold. Not in the research reports or the discovery file. No year can be sourced: searches in English and Russian found no first collection of the lullaby (2026-12-08)."
 analysed: 2026-12-03
-checked: 2026-12-03
+checked: 2026-12-14
 sources:
   - https://journeys.dartmouth.edu/folklorearchive/2020/05/31/%D0%B1%D0%B0%D1%8E-%D0%B1%D0%B0%D1%8E%D1%88%D0%BA%D0%B8-%D0%B1%D0%B0%D1%8E-hush-a-bye-hush-a-bye
   - https://education.nationalgeographic.org/resource/what-lullabies-we-sing-our-children-reveal-about-us/
@@ -25,6 +25,26 @@ sources:
   - https://en.wikipedia.org/wiki/Coco_(folklore)
   - https://en.wikipedia.org/wiki/Tale_of_Tales_(1979_film)
   - https://www.theguardian.com/film/2005/apr/16/fiction.asbyatt
+  - https://www.mamalisa.com/blog/can-anyone-help-with-the-russian-text-of-bayou-bayoushkji-bayou
+confidence: low
+experience:
+  freshness_today: {peak: 4, peak_at: "the wolf nipping the child's side", whole: 3, basis: reading, confidence: low}
+  suspense: {peak: 2, peak_at: "the warning that the wolf will come", whole: 1, basis: reading, confidence: low}
+  mystery: {peak: 2, peak_at: "the wolf waiting just past the edge", whole: 1, basis: reading, confidence: low}
+  character_bond: {peak: 3, peak_at: "the wolf called little and grey", whole: 2, basis: reading, confidence: low}
+  emotional_depth: {peak: 3, peak_at: "the singer's voice settling the child", whole: 3, basis: reading, confidence: low}
+  weight: {peak: 2, peak_at: "the threat to be carried off to the woods", whole: 1, basis: reading, confidence: low}
+  absorption: {peak: 4, peak_at: "the repeated lulling syllables", whole: 3, basis: reading, confidence: low}
+  awe: {peak: 2, peak_at: "the woods under the willow bush", whole: 1, basis: reading, confidence: low}
+  wish_fulfilment: {peak: 3, peak_at: "lying safe in the middle of the bed", whole: 2, basis: reading, confidence: low}
+  freedom: {mode: lived, peak: 1, peak_at: "the child told to keep from the edge", whole: 1, basis: reading, confidence: low}
+  competence: {mode: lived, peak: 1, peak_at: "the child told to keep from the edge", whole: 1, basis: reading, confidence: low}
+  connectedness: {mode: lived, peak: 4, peak_at: "the singer sending the wolf away from the child", whole: 4, basis: reading, confidence: low}
+  afterglow: {peak: 4, peak_at: "the opening lulling syllables", whole: 4, basis: reading, confidence: low}
+  talk_value: {peak: 4, peak_at: "the wolf nipping the child's side", whole: 3, basis: reading, confidence: low}
+techniques: []
+experience_rated: 2026-12-14
+experienced_through: "the cradle song itself, as sung at home and in recordings, in its common form in which a little grey wolf nips the child who lies at the edge of the bed"
 ---
 
 ## The idea
@@ -55,6 +75,34 @@ A lullaby that carries a threat is common the world over: National Geographic's 
 
 **My suggestion:** Take the song as an image and leave its use; the frame, a fright to keep a child still, is dropped, which is why the relevance is 3 and not 4. The image is this: the first limit a person ever receives is sung to them with love, about an edge, by someone who wants them safe. That is a gentle and true way to show where Mara's material comes from, and it lets the transfer be told without blame: the rule once kept a child from falling out of bed, its knowledge can be kept, and its authority can be let go. A story could give a FIM's Whisp a remembered rule of this kind and let it be seen for what it was. Take the tender wolf, if it is wanted, from *Tale of Tales* (`film--tale-of-tales-1979`), which made that turn, and do not credit it to the song. Caveats: this is a living tradition, still sung by parents to their children, and it should be treated with respect and never mocked. Do not use the song's words, its tune or any translation of them: the folk text is old, but recordings, arrangements and translations have owners, and Norstein's wolf is a copyrighted design. The idea should be rebuilt with FringeIsland's own rule and FringeIsland's own creature. The related Russian lullabies that speak of a child's death touch real infant loss and should be left alone. Golovin's findings are known here from the English summary of his book, not from the book itself.
 
+## Experience
+
+**Confidence: low.** Rated through the cradle song itself, as parents still sing it and as recordings carry it, in its common form: lulling syllables, the warning not to lie at the edge, and the little grey wolf that will nip the child's side. Its best-known artwork, Yuri Norstein's *Tale of Tales* (1979), has its own record in the library (`film--tale-of-tales-1979`), so the block rates the song. The song is a living tradition sung to small children; the block rates the experience of meeting the song, never the families who sing it. Present-day responses are almost absent: two web searches found the record's own sources (all from 2020, before the window), a Russian Language Blog post of 3 Dec 2021 that could not be read because the site was down for maintenance, a lullaby list on a retailer's blog with no date after 2018, and a 2022 comment on Mama Lisa's blog. All fourteen lines are therefore readings of the song.
+
+**Wear.** Historical originality 2, freshness today 3 (a reading): the threat-in-a-lullaby motif was common when the song took shape, and it still gives a newcomer a small jolt, but no more.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 4 | the wolf nipping the child's side | 3 (reading, low confidence) | Reading, no present-day source: to someone raised on it the song is the most familiar thing there is; to a newcomer a threat inside a lullaby is a small surprise, though dark lullabies are common the world over (see Uniqueness). |
+| Suspense | 2 | the warning that the wolf will come | 1 (reading, low confidence) | Reading, no present-day source: nothing is waited for; the song repeats a warning that never comes true. |
+| Mystery | 2 | the wolf waiting just past the edge | 1 (reading, low confidence) | Reading, no present-day source: the wolf is named and placed; there is nothing to find out. |
+| Character bond | 3 | the wolf called little and grey | 2 (reading, low confidence) | Reading, no present-day source: the wolf is always the little one, almost a pet, but neither he nor the child has any life beyond a line or two. |
+| Emotional depth | 3 | the singer's voice settling the child | 3 (reading, low confidence) | Reading, no present-day source: the song's feeling lies in being sung to by someone close at the edge of sleep, a tenderness carried by a mild fright. |
+| Weight | 2 | the threat to be carried off to the woods | 1 (reading, low confidence) | Reading, no present-day source: the threat is never carried out and nothing follows from it. |
+| Absorption | 4 | the repeated lulling syllables | 3 (reading, low confidence) | Reading, no present-day source: the song is built to draw the child down into sleep by repetition, but it is a minute or two long. |
+| Awe | 2 | the woods under the willow bush | 1 (reading, low confidence) | Reading, no present-day source: the woods are a place to be taken to, not a sight that opens out. |
+| Wish fulfilment | 3 | lying safe in the middle of the bed | 2 (reading, low confidence) | Reading, no present-day source: the wish the song meets is to be safe and held; it is given at once and asks nothing. |
+| Freedom (lived) | 1 | the child told to keep from the edge | 1 (reading, low confidence) | Reading, no present-day source: the child at the centre of the song is told where to lie and to sleep. |
+| Competence (lived) | 1 | the child told to keep from the edge | 1 (reading, low confidence) | Reading, no present-day source: the child learns one rule and does nothing with it. |
+| Connectedness (lived) | 4 | the singer sending the wolf away from the child | 4 (reading, low confidence) | Reading, no present-day source: the whole song is a bond between singer and child, and in some versions, such as the one posted on Mama Lisa's blog, the singer ends by telling the wolf to stay away and not wake the child. |
+| Afterglow | 4 | the opening lulling syllables | 4 (reading, low confidence) | Reading, no present-day source: a song sung at bedtime night after night in early childhood is the kind of thing carried for life, and its opening syllables are its most memorable part. A 2022 comment on Mama Lisa's blog asking for Latin-letter words to sing "the original song" may refer to this lullaby or another on the page, so it is context only. |
+| Talk value | 4 | the wolf nipping the child's side | 3 (reading, low confidence) | Reading, no present-day source: the song is passed on by singing, not argued over; it surfaces in lists of creepy lullabies, but none found dates from 2021 or later. |
+
+**Anchors.**
+- Emotional depth: set at Narnia (3), below Up (4); tender, but the tenderness belongs to the singing more than the words.
+- Connectedness (lived): set at Up (4); the bond between singer and child is the song's whole reason.
+- Afterglow: set at Elite (4), below Up (5); a reading: a song repeated through early childhood stays, though no present-day source says so.
+
 ## Sources
 
 - [Dartmouth Folklore Archive, item collected 13 May 2020](https://journeys.dartmouth.edu/folklorearchive/2020/05/31/%D0%B1%D0%B0%D1%8E-%D0%B1%D0%B0%D1%8E%D1%88%D0%BA%D0%B8-%D0%B1%D0%B0%D1%8E-hush-a-bye-hush-a-bye) — the song's content; learned from a father; known and uniform across Russia; a calming ritual that also warns; the wolf as a sign of danger in Russian folklore
@@ -64,3 +112,4 @@ A lullaby that carries a threat is common the world over: National Geographic's 
 - [Coco (folklore) (Wikipedia)](https://en.wikipedia.org/wiki/Coco_(folklore)) — lullabies in Spain, Portugal and Latin America that warn of the Coco; the oldest known rhyme, from the 17th century
 - [Tale of Tales, 1979 film (Wikipedia)](https://en.wikipedia.org/wiki/Tale_of_Tales_(1979_film)) — the lullaby as the film's most important musical inspiration; the little grey wolf as its recurring figure
 - [A. S. Byatt, "Sweet little mystery" (The Guardian, 2005)](https://www.theguardian.com/film/2005/apr/16/fiction.asbyatt) — the film as based on the lullaby; the wolf rocking the baby under a bush
+- [Can Anyone Help with the Russian Text of "Bayou-bayoushkji-bayou"? (Mama Lisa's Blog)](https://www.mamalisa.com/blog/can-anyone-help-with-the-russian-text-of-bayou-bayoushkji-bayou) — a version in which the singer sends the wolf away (2010 comments, used only for the text); Valentine's comment of 29 Dec 2022 asking for the words to sing the original song

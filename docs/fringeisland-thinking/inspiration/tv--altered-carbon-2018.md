@@ -16,12 +16,32 @@ status: new
 promoted_to: ""
 notes: "Two seasons, 18 episodes (February 2018 and February 2020); cancelled by Netflix in August 2020. Spin-off anime film Altered Carbon: Resleeved (2020). Season 2 recast the lead (Anthony Mackie for Joel Kinnaman), which the premise allows."
 analysed: 2026-12-03
-checked: 2026-12-03
+checked: 2026-12-14
 sources:
   - https://en.wikipedia.org/wiki/Altered_Carbon_(TV_series)
   - https://en.wikipedia.org/wiki/Altered_Carbon
   - https://www.hollywoodreporter.com/review/altered-carbon-review-1081134
   - https://sf-encyclopedia.com/entry/identity_transfer
+  - https://www.metacritic.com/tv/altered-carbon/user-reviews/
+  - https://comicbook.com/tv-shows/news/altered-carbon-on-netflix-is-tragically-underrated
+confidence: medium
+experience:
+  freshness_today: {peak: 4, peak_at: "season 1, the opening: Kovacs wakes in a stranger's sleeve", whole: 3}
+  suspense: {peak: 4, peak_at: "season 1, the last episodes of the Bancroft case", whole: 3}
+  mystery: {peak: 4, peak_at: "season 1, who killed Bancroft's previous body", whole: 3}
+  character_bond: {peak: 3, peak_at: "season 1, Kinnaman's Kovacs", whole: 2}
+  emotional_depth: {peak: 3, peak_at: "season 1, Kovacs facing his sister Reileen", whole: 2, confidence: low}
+  weight: {peak: 4, peak_at: "season 1, the Meths' bought immortality laid bare", whole: 3}
+  absorption: {peak: 5, peak_at: "season 1, the first episodes in Bay City", whole: 4}
+  awe: {peak: 4, peak_at: "season 1, the Meths' towers above the clouds", whole: 3}
+  wish_fulfilment: {peak: 3, peak_at: "season 1, the Meths' life above the clouds", whole: 2}
+  freedom: {mode: lived, peak: 3, peak_at: "season 1, Kovacs working the case on his own terms", whole: 2, basis: reading, confidence: low}
+  competence: {mode: lived, peak: 3, peak_at: "season 1, Kovacs's Envoy training recalled in fights", whole: 2, confidence: low}
+  connectedness: {mode: lived, peak: 4, peak_at: "season 1, Kovacs with Ortega and Poe", whole: 3, basis: reading, confidence: low}
+  afterglow: {peak: 4, peak_at: "the season 1 finale", whole: 3}
+  talk_value: {peak: 4, peak_at: "season 2 opening, Kovacs in a new sleeve and a new actor", whole: 3}
+techniques: [outsider-eyes, renewed-self-new-face]
+experience_rated: 2026-12-14
 ---
 
 ## The idea
@@ -50,9 +70,43 @@ Moving a mind into fresh bodies to cheat death is an old science-fiction theme: 
 
 **My suggestion:** Don't take the frame: a market in bodies, run by the rich, with minds as files, pulls against the equal ball, the cord and the rule that the human is never at risk. One strand is worth keeping, and it is the series' own addition to the plot rather than its premise: the inventor who regrets what she made and tries to undo it. As an image it could help shape a breadcrumb about the classified project in the older mythology, but canon leaves the reason that project was shut down unknown, and any use must not settle it. If the stack-and-sleeve idea itself is wanted, take it from Morgan's novel, its source. Caveats: the series' terms (stack, sleeve, Meths) and its neon look are recognisable, and its themes of bought immortality are well worn.
 
+## Experience
+
+**Confidence: medium.** The evidence is Metacritic's user reviews of the whole series, read newest first and unfiltered: the 13 readable reviews dated January 2021 to May 2026 (two more from November 2025 and January 2021 are hidden behind spoiler tags and were not read; everything older dates from the 2018 to 2020 run and is not counted), plus ComicBook.com's retrospective (2025). One French review from October 2025 was left out for crude remarks about a character's body. Rotten Tomatoes' audience reviews load only by script, and the iCheckMovies comments all date from 2018 to 2020. Most dimensions have two or more present-day voices; emotional depth and competence rest on one source, and freedom and connectedness on a reading.
+
+**Wear.** Historical originality 2, freshness today 3 (whole): the gap runs slightly the other way, because some of today's viewers meet the sleeve premise and the setting as new, while others see Blade Runner and Gibson at once.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 4 | season 1, the opening: Kovacs wakes in a stranger's sleeve | 3 | NicoleSuzanne (Metacritic, February 2024) finds the futuristic setting original and signs (January 2021) something different from the average show; decatur555 (February 2026) says the world openly borrows from Blade Runner and William Gibson |
+| Suspense | 4 | season 1, the last episodes of the Bancroft case | 3 | tentongeek (December 2025) calls the whodunnit gripping and NicoleSuzanne (2024) kept on the edge of the seat; decatur555 (2026) finds season 1 loses focus midway, and lavaluke (June 2023) and M7AMD (November 2024) found season 2 boring |
+| Mystery | 4 | season 1, who killed Bancroft's previous body | 3 | tentongeek (2025) praises the murder-mystery hunt; decatur555 (2026) says the first season carries mystery but opens too many threads; ComicBook.com (2025) names the twisty narrative |
+| Character bond | 3 | season 1, Kinnaman's Kovacs | 2 | M7AMD (2024) found Joel Kinnaman right for Kovacs and the recast a letdown; derek-v-s (October 2024) finds the elite soldier written as a meathead; ComicBook.com (2025) reports fans unhappy with season 2's acting and new lead |
+| Emotional depth | 3 | season 1, Kovacs facing his sister Reileen | 2 (low confidence) | decatur555 (2026) feels an existential melancholy in season 1 that fades in season 2; no other present-day review speaks of being moved |
+| Weight | 4 | season 1, the Meths' bought immortality laid bare | 3 | decatur555 (2026) finds money-bought immortality disturbing and says season 1 carries weight; derek-v-s (2024) is repelled by the sadism, which weighs as cruelty more than consequence |
+| Absorption | 5 | season 1, the first episodes in Bay City | 4 | decatur555 (2026) finds the world alive and tangible and the look spectacular; Jeebus117 (January 2021) knew by episode 3 the show was for them; TMG100 (May 2026) loves its grit; ComicBook.com (2025) names its striking visuals; lavaluke (2023) gave up early in season 2 |
+| Awe | 4 | season 1, the Meths' towers above the clouds | 3 | decatur555 (2026) values its reflections on immortality, memory and alienation in season 1; Jeebus117 (2021) praises its depth; derek-v-s (2024) credits the concept |
+| Wish fulfilment | 3 | season 1, the Meths' life above the clouds | 2 | decatur555 (2026) finds the immortality of the rich disturbing rather than desirable; derek-v-s (2024) wishes for a kinder future than the one shown |
+| Freedom (lived) | 3 | season 1, Kovacs working the case on his own terms | 2 (low confidence) | Reading, no present-day source: Kovacs is pulled from storage, put in a body he did not choose and set to work by Bancroft, and his choices stay narrow throughout |
+| Competence (lived) | 3 | season 1, Kovacs's Envoy training recalled in fights | 2 (low confidence) | derek-v-s (2024) complains that the highly trained hero almost never uses his special abilities; no other present-day source speaks to it |
+| Connectedness (lived) | 4 | season 1, Kovacs with Ortega and Poe | 3 (low confidence) | Reading, no present-day source: Kovacs comes to rely on the detective Ortega and the AI hotelier Poe, and is driven by his lost love and his sister, though the bonds cost more than they hold |
+| Afterglow | 4 | the season 1 finale | 3 | TMG100 (2026), tentongeek (2025) and Jeebus117 (2021) want more and regret the cancellation; ComicBook.com (2025) calls it underrated seven years on; signs (2021) and Ysegrim (September 2022) would rather forget season 2 |
+| Talk value | 4 | season 2 opening, Kovacs in a new sleeve and a new actor | 3 | argentshard (November 2021) reads it as a story about empire and its victims and Jeebus117 (2021) as comment on present-day issues; the recast is argued over by M7AMD (2024), decatur555 (2026) and ComicBook.com (2025) |
+
+**Splits.** None. Almost every present-day reviewer who compares the seasons rates season 1 well and season 2 poorly (signs, xdestron in August 2022, Ysegrim, lavaluke, M7AMD, decatur555, argentshard); only Ripslash (January 2023) finds season 2 still excellent. That is a run declining for the same viewers, so it lowers the wholes of suspense, character bond and afterglow rather than splitting them.
+
+**Anchors.** Absorption: whole at Journey (4), below Avatar, because the praise is for the world and the look of season 1 and some viewers fell away in season 2. Character bond: whole at Avatar (2), above Elite, because the one warm response is to an actor and the rest find the characters thin. Weight: whole at Avatar (3), between Elite and Up. Wish fulfilment: whole at Ico (2); the life on offer reads as a warning.
+
+**Techniques.**
+
+- `outsider-eyes` — Kovacs wakes 250 years after his rebellion was crushed and learns the new world of stacks and Meths as the audience does; it drives the absorption that decatur555 and Jeebus117 describe.
+- `renewed-self-new-face` — In season 2 Kovacs returns in a new sleeve played by a new actor, with the same memories, and present-day reviewers (M7AMD, decatur555, ComicBook.com) say many viewers did not bond with him again; here it drives talk value more than character bond.
+
 ## Sources
 
 - [Altered Carbon (TV series) — Wikipedia](https://en.wikipedia.org/wiki/Altered_Carbon_(TV_series)) — creator, showrunners, run dates, seasons and episodes; premise (stacks, sleeves, Meths, backups); plot of season 1 (Kovacs, Bancroft, Quellcrist Falconer as the stack's inventor, his sister, double-sleeving); references to Blade Runner and Ghost in the Shell; Rotten Tomatoes and Metacritic for both seasons; critics' views (Chaney, Entertainment Weekly's survey, The Daily Dot); cancellation in 2020; Resleeved
 - [Altered Carbon (novel) — Wikipedia](https://en.wikipedia.org/wiki/Altered_Carbon) — Richard K. Morgan's 2002 novel; its Philip K. Dick Award
 - ['Altered Carbon': TV Review — The Hollywood Reporter (Tim Goodman, 2018)](https://www.hollywoodreporter.com/review/altered-carbon-review-1081134) — "flawed, but it's also fantastic"; the Blade Runner comparison
 - [Identity Transfer — The Encyclopedia of Science Fiction](https://sf-encyclopedia.com/entry/identity_transfer) — earlier works on serial lives through new bodies (Vance 1956, Zelazny 1967)
+- [Altered Carbon user reviews — Metacritic](https://www.metacritic.com/tv/altered-carbon/user-reviews/) — user reviews of the whole series, newest first; present-day ones dated January 2021 to May 2026 (TMG100, decatur555, tentongeek, M7AMD, derek-v-s, NicoleSuzanne, lavaluke, Ripslash, Ysegrim, xdestron, argentshard, signs, Jeebus117), used for the experience block
+- [Seven Years Later, This Netflix Sci-Fi Series Is Super Underrated — ComicBook.com (2025)](https://comicbook.com/tv-shows/news/altered-carbon-on-netflix-is-tragically-underrated) — retrospective: the striking visuals, twisty narrative and caste commentary, the fans' displeasure with the recast and with season 2, the show as underrated, used for the experience block

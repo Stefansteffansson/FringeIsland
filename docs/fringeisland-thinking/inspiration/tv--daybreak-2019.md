@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: ""
 analysed: 2026-12-13
-checked: 2026-12-13
+checked: 2026-12-14
 sources:
   - https://en.wikipedia.org/wiki/Daybreak_(2019_TV_series)
   - https://www.denofgeek.com/tv/daybreak-review-spoiler-free/
@@ -25,6 +25,28 @@ sources:
   - https://www.hollywoodreporter.com/heat-vision/daybreak-graphic-novel-behind-netflix-show-returns-1251572
   - https://www.goodreads.com/book/show/12032873
   - https://en.wikipedia.org/wiki/Brian_Ralph
+  - https://www.rottentomatoes.com/tv/daybreak/s01
+  - https://www.metacritic.com/tv/daybreak-2019/user-reviews/
+  - https://gamerant.com/netflix-shows-deserved-more-one-season-daybreak-cursed/
+  - https://www.t3.com/entertainment/streaming/3-netflix-shows-that-should-have-done-better-than-they-did
+confidence: low
+experience:
+  freshness_today: {peak: 4, peak_at: "Josh talking straight to the camera in episode 1", whole: 4, confidence: low}
+  suspense: {peak: 3, peak_at: "the cliffhanger at the end of the season", whole: 2, basis: reading, confidence: low}
+  mystery: {peak: 3, peak_at: "Baron Triumph unmasked as Principal Burr", whole: 2, basis: reading, confidence: low}
+  character_bond: {peak: 3, peak_at: "Wesley's episode, told in his own style", whole: 2}
+  emotional_depth: {peak: 4, peak_at: "Josh's flashbacks showing why he keeps everyone at a distance", whole: 2, basis: reading, confidence: low}
+  weight: {peak: 3, peak_at: "Principal Burr fattening children to eat them", whole: 2, basis: reading, confidence: low}
+  absorption: {peak: 4, peak_at: "the whole season watched in one day", whole: split, split_high: 4, share_high: "1 in 3", split_low: 2, share_low: "2 in 3", divides: "whether it carries the viewer along or loses them after a few episodes", confidence: low}
+  awe: {peak: 2, peak_at: "the ruined, overgrown streets of Glendale", whole: 2, basis: reading, confidence: low}
+  wish_fulfilment: {peak: 4, peak_at: "the teen tribes ruling Glendale without adults", whole: 3, basis: reading, confidence: low}
+  freedom: {mode: lived, peak: 4, peak_at: "Josh crossing the ruins on his own quest for Sam", whole: 3, basis: reading, confidence: low}
+  competence: {mode: lived, peak: 3, peak_at: "Angelica's inventions with fire", whole: 2, basis: reading, confidence: low}
+  connectedness: {mode: lived, peak: 4, peak_at: "Josh, Angelica and Wesley becoming a band of their own", whole: 3, basis: reading, confidence: low}
+  afterglow: {peak: 4, peak_at: "the cliffhanger at the end of the season", whole: 4}
+  talk_value: {peak: 3, peak_at: "the fourth-wall asides", whole: 2, confidence: low}
+techniques: []
+experience_rated: 2026-12-14
 ---
 
 ## The idea
@@ -51,6 +73,43 @@ Children left to rule themselves once the adults are gone is an old premise, set
 
 **My suggestion:** Take two small things and leave the frame. The picture of old rankings rebuilt in a ruin could inform how a shared Shadow of a community might look in Marath, as a structure everyone keeps obeying after the reason for it is gone, though that depends on Open W-03. Josh's late insight about keeping people at a distance is a usable story beat of the kind the transfer names. The series is a loose adaptation of Brian Ralph's graphic novel Daybreak, named in `roots`: it first came out in three volumes from 2006 to 2008 and was collected in 2011 (The Hollywood Reporter gives 2013), and Ralph told the paper he had little to do with the show. The book is a different and quieter idea, a zombie story seen through the eyes of a silent survivor who is the reader, led by a one-armed stranger, and it may deserve its own look. Caveats: the series is too recognisable in its tone and casting to borrow from directly; it plays violence against children and a child dealing drugs for laughs; and a plot point credits a real vaccine with the teenagers' survival, so anything taken from it should keep real medicine out of the fiction.
 
+## Experience
+
+**Confidence: low.** Present-day evidence is thin: the six audience reviews on the Rotten Tomatoes season page from 2025 and 2026, the five Metacritic user reviews dated 2022 to 2024 (the other fourteen are from 2019 and 2020 and are not counted), and two recommendation pieces by critics, Nadia Reckmann at Game Rant (21 December 2021) and Brian Comber at T3 (27 October 2025), with Samantha Puc's critic review at The Beat (10 July 2024), read from the Rotten Tomatoes page. Three web searches were used: one found the Game Rant and T3 pieces; two more, for present-day responses to the dimensions rated as readings (rewatches, found family, Wesley and Angelica), found only reviews from 2019, and the Common Sense Media user reviews load only by script. The readings stand where nothing turned up. The Rotten Tomatoes reviewer TheMovieSearch R is not used: the reviews read as machine-written. One Rotten Tomatoes review that mocks characters' sexuality is neither cited nor counted. Three Metacritic reviews (2022 and 2023) object mainly to the show's inclusiveness; they are counted only where they speak to a dimension and are not cited. No cited reviewer reads as under 18. Nine dimensions are readings.
+
+**Wear.** Historical originality 2 and freshness today 4: two critics writing years later still find its parody of teen and apocalypse tropes refreshing, while a third, seen only as an excerpt on Rotten Tomatoes, finds it strained, so for most it reads fresher today than its borrowed premise was new.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 4 | Josh talking straight to the camera in episode 1 | 4 (low confidence; a split may exist) | High: Comber calls it a super refreshing parody of film and TV tropes (T3, 2025); Reckmann finds it a unique take on a worn-out zombie genre, delightfully breaking the fourth wall (Game Rant, 2021). Low: Puc finds it tries too hard to look like it is reinventing the wheel (The Beat, 2024). |
+| Suspense | 3 | the cliffhanger at the end of the season | 2 (reading, low confidence) | Reading, no present-day source: the quest for Sam gives a thread, but the season plays for jokes and set pieces more than for tension. |
+| Mystery | 3 | Baron Triumph unmasked as Principal Burr | 2 (reading, low confidence) | Reading, no present-day source: the masked villain's identity is the one secret, and the comedy keeps it light. |
+| Character bond | 3 | Wesley's episode, told in his own style | 2 | Armand R finds the main character unbearable from the start (RT, 23 July 2026); Jason T finds every character unbearable (RT, 23 May 2026). |
+| Emotional depth | 4 | Josh's flashbacks showing why he keeps everyone at a distance | 2 (reading, low confidence) | Reading, no present-day source: the flashbacks give Josh a wound, but the satire keeps most moments at arm's length. |
+| Weight | 3 | Principal Burr fattening children to eat them | 2 (reading, low confidence) | Reading, no present-day source: deaths and dangers are played mostly for comedy. |
+| Absorption | 4 | the whole season watched in one day | split: 4 (1 in 3) / 2 (2 in 3) (low confidence) | High: Comber calls the single season a perfect one-day binge (T3, 2025); Brandan s praises the premise and plot and finds it matches their humour (RT, 16 June 2025). Low: two Metacritic reviewers, counted but not cited because their reviews object mainly to the show's inclusiveness (see above): one gave up by the fourth episode (Metacritic, 17 June 2022), and one found only two episodes' worth of good story (Metacritic, 11 October 2023). |
+| Awe | 2 | the ruined, overgrown streets of Glendale | 2 (reading, low confidence) | Reading, no present-day source: the ruins are a playground for satire, not a sight to wonder at. |
+| Wish fulfilment | 4 | the teen tribes ruling Glendale without adults | 3 (reading, low confidence) | Reading, no present-day source: a world with no adults and no school rules is a teen fantasy, soured by monsters and gangs. |
+| Freedom (lived) | 4 | Josh crossing the ruins on his own quest for Sam | 3 (reading, low confidence) | Reading, no present-day source: Josh goes where he likes through a lawless city, hemmed in only by the tribes. |
+| Competence (lived) | 3 | Angelica's inventions with fire | 2 (reading, low confidence) | Reading, no present-day source: the heroes survive by luck and wit more than by skill they grow. |
+| Connectedness (lived) | 4 | Josh, Angelica and Wesley becoming a band of their own | 3 (reading, low confidence) | Reading, no present-day source: the three outsiders become a group, while Josh's flashbacks show him keeping others at a distance. |
+| Afterglow | 4 | the cliffhanger at the end of the season | 4 | Philip S wishes it had had a closing season (RT, 1 April 2026); malphaswave wants a season 2 (Metacritic, 29 July 2024). |
+| Talk value | 3 | the fourth-wall asides | 2 (low confidence) | Comber notes that even today hardly anyone has seen it or talks about it (T3, 2025). |
+
+**Splits.**
+
+Shares are counted only from unfiltered sources: the Metacritic user list and critics read on their own pages (Comber, Reckmann). The Rotten Tomatoes season page shows excerpts, a selection, so its audience reviews and Puc's critic review there are not counted in shares. TheMovieSearch R is neither cited nor counted.
+
+- Freshness today: a split may exist. Both unfiltered responses (Comber, Reckmann) find it fresh, so the whole goes to that camp at low confidence; Puc, seen only as an RT excerpt, finds it strained.
+- Absorption: of three unfiltered responses on being drawn in, one high (Comber) and two low (Metacritic, 17 June 2022 and 11 October 2023; counted, not cited, as both object mainly to the show's inclusiveness). On RT, Brandan s is high. Low confidence for the small base.
+
+**Anchors.**
+
+- Freshness today: 4, at Journey.
+- Character bond: 2, at Avatar. Both viewers who speak to the characters find them unbearable.
+
+**Techniques.** None tagged: no slug in `templates/techniques.md` clearly fits.
+
 ## Sources
 
 - [Daybreak (2019 TV series), Wikipedia](https://en.wikipedia.org/wiki/Daybreak_(2019_TV_series)) — creators, release, setting, biological warfare, Ghoulies, tribes, characters, Baron Triumph and Burr, Josh's flashback insight, the vaccine plot point, cancellation, Rotten Tomatoes and Metacritic scores and consensus
@@ -60,3 +119,7 @@ Children left to rule themselves once the adults are gone is an old premise, set
 - [Daybreak: graphic novel behind Netflix show returns, The Hollywood Reporter](https://www.hollywoodreporter.com/heat-vision/daybreak-graphic-novel-behind-netflix-show-returns-1251572) — Ralph's small part in the adaptation and the paper's 2013 date for the book
 - [Daybreak by Brian Ralph, Goodreads](https://www.goodreads.com/book/show/12032873) — the book's silent-observer viewpoint and the one-armed protector
 - [Brian Ralph, Wikipedia](https://en.wikipedia.org/wiki/Brian_Ralph) — the three Bodega volumes (2006–2008) and the 2011 collected edition
+- [Daybreak: Season 1, Rotten Tomatoes](https://www.rottentomatoes.com/tv/daybreak/s01) — critic review by Samantha Puc (The Beat, 10 July 2024); audience reviews by Brandan s (16 June 2025), Armand R (23 July 2026), Jason T (23 May 2026) and Philip S (1 April 2026)
+- [Daybreak user reviews, Metacritic](https://www.metacritic.com/tv/daybreak-2019/user-reviews/) — user reviews by malphaswave (29 July 2024)
+- [5 Netflix Shows That Should Have Had More Than One Season, by Nadia Reckmann (Game Rant, 21 December 2021)](https://gamerant.com/netflix-shows-deserved-more-one-season-daybreak-cursed/) — its take on zombies as unique, the fourth-wall breaks
+- [3 Netflix shows that should have done better than they did, by Brian Comber (T3, 27 October 2025)](https://www.t3.com/entertainment/streaming/3-netflix-shows-that-should-have-done-better-than-they-did) — a refreshing parody, a one-day binge, hardly anyone has seen it

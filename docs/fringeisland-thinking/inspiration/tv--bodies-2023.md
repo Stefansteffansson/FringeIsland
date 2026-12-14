@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "Eight-episode miniseries, premiered on Netflix on 19 October 2023 (Wikipedia); year 2023 confirmed. Adapts the Vertigo graphic novel Bodies (2014-2015) by Si Spencer, drawn by Dean Ormston, Tula Lotay, Meghan Hetrick and Phil Winslade; the comic's eras are 1890, 1940, 2014 and 2050 (Wikipedia, Bodies (comics)). Spencer died in 2021, before the series was made (Film Stories). Timeline type: a closed causal loop (the villain fathers his own line and so causes his own birth), broken at the end by a choice that erases him and the future he built. Reviewers compare it with Dark (Paste and others) and, for its recurring names and phrases, with Cloud Atlas (Irish Independent, as Wikipedia reports). Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-03
+checked: 2026-12-13
 sources:
   - https://en.wikipedia.org/wiki/Bodies_(2023_TV_series)
   - https://en.wikipedia.org/wiki/Bodies_(comics)
@@ -24,6 +24,26 @@ sources:
   - https://www.pastemagazine.com/tv/netflix/bodies-review
   - https://www.empireonline.com/tv/reviews/bodies/
   - https://www.denofgeek.com/tv/bodies-ending-explained-what-the-flip-was-going-on-with-elias-and-the-loop/
+  - https://www.metacritic.com/tv/bodies-2023/user-reviews/
+  - https://www.aol.com/articles/netflix-8-part-sci-fi-030412710.html
+confidence: medium
+experience:
+  freshness_today: {peak: 4, peak_at: "episode 1, the same body found in four years", whole: 3}
+  suspense: {peak: 4, peak_at: "the last episode, the bomb in 2023", whole: 3}
+  mystery: {peak: 4, peak_at: "the middle episodes, the four cases shown to be one", whole: split, split_high: 4, share_high: "4 in 7", split_low: 2, share_low: "3 in 7", divides: "whether the reveals tie the threads together or fall apart"}
+  character_bond: {peak: 4, peak_at: "1890, Hillinghead's secret life", whole: 3}
+  emotional_depth: {peak: 4, peak_at: "the last episode, the older Mannix's message to his teenage self", whole: 3}
+  weight: {peak: 4, peak_at: "the last episode, the bomb in 2023", whole: 3, confidence: low}
+  absorption: {peak: 4, peak_at: "the first episodes, the four investigations in parallel", whole: split, split_high: 4, share_high: "4 in 7", split_low: 2, share_low: "1 in 3", divides: "whether the series grips to the end or drags into tedium; Empire sits between"}
+  awe: {peak: 3, peak_at: "the late episodes, the loop through the Throat revealed", whole: 2, confidence: low}
+  wish_fulfilment: {peak: 2, peak_at: "1890, Hillinghead's secret life", whole: 1, basis: reading, confidence: low}
+  freedom: {mode: lived, peak: 4, peak_at: "the last episode, the teenage Mannix choosing not to set off the bomb", whole: 2, basis: reading, confidence: low}
+  competence: {mode: lived, peak: 3, peak_at: "Hasan working out how to reach the other detectives across time", whole: 3, basis: reading, confidence: low}
+  connectedness: {mode: lived, peak: 4, peak_at: "the late episodes, the four detectives working together across time", whole: 3, confidence: low}
+  afterglow: {peak: 3, peak_at: "the last episode", whole: 3}
+  talk_value: {peak: 3, peak_at: "the last episode, how the loop is closed", whole: 2}
+techniques: [alternating-strands-converge, self-met-across-time]
+experience_rated: 2026-12-13
 ---
 
 ## The idea
@@ -54,6 +74,38 @@ Reviewers measured its loop against the German time-travel series Dark (2017), a
 
 **My suggestion:** Drop the frame, a four-era police mystery around a cult leader and a bomb, and keep two strands. The first is the dark future as one person's unhealed wound made into a world: a society that promises love because its maker never had it, which is close to how Marath is Mara made into a place, and a good example of a dark future that is "evil at first sight but not at last sight". The second is the shape of the ending: an older self reaching back to a younger self, who then chooses differently by himself. Change two things for FringeIsland. The future self should not plead for one answer, since the Whisp never steers, and the dark future should be grown out of, not erased with the self that made it, since the transfer keeps what was learned. How time is travelled is open (Open W-10), and the personal reveal is open too (Open S-11), so neither strand settles how a FIM meets their future self. The four eras, the street and the "Know You Are Loved" cult are too recognisably this work's to borrow. Caveats: the series shows real-world racism, antisemitism and homophobia, a far-right rally and the Blitz, and stages a nuclear attack on a real city; any echo needs care, and FringeIsland names no real agency, country or war. The series is not in the research reports or the discovery file.
 
+## Experience
+
+**Confidence: medium.** The evidence is every user review on Metacritic's page for the series (21, October 2023 to November 2026), of which five hide their text behind a spoiler gate and one is empty, so fifteen were read (tuamera's in Portuguese); the October 2023 reviews by John Nugent in Empire (on four of eight episodes) and A. J. Black in Film Stories; and Giovana Gelhoren's recommendation in Collider (March 2026). Rotten Tomatoes' audience reviews load only by script and could not be read. The evidence is small and sharply divided: Metacritic's own user tally is 53% positive, 25% mixed and 22% negative. Wish fulfilment, freedom and competence rest on a reading and connectedness on one source; weight and awe keep a low flag although two sources are cited, because both speak to the setting or to puzzlement rather than to the dimension itself.
+
+**Wear.** Historical originality 3, freshness today 3 (whole): the frame of one corpse in four eras still strikes viewers as a new idea, while its parts read as familiar detective fare, so it has worn little because it was never far ahead.
+
+**Splits.** Mystery: 12 responses speak to whether the puzzle pays off; 7 find it does (lukaswild, SSR, M4t7theNinjaX, SandpitTurtle, Empire, Film Stories, Collider) and 5 find it falls apart or is complex for its own sake (fogartychile, joelgreenberg, hudsuckerproxy, silverado, eva3si0n). Absorption: 14 responses speak to whether it held them; 8 were held (SayreTX, Spikey, M4t7theNinjaX, SandpitTurtle, lukaswild, tuamera, Film Stories, Collider), 5 were bored or found it dragging (Deralac, silverado, joelgreenberg, hudsuckerproxy, katezoe), and Empire sits between.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 4 | episode 1, the same body found in four years | 3 | tuamera (Nov 2026, Portuguese) says the idea of one corpse joining four centuries grips from the first episode; Gelhoren (2026) counts it among Netflix's most experimental shows ([Metacritic](https://www.metacritic.com/tv/bodies-2023/user-reviews/); [Collider via AOL](https://www.aol.com/articles/netflix-8-part-sci-fi-030412710.html)); eva3si0n (Jun 2025) calls it a classic, sterile detective miniseries, and Nugent found the concept new but the staging familiar ([Empire](https://www.empireonline.com/tv/reviews/bodies/)). |
+| Suspense | 4 | the last episode, the bomb in 2023 | 3 | SayreTX (Dec 2023) says it keeps you hooked to the end, and Gelhoren (2026) says viewers stay "at the edge of their seats" ([Metacritic](https://www.metacritic.com/tv/bodies-2023/user-reviews/); [Collider via AOL](https://www.aol.com/articles/netflix-8-part-sci-fi-030412710.html)); joelgreenberg (Feb 2024) was intrigued for three episodes, then bored ([Metacritic](https://www.metacritic.com/tv/bodies-2023/user-reviews/)). |
+| Mystery | 4 | the middle episodes, the four cases shown to be one | split: 4 (4 in 7) / 2 (3 in 7) | lukaswild (Oct 2023) finds the twists deeply satisfying and SSR (Jan 2024) a complex, intelligent story; fogartychile (Feb 2024) says the last three episodes tie up nothing, and silverado (Dec 2024) calls it complex only for complexity's sake ([Metacritic](https://www.metacritic.com/tv/bodies-2023/user-reviews/)). Nugent thought the reveals just about worth waiting for ([Empire](https://www.empireonline.com/tv/reviews/bodies/)). |
+| Character bond | 4 | 1890, Hillinghead's secret life | 3 | Gelhoren (2026) values the detectives' personal lives as much as the case ([Collider via AOL](https://www.aol.com/articles/netflix-8-part-sci-fi-030412710.html)); lukaswild (Oct 2023) calls it superbly acted throughout; JustHonour (May 2024) praises the 2023 lead but finds the 2053 detective wooden, and SSR (Jan 2024) had trouble with how characters were drawn near the end ([Metacritic](https://www.metacritic.com/tv/bodies-2023/user-reviews/)). |
+| Emotional depth | 4 | the last episode, the older Mannix's message to his teenage self | 3 | lukaswild (Oct 2023) defends its serious tone given its themes of loss and identity; SayreTX (Dec 2023) says its exploration of love lands less well than its plot ([Metacritic](https://www.metacritic.com/tv/bodies-2023/user-reviews/)). |
+| Weight | 4 | the last episode, the bomb in 2023 | 3 | Black finds each era's prejudice (racism, antisemitism, homophobia) pointed, the 1941 scenes especially ([Film Stories](https://filmstories.co.uk/reviews/bodies-review-a-bold-time-hopping-netflix-tv-murder-mystery/)); Gelhoren (2026) reads the eras as showing how harmful hatred is ([Collider via AOL](https://www.aol.com/articles/netflix-8-part-sci-fi-030412710.html)). Both are about the setting more than felt consequence, hence the flag. |
+| Absorption | 4 | the first episodes, the four investigations in parallel | split: 4 (4 in 7) / 2 (1 in 3) | Spikey (Nov 2023) calls it an absorbing thriller, and Black says it kept the reviewer hooked to the end ([Metacritic](https://www.metacritic.com/tv/bodies-2023/user-reviews/); [Film Stories](https://filmstories.co.uk/reviews/bodies-review-a-bold-time-hopping-netflix-tv-murder-mystery/)); Deralac (Feb 2026) gave up, too bored by a two-hour story stretched to a series, and katezoe (Oct 2023) found it too long and all over the place ([Metacritic](https://www.metacritic.com/tv/bodies-2023/user-reviews/)). |
+| Awe | 3 | the late episodes, the loop through the Throat revealed | 2 | Gelhoren (2026) calls the whodunit mind-bending; SandpitTurtle (Oct 2023) enjoys it as a puzzle that scrambles the mind, inconsistencies and all ([Collider via AOL](https://www.aol.com/articles/netflix-8-part-sci-fi-030412710.html); [Metacritic](https://www.metacritic.com/tv/bodies-2023/user-reviews/)). Both speak to puzzlement more than to anything larger. |
+| Wish fulfilment | 2 | 1890, Hillinghead's secret life | 1 | Reading, no present-day source: every era is hostile to its detective and the future is a cult state, so the series offers no life to long for; the nearest is the private happiness Hillinghead must hide. |
+| Freedom (lived) | 4 | the last episode, the teenage Mannix choosing not to set off the bomb | 2 | Reading, no present-day source: the closed loop decides almost everything, and the one free act, the boy's refusal, comes only at the end. |
+| Competence (lived) | 3 | Hasan working out how to reach the other detectives across time | 3 | Reading, no present-day source: each detective gets better at the case as the clues pile up across the eras, and Hasan in 2023 learns to pass what she knows to the others, but none of them masters the loop itself. |
+| Connectedness (lived) | 4 | the late episodes, the four detectives working together across time | 3 | Gelhoren (2026) says the series is at heart about empathy and connection as the way to the truth ([Collider via AOL](https://www.aol.com/articles/netflix-8-part-sci-fi-030412710.html)). |
+| Afterglow | 3 | the last episode | 3 | M4t7theNinjaX (Nov 2023) hoped for more seasons; Gelhoren (2026) still recommends it over two years later as underappreciated ([Metacritic](https://www.metacritic.com/tv/bodies-2023/user-reviews/); [Collider via AOL](https://www.aol.com/articles/netflix-8-part-sci-fi-030412710.html)); katezoe (Oct 2023) called it a waste of time. |
+| Talk value | 3 | the last episode, how the loop is closed | 2 | SSR (Jan 2024) is surprised by its average scores and lukaswild (Oct 2023) argues with the critics ([Metacritic](https://www.metacritic.com/tv/bodies-2023/user-reviews/)); Gelhoren (2026) calls it underappreciated ([Collider via AOL](https://www.aol.com/articles/netflix-8-part-sci-fi-030412710.html)). The talk is about whether it is overlooked, not theories. |
+
+**Anchors.** Freshness set at Avatar (3): the frame still surprises, the telling does not. Suspense set at Narnia (3), not 11/22/63 (4): it holds many to the end, but a third lose interest. Talk value set at Avatar (2): little present-day discussion beyond calls that it is overlooked. Freedom set at Ant-Man (2): the loop rules the story until the final choice.
+
+**Techniques.**
+
+- `alternating-strands-converge` — four investigations in four eras are cut side by side, with split screens, until they turn out to be one case; it drives mystery and freshness.
+- `self-met-across-time` — the older Mannix, who built the dark future, records a plea that his teenage self hears and acts on; it drives the late emotional depth and talk value.
+
 ## Sources
 
 - [Bodies (2023 TV series), Wikipedia](https://en.wikipedia.org/wiki/Bodies_(2023_TV_series)) — creator, source, premiere date, the four years and the street, Rotten Tomatoes and Metacritic figures and the critics' consensus, the Irish Independent's comparison with Cloud Atlas
@@ -62,3 +114,7 @@ Reviewers measured its loop against the German time-travel series Dark (2017), a
 - [Bodies Review: Netflix Adaptation Fumbles an Intriguing Premise, Paste](https://www.pastemagazine.com/tv/netflix/bodies-review) — Akos Peterbencze's view of a dull adaptation that falls short of Dark, and Graham as its best part
 - [Bodies, Empire](https://www.empireonline.com/tv/reviews/bodies/) — the concept as tantalisingly original, praise for Graham, and the clichéd staging and familiar cult villains
 - [Bodies Ending Explained: What the Flip Was Going on with Elias and the Loop?, Den of Geek](https://www.denofgeek.com/tv/bodies-ending-explained-what-the-flip-was-going-on-with-elias-and-the-loop/) — Louisa Mellor's account of the ending: Mannix founding his own family line in 1890, his unloved childhood and the society he built, the message from his older self and the teenager's choice not to detonate the bomb
+- [Bodies (2023) user reviews — Metacritic](https://www.metacritic.com/tv/bodies-2023/user-reviews/) — all 21 user reviews (October 2023 to November 2026), fifteen readable; the experience evidence and split counts
+- [Netflix's 8-Part Sci-Fi Thriller Is One of the Best Shows on Any Streaming Platform, Collider, by Giovana Gelhoren (March 2026), via AOL](https://www.aol.com/articles/netflix-8-part-sci-fi-030412710.html) — a present-day recommendation: experimental, mind-bending, the detectives' personal lives, empathy and connection, edge-of-seat, underappreciated
+- [Bodies, Empire](https://www.empireonline.com/tv/reviews/bodies/) — for the experience block: John Nugent's review of four episodes, the reveals just about worth waiting for
+- [Bodies review | A bold, time-hopping Netflix TV murder mystery, Film Stories](https://filmstories.co.uk/reviews/bodies-review-a-bold-time-hopping-netflix-tv-murder-mystery/) — for the experience block: hooked to the end; the prejudice of each era, 1941 especially

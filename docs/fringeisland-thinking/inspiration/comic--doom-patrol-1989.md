@@ -26,6 +26,25 @@ sources:
   - https://www.barnesandnoble.com/blog/weird-queer-disabled-ugly-a-brief-history-of-doom-patrol
   - https://comicbook.com/comics/feature/37-years-ago-grant-morrison-revitalized-dcs-weirdest-team
   - https://www.goodreads.com/book/show/18850661
+  - https://www.goodreads.com/book/show/22355
+confidence: medium
+experience:
+  freshness_today: {peak: 5, peak_at: "Crazy Jane and the new team in the first arc", whole: 4}
+  suspense: {peak: 4, peak_at: "the last arc", whole: 3}
+  mystery: {peak: 4, peak_at: "the Scissormen cutting people out of reality", whole: 3}
+  character_bond: {peak: 5, peak_at: "Crazy Jane taking charge", whole: 4}
+  emotional_depth: {peak: 5, peak_at: "the last arc", whole: 4}
+  weight: {peak: 4, peak_at: "the Chief's betrayal exposed", whole: 3}
+  absorption: {peak: 5, peak_at: "the last arc", whole: 4}
+  awe: {peak: 5, peak_at: "the Scissormen's world beyond reality", whole: 4}
+  wish_fulfilment: {peak: 4, peak_at: "misfits finding a place in the team", whole: 3}
+  freedom: {mode: lived, peak: 4, peak_at: "the Chief's betrayal exposed", whole: 2, basis: reading, confidence: low}
+  competence: {mode: lived, peak: 3, peak_at: "Crazy Jane taking charge", whole: 2, confidence: low}
+  connectedness: {mode: lived, peak: 5, peak_at: "the team as a family of misfits", whole: 4}
+  afterglow: {peak: 5, peak_at: "the last arc", whole: 4}
+  talk_value: {peak: 4, peak_at: "Crazy Jane and the new team in the first arc", whole: 3, confidence: low}
+techniques: [misfits-made-family]
+experience_rated: 2026-12-13
 ---
 
 ## The idea
@@ -53,6 +72,48 @@ Morrison built on a 1963 team that Black Gate notes was strikingly like Marvel's
 
 **My suggestion:** Take the Underground as an image for authors of inner material made into a walkable place, with the dangerous figures in the lowest reach; FringeIsland already does this with Marath and the Shadow, so the comic is an illustration, not a new mechanic. Danny the Street is a fine example of a place that is itself a welcome, worth remembering when picturing Nalome's warmth, and Cliff's care for Jane is a model for friendship stories, with Open B-14 left open. The comic offers no truth for the backdrop: its inner city belongs to one person's illness, not to the cosmology. Everything else belongs only to the work: the superpowers, the Chief's betrayal, the Dada and Scissormen villains. The care points are serious. Crazy Jane rests on a real woman's account of dissociative identity disorder and of sexual abuse in childhood; Truddi Chase died in 2010, and her memoir should be read as her own story. Dissociative identity disorder is a real condition, and any FringeIsland echo must not present a person's parts as superpowers or as a spectacle. The characters are DC property and too recognisable to borrow.
 
+## Experience
+
+**Confidence: medium.** The present-day evidence is the Goodreads reviews from 2021 on shown on two book pages, read on 13 December 2026: the Omnibus (seven written reviews, February 2022 to November 2026, one in Icelandic) and the first collection, Crawling from the Wreckage (five, August 2021 to February 2025, one in Spanish), with one critic's retrospective (ComicBook.com, 2026). James DeSantis reviewed both, and counts once. The agency lines rest on one review or a reading.
+
+**Wear.** Historical originality 4, freshness today 4: the gap is narrow, because readers in 2025 and 2026 still meet it as something not done before, though the 2019 TV series now brings many of them to it already knowing the characters.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 5 | Crazy Jane and the new team in the first arc | 4 | Jesus Saldivia calls it unique and never done before (Goodreads, 26 November 2026); Sophia found the characters unlike stock heroes (Goodreads, 12 February 2025); A Serious Firefighter wanted weird and got it (Goodreads, 16 February 2025). David Harth notes it gave the team an intersex member in 1989 (ComicBook.com, 2026). |
+| Suspense | 4 | the last arc | 3 | Dylan found the first two thirds uneven, some issues gibberish, and the last third a deeply satisfying payoff (Goodreads, 2 October 2026); OmniBen found it often fell into confusion before an ending done achingly well (Goodreads, 30 January 2023). |
+| Mystery | 4 | the Scissormen cutting people out of reality | 3 | Harth describes the first arc's Scissormen, who cut people out of reality (ComicBook.com, 2026); Wes Benchoff found the villains' cut-up speech ominous at first, then stale (Goodreads, 21 August 2021). |
+| Character bond | 5 | Crazy Jane taking charge | 4 | Sophia picks Crazy Jane as favourite character (Goodreads, 12 February 2025); David Muir felt each character got a chance to shine (Goodreads, 16 June 2022); Jose LZ finds the characters far better drawn than in earlier runs (Goodreads, 7 June 2023, in Spanish); Harth ranks Jane among the team's greatest members (ComicBook.com, 2026). |
+| Emotional depth | 5 | the last arc | 4 | OmniBen says few comics have drawn such wistful sadness from them as its ending (Goodreads, 30 January 2023); Sam teared up (Goodreads, 19 August 2022); Sophia did not expect to be moved, and was (Goodreads, 12 February 2025). |
+| Weight | 4 | the Chief's betrayal exposed | 3 | Harth says the run is about trauma and its effect on the mind (ComicBook.com, 2026); Benchoff found the last issue of the first collection genuinely unsettling (Goodreads, 21 August 2021). The surreal arcs between keep consequences light. |
+| Absorption | 5 | the last arc | 4 | Sophia found no issue slow (Goodreads, 12 February 2025); Muir plunged into its weird world (Goodreads, 16 June 2022); Saldivia is carried away (Goodreads, 26 November 2026). Middle: Dylan, OmniBen and Benchoff were by turns gripped and lost. Low: DeSantis, after enjoying the first collection (Goodreads, 21 June 2022), closed the Omnibus as too weird (Goodreads, 10 November 2023); Óli Sóleyjarson found it too sour at times (Goodreads, 1 February 2022, in Icelandic). |
+| Awe | 5 | the Scissormen's world beyond reality | 4 | OmniBen finds the strange, absurd and astonishing blend at its best into near perfection, and Richard Case's art exquisite (Goodreads, 30 January 2023); Saldivia is overwhelmed by its invention (Goodreads, 26 November 2026). |
+| Wish fulfilment | 4 | misfits finding a place in the team | 3 | Sophia took from it that it is fine to be a little weird (Goodreads, 12 February 2025); Harth sees the members find love and acceptance among fellow freaks (ComicBook.com, 2026). |
+| Freedom (lived) | 4 | the Chief's betrayal exposed | 2 (reading, low confidence) | Reading, no present-day source: the heroes are shaped by accidents and by a leader who turns out to have caused them, and only near the end do they act free of him. |
+| Competence (lived) | 3 | Crazy Jane taking charge | 2 (low confidence) | Sophia notes Jane takes charge at times though she also needs help (Goodreads, 12 February 2025); the powers are burdens more than skills grown. |
+| Connectedness (lived) | 5 | the team as a family of misfits | 4 | Harth sees found family at the heart of the run (ComicBook.com, 2026); Muir wants more of the team working together (Goodreads, 16 June 2022); Sophia values people who sit outside the norm (Goodreads, 12 February 2025). |
+| Afterglow | 5 | the last arc | 4 | OmniBen was left wistful at its end (Goodreads, 30 January 2023); Dylan is glad they stayed to the end (Goodreads, 2 October 2026); Sophia felt it touch something inside (Goodreads, 12 February 2025). |
+| Talk value | 4 | Crazy Jane and the new team in the first arc | 3 (low confidence) | The evidence is thin and indirect: DeSantis and Sóleyjarson came to it from the TV series (Goodreads, 21 June 2022; 1 February 2022, in Icelandic), and Harth still finds it worth a 2026 anniversary piece (ComicBook.com, 2026). No present-day thread of readers discussing or theorising about the run was found. |
+
+**Anchors.**
+- Freshness today: set at Journey (4), below Severance (5).
+- Suspense: set at Narnia (3), below 11/22/63 (4); uneven until the last arc.
+- Mystery: set at Ico (3).
+- Character bond: set at Ico (4), below Up (5).
+- Emotional depth: set at Up (4), below After Life (5); moving at the end above all.
+- Weight: set at the Avatar film (3), below Up (4).
+- Absorption: set at Journey (4), below the Avatar film (5). Not a split: of ten present-day reviewers who speak to it, five are drawn in, three are by turns gripped and lost, and only two are kept out, short of a quarter.
+- Awe: set at Ico (4), below Journey (5).
+- Wish fulfilment: set at After Life (3), below Narnia (4).
+- Freedom (lived): set at Ant-Man (2).
+- Competence (lived): set at Up (2), below Narnia (3).
+- Connectedness (lived): set at Up (4).
+- Afterglow: set at Elite (4), below Up (5).
+- Talk value: set at Narnia (3), below Up (4).
+
+**Techniques.**
+- `misfits-made-family` — the team's outcasts find love and acceptance among one another (ComicBook.com, 2026), and readers value people who sit outside the norm (Goodreads, 12 February 2025); it drives connectedness and character bond.
+
 ## Sources
 
 - [Doom Patrol, Wikipedia](https://en.wikipedia.org/wiki/Doom_Patrol) — the 1963 team and its creators, Danny the Street among the team's bases, Morrison's start at #19 without the Comics Code, the rebuilt team and Crazy Jane's 64 personalities, the run's surreal turn and acclaim, the move into Vertigo, the Chief's secret in #57, the last issue (#63) and Pollack taking over
@@ -63,3 +124,6 @@ Morrison built on a 1963 team that Black Gate notes was strikingly like Marvel's
 - [Weird. Queer. Disabled. Ugly: A Brief History of Doom Patrol, Barnes & Noble (2019)](https://www.barnesandnoble.com/blog/weird-queer-disabled-ugly-a-brief-history-of-doom-patrol) — Danny the Street, the Scissormen and the Brotherhood of Dada, and the argument that the characters' troubles are real problems, not only metaphors
 - [37 Years Ago, Grant Morrison Revitalized DC's Weirdest Team, ComicBook.com (2026)](https://comicbook.com/comics/feature/37-years-ago-grant-morrison-revitalized-dcs-weirdest-team) — the book on its way out when Morrison took it, and the run counted among the medium's greats
 - [The Doom Patrol Omnibus, Goodreads](https://www.goodreads.com/book/show/18850661) — the reader rating (4.47 from 804 ratings) and a reader who thought the run went on too long
+- [The Doom Patrol Omnibus, Goodreads, reviews shown on the book page](https://www.goodreads.com/book/show/18850661) — read 13 December 2026: Óli Sóleyjarson (1 February 2022, in Icelandic), Sam (19 August 2022), OmniBen (30 January 2023), James DeSantis (10 November 2023), A Serious Firefighter (16 February 2025), Dylan (2 October 2026), Jesus Saldivia (26 November 2026)
+- [Doom Patrol, Vol. 1: Crawling from the Wreckage, Goodreads](https://www.goodreads.com/book/show/22355) — reviews shown on the book page, read 13 December 2026: Wes Benchoff (21 August 2021), David Muir (16 June 2022), James DeSantis (21 June 2022), Jose LZ (7 June 2023, in Spanish), Sophia (12 February 2025)
+- [David Harth, "37 Years Ago, Grant Morrison Revitalized DC's Weirdest Team" (ComicBook.com, 2026)](https://comicbook.com/comics/feature/37-years-ago-grant-morrison-revitalized-dcs-weirdest-team) — the Scissormen; Rebus in 1989; trauma and found family; Crazy Jane among the greatest members

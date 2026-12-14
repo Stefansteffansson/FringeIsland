@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: ""
 analysed: 2026-12-08
-checked: 2026-12-08
+checked: 2026-12-13
 sources:
   - https://en.wikipedia.org/wiki/Ultima_Online
   - https://www.technologyreview.com/2023/02/17/1068027/ultima-online-oldest-metaverse/
@@ -24,6 +24,26 @@ sources:
   - https://www.raphkoster.com/?p=46439
   - https://www.raphkoster.com/?p=1787
   - https://en.wikipedia.org/wiki/MUD1
+  - https://www.superjumpmagazine.com/ancient-worlds-part-2-ultima-online/
+  - https://pcgamer.com/ultima-online-is-grilling-chilling-and-still-thriving-all-these-years-later
+confidence: medium
+experience:
+  freshness_today: {peak: 4, peak_at: "placing your own house in the open world", whole: 2, confidence: low}
+  suspense: {peak: 4, peak_at: "the first trip beyond the town guards", whole: 2, confidence: low}
+  mystery: {peak: 2, peak_at: "setting out into the land with no goal", whole: 1, basis: reading, confidence: low}
+  character_bond: {peak: 3, peak_at: "a persona worn for years", whole: 2, confidence: low}
+  emotional_depth: {peak: 5, peak_at: "keeping up a home built with someone since lost", whole: 3, confidence: low}
+  weight: {peak: 5, peak_at: "losing everything on the first trip into the woods", whole: 4, confidence: low}
+  absorption: {peak: 5, peak_at: "living a trade in Britannia", whole: 4}
+  awe: {peak: 3, peak_at: "a whole society of players at work", whole: 2, basis: reading, confidence: low}
+  wish_fulfilment: {peak: 4, peak_at: "owning a castle of your own", whole: 3}
+  freedom: {mode: played, peak: 5, peak_at: "choosing any life in an open world with no goal", whole: 5}
+  competence: {mode: played, peak: 3, peak_at: "mastering a trade's skill", whole: 3, basis: reading, confidence: low}
+  connectedness: {mode: played, peak: 5, peak_at: "a friend from another continent dropping in", whole: 4}
+  afterglow: {peak: 5, peak_at: "a home holding two decades of memories", whole: 5}
+  talk_value: {peak: 4, peak_at: "the split into Trammel and Felucca", whole: 3}
+techniques: [start-with-nothing-no-ending, world-keeps-changes]
+experience_rated: 2026-12-13
 ---
 
 ## The idea
@@ -54,6 +74,46 @@ Shared online worlds were not new: text MUDs date from the first, *MUD1* (1978),
 
 **My suggestion:** Ultima Online's own idea, as distinct from what I0230 credits to EVE Online, is not one shared universe or a player-written history; it is a world you live in, where homes and goods persist without you, explained as many reflected copies rather than one. For the backdrop lab, separate what could be a truth from what belongs only to play. Candidate backdrop images, not truths in their own right: the two mirrored lands, which confirm the shape canon already has in Nalome and Marath rather than adding to it; and the collapsed ecology, a world that thins when people take and do not tend, which could colour how a wound in Nalome feels. One strand is near a truth, but it is the one I0230 already carries: what a FIM leaves in the worlds lasts after they go, as the old travellers' drips do; UO adds only that this can extend to what a FIM chooses to share, never to a private home. How far a FIM's acts change the shared world is not settled in the bible, so treat it as a proposal. The shard fiction is a lovely image but take it as image only: adopting copies of the worlds would add canon that clashes with the one Tree. Everything else belongs only to the game's play: skills, crafting, the gold economy, player killing and its reputation systems, guilds, Lord British and the *Ultima* lore. The source of the shared-world idea is the MUD tradition that began with *MUD1*, which the library does not hold. Caveats: Britannia, Lord British, Trammel and Felucca belong to a living, trademarked series, and the memorial homes are real players' grief, to be echoed in spirit and never retold.
 
+## Experience
+
+**Confidence: medium.** The present-day evidence is MIT Technology Review's 2023 history, which drew on current players; Gavin Annand's 2023 SUPERJUMP feature, which spoke to the developers, a chronicler of player stories and players on Discord; and a 2023 PC Gamer news piece on a community event. Player reviews of a subscription world this old are scarce. Most dimensions rest on one or two sources; mystery, awe and competence are rated from the game itself, and the launch-era history MIT Technology Review retells is background, not present-day response.
+
+**Wear.** Historical originality 4, freshness today 2: the gap is wide; the online world it helped define is now an ordinary genre, and SUPERJUMP finds its design decades behind current habits, though its housing in the open world still stands apart.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 4 | placing your own house in the open world | 2 (low confidence) | SUPERJUMP calls it a game from another era, with no tutorial worth the name, on a decades-old engine, but notes that its houses stand in the main world rather than a private area, unusually for the genre, and thinks open-ended games like Valheim have prepared today's players for it (SUPERJUMP, 2023). |
+| Suspense | 4 | the first trip beyond the town guards | 2 (low confidence) | MIT Technology Review's history of the launch years recounts newcomers robbed of everything on their first trip into the woods, which is background, not a present-day response; the present-day part is its note that critics still say the safe Trammel lands removed the peril that set the game apart (MIT Technology Review, 2023). |
+| Mystery | 2 | setting out into the land with no goal | 1 | Reading, no present-day source: the world holds no secret story to uncover; play is what players make of it. |
+| Character bond | 3 | a persona worn for years | 2 (low confidence) | SUPERJUMP notes that before social media a player's persona simply was their character, the only face others knew (SUPERJUMP, 2023). The game has no written characters to bond with. |
+| Emotional depth | 5 | keeping up a home built with someone since lost | 3 (low confidence) | MIT Technology Review met players who keep up houses they built with parents or friends who have since died, as a way to stay near them, and players who met their spouses there (MIT Technology Review, 2023). |
+| Weight | 5 | losing everything on the first trip into the woods | 4 (low confidence) | MIT Technology Review's history of the launch years records that what a character carried could be taken on death and that many newcomers quit after losing it all, which is background, not a present-day response (MIT Technology Review, 2023). The present-day support is SUPERJUMP, which finds that a house can stand for decades of work, which no payment would replace, so the developers cannot merge the shards (SUPERJUMP, 2023). |
+| Absorption | 5 | living a trade in Britannia | 4 | MIT Technology Review concludes that Britannia has become a real place to its people, who stay for the reasons people stay in real places (MIT Technology Review, 2023). SUPERJUMP finds the shards often quiet (SUPERJUMP, 2023). |
+| Awe | 3 | a whole society of players at work | 2 | Reading, no present-day source: the scale is in the society of bakers, smiths and politicians, not in spectacle; the art is from 1997. |
+| Wish fulfilment | 4 | owning a castle of your own | 3 | SUPERJUMP describes saving up to place a house or castle and staff it with hired shopkeepers, a goal many players live for (SUPERJUMP, 2023); current players tell MIT Technology Review the sense of identity is unmatched (MIT Technology Review, 2023). |
+| Freedom (played) | 5 | choosing any life in an open world with no goal | 5 | SUPERJUMP finds no quest givers and no set goal: the game hands over a few tools and leaves the rest to the player's own motives (SUPERJUMP, 2023); MIT Technology Review notes Garriott's design let players be good or evil (MIT Technology Review, 2023). |
+| Competence (played) | 3 | mastering a trade's skill | 3 | Reading, no present-day source: characters grow by skills used, not by levels, so ability builds slowly in a chosen craft or fight. |
+| Connectedness (played) | 5 | a friend from another continent dropping in | 4 | MIT Technology Review names relationships and shared memories as what keeps the community alive (MIT Technology Review, 2023); PC Gamer reports a busy official cookout and a player-run concert (PC Gamer, 2023). In SUPERJUMP, the chronicler of player stories calls the community welcoming, while one player says most of it shuts newcomers out (SUPERJUMP, 2023). |
+| Afterglow | 5 | a home holding two decades of memories | 5 | Players have kept houses for over twenty years (SUPERJUMP, 2023), and thousands of former players have moved to fan-run servers that recreate the early game (MIT Technology Review, 2023). |
+| Talk value | 4 | the split into Trammel and Felucca | 3 | MIT Technology Review says the split remains bitterly disputed (MIT Technology Review, 2023); SUPERJUMP points to two books of player stories (SUPERJUMP, 2023). |
+
+**Anchors.**
+- Freshness today: set at Elite (2), below Avatar (3); the form it helped found is ordinary now, but its open housing keeps a peak.
+- Mystery: set at Up (1); a reading, as nothing is held back.
+- Character bond: set at Avatar (2), above Elite (1); the bond is with one's own persona and with other players, not with characters.
+- Emotional depth: set at Narnia (3), below Up (4); the strongest feelings are real players' grief and love, rare and personal.
+- Weight: set at Up (4), below 11/22/63 (5); loss is real and lasting, but most of the time is spent in safer lands.
+- Absorption: set at Journey (4), below Avatar (5).
+- Freedom (played): set at Elite (5).
+- Competence (played): set in the empty step between Ico (2) and Elite (5); a reading.
+- Connectedness (played): set at Journey (4); the one dissenting voice on newcomers keeps it off a 5.
+- Afterglow: set at Up (5); players have stayed or returned for a quarter-century.
+- Talk value: set at Narnia (3), below Up (4); the talk lives among veterans.
+
+**Techniques.**
+- `start-with-nothing-no-ending` — the player gets a few basic tools and no goal, in a world that has never ended (SUPERJUMP, 2023), which drives freedom.
+- `world-keeps-changes` — what players build stays standing for others after they log off (MIT Technology Review, 2023), and some houses have stood for two decades (SUPERJUMP, 2023), which drives weight.
+
 ## Sources
 
 - [Ultima Online (Wikipedia)](https://en.wikipedia.org/wiki/Ultima_Online) — release in September 1997 by Origin Systems; Garriott's aim of a world for several thousand players; Koster as lead designer; precedents Habitat, Neverwinter Nights and Meridian 59; skills without classes, player housing, a craft-based player economy and unrestricted player killing; the ecology cut in beta; the Renaissance expansion of 2000 with Trammel and Felucca; reviews (GameSpot 4.9, PC Gamer 55%, Next Generation four stars); the Interactive Achievement Award, the first 100,000 players, the 2010 Hall of Fame and Time's 2012 list
@@ -62,3 +122,6 @@ Shared online worlds were not new: text MUDs date from the first, *MUD1* (1978),
 - [Did players destroy the UO ecology? (Raph Koster)](https://www.raphkoster.com/?p=46439) — the ecology collapsed because of a closed economy with a fixed resource pool and player hoarding
 - [MUD influence (Raph Koster)](https://www.raphkoster.com/?p=1787) — Ultima Online's core team came from MUDs; most online games described as "reskinned muds"
 - [MUD1 (Wikipedia)](https://en.wikipedia.org/wiki/MUD1) — the first MUD, by Roy Trubshaw and Richard Bartle at the University of Essex, released in 1978
+- [Welcome to the oldest part of the metaverse (MIT Technology Review, 2023)](https://www.technologyreview.com/2023/02/17/1068027/ultima-online-oldest-metaverse/) — experience block: newcomers robbed on their first trip out, the Trammel split still disputed, good or evil by design, current players' sense of identity, relationships as what keeps the community, homes kept for the dead, spouses met in play, Britannia as a real place, fan-run servers drawing thousands back
+- [Gavin Annand, "Ancient Worlds, Part 2: Ultima Online" (SUPERJUMP, 2023)](https://www.superjumpmagazine.com/ancient-worlds-part-2-ultima-online/) — experience block: a game from another era with no tutorial and no goal, freedom driven by the player's own motives, houses in the main world and decades of memories, quiet shards and an active community, welcoming and unwelcoming views of newcomers, persona as character, books of player stories, Valheim
+- [Ultima Online is grilling, chilling, and still thriving all these years later (PC Gamer, 2023)](https://pcgamer.com/ultima-online-is-grilling-chilling-and-still-thriving-all-these-years-later) — experience block: the official Summer Solstice cookout in July 2023 and a player-run concert, an active events community

@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "Adapted from Brian Selznick's illustrated book The Invention of Hugo Cabret (2007), named as the root and not in the library; the film is rated as a work in its own right. First shown at the New York Film Festival on 10 October 2011, released in the United States on 23 November 2011. Georges Méliès (1861-1938) and Jehanne d'Alcy were real people, and the film changes parts of their lives; see the caveat. Rotten Tomatoes' own page showed 93% of 230 reviews when read; Wikipedia records 93% of 232. The Guardian and New Yorker reviews could not be fetched (404). Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-03
+checked: 2026-12-14
 sources:
   - https://en.wikipedia.org/wiki/Hugo_(film)
   - https://www.rottentomatoes.com/m/hugo
@@ -24,6 +24,25 @@ sources:
   - https://www.hollywoodreporter.com/movies/movie-reviews/hugo-film-review-263315/
   - https://en.wikipedia.org/wiki/The_Invention_of_Hugo_Cabret
   - https://en.wikipedia.org/wiki/Georges_M%C3%A9li%C3%A8s
+  - https://www.metacritic.com/movie/hugo/user-reviews/
+confidence: medium
+experience:
+  freshness_today: {peak: 5, peak_at: "the automaton signs Méliès's name", whole: 4}
+  suspense: {peak: 4, peak_at: "Hugo hangs from the hands of the station clock", whole: split, split_high: 4, share_high: "1 in 3", split_low: 2, share_low: "2 in 3", divides: "whether the chase and the slow middle keep the pace up", confidence: low}
+  mystery: {peak: 4, peak_at: "the automaton begins to draw", whole: 3}
+  character_bond: {peak: 4, peak_at: "Méliès softens towards the children", whole: split, split_high: 4, share_high: "2 in 4", split_low: 2, share_low: "2 in 4", divides: "whether Hugo and the old man draw you in or the boy's secrecy and stiff dialogue keep you out"}
+  emotional_depth: {peak: 5, peak_at: "the gala screening of Méliès's recovered films", whole: 4}
+  weight: {peak: 4, peak_at: "Méliès tells how the war ended his studio", whole: 3, confidence: low}
+  absorption: {peak: 5, peak_at: "the opening flight through the station into the clock works", whole: split, split_high: 4, share_high: "3 in 6", split_low: 2, share_low: "3 in 6", divides: "whether the film's length and pace hold you or tire you"}
+  awe: {peak: 5, peak_at: "the flashback to Méliès's glass studio", whole: 4, confidence: low}
+  wish_fulfilment: {peak: 4, peak_at: "Hugo and Isabelle slip into the cinema", whole: 3, basis: reading, confidence: low}
+  freedom: {mode: lived, peak: 3, peak_at: "Hugo takes Isabelle to the film academy library", whole: 2, basis: reading, confidence: low}
+  competence: {mode: lived, peak: 4, peak_at: "the mended automaton starts to draw", whole: 3, confidence: low}
+  connectedness: {mode: lived, peak: 4, peak_at: "the party at Méliès's home, Hugo taken in", whole: 3, basis: reading, confidence: low}
+  afterglow: {peak: 4, peak_at: "the gala screening of Méliès's recovered films", whole: 3}
+  talk_value: {peak: 3, peak_at: "the turn from the boy's story to Méliès's", whole: 3}
+techniques: [message-from-the-dead, mattered-to-another]
+experience_rated: 2026-12-13
 ---
 
 ## The idea
@@ -54,6 +73,40 @@ The parts are borrowed, and openly: the story is Brian Selznick's, from The Inve
 
 **My suggestion:** Take the frame's skeleton, loosened from its history: a found machine that someone else built, a patient repair, a key carried by another person, and a message that is not the one the finder hoped for. That could shape how the finder's story is told in the backdrop, piece by piece, with the old device leading back to the people who made it and to why they stopped. Take it from Selznick's book (`novel--the-invention-of-hugo-cabret-2007`, named as the root, not in the library), which invented the boy, the key and the link to the automaton; the film adds the look of the station and the recreated studio. Leave the cinema history. Caveats: Georges Méliès and Jehanne d'Alcy were real people, and by Wikipedia's account the film leaves out his first wife, his children and his brother and moves his second marriage; nothing of his real life should be borrowed, and he should not be named. The book and the film are in copyright, and the drawing automaton with its heart-shaped key is the film's best-known image. The film is set in a real city between real wars, and FringeIsland's own fiction never names a real agency, country or war.
 
+## Experience
+
+**Confidence: medium.** Evidence is ten Metacritic user reviews posted from February 2022 to November 2026 (read newest first, all scores; two in Portuguese and one in Turkish; one left out as machine-written, and one by drqshadow, dated September 2024, left out because its text gives no sign of when it was written and that user's reviews of that month include reposted older blog text). Letterboxd and IMDb refuse fetches and the search budget was spent, so there is no present-day critic's retrospective, and wish fulfilment, freedom and connectedness are readings. Viewers agree on the look and the tribute to early cinema and part ways over pace and the boy at the centre.
+
+**Wear.** Historical originality 3, freshness today 4 (whole): no wear; viewers meeting it now are still surprised where the story turns, though one finds it derivative.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 5 | the automaton signs Méliès's name | 4 | Metacritic users 52Reviews (Nov 2026) calls it Scorsese doing something completely different, and MatePolcz (Jul 2025) watched it turn from an Oliver Twist story into an underdog tale and then a tale about cinema; NemethL (Feb 2022) finds it a mediocre imitation of Wes Anderson |
+| Suspense | 4 | Hugo hangs from the hands of the station clock | split: 4 (1 in 3) / 2 (2 in 3) (low confidence) | Metacritic user MatePolcz (Jul 2025) notes tense moments and good pacing; tuamera (Nov 2026, Portuguese) says the opening mystery loses force and the pace drags, and InsainReviewer (Mar 2022) was bored |
+| Mystery | 4 | the automaton begins to draw | 3 | Metacritic user 52Reviews (Nov 2026) enjoys the mystery and the clockwork; tuamera (Nov 2026, Portuguese) finds the first mystery fades, and InsainReviewer (Mar 2022) expected a film about the robot and got another |
+| Character bond | 4 | Méliès softens towards the children | split: 4 (2 in 4) / 2 (2 in 4) | Metacritic users MatePolcz (Jul 2025) names Kingsley a favourite and 52Reviews (Nov 2026) calls the young leads excellent; InsainReviewer (Mar 2022) was annoyed by the secretive boy, and Voodoo123 (Oct 2025) finds the dialogue stilted and Hugo a side figure in his own film |
+| Emotional depth | 5 | the gala screening of Méliès's recovered films | 4 | Metacritic users 52Reviews (Nov 2026) finds the tribute to Méliès genuinely moving and fmm (Nov 2025) was charmed; Voodoo123 (Oct 2025) feels the sad themes never quite pay off |
+| Weight | 4 | Méliès tells how the war ended his studio | 3 (low confidence) | Metacritic user Voodoo123 (Oct 2025) finds the film's morose themes never sit well enough with its fairy-tale style to land their full dramatic payoff; my reading, supported by that review: the losses (a dead father, an artist's ruin) are felt, but softened |
+| Absorption | 5 | the opening flight through the station into the clock works | split: 4 (3 in 6) / 2 (3 in 6) | Metacritic users fmm (Nov 2025) was transported, 52Reviews (Nov 2026) says the station feels alive, and MatePolcz (Jul 2025) finds the pacing good; NemethL (Feb 2022) finds it too long, InsainReviewer (Mar 2022) was bored, and tuamera (Nov 2026, Portuguese) found it more tiring than expected |
+| Awe | 5 | the flashback to Méliès's glass studio | 4 (low confidence) | Metacritic user 52Reviews (Nov 2026) finds the 3D adds to the magic of the pictures, the one response that speaks to wonder; MatePolcz (Jul 2025), who finds it gorgeous throughout, and AlanoSilvaPB (Feb 2023, Portuguese), who calls the craft a show of its own, give quality verdicts that count neither way |
+| Wish fulfilment | 4 | Hugo and Isabelle slip into the cinema | 3 (reading, low confidence) | Reading, no present-day source: a boy with a secret home inside the station clocks and a key to the magic of early cinema is a childhood wish, held back by his hunger and fear |
+| Freedom (lived) | 3 | Hugo takes Isabelle to the film academy library | 2 (reading, low confidence) | Reading, no present-day source: Hugo must hide, steal and run from the inspector, and his choices are made under the threat of the orphanage |
+| Competence (lived) | 4 | the mended automaton starts to draw | 3 (low confidence) | Metacritic user MatePolcz (Jul 2025) sees the film turn into an underdog success story; Hugo's skill with clocks and machines is what moves the plot |
+| Connectedness (lived) | 4 | the party at Méliès's home, Hugo taken in | 3 (reading, low confidence) | Reading, no present-day source: the orphan ends inside a family, taken in by the old man and his goddaughter, though the bond is built late |
+| Afterglow | 4 | the gala screening of Méliès's recovered films | 3 | Metacritic users MatePolcz (Jul 2025) thinks audiences underrate it, fmm (Nov 2025) could not believe it had passed them by, Voodoo123 (Oct 2025) calls it well worth a watch, and Dman91 (Jul 2024) holds it up as a model for family films |
+| Talk value | 3 | the turn from the boy's story to Méliès's | 3 | Metacritic users MatePolcz (Jul 2025) argues it is overrated by critics and underrated by audiences, NemethL (Feb 2022) calls it an imitation of Wes Anderson, and InsainReviewer (Mar 2022) offers a self-declared unpopular opinion against it |
+
+**Splits.** Suspense and absorption split along one line, pace. For absorption, of the six present-day reviews that speak to pace or immersion, three were held (fmm, 52Reviews, MatePolcz) and three were tired or bored (NemethL, InsainReviewer, tuamera); for suspense, only three speak to it (MatePolcz high; tuamera and InsainReviewer low), so that split carries low confidence. Character bond: of four reviews that speak to the characters, two are drawn in (MatePolcz, 52Reviews) and two kept out (InsainReviewer, Voodoo123). Shares count reviews, not star scores; the user score is 77% positive.
+
+**Anchors.** Awe: set with Ico (4), below Journey (5); the pictures astonish, but viewers speak of beauty more than of being made to rethink. Emotional depth: set with Up (4), below After Life (5); the tribute moves viewers, but no review speaks of being shaken. Afterglow: set with Narnia (3), below Elite (4); viewers recommend it warmly, but few say they return to it.
+
+**Techniques.**
+
+- `message-from-the-dead` — Hugo mends his dead father's automaton to receive a last message, and what it draws sends his search towards Méliès, which drives the film's emotional turn.
+- `mattered-to-another` — Méliès, sure his work is forgotten, learns from the children and the film scholar that his films mattered, which drives the closing gala's emotional depth.
+
+**Note.** A Metacritic user called famfacat was left out: their reviews read as machine-written. JJ2FAS4U (Dec 2021) gave only a score.
+
 ## Sources
 
 - [Hugo (film) — Wikipedia](https://en.wikipedia.org/wiki/Hugo_(film)) — the director, writer and source book; the plot; the first showing and release; the Metacritic score and awards; Joe Morgenstern's judgement and the complaints of length; the box-office loss; what the film changes in Méliès's life; the real automata behind the design
@@ -62,3 +115,4 @@ The parts are borrowed, and openly: the story is Brian Selznick's, from The Inve
 - ['Hugo': Film Review — The Hollywood Reporter](https://www.hollywoodreporter.com/movies/movie-reviews/hugo-film-review-263315/) — Todd McCarthy on film preservation, the 3D, and the line of orphan stories
 - [The Invention of Hugo Cabret — Wikipedia](https://en.wikipedia.org/wiki/The_Invention_of_Hugo_Cabret) — the book's date and author; Méliès's story and his automata as its starting point
 - [Georges Méliès — Wikipedia](https://en.wikipedia.org/wiki/Georges_M%C3%A9li%C3%A8s) — his dates; the loss of his films; the toy stand at the Gare Montparnasse; his rediscovery
+- [Hugo user reviews — Metacritic](https://www.metacritic.com/movie/hugo/user-reviews/) — present-day user reviews, February 2022 to November 2026 (tuamera, 52Reviews, MzK, fmm, Voodoo123, MatePolcz, Dman91, AlanoSilvaPB, InsainReviewer, NemethL); user score 77% positive

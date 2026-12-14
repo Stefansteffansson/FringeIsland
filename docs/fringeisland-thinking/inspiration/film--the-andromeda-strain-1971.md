@@ -16,13 +16,34 @@ status: new
 promoted_to: ""
 notes: "Released in the United States on 12 March 1971. Adapts Michael Crichton's novel The Andromeda Strain (1969); rated on the film's own reviews. A 2008 television miniseries adapts the same novel. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-03
+checked: 2026-12-13
 sources:
   - https://en.wikipedia.org/wiki/The_Andromeda_Strain_(film)
   - https://www.inverse.com/entertainment/the-andromeda-strain-55-year-anniversary
   - https://moriareviews.com/?p=1385
   - https://ultimateclassicrock.com/andromeda-strain-movie/
   - https://en.wikipedia.org/wiki/The_Quatermass_Xperiment
+  - https://www.metacritic.com/movie/the-andromeda-strain/user-reviews/
+  - https://150wordreviews.substack.com/p/150-word-review-andromeda-strain
+  - https://thedanmancan.blogspot.com/2025/06/the-andromeda-strain-1971-12.html
+confidence: medium
+experience:
+  freshness_today: {peak: 4, peak_at: "the dead streets of Piedmont", whole: 3}
+  suspense: {peak: 5, peak_at: "Hall's climb past the lasers to the bomb", whole: split, split_high: 4, share_high: "1 in 3", split_low: 2, share_low: "2 in 3", divides: "whether the slow procedure builds tension or drains it"}
+  mystery: {peak: 4, peak_at: "why the old man and the baby survived", whole: 3}
+  character_bond: {peak: 3, peak_at: "Leavitt's hidden seizure at the flashing screen", whole: 2}
+  emotional_depth: {peak: 3, peak_at: "the dead streets of Piedmont", whole: 2}
+  weight: {peak: 4, peak_at: "the dead streets of Piedmont", whole: 3, confidence: low}
+  absorption: {peak: 4, peak_at: "the descent through Wildfire's levels", whole: split, split_high: 4, share_high: "1 in 3", split_low: 2, share_low: "2 in 3", divides: "whether the long decontamination and lab hour holds you"}
+  awe: {peak: 4, peak_at: "the descent through Wildfire's levels", whole: 3}
+  wish_fulfilment: {peak: 2, peak_at: "the team cracks the organism's growth", whole: 2, basis: reading, confidence: low}
+  freedom: {mode: lived, peak: 3, peak_at: "Hall's climb past the lasers to the bomb", whole: 2, basis: reading, confidence: low}
+  competence: {mode: lived, peak: 4, peak_at: "Hall sees why the survivors lived", whole: 3, confidence: low}
+  connectedness: {mode: lived, peak: 2, peak_at: "the four scientists sealed in together", whole: 2, basis: reading, confidence: low}
+  afterglow: {peak: 4, peak_at: "the closing warning about the next organism", whole: 3}
+  talk_value: {peak: 4, peak_at: "the odd-man hypothesis and the key", whole: 3}
+techniques: [fixed-date-countdown, fiction-dressed-as-record]
+experience_rated: 2026-12-13
 ---
 
 ## The idea
@@ -53,6 +74,38 @@ Life from space had come back to Earth on screen before: in the British film The
 
 **My suggestion:** Take the film's atmosphere, not its plot, for the older mythology: the routine, sealing and secrecy of a facility while it still ran, a purpose hidden from those who worked there, and the dread that what the project reached for had reached back. The old project's facilities ran centuries ago and reached the worlds through lucid dreaming and out-of-body travel (§5.10), so leave Wildfire's 1960s technology and its microbiology behind. Take it from the film, whose realism reviewers credit; Crichton's novel carries the same premise. Do not fix what came through as an organism or a contagion: §5.10 keeps it unknown, and Open S-13 still has to decide which of the older mythology's facts are fixed points. Caveats: the story draws on real Cold War biological weapons research and real fears of epidemics, so treat that history with care (rule 7), never model the old project on a real programme, and name no real agency or country. Leave out the "odd-man hypothesis", which Sage points out rests on the dated idea that only single men stay calm in a crisis. The film is under copyright, and its satellite, Wildfire and blood-crystal death are too recognisable to borrow as they are.
 
+## Experience
+
+**Confidence: medium.** Evidence is Don Kaye's 2026 Inverse retrospective, Tyler Sage's 2021 Ultimate Classic Rock piece, John DeVore's 150 Word Reviews (May 2025), a rewatch on the blog The Dan Man Can (June 2025), and the three Metacritic user reviews posted since 2024 (the page has only about thirty in all). Letterboxd refuses fetches and search was capped, so the audience sample is small; wish fulfilment, freedom and connectedness are readings.
+
+**Wear.** Historical originality 4, freshness today 3 (whole): the outbreak procedural it began is now a familiar form, and present-day viewers find its pace and effects dated even when the fear still lands.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 4 | the dead streets of Piedmont | 3 | Inverse (Don Kaye, 2026) still finds an alien story fought with no ships or battles unusual; DeVore (2025) finds it timely; Sage (Ultimate Classic Rock, 2021) calls it deeply dated in its effects and split screen, and Metacritic user RatedRex (Jan 2025) an "extremely dated bore fest" |
+| Suspense | 5 | Hall's climb past the lasers to the bomb | split: 4 (1 in 3) / 2 (2 in 3) | Inverse (2026) calls it "one of the most suspenseful sci-fi outings" of its years, and The Dan Man Can (2025) finds the opening and the race against the clock tense; Metacritic users strangebrew123 (Oct 2026) and VicFerrari (Aug 2024) find little happening, and Sage (2021) a plot that moves slowly |
+| Mystery | 4 | why the old man and the baby survived | 3 | Inverse (2026) frames the film as a riddle: what killed the town and what kept two alive; Metacritic user RatedRex (Jan 2025) complains the questions are never answered |
+| Character bond | 3 | Leavitt's hidden seizure at the flashing screen | 2 | Inverse (2026) calls the scientists rather nondescript; DeVore (2025) watches them from a documentary distance, with Kate Reid the standout, as also for The Dan Man Can (2025) and Metacritic user strangebrew123 (Oct 2026) |
+| Emotional depth | 3 | the dead streets of Piedmont | 2 | DeVore (2025) praises Wise's "cold efficiency" and notes the heroes barely flinch; Inverse (2026) places the terror in the idea of an invisible organism rather than in the people |
+| Weight | 4 | the dead streets of Piedmont | 3 (low confidence) | Sage (2021) says the fear of a contagion appearing from nowhere still unsettles; the stakes are all life, but the dead town is met only as a scene of bodies |
+| Absorption | 4 | the descent through Wildfire's levels | split: 4 (1 in 3) / 2 (2 in 3) | The Dan Man Can (2025) was invested throughout on a second viewing, though the procedural middle hour may lose some; Metacritic users strangebrew123 (Oct 2026) and RatedRex (Jan 2025) found it boring |
+| Awe | 4 | the descent through Wildfire's levels | 3 | Inverse (2026) calls Wildfire a marvel of design and The Dan Man Can (2025) the retro-tech design gorgeous; Sage (2021) finds the effects kitschy now |
+| Wish fulfilment | 2 | the team cracks the organism's growth | 2 (reading, low confidence) | Reading, no present-day source: the pleasure on offer is watching cool experts work a problem, with nothing longed-for to live through |
+| Freedom (lived) | 3 | Hall's climb past the lasers to the bomb | 2 (reading, low confidence) | Reading, no present-day source: the scientists follow protocol inside a sealed building, and Hall's climb is the one stretch where a person, not the procedure, decides |
+| Competence (lived) | 4 | Hall sees why the survivors lived | 3 (low confidence) | Inverse (2026) frames the film as a race to identify and neutralise the microbe as it mutates; the team solves it by method, but the mutation ends the danger as much as they do |
+| Connectedness (lived) | 2 | the four scientists sealed in together | 2 (reading, low confidence) | Reading, no present-day source: the four are colleagues sealed together, cool to one another, with no bond the film dwells on |
+| Afterglow | 4 | the closing warning about the next organism | 3 | Sage (2021) says the film "remains absolutely contemporary" in its fears; DeVore (2025) finds it timely; strangebrew123 (Oct 2026) would watch it again, though not soon |
+| Talk value | 4 | the odd-man hypothesis and the key | 3 | Sage (2021) sets it beside real outbreaks up to the coronaviruses and singles out the odd-man hypothesis as a sign of how much has changed; DeVore (2025) finds its viruses and conspiracy theories timely; VicFerrari (Aug 2024) argues the anti-military theme is overstated |
+
+**Splits.** Suspense and absorption split along one line. Of the present-day responses that speak to pace or tension, two were held (Inverse, The Dan Man Can) and four were bored or found little happening (Sage, strangebrew123, RatedRex, VicFerrari): about one in three against two in three. What divides them is whether the long middle hour of procedure builds tension or drains it. The count is small, so the shares are rough.
+
+**Anchors.** Emotional depth: set with Ant-Man (2), above Elite (1); the dead town shocks, but the film keeps its people at a distance. Awe: set with Up (3), below Ico (4); the facility impresses, while the effects now look dated. Freshness today: set with Avatar (3); the form it founded is now common.
+
+**Techniques.**
+
+- `fixed-date-countdown` — The self-destruct counts down while Hall climbs the shaft, which gives the film its peak of suspense.
+- `fiction-dressed-as-record` — Kaye (Inverse, 2026) notes the opening disclaimer that presents the story as true, and the film is framed as testimony to a Senate committee, which feeds its sense of realism and its talk value.
+
 ## Sources
 
 - [The Andromeda Strain (film), Wikipedia](https://en.wikipedia.org/wiki/The_Andromeda_Strain_(film)) — credits, release date, plot (satellite, Piedmont, survivors, Wildfire, bomb and key, blood pH, mutation, laser climb, closing warning, Senate framing, Vandenberg), Rotten Tomatoes and Metacritic scores, Greenspun and Simon, Salyers, the 2008 miniseries
@@ -60,3 +113,8 @@ Life from space had come back to Earth on screen before: in the British film The
 - [The Andromeda Strain (1971), Moria](https://moriareviews.com/?p=1385) — routine of real science, characters kept blank with machines as the stars, the bomb as a dark irony of the safety procedures
 - [Tyler Sage, "50 Years Ago: 'The Andromeda Strain' Sounds Viral Danger Alert", Ultimate Classic Rock (2021)](https://ultimateclassicrock.com/andromeda-strain-movie/) — a new fear of world-ending contagion beside alien invasion and nuclear war, slow pace, dated effects and split screen, the odd-man hypothesis and its view of women and married people
 - [The Quatermass Xperiment, Wikipedia](https://en.wikipedia.org/wiki/The_Quatermass_Xperiment) — the 1955 precedent of a returning crewman turning into an alien organism
+- [Don Kaye, "One Michael Crichton Classic Created One Of The Best Alien Invasion Stories Ever", Inverse (12 March 2026)](https://www.inverse.com/entertainment/the-andromeda-strain-55-year-anniversary) — for the experience block: the riddle of the dead town, the nondescript scientists, the suspense, Wildfire's design, the race to neutralise the mutating microbe (experience: freshness, suspense, mystery, character bond, emotional depth, awe, competence, techniques)
+- [Tyler Sage, "50 Years Ago: 'The Andromeda Strain' Sounds Viral Danger Alert", Ultimate Classic Rock (12 March 2021)](https://ultimateclassicrock.com/andromeda-strain-movie/) — for the experience block: slow plot, kitschy effects, fears that remain contemporary, real outbreaks, the odd-man hypothesis (experience: freshness, suspense, weight, awe, afterglow, talk value)
+- [The Andromeda Strain user reviews (Metacritic, read 2026-12-13)](https://www.metacritic.com/movie/the-andromeda-strain/user-reviews/) — dated user reviews: strangebrew123 (9 Oct 2026), RatedRex (8 Jan 2025), VicFerrari (12 Aug 2024) (experience: freshness, suspense, mystery, character bond, absorption, afterglow, talk value)
+- [John DeVore, "150 Word Review: 'The Andromeda Strain' (1971)", 150 Word Reviews (28 May 2025)](https://150wordreviews.substack.com/p/150-word-review-andromeda-strain) — Wise's cold, documentary distance, Kate Reid as the standout, the subject as timely (experience: freshness, character bond, emotional depth, afterglow, talk value)
+- [The Andromeda Strain (1971), The Dan Man Can (blog, June 2025)](https://thedanmancan.blogspot.com/2025/06/the-andromeda-strain-1971-12.html) — a second viewing: tense opening and ending, a procedural middle hour that may lose viewers, Kate Reid, the production design (experience: suspense, character bond, absorption, awe)

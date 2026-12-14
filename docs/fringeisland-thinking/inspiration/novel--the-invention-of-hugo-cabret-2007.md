@@ -16,12 +16,30 @@ status: new
 promoted_to: ""
 notes: "Told largely in pictures (284 drawings across 533 pages); filed as a novel on the lead's ruling. Published by Scholastic Press on 30 January 2007. Root of film--hugo-2011 (I0150); the shared facts agree with the published film entry. Georges Méliès (1861-1938) and his wife Jehanne d'Alcy were real people; the book keeps the true outline of his decline and his years at a toy stand in the Gare Montparnasse but invents Isabelle, Hugo and the manner of his return to honour, which in life began in the same years he worked the stand, through a journalist's interview in 1924, a magazine that found him at the station in 1926, and a 1929 gala. Selznick's documented sources are that real history, Gaby Wood's book Edison's Eve and the fire-damaged Maillardet automaton at the Franklin Institute; they are recorded here rather than in roots, as history and models; the lead may judge whether the real Méliès story should be queued as an event. Goodreads score read on 2026-12-03 from the book's page. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-03
+checked: 2026-12-13
 sources:
   - https://en.wikipedia.org/wiki/The_Invention_of_Hugo_Cabret
   - https://en.wikipedia.org/wiki/Georges_M%C3%A9li%C3%A8s
   - https://afuse8production.slj.com/2012/05/30/top-100-childrens-novels-39-the-invention-of-hugo-cabret-by-brian-selznick/
   - https://www.goodreads.com/book/show/915651
+confidence: low
+experience:
+  freshness_today: {peak: 5, peak_at: "the opening sequence of drawings into the station", whole: 4}
+  suspense: {peak: 4, peak_at: "the automaton's first drawing", whole: 3}
+  mystery: {peak: 4, peak_at: "the automaton's drawing signed Georges Méliès", whole: 3}
+  character_bond: {peak: 4, peak_at: "Hugo alone in the walls of the station", whole: 3}
+  emotional_depth: {peak: 4, peak_at: "Méliès honoured at the gala", whole: 3}
+  weight: {peak: 4, peak_at: "Méliès telling how he burned his sets", whole: 3, basis: reading, confidence: low}
+  absorption: {peak: 5, peak_at: "the wordless picture sequences", whole: 4}
+  awe: {peak: 4, peak_at: "the stills from Méliès's films", whole: 3, confidence: low}
+  wish_fulfilment: {peak: 4, peak_at: "Hugo taken into Méliès's family", whole: 3, confidence: low}
+  freedom: {mode: lived, peak: 3, peak_at: "Hugo deciding to trust Isabelle", whole: 2, basis: reading, confidence: low}
+  competence: {mode: lived, peak: 4, peak_at: "the automaton working at last", whole: 3}
+  connectedness: {mode: lived, peak: 4, peak_at: "Hugo taken into Méliès's family", whole: 3}
+  afterglow: {peak: 5, peak_at: "the last chapter's reveal of who made the drawings", whole: 4}
+  talk_value: {peak: 4, peak_at: "the last chapter's reveal of who made the drawings", whole: 3, confidence: low}
+techniques: [pictures-carry-the-story]
+experience_rated: 2026-12-13
 ---
 
 ## The idea
@@ -50,9 +68,54 @@ Much of the story is borrowed from life: Wikipedia's page on Méliès records th
 
 **My suggestion:** Leave the frame, a real film-maker's rediscovery in a Paris station, and take two strands from the book rather than the film, since the book's mix of drawings and words shows how a mystery can be told largely without telling. The first is the rescued and rebuilt machine whose maker is unknown to its restorer, a picture that could enrich the finder's story and the sealed facility, provided the Gimbal stays an instrument and never becomes the voice. The second is the form itself: long wordless sequences that let the reader discover rather than be told, a model for breadcrumbs. The book's ending, where its own machine turns out to have made it, is a neat private reminder of authorship and needs no borrowing. The caveats: Georges Méliès and Jehanne d'Alcy were real people, the book changes their story, and nothing should borrow their names or lives; the automaton, the heart-shaped key and the moon drawing are Selznick's and well known through the film. The book sits beside `film--hugo-2011`, its adaptation. Neither the book nor Méliès appears in the research reports or the discovery file.
 
+## Experience
+
+**Confidence: low.** The present-day evidence is the dated reviews among the 30 shown on the Goodreads book page (its popular list, read 13 December 2026): Paul Weiss (26 October 2021), Andy Marr (7 April 2022), Savage Bookwolf (5 January 2023), Elene Figuer (19 February 2023, in Spanish), Karen (30 September 2023), Greta Samuelson (1 July 2024) and Miranda Reads (28 April 2026), and a note dated January 2024 inside Carolyn Marie's older review. That list is filtered towards liked reviews, so dissent shows but cannot be sized. LibraryThing's reviews load only by script and could not be read, Common Sense Media showed no user reviews, and no recent critic piece was found. Bookishrealm's review, shown as 20 June 2024, was left out because its permalink suggests it was first written years earlier. Weight and freedom rest on readings.
+
+**Wear.** Historical originality 3, freshness today 4: present-day readers still meet its mix of drawings, film stills and prose as something they have not seen, so the form has not worn.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 5 | the opening sequence of drawings into the station | 4 | Elene Figuer found the format, not the plot, its main draw, like almost watching a film (Goodreads, 19 February 2023, in Spanish); Karen found the book unlike others, part picture book with the words taking little room (Goodreads, 30 September 2023); Paul Weiss had never seen drawings carry a story so well (Goodreads, 26 October 2021). |
+| Suspense | 4 | the automaton's first drawing | 3 | Karen found the pages flew by (Goodreads, 30 September 2023). Against: Savage Bookwolf thinks readers who want action and tangled plots will not find it here (Goodreads, 5 January 2023). |
+| Mystery | 4 | the automaton's drawing signed Georges Méliès | 3 | Savage Bookwolf names the mystery of the machine as the main plot element (Goodreads, 5 January 2023); Miranda Reads notes the story's ethereal strangeness (Goodreads, 28 April 2026). |
+| Character bond | 4 | Hugo alone in the walls of the station | 3 | Karen follows a brave young orphan left alone (Goodreads, 30 September 2023); Savage Bookwolf notes the boy's cleverness and his sad life (Goodreads, 5 January 2023). |
+| Emotional depth | 4 | Méliès honoured at the gala | 3 | Karen found the telling haunting and beautiful, full of hope and purpose (Goodreads, 30 September 2023); Carolyn Marie's January 2024 note says the book means more than words can say (Goodreads, review of 4 January 2018). |
+| Weight | 4 | Méliès telling how he burned his sets | 3 (reading, low confidence) | Reading, no present-day source: a father's death in a fire and an old man's lost life's work weigh on the story, and both are eased by the end, as a children's book allows. |
+| Absorption | 5 | the wordless picture sequences | 4 | Karen felt carried back to Paris in 1931 (Goodreads, 30 September 2023); Miranda Reads says it must be read to be experienced (Goodreads, 28 April 2026); Elene Figuer had the sense of watching a film (Goodreads, 19 February 2023, in Spanish). |
+| Awe | 4 | the stills from Méliès's films | 3 (low confidence) | Miranda Reads values the old movie magic and the real stills from early films (Goodreads, 28 April 2026). |
+| Wish fulfilment | 4 | Hugo taken into Méliès's family | 3 (low confidence) | Karen reads it as a story of hope, dreams and purpose in which the boy and the old man change each other's lives (Goodreads, 30 September 2023). |
+| Freedom (lived) | 3 | Hugo deciding to trust Isabelle | 2 (reading, low confidence) | Reading, no present-day source: Hugo lives hidden and must keep the clocks running to stay unseen; his one real choice is to trust someone. |
+| Competence (lived) | 4 | the automaton working at last | 3 | Miranda Reads notes Hugo's knack for tinkering with clockwork (Goodreads, 28 April 2026); Paul Weiss admires a resourceful boy teaching himself to repair the machine (Goodreads, 26 October 2021). |
+| Connectedness (lived) | 4 | Hugo taken into Méliès's family | 3 | Karen sees Hugo, Isabelle and the toy-seller each find their purpose through one another (Goodreads, 30 September 2023); Miranda Reads frames the story around whether Hugo can trust someone outside himself (Goodreads, 28 April 2026). |
+| Afterglow | 5 | the last chapter's reveal of who made the drawings | 4 | Carolyn Marie's January 2024 note says the rereads are past counting and each return is a homecoming (Goodreads, review of 4 January 2018); Elene Figuer found the last chapter explained the drawings that had puzzled her (Goodreads, 19 February 2023, in Spanish). |
+| Talk value | 4 | the last chapter's reveal of who made the drawings | 3 (low confidence) | Elene Figuer hides that ending behind a spoiler warning (Goodreads, 19 February 2023, in Spanish); Savage Bookwolf recommends it as a way to teach history (Goodreads, 5 January 2023). No present-day discussion thread was found. |
+
+**Anchors.**
+- Freshness today: set at Journey (4), below Severance (5).
+- Suspense: set at Narnia (3), below 11/22/63 (4).
+- Mystery: set at Ico (3).
+- Character bond: set at Narnia (3), below Ico (4).
+- Emotional depth: set at Narnia (3), below Up (4).
+- Weight: set at the Avatar film (3), below Up (4).
+- Absorption: set at Journey (4), below the Avatar film (5).
+- Awe: set at Up (3), below Ico (4).
+- Wish fulfilment: set at After Life (3), below Narnia (4).
+- Freedom (lived): set at Ant-Man (2), below Narnia (3).
+- Competence (lived): set at Narnia (3), below The Matrix (5).
+- Connectedness (lived): set at Narnia (3), below Up (4).
+- Afterglow: set at Elite (4), below Up (5).
+- Talk value: set at Narnia (3), below Up (4).
+
+**Splits.** None claimed. Savage Bookwolf shows that some readers are kept at a distance, but the list read is filtered towards liked reviews, so the camps could not be sized.
+
+**Techniques.**
+- `pictures-carry-the-story` — long wordless sequences of drawings carry the plot between stretches of prose; Elene Figuer felt almost as if watching a film (Goodreads, 19 February 2023, in Spanish) and Karen found the shift between words and pictures seamless (Goodreads, 30 September 2023); it drives absorption and freshness today.
+
 ## Sources
 
 - [The Invention of Hugo Cabret (Wikipedia)](https://en.wikipedia.org/wiki/The_Invention_of_Hugo_Cabret) — publication, pictures and pages, Selznick's description of the form, plot, the sources of the automaton, reviews (New York Times, Publishers Weekly, Bulletin, Horn Book), the Caldecott Medal and National Book Award shortlist, sales and translations
 - [Georges Méliès (Wikipedia)](https://en.wikipedia.org/wiki/Georges_M%C3%A9li%C3%A8s) — his years at the Gare Montparnasse stand with Jehanne d'Alcy, his rediscovery from 1924 (an interview, Ciné-Journal finding him at the station in 1926) and the 1929 gala
 - [Top 100 Children's Novels #39 (Betsy Bird, A Fuse #8 Production, School Library Journal, 2012)](https://afuse8production.slj.com/2012/05/30/top-100-childrens-novels-39-the-invention-of-hugo-cabret-by-brian-selznick/) — the poll ranking, the book fitting no single category, a voter's comment
 - [The Invention of Hugo Cabret (Goodreads)](https://www.goodreads.com/book/show/915651) — reader rating and count
+- [The Invention of Hugo Cabret (Goodreads), reviews shown on the book page](https://www.goodreads.com/book/show/915651) — read 13 December 2026: Paul Weiss (26 October 2021), Andy Marr (7 April 2022), Savage Bookwolf (5 January 2023), Elene Figuer (19 February 2023, in Spanish), Karen (30 September 2023), Greta Samuelson (1 July 2024), Miranda Reads (28 April 2026), and Carolyn Marie's review of 4 January 2018 with its note marked January 2024

@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "Original title: 四畳半神話大系 (Yojōhan Shinwa Taikei, roughly 'Four-and-a-half-mat mythological chronicles'). First published December 2004 by Ohta Publishing; paperback 2008 by Kadokawa; English translation by Emily Balistrieri, HarperVia, December 2022. Root of tv--the-tatami-galaxy-2010. Queue hook corrected: the four lives do not end in the same small room. By Wikipedia's summary each ends at the same bridge, with the same swarm of moths; he lives in the same small room in all of them, and only the last life shuts him into endless copies of it. A sequel, The Tatami Time Machine Blues, followed in 2020. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-03
+checked: 2026-12-13
 sources:
   - https://en.wikipedia.org/wiki/The_Tatami_Galaxy
   - https://www.publishersweekly.com/9780063158443
@@ -25,6 +25,26 @@ sources:
   - https://japaneselit.net/2026/03/21/the-tatami-galaxy/
   - https://www.goodreads.com/book/show/6136573
   - https://en.wikipedia.org/wiki/Sliding_Doors
+  - https://mangabookshelf.com/category/tatami-galaxy/
+  - https://apa.si.edu/bookdragon/the-tatami-galaxy-by-tomihiko-morimi-translated-by-emily-balistrieri-in-booklist/
+confidence: medium
+experience:
+  freshness_today: {peak: 4, peak_at: "the fourth part, the endless run of rooms", whole: 3}
+  suspense: {peak: 3, peak_at: "the eighty days in the rooms", whole: 2}
+  mystery: {peak: 4, peak_at: "the fourth part, where the earlier lives' pieces fit together", whole: 3}
+  character_bond: {peak: 4, peak_at: "Ozu and the loose band of friends", whole: 3}
+  emotional_depth: {peak: 3, peak_at: "coming out of the rooms and missing his friends", whole: 2}
+  weight: {peak: 3, peak_at: "the endless rooms, the cost of living inside his head", whole: 2}
+  absorption: {peak: 4, peak_at: "the walks through Kyoto's streets and the tatami room", whole: 3}
+  awe: {peak: 4, peak_at: "the endless run of rooms", whole: 2, confidence: low}
+  wish_fulfilment: {peak: 4, peak_at: "the fireworks fired across the river at a rival club", whole: 3}
+  freedom: {mode: lived, peak: 3, peak_at: "leaving the endless rooms", whole: 2}
+  competence: {mode: lived, peak: 3, peak_at: "the fourth part's change of outlook", whole: 2}
+  connectedness: {mode: lived, peak: 4, peak_at: "coming out of the rooms and missing his friends", whole: 3}
+  afterglow: {peak: 4, peak_at: "the ending", whole: 3}
+  talk_value: {peak: 4, peak_at: "the passages repeated word for word", whole: 3}
+techniques: [world-resists-change, friction-as-intimacy, parallel-lives-same-words]
+experience_rated: 2026-12-13
 ---
 
 ## The idea
@@ -55,6 +75,37 @@ The what-if story of one life split by one choice was well known by 2004: the fi
 
 **My suggestion:** Take the method and leave the frame; that is why the relevance is 3 and not 4. What this entry adds to the one on the series (`tv--the-tatami-galaxy-2010`) is the novel's way of telling. The series winds a clock back and lets a narrator race through nine lives. The novel sets four lives next to each other, repeats the same words in changed surroundings, and trusts the reader to notice. For FringeIsland that is a way to let a FIM find Mara's voice themselves across several tries: change the setting, keep the sentence, and never point at it. Take the room of rooms as an idea for the comfort zone among the zones, not as a picture. Change two things, as the entry on the series already says: let each try keep what was learned, and do not make the person the butt of the joke. Leave out the book's fatalism; in FringeIsland the choice is real. Caveats: the novel is in copyright and in print in English, and the four-and-a-half-mat room, Ozu, the moths on the bridge and the fortune teller are too recognisable to copy. Its humour about a lonely, stuck young man should not be borrowed for real distress. The parallel-lives premise has older film relatives (*Blind Chance*, *Sliding Doors*) that the library does not hold; no source read names any of them as Morimi's source, so no root is given. The novel does not appear in the research reports or the discovery file.
 
+## Experience
+
+**Confidence: medium.** The evidence is six present-day critics' and bloggers' reviews of the 2022 English translation, from 2022 to 2026: Publishers Weekly, Booklist (reposted by BookDragon), Sean Gaffney at Manga Bookshelf, Gianni Washington in the Chicago Review of Books, Tom Wilmot at All the Anime, and Contemporary Japanese Literature. No reader reviews could be read: Goodreads returned empty pages for both the Japanese and the English entries, StoryGraph refused the fetch and NetGalley needs a login. Most lines rest on two or three of these reviews; awe rests on one.
+
+**Wear.** Historical originality 3, freshness today 3 (whole): no gap; readers meeting it now still find the side-by-side lives unusual, though some tire of the method.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 4 | the fourth part, the endless run of rooms | 3 | Wilmot (All the Anime, 2023) calls the structure unorthodox; Contemporary Japanese Literature (2026) enjoyed the romp through parallel worlds and the energy of the translation; Gaffney (Manga Bookshelf, 2022) says the fourth chapter "goes all in on being uncanny" after two thirds that read like an ordinary novel. Washington (Chicago Review of Books, 2023) wearied of the verbatim repeats. |
+| Suspense | 3 | the eighty days in the rooms | 2 | Publishers Weekly (2022) finds comfort, not tension, in the hero's repeated routine; Washington (Chicago Review of Books, 2023) stresses that little changes from one life to the next; Gaffney (Manga Bookshelf, 2022) found the first three parts close to a normal novel. |
+| Mystery | 4 | the fourth part, where the earlier lives' pieces fit together | 3 | Wilmot (All the Anime, 2023) says Morimi leaves puzzle pieces and trusts readers to solve them by the end, sending them back to earlier chapters; Washington (Chicago Review of Books, 2023) notes how each part adds facts about the others until a fuller world appears. |
+| Character bond | 4 | Ozu and the loose band of friends | 3 | Wilmot (All the Anime, 2023) finds the whiny narrator "incorrigibly human" and the time spent with the side characters a joy; Gaffney (Manga Bookshelf, 2022) found the narrator irritating by design and everyone else great; Contemporary Japanese Literature (2026) enjoys Ozu as a slimy charmer. |
+| Emotional depth | 3 | coming out of the rooms and missing his friends | 2 | Wilmot (All the Anime, 2023) senses a sadness under the side characters' antics; Publishers Weekly (2022) and Contemporary Japanese Literature (2026) read the book as light, silly and sweet. |
+| Weight | 3 | the endless rooms, the cost of living inside his head | 2 | Gaffney (Manga Bookshelf, 2022) reads the last chapter as a warning about what a mind sealed off in its own thoughts can cost; Washington (Chicago Review of Books, 2023) takes real lessons about self-imposed limits from it; to Publishers Weekly (2022) it is as slight and sweet as a sponge cake. |
+| Absorption | 4 | the walks through Kyoto's streets and the tatami room | 3 | Gaffney (Manga Bookshelf, 2022) says Morimi makes places into characters and the book works best when the prose and setting wash over the reader; Contemporary Japanese Literature (2026) calls it a preserved time capsule of student life; Washington (Chicago Review of Books, 2023) found the repeated passages tiring. |
+| Awe | 4 | the endless run of rooms | 2 (low confidence) | Gaffney (Manga Bookshelf, 2022 and 2023) finds the last part eerie and, a year on, remembers its final quarter as the book's largest in scope; no other review speaks of awe, and the others treat the book as comedy. |
+| Wish fulfilment | 4 | the fireworks fired across the river at a rival club | 3 | Contemporary Japanese Literature (2026) reads it as a fond picture of carefree student days of cheap food, drink and pranks; Publishers Weekly (2022) finds comfort in its familiar routine. The narrator's own longed-for campus life never comes. |
+| Freedom (lived) | 3 | leaving the endless rooms | 2 | Washington (Chicago Review of Books, 2023) reads the repeated events as fate that happens whatever he decides; Gaffney (Manga Bookshelf, 2022) takes from it that choices matter less than we think; Contemporary Japanese Literature (2026) notes he never escapes his bond to Ozu. |
+| Competence (lived) | 3 | the fourth part's change of outlook | 2 | Washington (Chicago Review of Books, 2023) sees him learn that a better life is still open, though not the one he imagined; Gaffney (Manga Bookshelf, 2022) can only hope he has gained some perspective by the end. |
+| Connectedness (lived) | 4 | coming out of the rooms and missing his friends | 3 | Contemporary Japanese Literature (2026) argues that he never really wants to lose Ozu, since an ideal campus life without friends is worth little; Wilmot (All the Anime, 2023) finds a real kinship with Ozu and a loose friend group; Gaffney (Manga Bookshelf, 2022) praises Akashi's patience with him. |
+| Afterglow | 4 | the ending | 3 | Washington (Chicago Review of Books, 2023) draws from it a simple, lasting recipe for change at any age; Contemporary Japanese Literature (2026), written by a university professor, keeps returning from the book to how worn out today's students are. Gaffney (Manga Bookshelf, 2023) came back for the follow-up and recommends the anime too. |
+| Talk value | 4 | the passages repeated word for word | 3 | The method divides critics: Washington (Chicago Review of Books, 2023) finds the repeats tiresome, while Wilmot (All the Anime, 2023) says the final act justifies them; Booklist (2022, via BookDragon) and Wilmot both frame the book through the anime it inspired. |
+
+**Anchors.** Suspense 2 sits with Klara: critics find comfort in the repetition, not tension. Character bond 3 sits with Narnia: the side cast is loved but the narrator grates. Connectedness 3 sits with Narnia, below Up (4): the friendship with Ozu is the book's quiet heart, but it is seen late. Awe whole 2 sits with Klara; only the last part reaches beyond comedy.
+
+**Techniques.**
+
+- `world-resists-change` — Whichever club he joins, the same people, events and disappointments find him, which Washington reads as fate; it drives the comedy and the sense that choice changes little.
+- `friction-as-intimacy` — The narrator blames Ozu for everything in every life, yet Wilmot and Contemporary Japanese Literature find a real kinship beneath the abuse; this drives the character bond.
+- `parallel-lives-same-words` — The four lives are set side by side with whole passages repeated word for word, which Wilmot says sends readers back to compare chapters and Washington finds tiring; it drives mystery and talk value and costs some readers absorption.
+
 ## Sources
 
 - [The Tatami Galaxy (Wikipedia)](https://en.wikipedia.org/wiki/The_Tatami_Galaxy) — the novel's four timelines and their clubs; the recurring characters and the fortune teller; the endless rooms and the eighty days in the last timeline; each timeline ending on the bridge with the moths; publication in December 2004 and 2008; the 2020 sequel; the 2023 PEN Translation Prize nomination
@@ -64,3 +115,9 @@ The what-if story of one life split by one choice was well known by 2004: the fi
 - [The Tatami Galaxy (Contemporary Japanese Literature, 2026)](https://japaneselit.net/2026/03/21/the-tatami-galaxy/) — four versions of the narrator's story with the same characters; the tie to Ozu that he never breaks; the "rose-colored" campus life
 - [四畳半神話大系 (Goodreads)](https://www.goodreads.com/book/show/6136573) — reader score of 3.49 from 5,947 ratings, read on 2026-12-03; first publication date
 - [Sliding Doors (Wikipedia)](https://en.wikipedia.org/wiki/Sliding_Doors) — the 1998 film of two lives from one moment, and its comparison to Blind Chance (1987)
+- [Publishers Weekly, 2022](https://www.publishersweekly.com/9780063158443) — experience: comfort in repetition, lightness (suspense, emotional depth, weight, wish fulfilment)
+- [Gianni Washington, Chicago Review of Books, 2023](https://chireviewofbooks.com/2023/02/20/multiversal-revelations-in-the-tatami-galaxy/) — experience: fate over choice, the fuller world built part by part, the tiring repeats, the lessons drawn (several dimensions)
+- [Tom Wilmot, All the Anime, 2023](https://blog.alltheanime.com/books-tatami-galaxy/) — experience: unorthodox structure, puzzle pieces and flipping back, the human narrator, the side characters, kinship with Ozu, the anime frame
+- [Contemporary Japanese Literature, 2026](https://japaneselit.net/2026/03/21/the-tatami-galaxy/) — experience: the energetic translation, nostalgia for student life, the bond with Ozu, today's students
+- [Sean Gaffney, The Tatami Galaxy (Manga Bookshelf, 2022-12-19) and The Tatami Time Machine Blues (2023-11-09), on the series page](https://mangabookshelf.com/category/tatami-galaxy/) — experience: the eerie fourth chapter, places as characters, the irritating narrator, choices mattering less, the scope of the last quarter
+- [Booklist review, 2022, reposted by BookDragon (Smithsonian APA Center)](https://apa.si.edu/bookdragon/the-tatami-galaxy-by-tomihiko-morimi-translated-by-emily-balistrieri-in-booklist/) — experience: the repeated openings, the room as escape and prison, readers coming from the anime

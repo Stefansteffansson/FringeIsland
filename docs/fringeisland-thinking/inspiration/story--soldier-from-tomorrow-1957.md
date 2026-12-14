@@ -16,13 +16,32 @@ status: new
 promoted_to: ""
 notes: "First published in Fantastic Universe, October 1957. The sources differ on the first title: Wikipedia and the MPorcius Fiction Log give Soldier from Tomorrow, while John Scoleri writes that the magazine's editor ran it as Soldier of the Future; the entry uses the title the Library queued. Later reprinted as Soldier, in Ellison's collection From the Land of Fear (1967) and in Asimov and Greenberg's The Great SF Stories 19. Ellison loosely adapted it as the Outer Limits episode Soldier (1964). Not a root of The Terminator (lead and checker-3, 2026-12-03): Ellison's suit ended in a settlement and a credit, not a documented source. Few reviews of the story itself exist; the reception below rests on two named reviewers. Not in the research reports or the discovery file."
 analysed: 2026-12-08
-checked: 2026-12-08
+checked: 2026-12-14
 sources:
   - https://en.wikipedia.org/wiki/Soldier_from_Tomorrow
   - https://en.wikipedia.org/wiki/Soldier_(The_Outer_Limits)
   - https://mporcius.blogspot.com/2024/09/harlan-ellison-life-hutch-battle.html
   - https://wearecontrollingtransmission.blogspot.com/2011/02/spotlight-on-soldier.html
   - https://en.wikipedia.org/wiki/War_Veteran
+  - https://www.goodreads.com/book/show/18336303.Soldier
+confidence: low
+experience:
+  freshness_today: {peak: 3, peak_at: "the opening battle of the far-future war", whole: 2}
+  suspense: {peak: 3, peak_at: "Qarlo's arrival on the subway platform, fighting civilians", whole: 2, basis: reading, confidence: low}
+  mystery: {peak: 4, peak_at: "the philologist's closing thought that the war must still come", whole: 3, confidence: low}
+  character_bond: {peak: 3, peak_at: "Qarlo learning to talk with the philologist", whole: 2, basis: reading, confidence: low}
+  emotional_depth: {peak: 3, peak_at: "the philologist's closing thought that the war must still come", whole: 2, basis: reading, confidence: low}
+  weight: {peak: 4, peak_at: "the philologist's closing thought that the war must still come", whole: 3}
+  absorption: {peak: 4, peak_at: "the opening battle of the far-future war", whole: 3}
+  awe: {peak: 3, peak_at: "the opening battle of the far-future war", whole: 2, confidence: low}
+  wish_fulfilment: {peak: 2, peak_at: "the world signing petitions against war", whole: 1, basis: reading, confidence: low}
+  freedom: {mode: lived, peak: 2, peak_at: "Qarlo sent out to lecture", whole: 1, basis: reading, confidence: low}
+  competence: {mode: lived, peak: 3, peak_at: "the opening battle of the far-future war", whole: 2, basis: reading, confidence: low}
+  connectedness: {mode: lived, peak: 3, peak_at: "Qarlo learning to talk with the philologist", whole: 2, basis: reading, confidence: low}
+  afterglow: {peak: 4, peak_at: "the philologist's closing thought that the war must still come", whole: 3}
+  talk_value: {peak: 4, peak_at: "the philologist's closing thought that the war must still come", whole: 3}
+techniques: []
+experience_rated: 2026-12-14
 ---
 
 ## The idea
@@ -50,6 +69,33 @@ A visitor carrying news of a lost future war was already in print: in Philip K. 
 
 **My suggestion:** Take one strand at most, and take it as a contrast: a messenger from a dark future whose warning cannot save anyone, because he brings news instead of a way of seeing. It could help sharpen, for the backdrop, why the Whisp reaches back with wisdom and not content, but it adds no new backdrop truth; the fixed future, the lecture tour and the far-future war belong only to the work. The Terminator link is a matter between real people, Ellison, James Cameron and the film's companies, and was settled with a credit, not ruled on; don't present the story as that film's source. The story's name for the enemy alliance is an ethnic slur, so nothing of its war should be carried over.
 
+## Experience
+
+**Confidence: low.** The block rates the 1957 story, not the 1964 Outer Limits episode. Present-day evidence is the Goodreads page for the single story (ID 18336303), whose ten reviews all fit on one unfiltered page; six were first posted in 2021 or later and speak to the story: Wayne A. (2021), Muhammad Gibran Alfaro (2022), Aleksandr Mikheev (2024), Kristoph Kosicki (2024), Tinky (2024) and JD Wallen (2026). Chad Schimke's 2021 review only gives a line of plot and a link to a 2018 blog post, so it is not counted; David's (2017) and John's (2020) are outside the window. I also count one 2024 blog review of the story, which is not cited here because the same post demeans real peoples elsewhere. Most reviews are a line or two, and almost all of them turn to The Terminator. LiveLib (Russian reviews) refused the connection and Fantlab's page would not load. Seven lines are readings, so most dimensions are thin.
+
+**Wear.** Historical originality 3, freshness today 2 (whole): a one-step gap; readers find the concept still sells it but call it dated and outshone by the films it is said to have fed.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 3 | the opening battle of the far-future war | 2 | Wayne A. finds it a bit dated, carried by its concept (2021-08-21); JD Wallen says it pales beside the films it allegedly influenced (2026-04-07); Aleksandr Mikheev finds a great idea left undeveloped (2024-01-18); Muhammad Gibran Alfaro alone finds it speaks to current geopolitics (2022-03-02) |
+| Suspense | 3 | Qarlo's arrival on the subway platform, fighting civilians | 2 (low confidence) | Reading, no present-day source: after the arrival the story settles into language lessons and a lecture tour, and the pull is what the soldier means, not what happens next |
+| Mystery | 4 | the philologist's closing thought that the war must still come | 3 (low confidence) | Kristoph Kosicki is left to wonder whether fate can be altered at all (2024-02-05) |
+| Character bond | 3 | Qarlo learning to talk with the philologist | 2 (low confidence) | Reading, no present-day source: Qarlo is drawn from outside as a man made for war, and the story keeps more interest in his message than in him |
+| Emotional depth | 3 | the philologist's closing thought that the war must still come | 2 (low confidence) | Reading, no present-day source: the close is bleak rather than moving, given as one man's quiet thought |
+| Weight | 4 | the philologist's closing thought that the war must still come | 3 | Kristoph Kosicki weighs the soldier's testimony against the chance that fate cannot be changed (2024-02-05); Muhammad Gibran Alfaro hears current affairs in it (2022-03-02) |
+| Absorption | 4 | the opening battle of the far-future war | 3 | a 2024 blog reader finds the opening scene of future war vivid; JD Wallen calls it a quick read with an interesting concept (2026-04-07); Muhammad Gibran Alfaro enjoys its futuristic look (2022-03-02) |
+| Awe | 3 | the opening battle of the far-future war | 2 (low confidence) | Muhammad Gibran Alfaro calls its future technology and look awesome (2022-03-02); a 2024 blog reader notes the energy weapons and psychic powers of the opening war |
+| Wish fulfilment | 2 | the world signing petitions against war | 1 (low confidence) | Reading, no present-day source: the hope that the warning ends war is offered and then taken back in the last lines |
+| Freedom (lived) | 2 | Qarlo sent out to lecture | 1 (low confidence) | Reading, no present-day source: Qarlo was bred for war, is held and taught by others, and is sent where they choose |
+| Competence (lived) | 3 | the opening battle of the far-future war | 2 (low confidence) | Reading, no present-day source: Qarlo is skilled only at his war, and in the present he cannot even explain his own weapons |
+| Connectedness (lived) | 3 | Qarlo learning to talk with the philologist | 2 (low confidence) | Reading, no present-day source: the patient teaching by Sims and Soames is his only bond, and it ends in the philologist's private doubt |
+| Afterglow | 4 | the philologist's closing thought that the war must still come | 3 | Wayne A. finds it still a pretty good story nearly sixty years on (2021-08-21); Kristoph Kosicki is left wondering about fate (2024-02-05); JD Wallen files it as a quick read better told on film (2026-04-07); Aleksandr Mikheev finds the idea unfulfilled (2024-01-18) |
+| Talk value | 4 | the philologist's closing thought that the war must still come | 3 | Five of the six present-day readers raise a point, mostly in a line: Kristoph Kosicki, Wayne A., Aleksandr Mikheev and JD Wallen each weigh its link to The Terminator, Kristoph Kosicki through the ending's question of fate; Tinky asks why the enemy is given the name it is (2024-07-10) |
+
+**Anchors.** Freshness today: set at Elite's 2, below Avatar's 3; readers call it dated and outshone. Mystery: set at Ico's 3, above The Matrix's 2; one reader is left with the closing question of fate. Weight: set at Avatar's 3, below Up's 4; two readers feel the question it raises without being shaken by it, and none sits higher or lower. Absorption: set at Narnia's 3, below Journey's 4; a vivid opening, then a quick read. Afterglow: set at Narnia's 3, below Elite's 4; the four readers form a gradient, not two camps (one left wondering, one finding it still good, two finding it slight), so most sit near 3. Awe: set at Klara's 2, below Up's 3; the two readers who speak to it enjoy the far-future war's weapons and look, and neither speaks of being made to rethink anything. Talk value: set at Narnia's 3, below Up's 4; most present-day readers raise a point, but in one-line remarks, mostly about its link to a later film, and only Kristoph Kosicki talks about the story itself (its ending's question of fate).
+
+**Techniques.** None from the list fits well. The closing turn, where a warning from the future seems to change the world and its messenger's existence proves it will not, runs against `future-shown-as-warning`, and stays in the prose.
+
 ## Sources
 
 - [Soldier from Tomorrow, Wikipedia](https://en.wikipedia.org/wiki/Soldier_from_Tomorrow) — first publication, Qarlo's conditioning, Sims and Soames, the lecture tour, the enemy's name, the Hulk #286 adaptation and Marvel's settlement, the Terminator settlement
@@ -57,3 +103,4 @@ A visitor carrying news of a lost future war was already in print: in Philip K. 
 - [Harlan Ellison: "Life Hutch," ... and "Soldier", MPorcius Fiction Log](https://mporcius.blogspot.com/2024/09/harlan-ellison-life-hutch-battle.html) — the plot in detail (the platform, the useless tactics, the petitions and laws, the fatalistic close), the verdict, the reprint in The Great SF Stories 19
 - [Spotlight on "Soldier", We Are Controlling Transmission (John Scoleri)](https://wearecontrollingtransmission.blogspot.com/2011/02/spotlight-on-soldier.html) — the magazine title Soldier of the Future, the subway arrival, the speaking tour, the verdict on the story against the teleplay
 - [War Veteran, Wikipedia](https://en.wikipedia.org/wiki/War_Veteran) — Philip K. Dick's 1955 story of a supposed veteran of a lost future war
+- [Soldier, Goodreads (the single story)](https://www.goodreads.com/book/show/18336303.Soldier) — all ten reviews on one unfiltered page; present-day reviews cited by name and first-posted date: Wayne A. (2021-08-21), Muhammad Gibran Alfaro (2022-03-02), Aleksandr Mikheev (2024-01-18), Kristoph Kosicki (2024-02-05), Tinky (2024-07-10), JD Wallen (2026-04-07)

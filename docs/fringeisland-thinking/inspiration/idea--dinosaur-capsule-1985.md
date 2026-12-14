@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "A science essay, not fiction (ISFDB files it as an essay; the lead set kind idea on 2026-12-08). The Jurassic Park novel's entry (I0268) lists it in roots as story--dinosaur-capsule-1985 and calls it a story."
 analysed: 2026-12-08
-checked: 2026-12-08
+checked: 2026-12-14
 sources:
   - https://iknowdino.com/procompsognathus-episode-185/
   - https://www.isfdb.org/cgi-bin/title.cgi?1300192=
@@ -26,6 +26,32 @@ sources:
   - https://sciencefriday.com/articles/the-paleobiologist-who-inspired-the-science-in-jurassic-park/
   - https://en.wikipedia.org/wiki/George_Poinar_Jr.
   - https://www.scientificamerican.com/blog/guest-blog/jurassic-park-and-the-race-for-ancient-dna/
+  - https://www.goodreads.com/book/show/57615528
+  - https://inquisitivebiologist.com/2023/10/05/book-review-ancient-dna-the-making-of-a-celebrity-science/
+  - https://www.forskningsetikk.no/en/resources/the-research-ethics-magazine/2022-2/growing-up-in-the-spotlight
+  - https://news.ycombinator.com/item?id=33247445
+  - https://news.ycombinator.com/item?id=34614302
+  - https://news.ycombinator.com/item?id=39368693
+  - https://news.ycombinator.com/item?id=50284986
+confidence: low
+experience:
+  freshness_today: {peak: 4, peak_at: "Crichton's 1983 visit to Poinar and the amber idea's way into Jurassic Park", whole: 4, confidence: low}
+  suspense: {peak: 3, peak_at: "the race to pull DNA from amber insects in the early 1990s", whole: 2, basis: reading, confidence: low}
+  mystery: {peak: 4, peak_at: "the amber DNA claims and the failed attempts to repeat them", whole: 4, confidence: low}
+  character_bond: {peak: 3, peak_at: "the researchers' rivalries in their own words", whole: 2, basis: reading, confidence: low}
+  emotional_depth: {peak: 2, peak_at: "the rivalries and bitterness between labs", whole: 1, basis: reading, confidence: low}
+  weight: {peak: 3, peak_at: "Jurassic Park tying the field to bringing back extinct animals", whole: 3, confidence: low}
+  absorption: {peak: 3, peak_at: "the early chapters on the amber race and the media", whole: 2, basis: reading, confidence: low}
+  awe: {peak: 3, peak_at: "DNA read from remains tens of thousands of years old", whole: 2, basis: reading, confidence: low}
+  wish_fulfilment: {peak: 3, peak_at: "Pellegrino's recipe for bringing back the dinosaur", whole: 2, basis: reading, confidence: low}
+  freedom: {mode: lived, peak: 3, peak_at: "researchers choosing between media attention and slower, careful work", whole: 2, basis: reading, confidence: low}
+  competence: {mode: lived, peak: 4, peak_at: "PCR turning a few strands of DNA into a billion copies", whole: 3, basis: reading, confidence: low}
+  connectedness: {mode: lived, peak: 3, peak_at: "rival labs competing over the same samples", whole: 2, basis: reading, confidence: low}
+  afterglow: {peak: 4, peak_at: "the amber idea taken up by Jurassic Park", whole: 4}
+  talk_value: {peak: 3, peak_at: "the amber idea taken up by Jurassic Park", whole: 3}
+techniques: []
+experience_rated: 2026-12-14
+experienced_through: "Elizabeth D. Jones's book Ancient DNA: The Making of a Celebrity Science (Yale, 2022), whose history of the field opens with the amber idea and follows it into Jurassic Park"
 ---
 
 ## The idea
@@ -54,6 +80,40 @@ The essay was not alone. The science historian Elizabeth Jones traces ancient-DN
 
 **My suggestion:** Drop the frame and keep one strand: a sealed capsule that holds an old record intact until someone can read it, and that is read partly through the reader's own time. That strand could serve the backdrop, as a proposal, for how FIMs come on the fragments of the old project and the record of why it went dark; the rest (insects, dinosaurs, cloning) belongs only to the essay and to Jurassic Park. Take the strand from the essay itself rather than from the novel, which made it one of the most recognisable images in popular culture. Caveats: the science of DNA surviving in amber for millions of years was later cast in doubt; who first had the idea is disputed between Poinar and Pellegrino, and both are living people, so FringeIsland should credit neither with more than the sources say; the SFE notes that a later nonfiction book by Pellegrino drew controversy over the reliability of its sources, a further reason to keep to what others document; and the essay itself is hard to find, so its content here rests on a secondary account.
 
+## Experience
+
+**Confidence: low.** The essay itself is hard to find and has no present-day readers to count, and the best-known telling of the idea, Jurassic Park, already has its own records (the novel and the film). The block is therefore rated through the best-known telling that has none and is still read: Elizabeth Jones's history of ancient DNA (Yale, 2022), which starts the field's story with the amber idea, follows it through the race to pull DNA from amber insects, and shows how Jurassic Park tied the field to bringing back extinct animals. Only responses that speak to the amber idea and its path were counted; responses on the book's other matter (the labs' rivalries, its readability, sampling ethics, the journals) are context. Of the book's critics, two speak to the idea: the Inquisitive Biologist (5 Oct 2023) and Research Ethics Magazine (Forskningsetikk, issue 2, 2022). All six reviews on the book's Goodreads page (served 14 Dec 2026, every one dated 2022 to 2024) were read, but none speaks to the idea except Wendelle's, which only lists it as the first landmark. Ross writes as a researcher from the field's second generation. Nothing I could see shows that the book interviews, thanks or features Ross: the acknowledgements were not reachable, and the interviews are anonymised. Ross is not treated as an interested party, but the review speaks to the book's readability and portraits, not to the amber idea, so it is not counted. Four dated Hacker News comments (2022 to 2026) that respond to the amber idea itself, met through Jurassic Park, were found through the site's public search API (two requests of at most 50 hits: "amber" with "dinosaur DNA", and "mosquito" with "amber", since 2021); they are counted where they speak to the idea, not to the film. A Nature review (2022) could not be read (the PDF came back unreadable). The record's web search (14 Dec 2026) looked for present-day reviews of Jones's book, and it found the two critics and the Goodreads page. A second search, for responses to the amber-DNA idea itself, was refused because the team's budget was spent, and by the lead's ruling none more is needed. Most narrative and agency lines rest on a reading. Care: Pellegrino, Poinar, Jones and the researchers in the book are living people, and the book draws on interviews with them; the block rates how readers meet the book, not the people.
+
+**Wear.** Historical originality 4, freshness today 4: no gap; readers of Jones's history still meet the amber idea's path into Jurassic Park as something they did not know.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 4 | Crichton's 1983 visit to Poinar and the amber idea's way into Jurassic Park | 4 (low confidence) | The Inquisitive Biologist (5 Oct 2023) points out that few will know Crichton visited Poinar in 1983 and built the resurrection plot from early research. |
+| Suspense | 3 | the race to pull DNA from amber insects in the early 1990s | 2 (reading, low confidence) | Reading, no present-day source: a history whose outcome, the amber claims failing and the field surviving, is known from the start. |
+| Mystery | 4 | the amber DNA claims and the failed attempts to repeat them | 4 (low confidence) | erulabs (Hacker News, 1 Feb 2023) has wondered for ages whether DNA could last in amber at all, and asks whether amber would preserve it even a day longer. |
+| Character bond | 3 | the researchers' rivalries in their own words | 2 (reading, low confidence) | Reading, no present-day source on the idea: the people of the amber race appear through anonymised interviews, vivid as rivals but not followed as characters. |
+| Emotional depth | 2 | the rivalries and bitterness between labs | 1 (reading, low confidence) | Reading, no present-day source: the feelings shown are the researchers' own, reported in interviews; nothing is set up to move the reader. |
+| Weight | 3 | Jurassic Park tying the field to bringing back extinct animals | 3 (low confidence) | Research Ethics Magazine (2022) says the franchise oversold ancient DNA in every particular and raised the field's dependence on press attention to an absurd level, bringing money and pressure with it. |
+| Absorption | 3 | the early chapters on the amber race and the media | 2 (reading, low confidence) | Reading, no present-day source on the idea: the amber race is told in a scholarly history built on interviews and archives, an account to follow rather than a story to enter. |
+| Awe | 3 | DNA read from remains tens of thousands of years old | 2 (reading, low confidence) | Reading, no present-day source: the book's subject reaches into deep time, but its focus is on how scientists and the press behaved. |
+| Wish fulfilment | 3 | Pellegrino's recipe for bringing back the dinosaur | 2 (reading, low confidence) | Reading, no present-day source: the dream of resurrection is the book's starting point, but the book shows it failing and turns to the field's reality. |
+| Freedom (lived) | 3 | researchers choosing between media attention and slower, careful work | 2 (reading, low confidence) | Reading, no present-day source: the researchers are shown driven by funding, journals and press attention more than by free choice. |
+| Competence (lived) | 4 | PCR turning a few strands of DNA into a billion copies | 3 (reading, low confidence) | Reading, no present-day source: the field grows able across the book, from failed amber claims to the Neanderthal genome, but the book weighs the field's methods more than it celebrates them. |
+| Connectedness (lived) | 3 | rival labs competing over the same samples | 2 (reading, low confidence) | Reading, no present-day source: the researchers are bound to each other mainly as rivals, and the interviews are anonymous. |
+| Afterglow | 4 | the amber idea taken up by Jurassic Park | 4 | The idea has stayed with people for decades: erulabs (2023) has been curious about it "for ages"; byoung2 (Hacker News, 29 Oct 2026) recalls it unprompted as a picture of taking the easiest material rather than the best. |
+| Talk value | 3 | the amber idea taken up by Jurassic Park | 3 | Of four comments, one asks a real question about it (erulabs, 2023) and three use it as a shared joke or metaphor: cloning T. rex from a mosquito's blood with a glowing gene added (bregma, 14 Feb 2024), a dinosaur theme park as the next Crichton plot to come true (buscoquadnary, 18 Oct 2022), and byoung2 (2026) on LLM training data. |
+
+**Splits.** None. Too few responses per dimension to count camps.
+
+**Anchors.**
+- Freshness today: set at Journey (4), below Severance (5); one critic finds the idea's path into Jurassic Park little known; low confidence.
+- Mystery: set at 4, between Ico (3) and Severance (5); one reader still wonders whether amber can keep DNA at all; low confidence.
+- Weight: set at Avatar (3), below Up (4); the one response describes real consequences for a field (money, pressure, credibility), while what is at stake is careers and a discipline's standing, not anyone's life: the response's own content sits in the middle.
+- Afterglow: set at Elite (4), below Up (5); readers return to the idea as a reference decades on, but no one says it haunts them.
+- Talk value: set at Narnia (3), below Up (4); counted: one genuine question against three passing jokes or metaphors, so it is referenced more than argued.
+
+**Techniques.** None from the list fits a history of this kind.
+
 ## Sources
 
 - [I Know Dino Podcast, episode 185 show notes and transcript](https://iknowdino.com/procompsognathus-episode-185/) — summary of Elizabeth Jones's history of ancient DNA: the 1985 essay, the amber fly from New Jersey, the gut contents, gaps filled from living animals, the "three more decades" guess, and many people thinking along the same lines at the time
@@ -64,3 +124,10 @@ The essay was not alone. The science historian Elizabeth Jones traces ancient-DN
 - [The Paleobiologist Who Inspired the Science in Jurassic Park, Science Friday](https://sciencefriday.com/articles/the-paleobiologist-who-inspired-the-science-in-jurassic-park/) — Crichton took the idea from Poinar's work; the 1982 study found nuclei and mitochondria in a fly in amber
 - [George Poinar Jr., Wikipedia](https://en.wikipedia.org/wiki/George_Poinar_Jr.) — Poinar known for popularising DNA from amber insects; the weevil claim
 - [Jurassic Park and the race for ancient DNA, Scientific American](https://www.scientificamerican.com/blog/guest-blog/jurassic-park-and-the-race-for-ancient-dna/) — Lindahl's doubt that DNA survives so long; the 1993 weevil paper
+- [Ancient DNA: The Making of a Celebrity Science (Goodreads)](https://www.goodreads.com/book/show/57615528) — all six reader reviews, 2022 to 2024, read as context (only Wendelle, 18 Oct 2023, names the amber idea, as the field's first landmark)
+- [Hacker News comment by buscoquadnary (18 Oct 2022)](https://news.ycombinator.com/item?id=33247445) — a dinosaur theme park from mosquito DNA as the next Crichton plot to come true
+- [Hacker News comment by erulabs (1 Feb 2023)](https://news.ycombinator.com/item?id=34614302) — long curious whether amber could preserve DNA at all; quoted once
+- [Hacker News comment by bregma (14 Feb 2024)](https://news.ycombinator.com/item?id=39368693) — cloning T. rex from a mosquito in amber, with a glowing gene added
+- [Hacker News comment by byoung2 (29 Oct 2026)](https://news.ycombinator.com/item?id=50284986) — the amber mosquito recalled as a picture of the easiest DNA rather than the best
+- [Book review – Ancient DNA: The Making of a Celebrity Science (The Inquisitive Biologist, 5 Oct 2023)](https://inquisitivebiologist.com/2023/10/05/book-review-ancient-dna-the-making-of-a-celebrity-science/) — engaging, candid insights into rivalries; few will know of Crichton's 1983 visit to Poinar; Jurassic Park as a recurring subplot (the reviewer notes the publisher sent a review copy)
+- [Growing up in the spotlight (Research Ethics Magazine, Forskningsetikk, issue 2, 2022)](https://www.forskningsetikk.no/en/resources/the-research-ethics-magazine/2022-2/growing-up-in-the-spotlight) — the first seven chapters engagingly written, the last three repetitive; the legitimacy debates of chapter 6; Jurassic Park overselling the field

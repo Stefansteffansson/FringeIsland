@@ -16,13 +16,35 @@ status: new
 promoted_to: ""
 notes: "Set out in Les rites de passage (1909; English translation, The Rites of Passage, University of Chicago Press, 1960). Root of idea--heros-journey (I0080): Campbell took his three-part shape from it. The entry also covers Victor Turner's later work on the middle phase (liminality, communitas, the liminoid), since that is how the idea is mostly used today. In the research reports the word 'liminal' appears only at second hand: research--worlds--portal-fantasy.md gives Farah Mendlesohn's liminal mode of fantasy and a glossary line, and the discovery file's candidate D-12 puts a Mist on the threshold. Van Gennep and Turner themselves are not in the reports; this entry adds the three-phase scheme they come from."
 analysed: 2026-12-03
-checked: 2026-12-03
+checked: 2026-12-13
 sources:
   - https://en.wikipedia.org/wiki/Rite_of_passage
   - https://en.wikipedia.org/wiki/Liminality
   - https://en.wikipedia.org/wiki/Arnold_van_Gennep
   - https://www.newworldencyclopedia.org/entry/Arnold_van_Gennep
   - https://en.wikipedia.org/wiki/Communitas
+  - https://www.goodreads.com/book/show/692503
+  - https://www.theatlantic.com/culture/archive/2022/11/liminal-space-internet-aesthetic/671945/
+  - https://en.wikipedia.org/wiki/Liminal_space_(aesthetic)
+confidence: low
+experience:
+  freshness_today: {peak: 4, peak_at: "seeing one shape under every change in a life", whole: 3}
+  suspense: {peak: 1, peak_at: "none; a survey of rites, not a story", whole: 1, basis: reading, confidence: low}
+  mystery: {peak: 2, peak_at: "why such different peoples share one sequence", whole: 1, basis: reading, confidence: low}
+  character_bond: {peak: 1, peak_at: "none; peoples and rites, no persons", whole: 1, basis: reading, confidence: low}
+  emotional_depth: {peak: 3, peak_at: "the closing lines tying human stages to the heavens", whole: 2, confidence: low}
+  weight: {peak: 3, peak_at: "the funeral rites that see the dead across", whole: 2, basis: reading, confidence: low}
+  absorption: {peak: 4, peak_at: "the long run of rites from many peoples", whole: 3}
+  awe: {peak: 4, peak_at: "the closing lines tying human stages to the heavens", whole: 3}
+  wish_fulfilment: {peak: 1, peak_at: "none", whole: 1, basis: reading, confidence: low}
+  freedom: {mode: lived, peak: 2, peak_at: "the threshold, outside the old order", whole: 1, basis: reading, confidence: low}
+  competence: {mode: lived, peak: 3, peak_at: "the welcome into the new standing", whole: 2, basis: reading, confidence: low}
+  connectedness: {mode: lived, peak: 4, peak_at: "the welcome marked by a knot, a ring or a crown", whole: 3, basis: reading, confidence: low}
+  afterglow: {peak: 4, peak_at: "seeing one's own transitions as rites afterwards", whole: 3}
+  talk_value: {peak: 3, peak_at: "the ranking of peoples from simple to developed", whole: 2}
+techniques: []
+experience_rated: 2026-12-13
+experienced_through: "Arnold van Gennep's book The Rites of Passage (1909; English translation 1960)"
 ---
 
 ## The idea
@@ -53,6 +75,40 @@ The rites are as old as societies, and Wikipedia's article on them notes that va
 
 **My suggestion:** Take the frame, with adaptation, for the one place where FringeIsland has a true passage: from the Mist, through the consent, to the birth. Use the three phases as a designer's check that each step does its work: is anything set down at the start, is the time on the threshold given room, and is the welcome marked so that the FIM and the village both know it has happened. Take Turner's liminoid as the closer model for everything after the birth, because FringeIsland is chosen and playful and never imposed, which is exactly the difference he drew between the liminoid and the liminal. Take communitas as support for the equal glow of every ball. Leave the master of ceremonies, the ordeal and the conferring of rank; the welcome can be marked without anyone standing at a gate. This entry also gives the Tellers a better-founded source than the hero's journey (`idea--heros-journey`) for stories about crossing over, since it describes what people do and makes no claim about all the world's myths. Caveats: van Gennep's universality is a claim, not a finding, so it stays under "informed by, never equal to"; his examples come from many peoples' living and sacred rites, which should be read with respect and never copied or staged as FringeIsland's own; and Turner's hopeful view of the threshold is disputed, so the design should allow that a threshold can frighten, and keep panic as a fence the Whisp never opens. How the Mist's arrival and graduation are shaped as story is open (Open S-01).
 
+## Experience
+
+**Confidence: low.** Rated through van Gennep's book, the telling the idea comes from. Present-day evidence is about a dozen Goodreads reader reviews from 2021 to 2026, plus a 2022 Atlantic essay and Wikipedia's article on the liminal-space aesthetic for how the idea now travels. As a survey of rites with no story and no characters, the book gives readers little to say about suspense, bond or agency, so eight lines rest on a reading of the book alone.
+
+**Wear.** Historical originality 5, freshness today 3: a clear gap, because the three steps and the word "liminal" have passed into everyday speech, so the shape no longer surprises even when its reach still does.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 4 | seeing one shape under every change in a life | 3 | One reader in 2024 was most surprised by how well the idea of a rite fits change in modern organisations; another found it gave a new view of small daily rituals (Goodreads, 2024). Others in 2022 to 2026 call it dated or a product of its time (Goodreads). |
+| Suspense | 1 | none; a survey of rites, not a story | 1 (reading, low confidence) | Reading, no present-day source: the book sorts rites by type, chapter by chapter, with nothing held back for the end. |
+| Mystery | 2 | why such different peoples share one sequence | 1 (reading, low confidence) | Reading, no present-day source: the book states its pattern in the first chapter and then shows it again and again, leaving nothing to uncover. |
+| Character bond | 1 | none; peoples and rites, no persons | 1 (reading, low confidence) | Reading, no present-day source: the book describes groups and customs, with no person followed through a passage. |
+| Emotional depth | 3 | the closing lines tying human stages to the heavens | 2 (low confidence) | One 2025 reader singles out the last paragraph as particularly lovely (Goodreads, 2025); most recent reviews speak of interest, not feeling. |
+| Weight | 3 | the funeral rites that see the dead across | 2 (reading, low confidence) | Reading, no present-day source: birth, marriage and death carry the highest stakes a life holds, but the book lists them coolly as types of rite. |
+| Absorption | 4 | the long run of rites from many peoples | 3 | Readers in 2021 to 2024 call it entertaining ethnography in the line of Frazer and Campbell, quick, easy and accessible, or a text one gets carried away by after a technical start; one in 2021 found it so dense that notes were needed (Goodreads). |
+| Awe | 4 | the closing lines tying human stages to the heavens | 3 | A 2025 reader quotes the ending, where the stages of a life are linked to the turning of the planets and the moon (Goodreads, 2025); a 2023 reader calls it horizon-opening (Goodreads, 2023, in Turkish). |
+| Wish fulfilment | 1 | none | 1 (reading, low confidence) | Reading, no present-day source: the book offers no figure whose life a reader could long to live. |
+| Freedom (lived) | 2 | the threshold, outside the old order | 1 (reading, low confidence) | Reading, no present-day source: in the book's rites the order is fixed by custom, and the person passing through follows it. |
+| Competence (lived) | 3 | the welcome into the new standing | 2 (reading, low confidence) | Reading, no present-day source: the passer comes out with a new standing, but the book shows it conferred by the group, not earned by skill. |
+| Connectedness (lived) | 4 | the welcome marked by a knot, a ring or a crown | 3 (reading, low confidence) | Reading, no present-day source: the third phase is a welcome back into the group, so belonging is what each rite ends in. |
+| Afterglow | 4 | seeing one's own transitions as rites afterwards | 3 | A 2024 reader began to notice the small rituals of daily life, and the places where one seems missing, such as Sunday evening before the week (Goodreads, 2024); a student in 2024 uses liminality often in coursework, and a 2023 reader came to the book through a business book on managing change (Goodreads). |
+| Talk value | 3 | the ranking of peoples from simple to developed | 2 | The book has only 46 written reviews (Goodreads); what recent readers argue over is its ethnocentrism and its labels for peoples (Goodreads, 2022, 2023 and 2026). As background only: the word "liminal" now travels far without the book, as an online aesthetic since 2019 with a subreddit of about half a million members by 2022 (The Atlantic, 2022; Wikipedia), but that talk is not about the book. |
+
+**Anchors.**
+- Freshness today: set at Avatar (3), below Journey (4). Of seven recent readers who speak to it, three were surprised by the idea's reach (2023, 2024, 2024) and four call the book dated or prejudiced (2022, 2023, 2025, 2026). Not a split: the "dated" verdicts judge the book's attitudes and sources, not whether the idea surprises, and two of those four still find the idea interesting or a spur to read further. Since none of the seven finds the shape itself new, the whole sits at 3.
+- Emotional depth: set with Ant-Man (2), below Narnia (3); one reader moved by the close, the rest engaged in the mind.
+- Absorption: set at Narnia (3), below Journey (4); accessible and entertaining for most, dense for some.
+- Awe: set at Up (3), below Ico (4); the cosmic close and the sense of a horizon opening are real but brief.
+- Connectedness (lived): set at Narnia (3), below Up (4); every rite ends in belonging, but no one person's bond is shown.
+- Afterglow: set at Narnia (3), below Elite (4); several readers carry the idea into their own lives, though few say they return to the book.
+- Talk value: set with Avatar (2), below Narnia (3); the book draws a small argument about its prejudices, while the online talk of liminal spaces is about the word, not the book, and is left out of the rating.
+
+**Techniques.** None from the list applies; the book is a survey of rites and uses no storytelling device in the vocabulary.
+
 ## Sources
 
 - [Rite of passage — Wikipedia](https://en.wikipedia.org/wiki/Rite_of_passage) — the term and its origin in van Gennep's 1909 book; the house of rooms and corridors (the phrase quoted); the kinds of passage he covers; his declining credit for being first; the three phases and the signs of incorporation; the experiments on severe initiations
@@ -60,3 +116,6 @@ The rites are as old as societies, and Wikipedia's article on them notes that va
 - [Arnold van Gennep — Wikipedia](https://en.wikipedia.org/wiki/Arnold_van_Gennep) — his life and posts; the English translation of 1960; the three phases in his terms; the influence on Campbell (1949) and on Turner
 - [Arnold van Gennep — New World Encyclopedia](https://www.newworldencyclopedia.org/entry/Arnold_van_Gennep) — his quarrel with Durkheim's school; his single academic post; the life events his book treats; Campbell and Turner
 - [Communitas — Wikipedia](https://en.wikipedia.org/wiki/Communitas) — Turner's term for the fellowship of equals among people on the threshold together
+- [The Rites of Passage — Goodreads](https://www.goodreads.com/book/show/692503) — experience: 46 written reviews; recent readers on it as entertaining ethnography like Frazer and Campbell (2021), dense (2021), quick and easy (2022), dated or prejudiced (2022, 2023, 2026), horizon-opening (2023), a way into one's own daily rituals (2024), applicable to organisational change (2024), its lovely last paragraph (2025)
+- [The Eerie Comfort of Liminal Spaces (The Atlantic, 2022)](https://www.theatlantic.com/culture/archive/2022/11/liminal-space-internet-aesthetic/671945/) — van Gennep and Turner as the source of the term; the online aesthetic from 2019; the subreddit, the Twitter account and the TikTok hashtag
+- [Liminal space (aesthetic) — Wikipedia](https://en.wikipedia.org/wiki/Liminal_space_(aesthetic)) — the aesthetic's name taken from van Gennep's liminal phase; its 2019 spread and link to the Backrooms; its reach by November 2022

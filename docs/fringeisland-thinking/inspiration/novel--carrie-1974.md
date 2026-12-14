@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "Stephen King's first published novel, 5 April 1974. Adapted as Brian De Palma's film (1976), a sequel film (1999), a television film (2002), a remake (2013), a stage musical (1988) and a television series (2026). It is the documented root of King's Firestarter (1980), which grew from the idea of a Carrie-like figure passing her gift to a daughter (Grady Hendrix, Reactor). Not in the research reports or the discovery file."
 analysed: 2026-12-08
-checked: 2026-12-08
+checked: 2026-12-14
 sources:
   - https://en.wikipedia.org/wiki/Carrie_(novel)
   - https://reactormag.com/the-great-stephen-king-reread-carrie/
@@ -24,6 +24,26 @@ sources:
   - https://reactormag.com/the-great-stephen-king-re-read-firestarter/
   - https://en.wikipedia.org/wiki/It%27s_a_Good_Life
   - https://en.wikipedia.org/wiki/Poltergeist
+  - https://www.goodreads.com/book/show/10592
+  - https://www.librarything.com/work/12444/reviews
+confidence: medium
+experience:
+  freshness_today: {peak: 4, peak_at: "the reports and memoirs set between the scenes", whole: 3}
+  suspense: {peak: 5, peak_at: "the bucket of pig's blood at the crowning", whole: 4}
+  mystery: {peak: 3, peak_at: "the inquiry's dispute over what happened that night", whole: 2, confidence: low}
+  character_bond: {peak: 5, peak_at: "the shower scene", whole: 4}
+  emotional_depth: {peak: 5, peak_at: "the shower scene", whole: 4}
+  weight: {peak: 5, peak_at: "the night of the Black Prom", whole: 4}
+  absorption: {peak: 5, peak_at: "the prom", whole: 4}
+  awe: {peak: 4, peak_at: "Carrie's power loosed on the town", whole: 3}
+  wish_fulfilment: {peak: 4, peak_at: "Carrie turning her power on the prom", whole: 3}
+  freedom: {mode: lived, peak: 4, peak_at: "Carrie defying her mother to go to the prom", whole: 2}
+  competence: {mode: lived, peak: 4, peak_at: "Carrie practising her power alone", whole: 3, confidence: low}
+  connectedness: {mode: lived, peak: 3, peak_at: "Tommy taking Carrie to the prom", whole: 2}
+  afterglow: {peak: 5, peak_at: "the night of the Black Prom", whole: 4}
+  talk_value: {peak: 5, peak_at: "Carrie's revenge on the town", whole: 4}
+techniques: [fiction-dressed-as-record, ending-known-in-advance]
+experience_rated: 2026-12-13
 ---
 
 ## The idea
@@ -51,6 +71,51 @@ The premise had forerunners: Jerome Bixby's story "It's a Good Life" (1953) show
 
 **My suggestion:** Take one image and one method, and none of the plot. The image is Hendrix's reading of the ending, a person who ends up speaking in the very voice they fought, as a vivid outside picture of Mara obeyed without noticing; it is useful for collaborators who need to grasp Mara, and FringeIsland's own answer, the transfer, is what the novel lacks. The method is a story told through documents that disagree and leave the cause open, which suits how the older mythology's records could be found in pieces. Both belong to the work; nothing here is a new backdrop truth. Caveats: the novel turns on bullying, religious abuse of a child and a mass killing at a school, subjects that touch real harm and real school violence and need great care if echoed at all; its shower scene shames a girl's first period; and King is a living author whose characters, title and scenes are protected and too recognisable to borrow.
 
+## Experience
+
+**Confidence: medium.** Present-day evidence comes from reader reviews of the novel dated 2021 to 2026: the 12 such reviews among the 30 shown on the Goodreads book page (book 10592) and 7 dated ones on one LibraryThing reviews page (work 12444), 19 in all, in English and one in Spanish. Several readers came back to the book after the 2026 television series. The Goodreads page lists reviews popular-first and the LibraryThing page is not in date order, so these are filtered samples: they show where readers agree and that dissent exists, but no split share is counted from them; absorption and character bond show a dissenting group whose size these pages cannot tell. One LibraryThing review (2025) attacking the author personally is counted but not cited. No critic retrospective was reached because the search budget was used up.
+
+**Wear.** Historical originality 4, freshness today 3 (whole): a gap of one, since the bullied girl's revenge is now a familiar shape and some find the book dated, while its documents and its picture of abuse still surprise readers who expected a simple horror story.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 4 | the reports and memoirs set between the scenes | 3 | Ali Goodwin (Goodreads, 2026) expected light horror and was surprised by how much more it holds, and rabbit-stew (LibraryThing, 2026) found on rereading that it held up; AdonisGuilfoyle (LibraryThing, 2026) thinks it has not aged well, Julie G (Goodreads, 2022) finds its setting off and its debut faults plain, and Yun (Goodreads, 2026) finds the telekinesis no longer frightening. |
+| Suspense | 5 | the bucket of pig's blood at the crowning | 4 | Ginger (Goodreads, 2022) calls the suspense fantastic, LTJ (Goodreads, 2021) could not put it down, and sweetiegherkin (LibraryThing, 2023) felt the anticipation build even knowing the plot; Steven Medina (Goodreads, 2024, Spanish) disliked that the documents give the ending away early, and Gabby (Goodreads, 2021) found it boring. |
+| Mystery | 3 | the inquiry's dispute over what happened that night | 2 (low confidence) | shanayaa (Goodreads, 2024) was eager to unravel what lay behind events, and Rebecca (Goodreads, 2022) liked its play of fact against imagination; most readers say the outcome is known early, so little is left to find out. |
+| Character bond | 5 | the shower scene | 4 | Rebecca (2022) sees inside Carrie's head and was heartbroken for her, Ginger (2022) felt her pain and humiliation, Adina (Goodreads, 2022) was invested in her fate, and rabbit-stew (2026) says Carrie was a classmate of every reader who was bullied; Yun (2026) found the story more sad than moving, and AdonisGuilfoyle (2026) cares for Carrie but for no one else in it. |
+| Emotional depth | 5 | the shower scene | 4 | Ginger (2022) says it broke the reviewer's heart a bit, Steven Medina (2024) grieves for real people who suffer such bullying, whitewavedarling (LibraryThing, 2025) finds the everyday horror of bullying and loveless family hits hard as an adult, and Terrie R (Goodreads, 2026) found the mother and daughter hard to bear. |
+| Weight | 5 | the night of the Black Prom | 4 | Tim_Pendry (LibraryThing, 2026) weighs the scapegoated girl against the town she destroys and calls that ambiguity the book's strength, sweetiegherkin (2023) notes she kills the innocent with the guilty, and Adina (2022) was torn about her revenge. |
+| Absorption | 5 | the prom | 4 | sturlington (LibraryThing, 2026) says it grabs and does not let go, shanayaa (2024) and Terrie R (2026) were immersed, and LTJ (2021) found it hard to put down; Tina (Goodreads, 2023) only warmed to it near the end, Gabby (2021) was bored, and AdonisGuilfoyle (2026) found the documents a chore. |
+| Awe | 4 | Carrie's power loosed on the town | 3 | sweetiegherkin (2023) takes from it that the true horror is people, not the supernatural, and whitewavedarling (2025) finds a power in its humanity that reaches past the story; Yun (2026) found the telekinesis unfrightening. |
+| Wish fulfilment | 4 | Carrie turning her power on the prom | 3 | Steven Medina (2024) found a wild inner voice cheering for justice at the revenge, AdonisGuilfoyle (2026) wanted Carrie to get her own back, and rabbit-stew (2026) finds her rage understandable to anyone who was a girl in high school; the long stretch before it is suffering. |
+| Freedom (lived) | 4 | Carrie defying her mother to go to the prom | 2 | rabbit-stew (2026) sees Carrie trapped in helplessness until she finds she can act, and Tim_Pendry (2026) reads her violence as a revolt of a self pushed to the edge by home and school. |
+| Competence (lived) | 4 | Carrie practising her power alone | 3 (low confidence) | Only one response speaks to it: rabbit-stew (2026) marks the turn when Carrie, after years of helplessness, finds she can do something with her power. |
+| Connectedness (lived) | 3 | Tommy taking Carrie to the prom | 2 | Yun (2026) sees even Sue and Tommy, who tried to be kind, caught up in what makes the monster, and Ginger (2022) wonders whether the right love could have changed her; sweetiegherkin (2023) pities Carrie as Sue does. |
+| Afterglow | 5 | the night of the Black Prom | 4 | rabbit-stew (2026), whitewavedarling (2025), sturlington (2026) and LTJ (2021) all came back to it years after a first reading, and found that it held up or hit harder. |
+| Talk value | 5 | Carrie's revenge on the town | 4 | Readers argue whether Carrie is victim or monster (Tim_Pendry, AdonisGuilfoyle), over its view of girls and women (Yun, AdonisGuilfoyle) and its dated setting (Julie G), and set it against the 2026 series (sturlington, AdonisGuilfoyle). |
+
+**Anchors.**
+
+- **Freshness today 3:** at Avatar, below Journey; familiar shape, some surprise in the telling.
+- **Suspense 4:** at 11/22/63; known ending, strong build to the prom.
+- **Mystery 2:** at The Matrix.
+- **Character bond 4:** at Ico, below Up; most readers feel with Carrie, a few hold back.
+- **Emotional depth 4:** at Up, below After Life.
+- **Weight 4:** at Up, below 11/22/63; the deaths are many but readers weigh them.
+- **Absorption 4:** at Journey, below Avatar; gripping for most, a slow or awkward read for some.
+- **Awe 3:** at Up.
+- **Wish fulfilment 3:** at After Life, below Narnia; the revenge is cheered, the rest is endured.
+- **Freedom (lived) 2:** at Ant-Man; Carrie is penned in until the prom.
+- **Competence (lived) 3:** at Narnia, below The Matrix.
+- **Connectedness (lived) 2:** between Narnia's 3 and the empty 1; one kind gesture, little bond.
+- **Afterglow 4:** at Elite, below Up; frequent rereads.
+- **Talk value 4:** at Up, below Severance.
+
+**Techniques.**
+
+- `fiction-dressed-as-record` — the story is set among invented news reports, memoirs, a scientific article and a congressional inquiry, which readers single out as what makes it feel real (LTJ, shanayaa) or as padding (AdonisGuilfoyle).
+- `ending-known-in-advance` — the documents tell of the Black Prom long before it comes, so the weight falls on how it happens; sweetiegherkin felt the dread build, while Steven Medina regretted the spoilers.
+
 ## Sources
 
 - [Carrie (novel), Wikipedia](https://en.wikipedia.org/wiki/Carrie_(novel)) — publication date and publisher, the plot and setting, the documents and the Black Prom inquiry, the closing letter, the shower scene and Life article as King's starting points, the critic's view that the form shows no single view can explain Carrie, the reviews by Newgate Callendar and Publishers Weekly, the criticisms by Hendrix, Smythe and Bloom, the four novels that revived mainstream horror, the writers it influenced, Joanne Harris's homage, and the adaptations
@@ -59,3 +124,5 @@ The premise had forerunners: Jerome Bixby's story "It's a Good Life" (1953) show
 - [The Great Stephen King Reread: Firestarter, by Grady Hendrix, Reactor](https://reactormag.com/the-great-stephen-king-re-read-firestarter/) — King set Firestarter aside because it was too close to Carrie, and was drawn to a Carrie-like figure passing her gift to a daughter
 - [It's a Good Life, Wikipedia](https://en.wikipedia.org/wiki/It%27s_a_Good_Life) — Jerome Bixby's 1953 story of a child whose mental powers terrorise a town
 - [Poltergeist, Wikipedia](https://en.wikipedia.org/wiki/Poltergeist) — Frank Podmore's observation that many poltergeist cases centred on an adolescent, usually a girl
+- [Carrie, Goodreads (book 10592)](https://www.goodreads.com/book/show/10592) — reader reviews dated 2021 to 2026 by Terrie R, Yun, Ali Goodwin, Steven Medina (in Spanish), shanayaa, Tina, Rebecca, Julie G, Adina, Ginger, Gabby and LTJ
+- [Carrie, LibraryThing reviews (work 12444)](https://www.librarything.com/work/12444/reviews) — reader reviews dated 2023 to 2026 by AdonisGuilfoyle, rabbit-stew, sturlington, whitewavedarling, Tim_Pendry and sweetiegherkin (one 2025 review attacking the author personally counted but not cited)

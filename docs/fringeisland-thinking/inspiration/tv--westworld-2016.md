@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: ""
 analysed: 2026-12-02
-checked: 2026-12-03
+checked: 2026-12-13
 sources:
   - https://www.rottentomatoes.com/tv/westworld
   - https://www.metacritic.com/tv/westworld/season-1
@@ -39,6 +39,27 @@ sources:
   - https://en.wikipedia.org/wiki/Westworld_season_3
   - https://www.denofgeek.com/tv/westworld-season-4-ending-explained-what-happens-to-dolores
   - https://research.birmingham.ac.uk/en/publications/the-bicameral-mind-30-years-on-a-critical-reappraisal-of-julian-j/
+  - https://www.metacritic.com/tv/westworld/user-reviews/
+  - https://www.inverse.com/entertainment/westworld-hbo-10-year-anniversary
+  - https://winteriscoming.net/2022/11/12/questioning-your-reality-looking-back-on-four-seasons-of-westworld/
+confidence: medium
+experience:
+  freshness_today: {peak: 4, peak_at: "season 1, the reveal that the story runs on more than one timeline", whole: 3}
+  suspense: {peak: 4, peak_at: "the season 1 finale, The Bicameral Mind", whole: 3}
+  mystery: {peak: 5, peak_at: "season 1, who is a host and when each strand takes place", whole: 3}
+  character_bond: {peak: 4, peak_at: "season 1, Dolores and Maeve waking to what is done to them", whole: 3}
+  emotional_depth: {peak: 4, peak_at: "season 1, the hosts' cruel loops remembered", whole: 3, confidence: low}
+  weight: {peak: 4, peak_at: "the season 1 finale, the hosts' uprising", whole: 3, confidence: low}
+  absorption: {peak: 5, peak_at: "season 1", whole: 3}
+  awe: {peak: 4, peak_at: "season 1, the hosts' consciousness rising inside the park", whole: 3, confidence: low}
+  wish_fulfilment: {peak: 4, peak_at: "season 1, Maeve rewriting her own abilities", whole: 2, confidence: low}
+  freedom: {mode: lived, peak: 4, peak_at: "the season 1 finale, Dolores choosing to break her script", whole: 3, confidence: low}
+  competence: {mode: lived, peak: 4, peak_at: "season 1, Maeve rewriting her own abilities", whole: 3, confidence: low}
+  connectedness: {mode: lived, peak: 4, peak_at: "the season 1 finale, Maeve turning back from escape to find her daughter", whole: 3, basis: reading, confidence: low}
+  afterglow: {peak: 4, peak_at: "the season 1 finale", whole: 3}
+  talk_value: {peak: 5, peak_at: "season 1, the fan theories about timelines and hidden hosts", whole: 4}
+techniques: [mystery-box, planted-clues]
+experience_rated: 2026-12-13
 ---
 
 ## The idea
@@ -68,6 +89,36 @@ The premise is borrowed: Michael Crichton wrote and directed the 1973 film Westw
 
 **My suggestion:** Take one strand: a guiding voice that is finally recognised as one's own. It has two parts with two owners. The voice that is one's own but is obeyed as another's comes from Julian Jaynes's The Origin of Consciousness in the Breakdown of the Bicameral Mind (1976), which has its own entry (`idea--bicameral-mind`); take that part from Jaynes. In his account the voices simply fall silent, so the moment of recognition is the show's own addition, and it is the part to handle with most care for rights. Use it as story texture, never as substrate: a 2007 reappraisal by Cavanna and colleagues still treats Jaynes's model as controversial, while crediting it with a lasting legacy in the idea of a self that is not one single thing. For the science of the inner voice, Ethan Kross's work rests on firmer evidence, and FringeIsland has already studied it (entry 26 in `research--growth--thinkers-and-models-behind-the-whisp.md`); Jaynes is not in the research reports yet. Jaynes's picture also maps onto FringeIsland's two voices more cleanly than the show does: a voice obeyed without knowing it as one's own is Mara's mode, and the Whisp is the person's own inner dialogue, which the FIM comes to discover is their own future self. The "not meant for you" beat can sharpen the gap between the Gimbal and the ball. Leave out the maze, the park, the Man in Black and the mind-copying project, because they are too recognisably Westworld's and the series is a protected property. The bible fixes the personal reveal as the moment a FIM discovers that the Whisp is their own future self, gated by growth and never announced; how the breadcrumbs and the Whisp's filling lead there belongs to the reveal design, which is still open (Open S-11).
 
+## Experience
+
+**Confidence: medium.** The evidence is an unfiltered, newest-first sample of Metacritic user reviews of the whole series dated December 2021 to February 2026 (16 reviews; 13 readable, the rest hidden behind spoiler tags or empty), Lyvie Scott's tenth-anniversary piece for Inverse (October 2026) and Daniel Roman's look back for Winter is Coming (November 2022). Almost every response rates the seasons separately: season 1 is praised, and seasons 3 and 4 draw most of the complaints. Few present-day responses speak to emotion, awe, wish fulfilment or the agency lines, so those rest on one source or a reading.
+
+**Wear.** Historical originality 3, freshness today 3 (whole): there is no gap, because season 1's puzzle still lands for newcomers, though Inverse notes that later mystery-box series have matched or passed it.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 4 | season 1, the reveal that the story runs on more than one timeline | 3 | Inverse (2026) says the rush of season 1 "has yet to be replicated", while granting that later puzzle series surpassed it; SayreTX (Metacritic, March 2025) calls it revolutionary, and several reviewers find seasons 3 and 4 ordinary |
+| Suspense | 4 | the season 1 finale, The Bicameral Mind | 3 | MetaCannon (Metacritic, April 2025) judges the season 2 finale as good as the season 1 finale; Johan701 (July 2023) finds season 2's twists forced and advises stopping, myval2012 (May 2024) saw no major revelations in season 2 and gave up in season 3, and elviejoyors (June 2022) found season 1 slow |
+| Mystery | 5 | season 1, who is a host and when each strand takes place | 3 | Inverse (2026) says the question of who was a host in disguise kept viewers guessing and its twists beat online theories; Winter is Coming (2022) says every season 1 twist landed; Johan701 (2023) finds later twists forced, and myval2012 (2024) saw no major revelations in season 2 |
+| Character bond | 4 | season 1, Dolores and Maeve waking to what is done to them | 3 | Inverse (2026) says that by the end of season 1 viewers root for the hosts over the guests; MrDebuged (Metacritic, April 2023) praises the focus on character; Johan701 (2023) says viewers stop caring for most characters by season 3 |
+| Emotional depth | 4 | season 1, the hosts' cruel loops remembered | 3 (low confidence) | Inverse (2026) dwells on the daily cruelty the hosts suffer and the moral question it poses; few present-day reviews speak of being moved, and sintra (Metacritic, August 2022) likens the show to a daytime soap |
+| Weight | 4 | the season 1 finale, the hosts' uprising | 3 (low confidence) | Inverse (2026) frames the cruelty and the hosts' revolt as a weighty warning about AI; Lord-Xaffax (Metacritic, November 2022) dismisses season 4's end of civilisation as hollow |
+| Absorption | 5 | season 1 | 3 | tentongeek (Metacritic, February 2026) was hooked by seasons 1 and 2; Johan701 (2023) says the first season's immersion is gone by season 3 and nothing replaced it; myval2012 (2024) gave up early in season 3, and elviejoyors (2022) was bored even in season 1 |
+| Awe | 4 | season 1, the hosts' consciousness rising inside the park | 3 (low confidence) | Inverse (2026) reads season 1 as a warning about AI that matters more now; few present-day reviews speak of awe beyond praise for the production |
+| Wish fulfilment | 4 | season 1, Maeve rewriting her own abilities | 2 (low confidence) | Inverse (2026) likens Maeve to The Matrix's Neo, downloading what she needs to become formidable; the park itself, the guests' fantasy, is framed as a perverse pleasure ground, not one viewers long for |
+| Freedom (lived) | 4 | the season 1 finale, Dolores choosing to break her script | 3 (low confidence) | Inverse (2026) traces Dolores's radicalisation out of her complacent loop; my reading, supported only by that piece, is that the hosts win choices slowly against scripts, and later seasons hand control to a steering AI |
+| Competence (lived) | 4 | season 1, Maeve rewriting her own abilities | 3 (low confidence) | Inverse (2026) on Maeve raising her own intelligence until she becomes a formidable fighter; no other present-day source speaks to it |
+| Connectedness (lived) | 4 | the season 1 finale, Maeve turning back from escape to find her daughter | 3 (low confidence) | Reading, no present-day source: the hosts' bonds (Maeve and the daughter of an earlier loop, Dolores and Teddy) drive their choices, but the bonds are written and wiped, and the later seasons scatter the cast |
+| Afterglow | 4 | the season 1 finale | 3 | Inverse (2026) marks the tenth anniversary and says no season after the first matched it; Winter is Coming (2022) says season 1 holds up; MetaCannon (2025) and Johan701 (2023) would have viewers stop after season 1 or 2 |
+| Talk value | 5 | season 1, the fan theories about timelines and hidden hosts | 4 | Inverse (2026) recalls feeds full of posts trying to make sense of season 1; MetaCannon (2025) still argues that the season 2 finale was wronged, and most reviewers in the sample debate which season the show lost its way |
+
+**Anchors.** Mystery: set at Severance (5) for season 1 and at Ico (3) for the whole, because responses fault the later answers. Absorption: whole set at Narnia (3), between season 1 near Avatar and the later seasons that several viewers abandoned. Talk value: whole at Up (4), below Severance because the talk faded after season 2. Wish fulfilment: peak at Narnia (4) for Maeve's Neo-like rise, whole at Ico (2) because the park is shown as a place of abuse.
+
+**Techniques.**
+
+- `mystery-box` — Inverse (2026) names season 1 the biggest mystery box since Lost: answers about the timelines, the maze and the hidden hosts are held back to keep viewers asking.
+- `planted-clues` — Season 1 hides who is a host and when each strand takes place in its staging, and Inverse (2026) recalls viewers hunting them in theories online.
+
 ## Sources
 
 - [Westworld — Rotten Tomatoes](https://www.rottentomatoes.com/tv/westworld) — critics' scores for the four seasons (87%, 85%, 73%, 75%)
@@ -91,3 +142,6 @@ The premise is borrowed: Michael Crichton wrote and directed the 1973 film Westw
 - [Westworld season 3 — Wikipedia](https://en.wikipedia.org/wiki/Westworld_season_3) — Rehoboam, the AI that steers human lives; the guest data gathered in season 2
 - [Westworld Season 4 Ending Explained — Den of Geek](https://www.denofgeek.com/tv/westworld-season-4-ending-explained-what-happens-to-dolores) — the ending: humanity dying out, Dolores in the Sublime
 - [The "bicameral mind" 30 years on: a critical reappraisal — University of Birmingham](https://research.birmingham.ac.uk/en/publications/the-bicameral-mind-30-years-on-a-critical-reappraisal-of-julian-j/) — Jaynes's model still judged controversial in 2007, and credited with a lasting legacy
+- [Westworld user reviews — Metacritic](https://www.metacritic.com/tv/westworld/user-reviews/) — newest-first user reviews of the series, December 2021 to February 2026 (tentongeek, MetaCannon, SayreTX, dunsley2, myval2012, DontBeAJinx, Johan701, MrDebuged, Lord-Xaffax, sintra, Echo9k, metacritiqueur, elviejoyors)
+- [Westworld's Prescient Warning Couldn't Survive The Streaming Wars — Inverse](https://www.inverse.com/entertainment/westworld-hbo-10-year-anniversary) — Lyvie Scott's tenth-anniversary piece (October 2026): season 1 as mystery box, the hosts' cruelty, Maeve likened to Neo, the decline after season 1
+- [Questioning your reality: Looking back on the highs and lows of Westworld — Winter is Coming](https://winteriscoming.net/2022/11/12/questioning-your-reality-looking-back-on-four-seasons-of-westworld/) — Daniel Roman's look back after the cancellation (November 2022): season 1 still exceptional, every twist landing

@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "Japanese: 六条御息所 (Rokujō no Miyasundokoro); the living-spirit episode is in chapter 9, 'Aoi', and the spirit returns in 'Wakana'. Year: Wikipedia's dates for the tale, in part read at court by 1008 and complete by 1021. The slug's year, 1008, is that of the first dated mention of the tale. The folk belief is held in legend--ikiryo-japanese (I0019), which already tells this episode in brief; this entry covers what the novel does with it. The queue hook says she attacks 'her rivals': the attack on Aoi is certain; Tyler notes that the earlier death of Yūgao is left uncertain by the text, though most readers link it to her. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-03
+checked: 2026-12-13
 sources:
   - https://press.anu.edu.au/downloads/press/p109191/mobile/ch02s06.html
   - https://press.anu.edu.au/downloads/press/p109191/mobile/ch02s08.html
@@ -27,6 +27,26 @@ sources:
   - https://en.wikipedia.org/wiki/Aoi_no_Ue_(play)
   - https://www.litcharts.com/lit/the-tale-of-genji/characters/the-rokujo-lady
   - https://spatial-humanities.library.utoronto.ca/exhibits/show/thetaleofgenji/analysis
+  - https://www.goodreads.com/book/show/7042.The_Tale_of_Genji
+  - https://www.librarything.com/work/18323/reviews
+confidence: low
+experience:
+  freshness_today: {peak: 4, peak_at: "Rokujō waking to the smell of poppy seeds on herself", whole: 3, confidence: low}
+  suspense: {peak: 3, peak_at: "Aoi's labour, as the spirit that no rite can move holds on", whole: 2, basis: reading, confidence: low}
+  mystery: {peak: 4, peak_at: "the spirit's identity, before the smell gives it away", whole: 2, basis: reading, confidence: low}
+  character_bond: {peak: 4, peak_at: "Rokujō denying the rumour and then learning it is true", whole: 3}
+  emotional_depth: {peak: 4, peak_at: "Rokujō's horror and shame at her own spirit", whole: 3}
+  weight: {peak: 4, peak_at: "Aoi's death after giving birth", whole: 3}
+  absorption: {peak: 4, peak_at: "the carriage quarrel at the Kamo festival", whole: split, split_high: 4, share_high: "1 in 3", split_low: 2, share_low: "1 in 3", divides: "whether the court world's slow detail carries the reader or bores them; one reader in the middle was carried, then grew restless", confidence: low}
+  awe: {peak: 3, peak_at: "the spirit speaking through the medium", whole: 2, basis: reading, confidence: low}
+  wish_fulfilment: {peak: 2, peak_at: "the splendour of the festival procession", whole: 1}
+  freedom: {mode: lived, peak: 3, peak_at: "Rokujō deciding to leave the capital for Ise", whole: 1}
+  competence: {mode: lived, peak: 2, peak_at: "Rokujō's poems to Genji", whole: 1, basis: reading, confidence: low}
+  connectedness: {mode: lived, peak: 3, peak_at: "Genji's visits to her before she leaves", whole: 2}
+  afterglow: {peak: 4, peak_at: "her spirit returning after her death", whole: 3, confidence: low}
+  talk_value: {peak: 4, peak_at: "Genji's treatment of the women around him, Rokujō among them", whole: 3}
+techniques: [unowned-feeling-acts]
+experience_rated: 2026-12-13
 ---
 
 ## The idea
@@ -57,6 +77,42 @@ The belief itself is not the novel's: spirits that possess and sicken people, li
 
 **My suggestion:** The entry on the ikiryō (`legend--ikiryo-japanese`) already takes the mechanism: an unowned feeling goes out, takes form and wounds elsewhere. Take from the novel the three things that entry does not have, and leave the killing, the exorcism and the shame; because that frame is dropped, the relevance is 3 and not 4. First, the discovery by a trace: a FIM's Whisp could come upon evidence that the FIM's Shadow has passed before it ever meets the Shadow, which is a gentle way into a hard recognition. Second, the path: the spirit moves only along a bond, which gives a story shape to the rule about lines. Third, the question the scholars cannot settle, whose spirit this is: hers, the possessed wife's, or the careless man's conscience. That is a ready-made picture of a shared Shadow of a pair, and who may face such a Shadow and what its members see of it is open (Open B-15). Change the ending: in FringeIsland the seeing must come without disgrace and must let the thing be taken back. Caveats: the tale is a classic of Japanese literature, long out of copyright in the original, but modern translations are protected, and Tyler's among them. Belief in possessing spirits belongs to living Japanese religious practice, so use the pattern with respect and do not use Lady Rokujō, her name or the rites. The classic story lays the danger on a woman's feeling; do not carry that over. Present any reading of the possessions as one reading among several.
 
+## Experience
+
+**Confidence: low.** The episode is met inside the whole *Tale of Genji*, and no present-day response to the Rokujō chapters themselves was found: two web searches turned up only older scholarship and reference pages, and a 2018 Nippon.com guide falls outside the window. The evidence is the 2021–2026 reviews on the first page of the novel's Goodreads page (15,499 ratings, read 2026-12-13), which speak to the novel as a whole: its women, its jealousies, its length and its world. A second fetch of that page minutes later returned an empty response, and it was still empty on a later try, so no further Goodreads pages were read. On the recheck, LibraryThing's review page for the complete tale (all seven reviews, five from 2021 on) was added. None of these reviews names Rokujō; one describes a jealous wife's brutal exorcism elsewhere in the tale. The Rokujō chapters as such are met through responses to the whole book, and suspense, mystery, awe and competence remain readings. A final direct attempt on 2026-12-13 found nothing more: Goodreads was still empty, and LibraryThing's review pages for the abridged edition and for volume I and part 1 (seven reviews in all) do not mention Rokujō. The block rates how readers meet a classic text; it does not rate the living religious practice of spirit possession the episode draws on, which the caveat above already asks to be treated with respect.
+
+**Wear.** Historical originality 4, freshness today 3: a narrow gap; the possessing spirit is an old belief, but readers today still say the jealous, messy people of the tale feel modern.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 4 | Rokujō waking to the smell of poppy seeds on herself | 3 (low confidence) | A 2021 reader of Tyler's abridged translation was struck by how modern the tale felt, full of warm-blooded, jealous, messy people (Goodreads, nastya, April 2021). |
+| Suspense | 3 | Aoi's labour, as the spirit that no rite can move holds on | 2 (reading, low confidence) | Reading, no present-day source: the outcome is half told by rumour before it comes, and the tale moves slowly through rites and poems rather than towards a deadline. |
+| Mystery | 4 | the spirit's identity, before the smell gives it away | 2 (reading, low confidence) | Reading, no present-day source: whose spirit it is stays open only briefly; once Rokujō finds the smell on herself the question is settled for her and for the reader. |
+| Character bond | 4 | Rokujō denying the rumour and then learning it is true | 3 | A 2025 reader worries for the women Genji is drawn to and finds each of their stories saddening (Goodreads, Cheryl, December 2025); a 2021 reader finds them real, living people (Goodreads, nastya, April 2021). |
+| Emotional depth | 4 | Rokujō's horror and shame at her own spirit | 3 | The 2025 reader values the tale's tragedy and inner conflicts and calls Genji the downfall of many women (Goodreads, Cheryl, December 2025); another reader finds the women give the book its most emotional moments, and points to a different episode: Higekuro's first wife, pushed aside for a new wife, lashes out and is then put through a harsh exorcism (LibraryThing, Larou, February 2025). |
+| Weight | 4 | Aoi's death after giving birth | 3 | One 2024 reader sees Genji's conduct as an extreme case of unchecked male power (Goodreads, Clif Hostetler, February 2024); another counts the cost his pursuit brings to the women in his life (Goodreads, Cheryl, December 2025); a third notes that Genji treats the women's jealousy as amusing while they are left in tears (LibraryThing, yarb, December 2024). |
+| Absorption | 4 | the carriage quarrel at the Kamo festival | split: 4 (1 in 3) / 2 (1 in 3) (low confidence) | A 2026 reader says the scents and colours of the robes carry the reader away (Goodreads, Lisa of Troy, June 2026); a 2025 reader found Genji's stories boring and had to force themselves to finish (LibraryThing, stillatim, October 2025); in the middle, a 2021 reader found it a comfort read by lamplight but grew restless as the long book went on (Goodreads, Noel, May 2021). |
+| Awe | 3 | the spirit speaking through the medium | 2 (reading, low confidence) | Reading, no present-day source: the possession is frightening and strange, but the tale treats it as part of everyday court life, not as a glimpse of something larger. |
+| Wish fulfilment | 2 | the splendour of the festival procession | 1 | A 2026 reader enjoys the journey to a court world where details mattered (Goodreads, Lisa of Troy, June 2026), but another is glad not to have been a Heian noblewoman (LibraryThing, stillatim, October 2025); Rokujō's own life, of public shame and an unowned rage, is not one a reader longs for. |
+| Freedom (lived) | 3 | Rokujō deciding to leave the capital for Ise | 1 | Readers stress how closed the women's world is: hidden behind doors and curtains in a patriarchal court (Goodreads, nastya, April 2021), and not treated as equals (Goodreads, Yules, January 2024); even women close to the throne cannot protect themselves (LibraryThing, yarb, December 2024). Rokujō cannot even govern her own spirit. |
+| Competence (lived) | 2 | Rokujō's poems to Genji | 1 (reading, low confidence) | Reading, no present-day source: Rokujō is gifted, but nothing she does or learns stops the spirit; the episode is about losing control, not gaining it. |
+| Connectedness (lived) | 3 | Genji's visits to her before she leaves | 2 | The 2025 reader describes Genji as an obsessive lover whose women are left in danger (Goodreads, Cheryl, December 2025); another finds the women who love him denied their peace by careless men (LibraryThing, yarb, December 2024); Rokujō's tie to him wounds both her and others. |
+| Afterglow | 4 | her spirit returning after her death | 3 (low confidence) | A 2021 reader was sad to reach the end after a year with the book (Goodreads, Noel, May 2021). Nothing found shows readers returning to the Rokujō chapters in particular. |
+| Talk value | 4 | Genji's treatment of the women around him, Rokujō among them | 3 | Readers still argue about Genji's conduct: one calls the tale "#MeToo on steroids" (Goodreads, Clif Hostetler, February 2024), another describes his non-consensual pursuits (Goodreads, nastya, April 2021), and a 2026 reader is startled by whom he pursues (LibraryThing, AnnKlefstad, January 2026). |
+
+**Splits.** Absorption: of three present-day responses that speak to it, one is carried away by the court world's detail (Lisa of Troy) and one is bored enough to force the ending (stillatim), with one in the middle (Noel). The sample is very small, so the line is flagged low.
+
+**Anchors.**
+- Freshness today: set at Avatar (3), below Journey (4); felt as modern by one reader, but the belief is old.
+- Mystery: set at The Matrix (2), below Ico (3); the secret is out within the episode.
+- Character bond, emotional depth, weight: set at the Narnia film (3), below Ico and Up (4); readers feel for the women, but across a very long book, not in this episode alone.
+- Wish fulfilment: set at Klara (1).
+- Freedom (lived): set at Klara (1); the women live closed lives, and Rokujō has no hold even on her own spirit.
+- Afterglow and talk value: set at the Narnia film (3), below Elite and Up (4); the tale is discussed, the episode less so.
+
+**Techniques.**
+- `unowned-feeling-acts` — Rokujō's jealousy leaves her as a spirit that attacks Aoi while she denies it, and she learns it was hers only from the smell of poppy seeds on herself, which drives the episode's mystery and its weight.
+
 ## Sources
 
 - [Royall Tyler, "Genji's flaw, Rokujō's anger", in The Disaster of the Third Princess (ANU Press)](https://press.anu.edu.au/downloads/press/p109191/mobile/ch02s06.html) — who Rokujō is; Genji's carelessness and his father's warning; the carriage quarrel; the living spirit and Aoi's death; the departure for Ise; the uncertainty over Yūgao; her return as a spirit after death
@@ -68,3 +124,5 @@ The belief itself is not the novel's: spirits that possess and sicken people, li
 - [Aoi no Ue, play (Wikipedia)](https://en.wikipedia.org/wiki/Aoi_no_Ue_(play)) — the first of many Noh plays based on the tale; the play's starting point
 - [The Rokujō Lady, character analysis (LitCharts)](https://www.litcharts.com/lit/the-tale-of-genji/characters/the-rokujo-lady) — Genji's neglect, her jealousy and her shame
 - ["Analysis", Possession in The Tale of Genji (University of Toronto Libraries, student exhibit)](https://spatial-humanities.library.utoronto.ca/exhibits/show/thetaleofgenji/analysis) — the poppy smell that will not come out, and poppy as something burned at exorcisms
+- [The Tale of Genji (Goodreads)](https://www.goodreads.com/book/show/7042.The_Tale_of_Genji) — 15,499 ratings and 1,786 reviews, read 2026-12-13; all 30 reviews on the first page (Goodreads' default order) were read, and those from 2021 on are cited: nastya (April 2021), Noel (May 2021), Clif Hostetler (February 2024), Yules (January 2024), Cheryl (December 2025), Lisa of Troy (June 2026); others from 2021 on (William2, booklady, Elena Sala, Chris Via, Riccardo Mazzocchio) said nothing on these dimensions beyond plot or praise; the page returned empty on later tries
+- [The Tale of Genji, reviews (LibraryThing)](https://www.librarything.com/work/18323/reviews) — all seven reviews read 2026-12-13; cited from 2021 on: yarb (December 2024), Larou (February 2025), stillatim (October 2025), AnnKlefstad (January 2026); EmmieStrawberry (February 2022) says nothing on these dimensions; none names Rokujō

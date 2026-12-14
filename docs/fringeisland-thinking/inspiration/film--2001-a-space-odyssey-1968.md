@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "First release confirmed: premiere 2 April 1968 (Washington, D.C.). Source verified: Wikipedia gives The Sentinel (written 1948, first published 1951) as the primary story and Encounter in the Dawn (1953) as the source of the opening part; Clarke's novel was written alongside the script. Scores read on 2026-12-03."
 analysed: 2026-12-03
-checked: 2026-12-03
+checked: 2026-12-14
 sources:
   - https://en.wikipedia.org/wiki/2001:_A_Space_Odyssey
   - https://en.wikipedia.org/wiki/The_Sentinel_(short_story)
@@ -24,6 +24,29 @@ sources:
   - https://www.metacritic.com/movie/2001-a-space-odyssey/
   - https://www.bfi.org.uk/lists/2001-space-odyssey-stanley-kubrick-influences
   - https://theconversation.com/2001-a-space-odyssey-still-leaves-an-indelible-mark-on-our-culture-55-years-on-209152
+  - https://www.metacritic.com/movie/2001-a-space-odyssey/user-reviews/
+  - https://inverse.com/culture/2001-a-space-odyssey-55-year-anniversary
+  - https://www.slashfilm.com/1530464/confusing-moments-in-stanley-kubrick-2001-a-space-odyssey-explained
+  - https://screenrant.com/2001-space-odyssey-why-holds-up-today/
+  - https://faroutmagazine.co.uk/stanley-kubrick-sci-fi-masterpiece-2001-a-space-odyssey-review/
+confidence: medium
+experience:
+  freshness_today: {peak: 5, peak_at: "the Star Gate", whole: split, split_high: 4, share_high: "6 in 13", split_low: 2, share_low: "5 in 13", divides: "whether it still holds up or only impresses for 1968; two in the middle"}
+  suspense: {peak: 4, peak_at: "HAL reading the astronauts' lips", whole: 2}
+  mystery: {peak: 5, peak_at: "the Star Gate and the bedroom", whole: split, split_high: 5, share_high: "4 in 7", split_low: 2, share_low: "3 in 7", divides: "whether the unexplained ending invites digging or only frustrates"}
+  character_bond: {peak: 4, peak_at: "HAL pleading as Bowman shuts him down", whole: 2}
+  emotional_depth: {peak: 4, peak_at: "HAL singing as he is shut down", whole: 2}
+  weight: {peak: 4, peak_at: "HAL cutting off the sleeping crew", whole: 2, confidence: low}
+  absorption: {peak: 5, peak_at: "the Star Gate", whole: split, split_high: 5, share_high: "6 in 18", split_low: 2, share_low: "9 in 18", divides: "whether the slow pace holds or numbs; three in the middle"}
+  awe: {peak: 5, peak_at: "the Star Gate", whole: 5}
+  wish_fulfilment: {peak: 3, peak_at: "the shuttle docking to the waltz", whole: 2, basis: reading, confidence: low}
+  freedom: {mode: lived, peak: 4, peak_at: "Bowman going on alone after shutting HAL down", whole: 2, confidence: low}
+  competence: {mode: lived, peak: 4, peak_at: "the ape's first tool", whole: 3}
+  connectedness: {mode: lived, peak: 2, peak_at: "the birthday call from Poole's parents", whole: 1, confidence: low}
+  afterglow: {peak: 5, peak_at: "the Star Child", whole: 5}
+  talk_value: {peak: 5, peak_at: "the Star Child", whole: 5}
+techniques: [mystery-box, question-to-audience, senses-before-explanation, lying-guide]
+experience_rated: 2026-12-13
 ---
 
 ## The idea
@@ -54,6 +77,40 @@ Kubrick and Clarke built the plot from several of Clarke's short stories, chiefl
 
 **My suggestion:** Keep three strands and drop the frame of an outside intelligence that lifts humanity, which FringeIsland cannot use. First, the buried marker that answers only when found: it could colour how the finder's discovery of the old gimbal device is told, and the place to take it from is Clarke's "The Sentinel", named as the root, where the idea is at its plainest. The canon background says only that the device is centuries old, was found in a sealed facility and was reverse-engineered, so anything about who left it, or why, would be new canon and is not for this entry to invent. Second, the method of saying nothing and letting the viewer find the meaning, which supports the breadcrumb rule and may help with the personal reveal, whose design is open (Open S-11). Third, the bedroom scene as a picture of a person meeting their own later selves, taken from the film itself. The caveat is recognisability: the monolith, HAL's red eye, the cut from bone to spacecraft and the Star Child are some of the best-known images in cinema, and the rights are held, so none of them should be borrowed as they are. The film sits near `novel--roadside-picnic-1972` and `novel--solaris-1961` (alien traces that are never explained) and `event--human-interference-task-force-1980` (a marker made to outlast its makers). It does not appear in the research reports.
 
+## Experience
+
+**Confidence: medium.** Present-day evidence is every dated review on the first page of Metacritic's user reviews sorted by date (about 45, February 2022 to November 2026, read in full, negative ones included), plus retrospectives from Far Out (2021), Screen Rant (2021), Inverse (2023) and Slashfilm (updated 2026), and the 2022 Sight and Sound polls. Letterboxd, IMDb and Rotten Tomatoes review pages could not be read. Wish fulfilment, weight, freedom and connectedness are thin.
+
+**Wear.** Historical originality 5, freshness today split 4 / 2: the recent reviewers divide almost evenly: about half still find it fresh, and nearly as many find that decades of parody and a pace now felt as slow have worn it down (Inverse, 2023).
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 5 | the Star Gate | split: 4 (6 in 13) / 2 (5 in 13) | On Metacritic penguinman23 (14 Oct 2026) finds it holds up better than most new films and NickTheCritick (28 Mar 2022) still modern; 52Reviews (3 Nov 2026) and sheda39 (14 Oct 2026) find it impressive only for 1968. Screen Rant says the Star Gate still blows audiences away (2021) |
+| Suspense | 4 | HAL reading the astronauts' lips | 2 | Screen Rant finds HAL picking off the crew spine-chilling (2021); on Metacritic MorbidHobo (14 Oct 2026) says only the spaceship scenes felt like a film, and 52Reviews (3 Nov 2026) finds long stretches where nothing happens |
+| Mystery | 5 | the Star Gate and the bedroom | split: 5 (4 in 7) / 2 (3 in 7) | On Metacritic infraRecon (23 Jun 2023) had to research the ending and FUIUCTAJ (4 May 2024) needed many viewings to work it out; johnnyboy53 (21 Jan 2023) and jbabino06 (25 Dec 2025) find the plot merely confusing. Slashfilm still answers first-timers' questions about the monoliths (updated 2026) |
+| Character bond | 4 | HAL pleading as Bowman shuts him down | 2 | EdReview on Metacritic (21 May 2023) finds it impossible to grow attached to the people; Slashfilm notes first-timers miss a clear hero (updated 2026); Screen Rant finds the shutdown scene makes HAL human (2021) |
+| Emotional depth | 4 | HAL singing as he is shut down | 2 | Screen Rant singles out the shutdown, where HAL pleads to go on living (2021); EdReview (21 May 2023) feels no attachment. TheObsolete (28 Apr 2026) is the one recent reviewer who speaks of tears |
+| Weight | 4 | HAL cutting off the sleeping crew | 2 (low confidence) | My reading, supported by Screen Rant: the weight lies in the idea, the Dawn of Man's claim that violence made us, which the writer finds truer every year (2021), more than in the deaths, which the film barely dwells on |
+| Absorption | 5 | the Star Gate | split: 5 (6 in 18) / 2 (9 in 18) | On Metacritic EdReview (21 May 2023) is glued to the screen; johnnyboy53 (21 Jan 2023) counts the minutes and mckaing10277 (8 Jun 2022) could not finish it. Inverse grants it may bore some viewers (2023) |
+| Awe | 5 | the Star Gate | 5 | Maxisgoat1717 on Metacritic (9 Apr 2023) felt they were watching the film of the universe; Far Out notes that many viewers take it as a religious experience (2021); Inverse finds it can still "sweep you up in its grandeur" (2023) |
+| Wish fulfilment | 3 | the shuttle docking to the waltz | 2 (reading, low confidence) | Reading, no present-day source: the space flights show a dream of easy travel among the stars, but no one in the film lives a longing the audience shares, and the one escape, Bowman's, is strange rather than desired |
+| Freedom (lived) | 4 | Bowman going on alone after shutting HAL down | 2 (low confidence) | Slashfilm reads an unseen alien presence steering humanity throughout and Bowman as a stand-in for the audience, not a chooser (updated 2026) |
+| Competence (lived) | 4 | the ape's first tool | 3 | Slashfilm sees tools, from the bone to HAL, as what both lifts and threatens us, and Dave outwitting HAL (updated 2026); Far Out reads the lost chess game as humans outclassed by their machines (2021) |
+| Connectedness (lived) | 2 | the birthday call from Poole's parents | 1 (low confidence) | EdReview (21 May 2023) finds the people too thinly drawn to attach to; my reading: the crew barely speak to each other and Bowman ends wholly alone |
+| Afterglow | 5 | the Star Child | 5 | Sixth in the 2022 Sight and Sound critics' poll and first among directors (Wikipedia); on Metacritic FUIUCTAJ (4 May 2024) has seen it over a hundred times, HorusBalder (20 Jan 2025) finds scenes burned in, and ChoppersBag (28 Feb 2022) hears the score for months |
+| Talk value | 5 | the Star Child | 5 | Inverse counts endless parodies and, every year, another essay by someone who finally saw it and found it dull (2023); Slashfilm keeps updating its explainer (2026); Far Out recalls Kubrick inviting viewers to speculate (2021) |
+
+**Splits.** Counted from the Metacritic reviews sampled above, only those that speak to the dimension. Freshness today: 6 find it still fresh, 5 find it dated, 2 in the middle (HorusBalder, 20 Jan 2025; marytheproducer, 20 Apr 2026). Mystery: 4 who went digging into the ending against 3 who found it only confusing. Absorption: 6 held against 9 bored or numbed, with 3 in the middle (HorusBalder, 20 Jan 2025; Bowber, 27 Aug 2024; royalguy07, 5 Jun 2022). The full Metacritic score is far more positive (88% of about 1,400 ratings), so the pacing complaints are louder in the written reviews than in the ratings; the shares count responses, not stars. A review by kyle20ellis (Mar 2022) is left out under the team's rule on reposted reviews.
+
+**Anchors.** Absorption's high camp sits with Avatar (5): those it holds, it holds completely. Awe sits with Journey (5). Character bond sits with Avatar (2), above Elite because HAL draws some feeling. Mystery's high camp sits with Severance (5). Connectedness (lived) falls below Narnia (3), where no anchor has filled the lower steps.
+
+**Techniques.**
+
+- `mystery-box` — Who made the monoliths and what they want is never answered, which drives the mystery for some and the frustration for others.
+- `question-to-audience` — Kubrick refused to explain the ending and left the meaning to each viewer (Far Out, 2021), which drives talk value and afterglow.
+- `senses-before-explanation` — The Dawn of Man and the Star Gate are wordless, shown through image and music, which drives awe.
+- `lying-guide` — HAL, who runs the ship, reports a fault that is not there and hides the mission's purpose, which drives the suspense of the middle act.
+
 ## Sources
 
 - [2001: A Space Odyssey (Wikipedia)](https://en.wikipedia.org/wiki/2001:_A_Space_Odyssey) — plot, release date, the source stories, production in England, first reviews, science-fiction writers' responses, polls, influence
@@ -62,3 +119,8 @@ Kubrick and Clarke built the plot from several of Clarke's short stories, chiefl
 - [2001: A Space Odyssey (Metacritic)](https://www.metacritic.com/movie/2001-a-space-odyssey/) — Metascore and user score
 - [50 years of 2001: A Space Odyssey – 5 films that influenced Kubrick's giant leap for sci-fi (Sam Wigley, BFI)](https://www.bfi.org.uk/lists/2001-space-odyssey-stanley-kubrick-influences) — Ikarie XB-1 and the 1950s space films as forerunners
 - [2001: A Space Odyssey still leaves an indelible mark on our culture 55 years on (Nathan Abrams, The Conversation)](https://theconversation.com/2001-a-space-odyssey-still-leaves-an-indelible-mark-on-our-culture-55-years-on-209152) — the cut explanations; HAL's line of descendants
+- [2001: A Space Odyssey User Reviews (Metacritic)](https://www.metacritic.com/movie/2001-a-space-odyssey/user-reviews/) — the dated user reviews sampled for freshness, suspense, mystery, character bond, emotional depth, absorption, awe, connectedness and afterglow (sorted by date, read 2026-12-13); the user score breakdown
+- [Despite 55 Years of Parodies, 2001 Is Still Stunning (Mark Hill, Inverse, 2023)](https://inverse.com/culture/2001-a-space-odyssey-55-year-anniversary) — parody wear; the yearly essays and first-time viewers' boredom; grandeur and effects; that it may still bore some
+- [The Most Confusing Moments In Stanley Kubrick's 2001: A Space Odyssey Explained (Witney Seibold, Slashfilm, updated 2026)](https://www.slashfilm.com/1530464/confusing-moments-in-stanley-kubrick-2001-a-space-odyssey-explained) — first-timers' questions; no clear hero; the unseen presence steering humanity; tools that lift and threaten
+- [2001: A Space Odyssey – 10 Things That Still Hold Up Today (Ben Sherlock, Screen Rant, 2021)](https://screenrant.com/2001-space-odyssey-why-holds-up-today/) — the Star Gate still overwhelming audiences; HAL's chilling voice and the shutdown scene; the Dawn of Man's thesis on violence
+- [Revisiting Stanley Kubrick's sci-fi masterpiece '2001: A Space Odyssey' 53 years later (Swapnil Dhruv Bose, Far Out, 2021)](https://faroutmagazine.co.uk/stanley-kubrick-sci-fi-masterpiece-2001-a-space-odyssey-review/) — viewers taking it as a religious experience; the chess game; Kubrick leaving the meaning open

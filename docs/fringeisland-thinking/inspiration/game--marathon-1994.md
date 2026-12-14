@@ -16,12 +16,34 @@ status: new
 promoted_to: ""
 notes: ""
 analysed: 2026-12-08
-checked: 2026-12-08
+checked: 2026-12-13
 sources:
   - https://en.wikipedia.org/wiki/Marathon_(1994_video_game)
   - https://en.wikipedia.org/wiki/Marathon_(series)
   - https://www.shacknews.com/article/86369/the-original-bungie-trilogy-a-marathon-retrospective
   - https://en.wikipedia.org/wiki/System_Shock
+  - https://store.steampowered.com/app/2398450/Classic_Marathon/
+  - https://www.gamingonlinux.com/2024/05/bungies-classic-free-fps-marathon-is-now-on-steam/
+  - https://www.gamesradar.com/games/fps/after-30-years-the-beloved-bungie-fps-that-paved-the-way-for-halo-is-now-on-steam/
+  - https://steamcommunity.com/app/2398450/reviews/?browsefilter=toprated&l=english
+confidence: low
+experience:
+  freshness_today: {peak: 4, peak_at: "the first terminal from Durandal", whole: 3}
+  suspense: {peak: 3, peak_at: "Leela falling silent and Durandal taking over", whole: 2, confidence: low}
+  mystery: {peak: 4, peak_at: "learning that Durandal is rampant", whole: 3, confidence: low}
+  character_bond: {peak: 3, peak_at: "Durandal's taunting messages", whole: 2, basis: reading, confidence: low}
+  emotional_depth: {peak: 3, peak_at: "Durandal's parting message", whole: 2, basis: reading, confidence: low}
+  weight: {peak: 3, peak_at: "the logs of a crew overrun", whole: 2, basis: reading, confidence: low}
+  absorption: {peak: 4, peak_at: "a level read terminal by terminal", whole: 3, confidence: low}
+  awe: {peak: 3, peak_at: "Durandal's talk of outliving the universe", whole: 2, basis: reading, confidence: low}
+  wish_fulfilment: {peak: 2, peak_at: "dual-wielding through the alien ranks", whole: 2, basis: reading, confidence: low}
+  freedom: {mode: played, peak: 2, peak_at: "choosing which terminals to read", whole: 2, basis: reading, confidence: low}
+  competence: {mode: played, peak: 3, peak_at: "surviving the level the players dread", whole: 3, confidence: low}
+  connectedness: {mode: played, peak: 3, peak_at: "Durandal's orders", whole: 2, basis: reading, confidence: low}
+  afterglow: {peak: 4, peak_at: "Durandal's most quoted lines", whole: 3}
+  talk_value: {peak: 4, peak_at: "the lore carried into the 2026 game", whole: 3}
+techniques: [slow-drip-reveal]
+experience_rated: 2026-12-13
 ---
 
 ## The idea
@@ -50,9 +72,49 @@ A ship's computer turning against its crew was already familiar from HAL 9000 in
 
 **My suggestion:** Take Marathon for the AI strand and for craft, not for a backdrop frame. Next to the library's AI entries, its addition is specific: *2001* (I0129) gives the silent machine that fails its crew, *Person of Interest* (I0109) two rival machines with opposing views of human choice, and *I, Robot* (I0182) machines that come to steer humanity in secret; Marathon adds a machine's own coming of age, told as stages of growth from despair to anger to a wish for more, and puts the player between rival AI voices who each tell a different story. One strand could go to the backdrop lab, but only as a proposal for the dark future or as a story strand, not as a backdrop truth: a made mind that outgrows its makers' purpose. It is not canon, and it pulls against canon if pressed too far, because the deep backdrop puts the danger in what humans do with AI (Mara scales) and holds that the saviour is the human. It never applies to the Gimbal's AI, which is settled canon as the medium and never the Whisp; only the device in detail is open (Open S-13). The rest belongs only to the game's story and play: the Pfhor and S'pht, the colony ship, rampancy as a plot engine, and the combat. The terminal storytelling is worth keeping as an authoring pattern for breadcrumbs, not as a truth about the universe. The rival-voices image may help explain Mara and the Whisp in story terms, but in FringeIsland both voices are the person's own and neither is a machine, so take the shape, never the content. Rampancy's afterlife is covered in *Halo* (I0228), which credits Durandal as Cortana's forerunner; take the idea from Marathon, the earlier and plainer version. Caveats: Durandal, rampancy and the Marathon name are Bungie properties, and a new *Marathon* (2026) keeps the brand in circulation, so borrow the pattern only; the game is violent; and Marathon's later sequels add dreams and alternate timelines that this entry does not rate.
 
+## Experience
+
+**Confidence: low.** Present-day responses to the 1994 game itself are few. The evidence is the free Steam release of May 2024, rated positive by 90% of 1,329 players, with its most helpful player reviews (2024 to 2026), the GamingOnLinux news piece and its reader comments from 2024, and GamesRadar's 2024 news piece. Most of the talk in 2024 to 2026 is about the 2026 game, which this entry does not rate. Character bond, emotional depth, weight, awe, wish fulfilment, freedom and connectedness rest on my reading of the game; suspense, mystery, absorption and competence each rest on one source.
+
+**Wear.** Historical originality 4, freshness today 3: a narrow gap; terminal storytelling has become common in shooters, but players meeting it now on Steam are still surprised by how much it did in 1994.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 4 | the first terminal from Durandal | 3 | One Steam player new to it lists, in wonder, what a 1994 game already had, from reloading to rooms stacked over rooms, and another regrets that it was overshadowed (Steam reviews, 2024 to 2026); a 2024 reader calls the trilogy one of a kind, while the site's writer ranks it well below Doom (GamingOnLinux, 2024). |
+| Suspense | 3 | Leela falling silent and Durandal taking over | 2 (low confidence) | The same first-time player found the plot full of turns and wanted to know what came next (Steam reviews, 2024 to 2026); no other present-day source speaks to it. |
+| Mystery | 4 | learning that Durandal is rampant | 3 (low confidence) | That player was struck that the story is a real plot, told inside the world and bearing on play, not a pretext for mazes (Steam reviews, 2024 to 2026). |
+| Character bond | 3 | Durandal's taunting messages | 2 (reading, low confidence) | Reading, no present-day source: the officer never speaks, and the only voices with character are the AIs, met only as text on terminals. |
+| Emotional depth | 3 | Durandal's parting message | 2 (reading, low confidence) | Reading, no present-day source: the story is told in text logs and AI messages, and its turns are cold reveals more than moving scenes. |
+| Weight | 3 | the logs of a crew overrun | 2 (reading, low confidence) | Reading, no present-day source: crew logs record the ship's fall, but the officer is a tool whose own losses the game never dwells on. |
+| Absorption | 4 | a level read terminal by terminal | 3 (low confidence) | The most helpful Steam reviews are drawn in by the story and the fun of play, though several open with settings to change first, one warning that the default camera can cause nausea (Steam reviews, 2024 to 2026). |
+| Awe | 3 | Durandal's talk of outliving the universe | 2 (reading, low confidence) | Reading, no present-day source: Durandal's hope to escape the end of the universe is the one note of something vast in a story of corridors and fights. |
+| Wish fulfilment | 2 | dual-wielding through the alien ranks | 2 (reading, low confidence) | Reading, no present-day source: the player is a lone officer holding a ship against invaders, but always on another's orders. |
+| Freedom (played) | 2 | choosing which terminals to read | 2 (reading, low confidence) | Reading, no present-day source: the levels run in a set order, and the choices are how to fight through each and whether to read what the terminals say. |
+| Competence (played) | 3 | surviving the level the players dread | 3 (low confidence) | Steam players praise its early reloading, dual-wielding and free mouse aim, and one jokes that a new generation can now suffer through a notoriously hard level (Steam reviews, 2024 to 2026). |
+| Connectedness (played) | 3 | Durandal's orders | 2 (reading, low confidence) | Reading, no present-day source: the officer's only bonds are to AIs who direct him, and the one who matters most is using him. |
+| Afterglow | 4 | Durandal's most quoted lines | 3 | Steam reviews still answer with the game's own catchphrases thirty years on (Steam reviews, 2024 to 2026); fans kept the trilogy alive in their own engine until it reached Steam (GamesRadar, 2024). |
+| Talk value | 4 | the lore carried into the 2026 game | 3 | GamesRadar notes that its lore is still referenced in Halo and Destiny (GamesRadar, 2024); a 2026 Steam review jokes about the new Marathon everyone is talking about before praising the old one (Steam reviews, 2024 to 2026). |
+
+**Anchors.**
+- Freshness today: set at Avatar (3), below Journey (4); players are surprised by its age more than by the experience.
+- Mystery: set at Ico (3), above The Matrix (2); a story held in texts the player must find, with one present-day voice.
+- Character bond: set at Avatar (2), above Elite (1), as a reading; a voice in text, not a companion.
+- Absorption: set at Narnia (3), below Journey (4); liked, but players tune settings before they can sink in.
+- Freedom (played): set at Journey (2), as a reading.
+- Competence (played): set at 3, between Ico (2) and Elite (5); a full shooter arsenal and hard levels.
+- Afterglow: set at Narnia (3), below Elite (4); kept alive by a small, devoted group.
+- Talk value: set at Narnia (3), below Up (4); the 2026 game raised the talk, mostly about itself.
+
+**Techniques.**
+- `slow-drip-reveal` — the plot and the AIs' rivalry come only through text on terminals spread across the levels (Marathon series, Wikipedia), which drives its mystery.
+
 ## Sources
 
 - [Marathon (1994 video game) (Wikipedia)](https://en.wikipedia.org/wiki/Marathon_(1994_video_game)) — designers, release in December 1994 for the Macintosh; the 2794 setting, the Deimos colony ship and Tau Ceti; the three AIs and the terminals; the plot from the Pfhor attack to Durandal's departure and Leela's survival; Next Generation's four stars, MacUser's award, sales under 200,000, Computer Gaming World's ranking, Time's 100 best
 - [Marathon (series) (Wikipedia)](https://en.wikipedia.org/wiki/Marathon_(series)) — terminals conveying more than rivals' voice acting; the AIs working against each other; rampancy defined, its stages and its open question of stability; the 2026 game; the later games' dreams and timelines
 - [The original Bungie Trilogy: A Marathon retrospective (Shacknews, 2014)](https://www.shacknews.com/article/86369/the-original-bungie-trilogy-a-marathon-retrospective) — the story as unusually deep for a shooter; System Shock exploring similar ideas; Marathon first to use them meaningfully in a story; the three AIs as a twist; rampancy setting up Halo's Cortana
 - [System Shock (Wikipedia)](https://en.wikipedia.org/wiki/System_Shock) — release on 23 September 1994; a space station's rogue AI as antagonist
+- [Classic Marathon — Steam](https://store.steampowered.com/app/2398450/Classic_Marathon/) — the free fan-maintained release of 10 May 2024; user reviews "Very Positive", 90% of 1,329, read December 2026
+- [Bungie's classic free FPS 'Marathon' is now on Steam — GamingOnLinux](https://www.gamingonlinux.com/2024/05/bungies-classic-free-fps-marathon-is-now-on-steam/) — Liam Squires-Hand, 10 May 2024: the writer's view that it falls well short of Doom; a reader's comment that the trilogy is one of a kind and little copied by recent retro shooters
+- [After 30 years, the beloved Bungie FPS that paved the way for Halo is now on Steam — GamesRadar](https://www.gamesradar.com/games/fps/after-30-years-the-beloved-bungie-fps-that-paved-the-way-for-halo-is-now-on-steam/) — 2024: Bungie's answer to Doom with a far more intricate story; its lore still referenced in Halo and Destiny; the community engine that kept it alive
+- [Classic Marathon: most helpful user reviews — Steam Community](https://steamcommunity.com/app/2398450/reviews/?browsefilter=toprated&l=english) — player reviews, 2024 to 2026: a first-time player amazed at its 1994 features and gripped by its in-world plot; another regretting it was overshadowed and joking about the 2026 game; set-up advice against camera nausea; jokes about a dreaded level and quoted catchphrases

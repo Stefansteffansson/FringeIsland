@@ -16,13 +16,34 @@ status: new
 promoted_to: ""
 notes: "Original title: Kōkaku Kidōtai (Mobile Armored Riot Police); Shirow wanted Ghost in the Shell, which was kept as a subtitle. Serialised in Kodansha's Young Magazine Kaizokuban from the May 1989 to the December 1990 issues (Wikipedia; MyAnimeList gives March 1989 to September 1991), collected in one volume on 2 October 1991; English edition by Dark Horse from 1995. Sequels: Ghost in the Shell 1.5: Human-Error Processor and Ghost in the Shell 2: Man-Machine Interface. Root of film--ghost-in-the-shell-1995 (I0190). Root: Arthur Koestler's book The Ghost in the Machine (1967), which Wikipedia reports Shirow drew on and paid homage to in the title; the slug idea--ghost-in-the-machine stands for Koestler's book (1967), which took its title from Gilbert Ryle's 1949 phrase (The Concept of Mind) for the dualist picture of mind and body; the documented root is the book, not Ryle's phrase. The library does not hold it yet. Neuromancer is a genre precedent, kept in related. MyAnimeList score read on 2026-12-08. Not in the research reports or the discovery file."
 analysed: 2026-12-08
-checked: 2026-12-08
+checked: 2026-12-14
 sources:
   - https://en.wikipedia.org/wiki/Ghost_in_the_Shell_(manga)
   - https://myanimelist.net/manga/1023/Koukaku_Kidoutai__The_Ghost_in_the_Shell
   - https://en.wikipedia.org/wiki/The_Ghost_in_the_Machine
   - https://en.wikipedia.org/wiki/Ghost_in_the_Shell_(1995_film)
   - https://en.wikipedia.org/wiki/Ghost_in_the_machine
+  - https://myanimelist.net/manga/1023/Koukaku_Kidoutai__The_Ghost_in_the_Shell/reviews
+  - https://anilist.co/review/31519
+  - https://anilist.co/review/24989
+confidence: medium
+experience:
+  freshness_today: {peak: 4, peak_at: "the Puppeteer revealed as a mind born in the net, chapter 9", whole: split, split_high: 4, share_high: "1 in 2", split_low: 2, share_low: "1 in 2", divides: "whether its ideas or its dated pulp telling weigh more"}
+  suspense: {peak: 4, peak_at: "the hunt for the Puppeteer, chapters 9 to 11", whole: 2}
+  mystery: {peak: 4, peak_at: "the Puppeteer revealed as a government AI, chapter 9", whole: 2, confidence: low}
+  character_bond: {peak: 4, peak_at: "Kusanagi facing her own ghost, chapter 11", whole: 4}
+  emotional_depth: {peak: 3, peak_at: "the merger, chapter 11", whole: 2}
+  weight: {peak: 3, peak_at: "Section 9 caught in government politics, the later chapters", whole: 2, confidence: low}
+  absorption: {peak: 4, peak_at: "the opening raid, chapter 1", whole: 2}
+  awe: {peak: 4, peak_at: "the merger, chapter 11", whole: 3}
+  wish_fulfilment: {peak: 4, peak_at: "Kusanagi in action, the case chapters", whole: 3}
+  freedom: {mode: lived, peak: 4, peak_at: "Kusanagi chooses to merge, chapter 11", whole: 3, confidence: low}
+  competence: {mode: lived, peak: 4, peak_at: "Kusanagi's hacking and raids, the case chapters", whole: 3}
+  connectedness: {mode: lived, peak: 4, peak_at: "Kusanagi joined with the Puppeteer, chapter 11", whole: 3, confidence: low}
+  afterglow: {peak: 4, peak_at: "the merger, chapter 11", whole: 2, confidence: low}
+  talk_value: {peak: 4, peak_at: "the Puppeteer's case for merging, chapter 11", whole: 4}
+techniques: [meddling-narrator]
+experience_rated: 2026-12-13
 ---
 
 ## The idea
@@ -50,6 +71,51 @@ The manga stands on visible foundations: its title pays homage to Arthur Koestle
 
 **My suggestion:** Leave the frame: cyborg policing and a merger with a network mind pull against the core. Two thoughts are worth keeping in private, for the people who design the Whisp and the platform rather than for the story. First, the ghost and shell as a plain image for why the body staying safe in the Ordinary World does not diminish the person: the self is what travels. Second, ghost hacking as the fear FringeIsland's privacy rules exist to answer; it makes a sharp counter-image for anyone writing how lines and Shadows are seen. Neither is a backdrop truth; both belong to the work, and the idea of a ghost in a machine comes from Koestler, named in `roots:`. Caveats: the manga and its adaptations are in copyright and very recognisable, especially the word "ghost" in this sense; its English editions have differed over censored pages, so any reference should name the edition; and its government agencies and Japanese setting must not cross into FringeIsland's fiction.
 
+## Experience
+
+**Confidence: medium.** The present-day evidence is eleven reader reviews from 2021 to 2026: nine on MyAnimeList's review page, which shows all fifteen of its reviews (the other six date from 2008 to 2020), read on 13 December 2026, and the two newest reviews on AniList, read through its public API. Since the MyAnimeList page holds every review, its present-day reviews were counted as an unfiltered sample. Goodreads returned an empty page and was not used. No present-day critic piece was read. Most readers meet the manga after the 1995 film or the Stand Alone Complex series and judge it against them.
+
+**Wear.** Historical originality 4, freshness today split 4 / 2: about half of today's readers still find its ideas ahead of their time, while the other half find its pulp telling dated and its cyberpunk ordinary, so the wear depends on which they weigh.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 4 | the Puppeteer revealed as a mind born in the net, chapter 9 | split: 4 (1 in 2) / 2 (1 in 2) | High: MangaIsPolitical notes it imagined information becoming a new consciousness before mobile phones and finds it still looks great (MyAnimeList, 13 February 2023); Lainspotting finds a fresh idea in every chapter (AniList, 8 July 2024); ProudElitist finds no generic plotline in it (MyAnimeList, 10 June 2022). Low: the12banch says a prophetic idea from decades ago is not enough (MyAnimeList, 16 November 2021); okapgaming calls it overrated, with stock villains (MyAnimeList, 30 October 2021); ryansyambread finds its world just ours with a cyberpunk finish (AniList, 8 May 2026). |
+| Suspense | 4 | the hunt for the Puppeteer, chapters 9 to 11 | 2 | TechrotWetw4re finds it episodic until the longer last chapters about who the villains are (MyAnimeList, 11 December 2022); ryansyambread calls the earlier chapters police-procedural missions (AniList, 8 May 2026); okapgaming finds the story rushed (MyAnimeList, 30 October 2021). Lainspotting alone praises its pace (AniList, 8 July 2024). |
+| Mystery | 4 | the Puppeteer revealed as a government AI, chapter 9 | 2 (low confidence) | Dotanuki enjoyed the puppeteer arriving at the end of the random operations (MyAnimeList, 25 October 2023); chumchummaru never really understood the whole (MyAnimeList, 8 July 2026). |
+| Character bond | 4 | Kusanagi facing her own ghost, chapter 11 | 4 | Lainspotting finds the cast engaging and Section 9 lovable (AniList, 8 July 2024); ProudElitist finds the people feel alive and real, more than in any adaptation (MyAnimeList, 10 June 2022); Adnash finds the characters distinct and rather well written (MyAnimeList, 8 February 2026). Against: ryansyambread finds Kusanagi flat, though best when she confronts her ghost (AniList, 8 May 2026). |
+| Emotional depth | 3 | the merger, chapter 11 | 2 | the12banch finds the climax emotionless, a long speech (MyAnimeList, 16 November 2021); Lainspotting values it as pure fun rather than feeling (AniList, 8 July 2024). |
+| Weight | 3 | Section 9 caught in government politics, the later chapters | 2 (low confidence) | MangaIsPolitical sees heroes who can be bad and villains with goals one can share (MyAnimeList, 13 February 2023); ryansyambread finds the missions literal, not weighty or speculative (AniList, 8 May 2026). |
+| Absorption | 4 | the opening raid, chapter 1 | 2 | okapgaming was caught by the opening action, then lost (MyAnimeList, 30 October 2021); ryansyambread felt little immersion (AniList, 8 May 2026); Dotanuki found it very tiring, like studying (MyAnimeList, 25 October 2023); Chinaz says it demands great concentration (MyAnimeList, 10 November 2022); Adnash found the dialogue a chore (MyAnimeList, 8 February 2026). Only Lainspotting and ProudElitist were carried along. |
+| Awe | 4 | the merger, chapter 11 | 3 | Chinaz sees Shirow's own philosophical vision on every page (MyAnimeList, 10 November 2022); Lainspotting sees philosophical undertones climax at the end (AniList, 8 July 2024); Dotanuki was surprised by its spirituality and argues against it (MyAnimeList, 25 October 2023). ryansyambread finds it barely science fiction before the last arc (AniList, 8 May 2026). |
+| Wish fulfilment | 4 | Kusanagi in action, the case chapters | 3 | Chinaz sees Kusanagi as the portrait of freedom, ruled by no one (MyAnimeList, 10 November 2022); MangaIsPolitical says she seriously kicks ass (MyAnimeList, 13 February 2023). MangaIsPolitical objects to its male gaze (same review), and Adnash finds its sex scenes forced (MyAnimeList, 8 February 2026). |
+| Freedom (lived) | 4 | Kusanagi chooses to merge, chapter 11 | 3 (low confidence) | Chinaz sees Kusanagi as the one element the dystopia does not rule (MyAnimeList, 10 November 2022); the12banch finds her final decision made without emotion or reason (MyAnimeList, 16 November 2021). |
+| Competence (lived) | 4 | Kusanagi's hacking and raids, the case chapters | 3 | MangaIsPolitical calls her the cream of her profession (MyAnimeList, 13 February 2023); Lainspotting calls Section 9 badasses (AniList, 8 July 2024). She is expert from the start and does not grow. |
+| Connectedness (lived) | 4 | Kusanagi joined with the Puppeteer, chapter 11 | 3 (low confidence) | Lainspotting enjoys the team's banter (AniList, 8 July 2024); ryansyambread cannot tell what Kusanagi gets from her place in the team (AniList, 8 May 2026). |
+| Afterglow | 4 | the merger, chapter 11 | 2 (low confidence) | MangaIsPolitical finds it stands the test of time (MyAnimeList, 13 February 2023), but chumchummaru was never grabbed (MyAnimeList, 8 July 2026) and ryansyambread would rather have watched the adaptations (AniList, 8 May 2026). Few readers speak of returning to it. |
+| Talk value | 4 | the Puppeteer's case for merging, chapter 11 | 4 | Nearly every reviewer measures it against the 1995 film or Stand Alone Complex; ryansyambread argues other reviewers confuse the manga with the film (AniList, 8 May 2026); Dotanuki argues with Shirow's views on the ghost and on capital punishment (MyAnimeList, 25 October 2023); okapgaming argues it is overrated (MyAnimeList, 30 October 2021). |
+
+**Splits.** Freshness today: of six present-day reviewers who speak to how new it feels, three find it still ahead (MangaIsPolitical, Lainspotting, ProudElitist) and three find it dated or ordinary (the12banch, okapgaming, ryansyambread); what divides them is whether the ideas or the pulp telling weigh more.
+
+**Anchors.**
+- Freshness today: high camp at Journey (4), low camp at Elite (2).
+- Suspense: set at Klara (2), below Narnia (3); episodic until the last arc.
+- Mystery: set at The Matrix (2).
+- Character bond: set at Ico (4), below Up (5).
+- Emotional depth: set at Ant-Man (2).
+- Weight: set at Elite (2), below the Avatar film (3).
+- Absorption: set at Klara (2), below Narnia (3). Not a split: only two of eight readers who speak to it were carried along, short of a quarter.
+- Awe: set at Up (3), below Ico (4).
+- Wish fulfilment: set at After Life (3), below Narnia (4); the male-gaze complaints keep it from 4.
+- Freedom (lived): set at Narnia (3).
+- Competence (lived): set at Narnia (3), below The Matrix (5); felt, but not grown.
+- Connectedness (lived): set at Narnia (3).
+- Afterglow: set at the dash between Ant-Man (1) and Narnia (3), at 2.
+- Talk value: set at Up (4), below Severance (5).
+
+**Techniques.**
+
+- `meddling-narrator` — Shirow's notes in the margins explain, joke and argue beside the story; the12banch finds them self-important and Dotanuki found them tiring (MyAnimeList, 16 November 2021; 25 October 2023), while they prompt Dotanuki's arguments with him.
+
 ## Sources
 
 - [Ghost in the Shell (manga), Wikipedia](https://en.wikipedia.org/wiki/Ghost_in_the_Shell_(manga)) — the original and English titles and the homage to Koestler; serialisation 1989-1990, the 1991 volume and the Dark Horse editions, including the censored and uncensored versions; the setting of cyberbrains and full-body prostheses; Kusanagi's accident; Section 9, ghost hacking, the Puppeteer as a government AI and the merger; the sequels and adaptations; Gutiérrez, Douresseaux and McElhatton
@@ -57,3 +123,6 @@ The manga stands on visible foundations: its title pays homage to Arthur Koestle
 - [The Ghost in the Machine, Wikipedia](https://en.wikipedia.org/wiki/The_Ghost_in_the_Machine) — Koestler's book, published in 1967, and its title taken from a phrase coined by Gilbert Ryle
 - [Ghost in the Shell (1995 film), Wikipedia](https://en.wikipedia.org/wiki/Ghost_in_the_Shell_(1995_film)) — the franchise's term "ghost" for the consciousness that inhabits the body, the "shell"; the Wachowskis showing the film to their producer before The Matrix
 - [Ghost in the machine, Wikipedia](https://en.wikipedia.org/wiki/Ghost_in_the_machine) — Gilbert Ryle introducing the phrase in The Concept of Mind (1949)
+- [Koukaku Kidoutai reviews, MyAnimeList](https://myanimelist.net/manga/1023/Koukaku_Kidoutai__The_Ghost_in_the_Shell/reviews) — present-day reader reviews: okapgaming (30 October 2021, Not Recommended), the12banch (16 November 2021, Not Recommended), ProudElitist (10 June 2022, Recommended), Chinaz (10 November 2022, Recommended), TechrotWetw4re (11 December 2022, Mixed Feelings), MangaIsPolitical (13 February 2023, Recommended), Dotanuki (25 October 2023, Recommended), Adnash (8 February 2026, Not Recommended), chumchummaru (8 July 2026, Mixed Feelings)
+- [Lainspotting, review of Koukaku Kidoutai, AniList](https://anilist.co/review/24989) — present-day reader review (8 July 2024, score 100)
+- [ryansyambread, review of Koukaku Kidoutai, AniList](https://anilist.co/review/31519) — present-day reader review (8 May 2026, score 60)

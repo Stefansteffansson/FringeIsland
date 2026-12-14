@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "Set out in Hilgard's Divided Consciousness: Multiple Controls in Human Thought and Action (1977). Contested: critics hold that the hidden observer is produced by the experimenter's instructions. Not in the research reports."
 analysed: 2026-12-02
-checked: 2026-12-02
+checked: 2026-12-14
 sources:
   - https://en.wikipedia.org/wiki/Ernest_Hilgard
   - https://www.encyclopedia.com/medicine/encyclopedias-almanacs-transcripts-and-maps/hilgard-ernest-r
@@ -25,6 +25,25 @@ sources:
   - https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/abs/hypnotic-behavior-a-socialpsychological-interpretation-of-amnesia-analgesia-and-trance-logic/E72A7878CB9F0CDF59D19D55DC5BBB03
   - https://doi.org/10.1037/0033-2909.123.1.100
   - https://researchers.mq.edu.au/en/publications/the-hidden-observer-a-straw-horse-undeservedly-flogged/
+confidence: low
+experience:
+  freshness_today: {peak: 4, peak_at: "the hidden part first answering in the ice-water test", whole: 3, basis: reading, confidence: low}
+  suspense: {peak: 2, peak_at: "the hidden part first being addressed", whole: 1, basis: reading, confidence: low}
+  mystery: {peak: 4, peak_at: "the question whether a second awareness is really there", whole: 3, basis: reading, confidence: low}
+  character_bond: {peak: 2, peak_at: "the case histories in the chapter on multiple personality", whole: 1, basis: reading, confidence: low}
+  emotional_depth: {peak: 2, peak_at: "the case histories in the chapter on multiple personality", whole: 1, basis: reading, confidence: low}
+  weight: {peak: 3, peak_at: "pain denied aloud and reported by the hidden part", whole: 2, basis: reading, confidence: low}
+  absorption: {peak: 3, peak_at: "the ice-water experiments", whole: 2, basis: reading, confidence: low}
+  awe: {peak: 4, peak_at: "the hidden part first answering in the ice-water test", whole: 2, basis: reading, confidence: low}
+  wish_fulfilment: {peak: 2, peak_at: "pain taken away by suggestion", whole: 1, basis: reading, confidence: low}
+  freedom: {mode: lived, peak: 3, peak_at: "the hidden part keeping its own count while the subject obeys", whole: 2, basis: reading, confidence: low}
+  competence: {mode: lived, peak: 3, peak_at: "suggested pain relief that works", whole: 2, basis: reading, confidence: low}
+  connectedness: {mode: lived, peak: 2, peak_at: "the hidden part answering the experimenter's question", whole: 1, basis: reading, confidence: low}
+  afterglow: {peak: 4, peak_at: "the hidden part first answering in the ice-water test", whole: 2, basis: reading, confidence: low}
+  talk_value: {peak: 3, peak_at: "the hidden part first answering in the ice-water test", whole: 2, basis: reading, confidence: low}
+techniques: []
+experience_rated: 2026-12-14
+experienced_through: "Ernest Hilgard's book Divided Consciousness: Multiple Controls in Human Thought and Action (1977), where he set out the hidden observer and neodissociation"
 ---
 
 ## The idea
@@ -54,6 +73,40 @@ The claim that the mind is not one thing is old: Wikipedia's account of Hilgard 
 - **Pain as the test.** The experiments work by hurting people and asking who feels it. In FringeIsland the human is never the thing at risk.
 
 **My suggestion:** Take the figure as story texture, not as science: a quiet part of the person that has known all along and will answer honestly when it is asked. It suits breadcrumbs about the Whisp, and it could serve the older mythology, where travellers went out through altered states: a traveller with a witness inside who kept the true record would be a strong image. The canon says only that those travellers had no Whisp and no cord; whether they had any such inner witness belongs to the older mythology's open parts (Open S-13). Go to Hilgard's Divided Consciousness (1977) for the idea and to Pierre Janet for its root. The critics' case must travel with it. Spanos and Hewitt showed that the hidden reports changed direction when the instructions did, and Spanos argued that people who are not hypnotised can report the same drop in pain when well motivated; on that view there is no second awareness, only people doing what the situation asks of them. Defenders such as Kihlstrom reply that this does not rule out a real division. Nobody has settled it. So never present the hidden observer to FIMs as fact, never tie it to hypnosis in the experience, and do not use the pain experiments. FringeIsland has not studied Hilgard: he is not in the research reports.
+
+## Experience
+
+**Confidence: low.** Rated through Hilgard's Divided Consciousness (1977), the book that set out the hidden observer and the one the idea is still traced to; no later popular telling was found, and most people who meet the idea now meet it in a psychology textbook or lecture, which leaves no reviews. Every line is a reading of the book's account, made with the team lead's agreement after the search failed. What was tried: two web searches (for reader reviews and discussion of the book, and for present-day essays, blogs or podcasts on the hidden observer), which returned only academic papers, encyclopedia entries and a publisher's listing; Goodreads' own search page returned an empty response (202) on two tries; Reddit's search refused the fetch (403); LibraryThing's author page was empty; BookWyrm had refused an earlier fetch the same day (403); the Hacker News search API held no discussion of it. None of these blocks was worked round. The book draws on real hypnotic subjects and on case histories of people with dissociative conditions; the block rates the telling, never those people, their pain or their conditions.
+
+**Wear.** Historical originality 3, freshness today 3 (a reading): no wear to read; the questioned witness still surprises, but the divided mind around it is old.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 4 | the hidden part first answering in the ice-water test | 3 (reading, low confidence) | Reading, no present-day source: a silent witness who reports the pain the speaking self denies is still an unexpected turn, set in a book whose other topics (multiple personality, automatic writing, fugue) are familiar ground. |
+| Suspense | 2 | the hidden part first being addressed | 1 (reading, low confidence) | Reading, no present-day source: the book reports experiments with their results and argues a theory, so there is nothing to wait for. |
+| Mystery | 4 | the question whether a second awareness is really there | 3 (reading, low confidence) | Reading, no present-day source: the book asks what is going on in a mind that obeys and records at once, and leaves the nature of the hidden part open, calling it a metaphor for a source of information. |
+| Character bond | 2 | the case histories in the chapter on multiple personality | 1 (reading, low confidence) | Reading, no present-day source: people appear as subjects and cases, briefly, never as someone the reader follows. |
+| Emotional depth | 2 | the case histories in the chapter on multiple personality | 1 (reading, low confidence) | Reading, no present-day source: the cases are reported in a clinical, measured voice that asks for no feeling. |
+| Weight | 3 | pain denied aloud and reported by the hidden part | 2 (reading, low confidence) | Reading, no present-day source: real pain is at stake in the experiments, but it is measured on a scale and the book weighs it as data. |
+| Absorption | 3 | the ice-water experiments | 2 (reading, low confidence) | Reading, no present-day source: an academic monograph with tables and reviews of earlier studies holds attention in its experiments and loses it in its surveys. |
+| Awe | 4 | the hidden part first answering in the ice-water test | 2 (reading, low confidence) | Reading, no present-day source: the claim that the mind runs in several streams at once, one keeping watch unseen, invites the reader to rethink their own unity, but the cool, tabulated telling handles that rethink as observation. |
+| Wish fulfilment | 2 | pain taken away by suggestion | 1 (reading, low confidence) | Reading, no present-day source: freedom from pain is offered, then shown to be only partial, since part of the person still feels it. |
+| Freedom (lived) | 3 | the hidden part keeping its own count while the subject obeys | 2 (reading, low confidence) | Reading, no present-day source: the subject follows the hypnotist's suggestions, and the only independence shown is a part that keeps its own record. |
+| Competence (lived) | 3 | suggested pain relief that works | 2 (reading, low confidence) | Reading, no present-day source: the subjects gain a skill (hypnotic pain relief) but it is the experimenter's method, and the reader only watches. |
+| Connectedness (lived) | 2 | the hidden part answering the experimenter's question | 1 (reading, low confidence) | Reading, no present-day source: the one bond is between an experimenter and a hidden part that answers by a raised finger. |
+| Afterglow | 4 | the hidden part first answering in the ice-water test | 2 (reading, low confidence) | Reading, no present-day source: the image of a silent inner witness is the kind a reader carries away, but the rest of the book is a survey to consult, not to return to. |
+| Talk value | 3 | the hidden part first answering in the ice-water test | 2 (reading, low confidence) | Reading, no present-day source: the book's one striking claim, that part of a person knows what the speaking self denies, could start a conversation, but as a reader meets it today it is a specialist monograph, and no present-day discussion of it was found. |
+
+**Splits.** None. No responses to count.
+
+**Anchors.**
+- Freshness today: set at Avatar (3), below Journey (4); one fresh figure in a familiar field.
+- Mystery: set at Ico (3), below Severance (5); the book poses its question but answers it in a measured, metaphorical way.
+- Awe: set at Klara (2), below Up (3); the idea invites a rethink at its peak, but the cool, tabulated telling handles it as observation.
+- Afterglow: set at 2, between Ant-Man (1) and Narnia (3); one image stays, the rest is reference.
+- Talk value: set at Avatar (2), below Narnia (3); a specialist monograph with no present-day talk found; the scholarly dispute of 1980 to 2005 belongs to uniqueness, not here.
+
+**Techniques.** None from the vocabulary fits a scientific monograph.
 
 ## Sources
 

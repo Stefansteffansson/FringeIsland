@@ -16,10 +16,30 @@ status: new
 promoted_to: ""
 notes: "German: der Rattenfänger von Hameln. Year is the earliest attestation, a church window of about 1300 that recorded the event dated 26 June 1284; the window was destroyed in 1660."
 analysed: 2026-12-13
-checked: 2026-12-13
+checked: 2026-12-14
 sources:
   - https://en.wikipedia.org/wiki/Pied_Piper_of_Hamelin
   - https://museumhameln.de/dauerausstellung_engl_rf12
+  - https://www.goodreads.com/book/show/107342
+confidence: low
+experience:
+  freshness_today: {peak: 4, peak_at: "the children dancing after the pipe into the hill", whole: 2, confidence: low}
+  suspense: {peak: 3, peak_at: "the Piper's return after the council refuses to pay", whole: 2, confidence: low}
+  mystery: {peak: 4, peak_at: "the door in the mountainside closing on the children", whole: 4, confidence: low}
+  character_bond: {peak: 3, peak_at: "the lame boy's lament for the land he was shut out of", whole: 2, basis: reading, confidence: low}
+  emotional_depth: {peak: 4, peak_at: "the lame boy left alone outside the mountain", whole: 4, confidence: low}
+  weight: {peak: 4, peak_at: "the town left without its children", whole: 4, confidence: low}
+  absorption: {peak: 4, peak_at: "the rats pouring out after the pipe", whole: 3, confidence: low}
+  awe: {peak: 3, peak_at: "the mountainside opening like a door", whole: 2, basis: reading, confidence: low}
+  wish_fulfilment: {peak: 4, peak_at: "the joyous land the lame boy was promised", whole: 2, basis: reading, confidence: low}
+  freedom: {mode: lived, peak: 4, peak_at: "the Piper choosing to take the children", whole: 4, basis: reading, confidence: low}
+  competence: {mode: lived, peak: 4, peak_at: "the rats following the pipe into the Weser", whole: 3, basis: reading, confidence: low}
+  connectedness: {mode: lived, peak: 3, peak_at: "the children flocking to the Piper", whole: 2, basis: reading, confidence: low}
+  afterglow: {peak: 4, peak_at: "the rats stanza", whole: 4}
+  talk_value: {peak: 4, peak_at: "the children vanished into the hill", whole: 4}
+techniques: [one-left-behind-to-tell]
+experience_rated: 2026-12-14
+experienced_through: "Robert Browning's poem The Pied Piper of Hamelin (1842), the best-known English telling, read today mostly in illustrated editions"
 ---
 
 ## The idea
@@ -46,7 +66,46 @@ Few legends are this exact: a date, a number and a town, first set down in a chu
 
 **My suggestion:** Take the shape of the record, not the piper: a town that kept the date, the number and the place of a loss for centuries and never learned how it ended. That is close to how the older mythology's vanished travellers and missing records could feel when a FIM finds them, a memorial with a hole in it, and the idea of a street where no music is played could become a quiet breadcrumb. Take it from the historical record and the town's own museum rather than from Browning's comic poem. Caveats: behind the legend may lie a real loss of real children, so the event should be treated as a grief, not a horror device; the legend is a living tradition and a civic emblem of a real town, Hamelin, whose people still keep its memory, so any echo should stay a shape and not borrow the town; FringeIsland's fiction never names a real agency, country or war; and lurid modern readings, such as the unsupported claim of abuse in William Manchester's popular history, which a historian dismissed as full of errors, should be left alone.
 
+## Experience
+
+**Confidence: low.** Rated through Robert Browning's poem (1842), which Bionic Jean (Goodreads, 2 Jul 2024) calls the version most English readers meet, often first as children, in editions illustrated by Kate Greenaway or Arthur Rackham. The block rates how readers meet the poem, never the real loss of children in 1284, its victims or the town that remembers them. Evidence is thin: the Goodreads page of the poem served eight reviews dated 2021 to 2026, and five speak to the poem itself. Further Goodreads editions returned empty pages during this run, LibraryThing and StoryGraph refused a plain fetch (403), BookWyrm showed a bot check, and two web searches found no present-day critic or essay on the poem. Several lines are therefore readings.
+
+**Wear.** Historical originality 4, freshness today 2: a wide gap, because the Piper is now so familiar, as a children's staple and a figure of speech, that readers meet the poem already knowing it.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 4 | the children dancing after the pipe into the hill | 2 (low confidence) | Bionic Jean (Goodreads, 2 Jul 2024) notes that most people already know the story from children's books and adaptations; Arvie (21 Sep 2021) found the ending predictable. Ten Cats Reading (20 Oct 2025) alone found it weird and creepy, like Dr. Seuss meeting the plague. |
+| Suspense | 3 | the Piper's return after the council refuses to pay | 2 (low confidence) | Arvie (2021) saw the ending coming once the town broke its promise; no recent reader writes of wanting to know how it ends. |
+| Mystery | 4 | the door in the mountainside closing on the children | 4 (low confidence) | Arvie (2021) likes how ambiguous it is and went on to read articles with different interpretations; Bionic Jean (2024) dwells on the mystery of what became of the children, which has never been solved. |
+| Character bond | 3 | the lame boy's lament for the land he was shut out of | 2 (reading, low confidence) | Reading, no present-day source: the Piper stays a stranger with no inner life, and only the lame boy speaks for himself, in one closing stanza. |
+| Emotional depth | 4 | the lame boy left alone outside the mountain | 4 (low confidence) | Arvie (2021) found the ending ruthless and Ten Cats Reading (2025) found the poem creepy as well as lovely; these are the two recent readers who write of what it made them feel. |
+| Weight | 4 | the town left without its children | 4 (low confidence) | Arvie (2021) feels the ruthlessness of the price paid for a broken promise; Zack (29 Nov 2024) uses it to talk through themes of morality with a child; Melody Schwarting (5 Aug 2023) alone sums up the moral with a joke ("Pay your contractors!"). |
+| Absorption | 4 | the rats pouring out after the pipe | 3 (low confidence) | Ten Cats Reading (2025) loved it as a very quick read; Melody Schwarting (2023) found it good fun but rather long. |
+| Awe | 3 | the mountainside opening like a door | 2 (reading, low confidence) | Reading, no present-day source: the opening of the hill is the one uncanny sight, told in a few lines of comic verse. |
+| Wish fulfilment | 4 | the joyous land the lame boy was promised | 2 (reading, low confidence) | Reading, no present-day source: the land of wonders is only described by the one child who never reached it, so the wish is felt as loss. |
+| Freedom (lived) | 4 | the Piper choosing to take the children | 4 (reading, low confidence) | Reading, no present-day source: the Piper, the poem's centre, comes and goes as he pleases and answers the council's trick with a revenge of his own choosing; the children have no choice at all. |
+| Competence (lived) | 4 | the rats following the pipe into the Weser | 3 (reading, low confidence) | Reading, no present-day source: the Piper's skill is complete from the first note and never fails; it does not grow, it is shown. |
+| Connectedness (lived) | 3 | the children flocking to the Piper | 2 (reading, low confidence) | Reading, no present-day source: the Piper belongs to no one in the town, and the bond he makes with the children is a spell, not a tie. |
+| Afterglow | 4 | the rats stanza | 4 | Bionic Jean (2024) says parts of it stay with us and still remembers playing the lame child in a church show; Book2Dragon (15 Mar 2021) counts it as part of the cultural language; Lorri (14 Oct 2022) calls it iconic. |
+| Talk value | 4 | the children vanished into the hill | 4 | Bionic Jean (2024) writes a long review on the theories behind the tale; Arvie (2021) went looking for interpretations; Zack (2024) used it to discuss allegory and intertextuality with a child; Ten Cats Reading (2025) read it ahead of a retelling. |
+
+**Anchors.**
+- Mystery: set at 4 (between Ico, 3, and Severance, 5); both readers who speak to it are drawn on by the unanswered question of where the children went, on thin evidence.
+- Emotional depth: set at Up (4), below After Life (5); both readers who write of feeling were struck by the cruel or creepy ending, on thin evidence.
+- Weight: set at Up (4), below 11/22/63 (5); two of three readers treat the broken promise and its price as weighty (one feeling it, one teaching it), one makes a joke of the moral.
+- Freedom (lived): set at Avatar (4), above Narnia (3); the Piper, the poem's centre, chooses his own way at every turn, though the children he leads have none.
+- Competence (lived): set at Narnia (3), below The Matrix (5); the Piper's power is complete and felt in every scene, but it never grows, so it sits short of the anchors where ability is gained.
+- Absorption: set at Narnia (3), below Journey (4); one reader carried along, one finding it long.
+- Afterglow: set at Elite (4), below Up (5); remembered and quoted for life, but by recognition more than by haunting.
+
+**Sample.** All eight reviews dated 2021 or later on the Goodreads page were read; geikew (16 Oct 2026), who thought only of a pop song, was not counted, and Lorri's one-word review counts for afterglow only. Reviews before 2021 were left out as evidence.
+
+**Techniques.**
+
+- `one-left-behind-to-tell` — the lame boy, too slow to follow, is left outside the mountain to tell the town what happened and to mourn the land he missed; Bionic Jean (2024) remembers the children left behind, and the figure carries the ending's sadness and its open question.
+
 ## Sources
 
 - [Pied Piper of Hamelin, Wikipedia](https://en.wikipedia.org/wiki/Pied_Piper_of_Hamelin) — the legend and its variants, the window of about 1300 and its destruction in 1660, the missal verse and house inscription, the 1384 town entry and its weak sourcing, the rats first in the Zimmern Chronicle, the emigration, dancing-mania and disease theories, the street without music, Goethe, the Grimms and Browning, the metaphor, Manchester's claim and its rebuttal, The Society's use of the tale
 - [Pied Piper: Interpretations, Museum Hameln](https://museumhameln.de/dauerausstellung_engl_rf12) — research since Erich (1654) and Schoock (1659), the uncertain sources, the battle, dancing and disease theories
+- [The Pied Piper of Hamelin by Robert Browning (Goodreads)](https://www.goodreads.com/book/show/107342) — reader reviews of 2021 to 2026 (Book2Dragon, Arvie, Lorri, Melody Schwarting, Bionic Jean, Zack, Ten Cats Reading, geikew) for the experience block; Melody Schwarting's phrase quoted

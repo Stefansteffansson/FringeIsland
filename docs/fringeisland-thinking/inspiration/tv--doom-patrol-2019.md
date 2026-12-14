@@ -21,6 +21,32 @@ sources:
   - https://en.wikipedia.org/wiki/Doom_Patrol_(TV_series)
   - https://collider.com/doom-patrol-characters-setting-guide-jane-underground/
   - https://readysteadycut.com/2022/12/05/doom-patrol-season-4-review
+  - https://www.rottentomatoes.com/tv/doom_patrol/s01
+  - https://www.rottentomatoes.com/tv/doom_patrol/s02
+  - https://www.rottentomatoes.com/tv/doom_patrol/s03
+  - https://www.rottentomatoes.com/tv/doom_patrol/s04
+  - https://www.metacritic.com/tv/doom-patrol/user-reviews/
+  - https://www.douxreviews.com/2023/11/doom-patrol-done-patrol.html
+  - https://bleedingcool.com/tv/doom-patrol-the-six-feet-under-of-superhero-shows-bids-farewell
+  - https://www.denofgeek.com/tv/doom-patrol-ending-explained-series-finale-bids-farewell-to-dcs-strangest-heroes/
+confidence: medium
+experience:
+  freshness_today: {peak: 5, peak_at: "Mr. Nobody's narration through season one", whole: 4}
+  suspense: {peak: 4, peak_at: "the run-up to Immortus in the last season", whole: 3, confidence: low}
+  mystery: {peak: 4, peak_at: "the Chief's secret revealed in the season one finale", whole: 2, basis: reading, confidence: low}
+  character_bond: {peak: 5, peak_at: "Cliff and Jane's goodbye in the series finale", whole: 4}
+  emotional_depth: {peak: 5, peak_at: "Cliff's death in the series finale's last scene", whole: 4}
+  weight: {peak: 5, peak_at: "Rita's and Cliff's deaths in the series finale", whole: 4}
+  absorption: {peak: 5, peak_at: "season one", whole: 4}
+  awe: {peak: 4, peak_at: "the journeys through other realities", whole: 3, confidence: low}
+  wish_fulfilment: {peak: 4, peak_at: "Cliff and Jane's goodbye in the series finale", whole: 3}
+  freedom: {mode: lived, peak: 4, peak_at: "the farewells each hero chooses in the series finale", whole: 3, confidence: low}
+  competence: {mode: lived, peak: 4, peak_at: "Larry and Keeg reconciled, and Jane taking the name Kay, in the finale", whole: 2}
+  connectedness: {mode: lived, peak: 5, peak_at: "Cliff and Jane's goodbye in the series finale", whole: 4}
+  afterglow: {peak: 5, peak_at: "the series finale's last scene", whole: 4}
+  talk_value: {peak: 4, peak_at: "Crazy Jane's many personalities", whole: 3, confidence: low}
+techniques: [misfits-made-family, humour-carries-moment, meddling-narrator]
+experience_rated: 2026-12-13
 ---
 
 ## The idea
@@ -48,8 +74,60 @@ Much of the series is borrowed: Crazy Jane, her Underground, Danny the Street an
 
 **My suggestion:** Take three scenes as illustrations for authors, not as mechanics. The "Jane Patrol" episode, in which a friend enters someone's inner world, guides nothing and simply stays while she breaks her own fear, is a useful picture for Open B-14, as long as FringeIsland keeps its rule that a friend sees only form and force. Kay's slow growth against her protectors is a story-sized picture of Immunity to Change, which canon already uses as the substrate of the transfer; and the false, healed-looking Miranda shows how Mara may pass for a friendly voice. The comic's own ideas (the Underground, Danny the Street, the misfit team) belong to the comic's own entry (comic--doom-patrol-1989), not here. Everything else belongs only to the series: the superpowers, the mansion, the villains and the comedy. Caveats: the series draws on dissociative identity disorder and on child sexual abuse; its parts are a portrayal of a real condition, not of the ordinary inner voices FringeIsland works with, so any echo must keep that line clear and tell harm "always accurate and never stigmatising". The characters are DC and Warner Bros. property and too recognisable to borrow.
 
+## Experience
+
+**Confidence: medium.** The present-day evidence is the dated audience reviews shown on Rotten Tomatoes' four season pages (newest first, read 13 December 2026; 16 reviewers, April 2023 to December 2026, two in Spanish; hypmic T, Haber D, Chris M., AARNAV V and Craig B each reviewed more than one season and count once), the Metacritic series user reviews from December 2021 on (five, one in Portuguese; Danoka29's review was skipped as machine-like, arislaf's hidden behind a spoiler fold), and three critics writing on the finale in November 2023 (Doux Reviews, Bleeding Cool, Den of Geek). IMDb returned an empty page, and Reddit, MetaFilter's Fanfare thread and GameSpot's retrospective refused the fetch. Mystery rests on a reading; suspense, awe, freedom and talk value on thin evidence.
+
+**Wear.** Historical originality 3, freshness today 4: present-day viewers meet it as fresher than its borrowed parts would suggest, because few of them know the comic it takes its cast and inner world from.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 5 | Mr. Nobody's narration through season one | 4 | Haber D loved the fourth-wall-breaking narration (RT season 1, 29 June 2026); Cristian s saw from the start something different in the superhero genre (RT season 4, 3 September 2024, in Spanish); MetaCannon calls it unusually reflective superhero TV (Metacritic, 7 April 2025); Jerminator likes its lean into DC's weirdest corners (Metacritic, 13 December 2021). Against: Heywoody found nothing innovative (Metacritic, 13 December 2022), and Chris M. calls Jane a lesser copy of Marvel's Legion (RT season 1, 28 April 2026). |
+| Suspense | 4 | the run-up to Immortus in the last season | 3 (low confidence) | Andrius Y notes twists and time travel in season 3 (RT season 3, 4 April 2023, in Spanish); Craig B found the last season tied off the arcs satisfactorily (RT, 31 July 2024). No present-day review speaks of needing to know what happens next. |
+| Mystery | 4 | the Chief's secret revealed in the season one finale | 2 (reading, low confidence) | Reading, no present-day source: the first season hides why the Chief gathered the team until he is shown to have caused their accidents; after that the series asks little about what is really true. |
+| Character bond | 5 | Cliff and Jane's goodbye in the series finale | 4 | Thành P says viewers come to love the characters and feel for them (RT season 4, 5 October 2024); Chris M. felt for the team in season 1 (RT, 28 April 2026); Richard B finds them delightfully flawed (RT season 3, 25 March 2025); Heinrich opens his finale review on Jane's words to Cliff (Doux Reviews, November 2023). Against: prawnda s finds every one of Jane's personalities insufferable (RT season 1, 26 August 2025). |
+| Emotional depth | 5 | Cliff's death in the series finale's last scene | 4 | hypmic T calls the ending one of the saddest and most emotional (RT season 4, 12 May 2025); Cristian s counts the last scene among the most beautiful on television in years (RT season 4, 3 September 2024, in Spanish); Heinrich kept pausing to cry (Doux Reviews, November 2023); Den of Geek finds the send-off surprisingly emotional (Sam Stone, 9 November 2023). Against: Heywoody found the talk of trauma shallow (Metacritic, 13 December 2022). |
+| Weight | 5 | Rita's and Cliff's deaths in the series finale | 4 | Tantimedh traces every disaster to the team's own selfish acts, with the last enemy as their final reckoning (Bleeding Cool, 12 November 2023); Richard B sees a real look at mental illness and loneliness (RT season 3, 25 March 2025); hypmic T calls the ending cruel and realistic (RT season 4, 12 May 2025). |
+| Absorption | 5 | season one | 4 | Alice O calls season 2 some of the best TV there is (RT, 21 September 2026); Haber D enjoyed getting to know the characters (RT season 2, 25 July 2026); Dina C rates it very highly (RT season 3, 2 December 2026); even critics of later seasons praise the first (Chris M., RT, 28 April 2026; Calvin O, RT, 7 November 2025). Low: Inkredible B calls it a mess (RT season 4, 27 May 2026); prawnda s gave up despite several tries (RT, 26 August 2025). |
+| Awe | 4 | the journeys through other realities | 3 (low confidence) | Richard B enjoys its dystopian alternative reality (RT season 3, 25 March 2025); Dina C likes the weird storylines (RT season 3, 2 December 2026). The weirdness delights more than it makes viewers rethink. |
+| Wish fulfilment | 4 | Cliff and Jane's goodbye in the series finale | 3 | The finale's opening words, quoted by Heinrich, are about being loved as if not broken at all (Doux Reviews, November 2023); Tantimedh sees the team at last given the chance to find peace and happiness (Bleeding Cool, 12 November 2023). |
+| Freedom (lived) | 4 | the farewells each hero chooses in the series finale | 3 (low confidence) | Tantimedh describes a team that never follows orders or a plan and chases its own wants (Bleeding Cool, 12 November 2023); Den of Geek's finale account has each hero leave for a life of their own choosing, Jane flying off with Casey and Larry into space (9 November 2023). |
+| Competence (lived) | 4 | Larry and Keeg reconciled, and Jane taking the name Kay, in the finale | 2 | Tantimedh calls them a terrible superhero team who often win by default (Bleeding Cool, 12 November 2023); Den of Geek notes Larry at peace with Keeg and Jane in control of her personalities only at the end (9 November 2023). |
+| Connectedness (lived) | 5 | Cliff and Jane's goodbye in the series finale | 4 | Heinrich closes on the team together and not broken (Doux Reviews, November 2023); Craig B values the ensemble (RT, 31 July 2024); hypmic T speaks warmly of these misunderstood heroes (RT season 4, 12 May 2025). |
+| Afterglow | 5 | the series finale's last scene | 4 | Cristian s will miss the show (RT season 4, 3 September 2024, in Spanish); Heinrich will miss it terribly (Doux Reviews, November 2023); Thomas B values an ending that closes the run consistently (RT season 4, 21 November 2025). Against: Inkredible B says not to waste the time (RT, 27 May 2026). |
+| Talk value | 4 | Crazy Jane's many personalities | 3 (low confidence) | Jane is what viewers argue over: prawnda s writes at length that her portrayal stigmatises (RT, 26 August 2025), and Chris M. sets her against Legion (RT, 28 April 2026); hypmic T and Tantimedh both call for more recognition (RT, 12 May 2025; Bleeding Cool, 12 November 2023). No present-day discussion thread could be read. |
+
+**Anchors.**
+- Freshness today: set at Journey (4), below Severance (5).
+- Suspense: set at Narnia (3), below 11/22/63 (4).
+- Mystery: set at The Matrix (2), above Up (1).
+- Character bond: set at Ico (4), below Up (5).
+- Emotional depth: set at Up (4), below After Life (5); the finale is the peak.
+- Weight: set at Up (4), below 11/22/63 (5); the absurd stretches lighten it.
+- Absorption: set at Journey (4), below the Avatar film (5). Not a split: of 21 present-day reviewers who say whether the show held them, 15 were held, one was in between (Quiet_Spark87, Metacritic, 16 November 2023, who lost interest in the melodrama after season 1), and five were lost (Chris M., Calvin O, prawnda s, Inkredible B, Heywoody), just short of a quarter.
+- Awe: set at Up (3), below Ico (4).
+- Wish fulfilment: set at After Life (3), below Narnia (4).
+- Freedom (lived): set at Narnia (3), below the Avatar film (4).
+- Competence (lived): set at Up (2), below Narnia (3).
+- Connectedness (lived): set at Up (4).
+- Afterglow: set at Elite (4), below Up (5).
+- Talk value: set at Narnia (3), below Up (4).
+
+**Techniques.**
+- `misfits-made-family` — the outcasts of Doom Manor end as a family that sees one another whole, broken parts included (Doux Reviews, November 2023); it drives connectedness and character bond.
+- `humour-carries-moment` — Cristian s notes hilarious and deeply sad scenes a few minutes apart (RT, 3 September 2024), and Tantimedh calls it raucous dark comedy that still weighs trauma (Bleeding Cool); it lets the deaths weigh within the comedy.
+- `meddling-narrator` — the villain Mr. Nobody narrates season one and comments on the show itself, which Haber D singles out (RT, 29 June 2026); it drives freshness and talk value.
+
 ## Sources
 
 - [Doom Patrol (TV series), Wikipedia](https://en.wikipedia.org/wiki/Doom_Patrol_(TV_series)) — the developer, seasons, platforms and dates, the premise of the Chief's mansion, his capture by Mr. Nobody and his secret, Jane and Kay as characters, the false Miranda as Daddy from the Well, the "Jane Patrol" episode (Cliff sent into the Underground, the memories, the father as a puzzle-piece monster destroyed by Jane's rage), the Rotten Tomatoes scores and consensuses, Metacritic, and IGN's review
 - [A Guide to Doom Patrol's Characters and Settings in Jane's Underground, Collider (2021)](https://collider.com/doom-patrol-characters-setting-guide-jane-underground/) — the Underground as a regular setting, Kay confined with her jigsaw and growing bolder while other personalities see a danger, Miranda's return as Kay's fears in disguise, the arcs judged compelling, and the warning that viewers may get lost
 - [Doom Patrol Season 4 Review, Ready Steady Cut (2022)](https://readysteadycut.com/2022/12/05/doom-patrol-season-4-review) — the 2.5 out of 5 rating, the polarizing tone and toilet humour, and the comparison with The Umbrella Academy
+- [Doom Patrol, Season 1, Rotten Tomatoes](https://www.rottentomatoes.com/tv/doom_patrol/s01) — audience reviews shown on the page, read 13 December 2026: Haber D (29 June 2026), Chris M. (28 April 2026), Calvin O (7 November 2025), prawnda s (26 August 2025), Faiz D (14 May 2025), hypmic T (12 May 2025)
+- [Doom Patrol, Season 2, Rotten Tomatoes](https://www.rottentomatoes.com/tv/doom_patrol/s02) — audience reviews, read 13 December 2026: Alice O (21 September 2026), Haber D (25 July 2026), Chris M. (28 April 2026), hypmic T (12 May 2025), AARNAV V (6 March 2025), Craig B (31 July 2024)
+- [Doom Patrol, Season 3, Rotten Tomatoes](https://www.rottentomatoes.com/tv/doom_patrol/s03) — audience reviews, read 13 December 2026: Dina C (2 December 2026), hypmic T (12 May 2025), Richard B (25 March 2025), AARNAV V (6 March 2025), Craig B (31 July 2024), Andrius Y (4 April 2023, in Spanish)
+- [Doom Patrol, Season 4, Rotten Tomatoes](https://www.rottentomatoes.com/tv/doom_patrol/s04) — audience reviews, read 13 December 2026: Inkredible B (27 May 2026), Thomas B (21 November 2025), hypmic T (12 May 2025), AARNAV V (6 March 2025), Thành P (5 October 2024), Cristian s (3 September 2024, in Spanish)
+- [Doom Patrol, user reviews, Metacritic](https://www.metacritic.com/tv/doom-patrol/user-reviews/) — read 13 December 2026, newest first: MetaCannon (7 April 2025), Quiet_Spark87 (16 November 2023), jonatha1 (12 January 2023, in Portuguese), Heywoody (13 December 2022), Jerminator (13 December 2021)
+- [Mikey Heinrich, "Doom Patrol: Done Patrol", Doux Reviews (November 2023)](https://www.douxreviews.com/2023/11/doom-patrol-done-patrol.html) — the finale's opening words from Jane to Cliff, the reviewer pausing to cry, missing the show, the team together and not broken
+- [Adi Tantimedh, "Doom Patrol: The Six Feet Under of Superhero Shows Bids Farewell", Bleeding Cool (12 November 2023)](https://bleedingcool.com/tv/doom-patrol-the-six-feet-under-of-superhero-shows-bids-farewell) — the most underrated superhero show, a terrible team that wins by default, every disaster from selfish acts, the finale's chance at peace
+- [Sam Stone, "Doom Patrol Ending Explained", Den of Geek (9 November 2023)](https://www.denofgeek.com/tv/doom-patrol-ending-explained-series-finale-bids-farewell-to-dcs-strangest-heroes/) — the surprisingly emotional, bittersweet send-off, Rita's and Cliff's deaths, Larry and Keeg, Jane as Kay leaving with Casey

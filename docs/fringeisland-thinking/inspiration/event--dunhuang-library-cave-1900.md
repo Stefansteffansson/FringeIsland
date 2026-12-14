@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "Cave 17 of the Mogao Caves. The sealing is usually dated to the early eleventh century (1002 to 1035 in the main theories); one scholar has argued for the thirteenth. The scout's hook holds, with one change: the reason is not simply unknown, there are several competing theories. The removal of most of the manuscripts abroad from 1907 is contested and is treated in the caveat."
 analysed: 2026-12-02
-checked: 2026-12-02
+checked: 2026-12-14
 sources:
   - https://en.wikipedia.org/wiki/Mogao_Caves
   - https://en.wikipedia.org/wiki/Dunhuang_manuscripts
@@ -25,6 +25,26 @@ sources:
   - https://en.wikipedia.org/wiki/Diamond_Sutra
   - https://en.wikipedia.org/wiki/Cairo_Geniza
   - https://en.wikipedia.org/wiki/Dead_Sea_Scrolls
+  - https://www.goodreads.com/book/show/149749
+confidence: medium
+experience:
+  freshness_today: {peak: 5, peak_at: "the walled-up library and its earliest printed book", whole: 4}
+  suspense: {peak: 4, peak_at: "the rival expeditions racing for the oasis sites", whole: 4}
+  mystery: {peak: 4, peak_at: "the walled-up library", whole: 3, basis: reading, confidence: low}
+  character_bond: {peak: 3, peak_at: "Stein winning Wang over", whole: 3}
+  emotional_depth: {peak: 4, peak_at: "the fate of the Berlin frescoes in the Second World War", whole: 3}
+  weight: {peak: 4, peak_at: "the bargain that took the manuscripts abroad", whole: 4}
+  absorption: {peak: 4, peak_at: "the journeys across the Taklamakan", whole: 4}
+  awe: {peak: 5, peak_at: "the walled-up library and its earliest printed book", whole: 4}
+  wish_fulfilment: {peak: 4, peak_at: "the journeys across the Taklamakan", whole: 4}
+  freedom: {mode: lived, peak: 4, peak_at: "Stein's decision to bargain for the manuscripts", whole: 3, confidence: low}
+  competence: {mode: lived, peak: 4, peak_at: "Stein winning Wang over", whole: 3, confidence: low}
+  connectedness: {mode: lived, peak: 3, peak_at: "Stein and Wang's shared reverence for the pilgrim Xuanzang", whole: 2, basis: reading, confidence: low}
+  afterglow: {peak: 4, peak_at: "the walled-up library", whole: 3}
+  talk_value: {peak: 5, peak_at: "the bargain that took the manuscripts abroad", whole: 4}
+techniques: [outsider-eyes]
+experience_rated: 2026-12-14
+experienced_through: "Peter Hopkirk's book Foreign Devils on the Silk Road (1980)"
 ---
 
 ## The idea
@@ -53,6 +73,35 @@ Great manuscript finds have happened elsewhere, and two make fair comparisons of
 
 **My suggestion:** Take the shape for the older mythology's sealed facility: a room closed on purpose, a date that can only be guessed from the last thing put inside, a finder who is a caretaker and not an expert, and several explanations that all fit the clues. The best single lesson is that the mystery lasted because the first people in disturbed the room; a story can use that, with later visitors arguing over what the finder moved. Who the finder is and what the old project left behind are open (Open S-13), so offer this to that session. Do not take the place, the texts or the people. The removal of the manuscripts is contested: Wikipedia records that some scholars call it plunder and that the Chinese government has called for their return, while the holding libraries now work together, with Chinese institutions, to conserve and digitise them through the International Dunhuang Programme. An entry that used the cave as colour would be taking a side without meaning to. The manuscripts are Buddhist and other scriptures still in religious use, and Wang Yuanlu and the explorers were real people whose conduct is still judged; none of them belongs in FringeIsland's fiction.
 
+## Experience
+
+**Confidence: medium.** In English most readers meet the find through Peter Hopkirk's *Foreign Devils on the Silk Road* (1980), still in print, which tells the opening of the Library Cave inside a larger story of the foreign expeditions to Chinese Central Asia. The evidence is the thirteen Goodreads reviews of it dated 2021 to 2026 among the book page's first thirty reviews, positive and critical alike; eleven are cited (two say only that the book is interesting or phenomenal). Most speak to the book as a whole rather than to the cave alone, which lowers the fit. Web search was out of budget for this record, so no critic retrospective was found. The record draws on a real place, on scriptures of living religions and on a removal still contested; the block rates how readers meet Hopkirk's telling, not the people of Dunhuang, the monks or the explorers.
+
+**Wear.** Historical originality 4, freshness today 4 (whole): no gap; readers meeting the story now still find it new.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 5 | the walled-up library and its earliest printed book | 4 | Daniel Frank (29 September 2022) wonders how they had never heard of Stein; Alex (19 March 2021) finds the finds barely known outside specialist circles; Bob Shank (20 July 2024) says most people have no idea what went on there. Ben P (27 September 2026) finds the telling reads like a dated boys' adventure. |
+| Suspense | 4 | the rival expeditions racing for the oasis sites | 4 | Poppy (28 February 2024) finds it nail-biting; Mary (9 July 2022) recommends it to anyone who wants their heart to race; Alex (2021) lists spies, accidents and deaths; Ben P (2026) grants Hopkirk can really write an adventure story. |
+| Mystery | 4 | the walled-up library | 3 (low confidence) | Reading, no present-day source: the book raises why the room was sealed and what it held, but tells the find as an adventure rather than a puzzle; no review found speaks to it. |
+| Character bond | 3 | Stein winning Wang over | 3 | Poppy (2024) admires how these people lived off their wits; Ben P (2026) objects that the British are uniformly brave and the Chinese reduced to allies or tricksters. |
+| Emotional depth | 4 | the fate of the Berlin frescoes in the Second World War | 3 | Ben P (2026) finds it a shame that so much was torn out only to be lost in the war or shut away in stores; Bob Shank (2024) is struck by how much history was destroyed. |
+| Weight | 4 | the bargain that took the manuscripts abroad | 4 | Colin Falconer (15 February 2023) reads it as the story of how the West looted China's antiquities; RySack (8 February 2024) says the treasures were, and still are, taken from China. |
+| Absorption | 4 | the journeys across the Taklamakan | 4 | sarah (19 January 2024) finds it super engaging; Alex (2021) praises how light it stays across so much ground; Charles (4 August 2024) finds the prose clean but the maps too poor to follow the route; RySack (2024) finds its structure repetitive. |
+| Awe | 5 | the walled-up library and its earliest printed book | 4 | Alex (2021) calls the scale of the discoveries staggering, the earliest printed book among them; Daniel Frank (2022) marvels at a Greek-influenced Buddhist kingdom in China; Brian Griffith (27 February 2021) dwells on kingdoms slowly swallowed by the desert. |
+| Wish fulfilment | 4 | the journeys across the Taklamakan | 4 | Alex (2021) thinks a film of these stories would outdo Indiana Jones; Poppy (2024) wonders whether anyone today would be as bold; Daniel Frank (2022) says it stirred wanderlust. Readers' pleasure in the adventure sits beside their unease at the taking (see Weight). |
+| Freedom (lived) | 4 | Stein's decision to bargain for the manuscripts | 3 (low confidence) | Poppy (2024) sees the explorers as people who lived by their own wits and took their own risks. One source only. |
+| Competence (lived) | 4 | Stein winning Wang over | 3 (low confidence) | Poppy (2024) admires the explorers' resourcefulness. One source only. |
+| Connectedness (lived) | 3 | Stein and Wang's shared reverence for the pilgrim Xuanzang | 2 (low confidence) | Reading, no present-day source: the explorers travel as rivals, bound to their home museums more than to anyone met on the road. |
+| Afterglow | 4 | the walled-up library | 3 | Daniel Frank (2022) says the book brought back nostalgia for a Silk Road journey; sarah (2024) points readers on to a museum's collection to go further. |
+| Talk value | 5 | the bargain that took the manuscripts abroad | 4 | RySack (2024) and Falconer (2023) each weigh whether the removal was rescue or theft, RySack ending with "give it back"; Charles (2024) and Ben P (2026) both take issue with the book's British slant, Charles noting the missing Chinese sources. |
+
+**Anchors.** Freshness today: Journey (4), with the cave's discovery at Severance's peak. Weight: Up (4), since readers feel the loss without anyone in the story suffering for it before them. Wish fulfilment: Narnia (4), adventure the readers say they long for. Talk value: Up (4) rather than Severance (5), as the argument is about the history more than the telling.
+
+**Techniques.**
+
+- `outsider-eyes` — the find is seen through the foreign explorers, newcomers who learn the region as the reader does; readers such as Daniel Frank (2022) say they meet a world they had never heard of, which drives absorption.
+
 ## Sources
 
 - [Mogao Caves — Wikipedia](https://en.wikipedia.org/wiki/Mogao_Caves) — the Library Cave section: the memorial chamber, the contents and their dates, the count of documents, the theories of the sealing, the debate about its date, the loss of evidence
@@ -62,3 +111,4 @@ Great manuscript finds have happened elsewhere, and two make fair comparisons of
 - [Diamond Sutra — Wikipedia](https://en.wikipedia.org/wiki/Diamond_Sutra) — the copy printed in 868, the oldest known dated printed book, found at Dunhuang
 - [Cairo Geniza — Wikipedia](https://en.wikipedia.org/wiki/Cairo_Geniza) — the comparison find: a synagogue storeroom of some 400,000 fragments
 - [Dead Sea Scrolls — Wikipedia](https://en.wikipedia.org/wiki/Dead_Sea_Scrolls) — the comparison find, 1946 to 1956
+- [Foreign Devils on the Silk Road, Goodreads](https://www.goodreads.com/book/show/149749) — dated reader reviews of Hopkirk's book: Brian Griffith (27 February 2021), Alex (19 March 2021), Mary (9 July 2022), Daniel Frank (29 September 2022), Colin Falconer (15 February 2023), sarah (19 January 2024), RySack (8 February 2024), Poppy (28 February 2024), Bob Shank (20 July 2024), Charles (4 August 2024), Ben P (27 September 2026)
