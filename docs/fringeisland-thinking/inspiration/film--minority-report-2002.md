@@ -16,13 +16,36 @@ status: new
 promoted_to: ""
 notes: "First release confirmed: premiere 17 June 2002 (New York). Wikipedia calls the source, Philip K. Dick's The Minority Report (1956), a novella on the film's page and a novelette on the story's page; the root slug uses story. Scores read on 2026-12-03; Metacritic showed no user score on the day."
 analysed: 2026-12-03
-checked: 2026-12-03
+checked: 2026-12-14
 sources:
   - https://en.wikipedia.org/wiki/Minority_Report_(film)
   - https://en.wikipedia.org/wiki/The_Minority_Report
   - https://www.rottentomatoes.com/m/minority_report
   - https://www.metacritic.com/movie/minority-report/
   - https://www.rogerebert.com/reviews/minority-report-2002
+  - https://www.metacritic.com/movie/minority-report/user-reviews/
+  - https://avclub.com/minority-report-anniversary-steven-spielberg-tom-cruise-1849089207
+  - https://gizmodo.com/minority-report-retro-review-tom-cruise-steven-spielber-1849077356
+  - https://filmstories.co.uk/news/minority-report-20-years-on-a-movie-that-got-a-whole-lot-right/
+  - https://www.yahoo.com/entertainment/2002-rewatch-infinite-influence-disappointment-203744007.html
+confidence: medium
+experience:
+  freshness_today: {peak: 4, peak_at: "the spider drones scanning the tenement", whole: 4}
+  suspense: {peak: 5, peak_at: "Anderton reaching the foreseen hotel room", whole: 4}
+  mystery: {peak: 4, peak_at: "the staged evidence in the hotel room", whole: 3}
+  character_bond: {peak: 4, peak_at: "Agatha's warnings on the run", whole: 3}
+  emotional_depth: {peak: 4, peak_at: "Agatha's vision of the son's lost life", whole: 3}
+  weight: {peak: 4, peak_at: "Anderton sealed in the halo prison", whole: 3}
+  absorption: {peak: 5, peak_at: "the spider drones scanning the tenement", whole: 4}
+  awe: {peak: 4, peak_at: "the ads that call Anderton by name", whole: 3}
+  wish_fulfilment: {peak: 3, peak_at: "Anderton conducting the visions with his hands", whole: 2, confidence: low}
+  freedom: {mode: lived, peak: 5, peak_at: "Anderton choosing not to shoot at the foreseen moment", whole: 3, confidence: low}
+  competence: {mode: lived, peak: 3, peak_at: "Anderton reading the vision to find the address", whole: 2}
+  connectedness: {mode: lived, peak: 4, peak_at: "Anderton and Agatha in the son's room", whole: 3}
+  afterglow: {peak: 5, peak_at: "Agatha shouting at Anderton to run", whole: 4}
+  talk_value: {peak: 5, peak_at: "the halo prison and the ending that may be a dream", whole: 4}
+techniques: [future-shown-as-warning, fixed-date-countdown]
+experience_rated: 2026-12-13
 ---
 
 ## The idea
@@ -52,6 +75,38 @@ The premise comes from Philip K. Dick's story "The Minority Report" (1956), name
 
 **My suggestion:** Take the idea in the title and leave the police state. A minority report is a second reading of the future that the official record hides: it says the dark outcome was never the only one. That fits FringeIsland's backdrop well and could shape how a glimpse of the dark future is told, as one voice among several and never as a sentence. The closed programme and its seers could also colour the older mythology, though the canon background says the cause of that shutdown is unknown, so nothing here should be taken as settling it. For the minority report in its original and stricter form, go to Dick's story, named as the root and not in the library. The caveats: the word "precrime", the three seers and the gesture screens are recognisably this film's, the rights are active, and the story's use of people born damaged by a drug needs care. The entry sits near `event--british-premonitions-bureau-1967`, a real attempt to collect forewarnings and act on them, and `tv--person-of-interest-2011`, another story of crimes known in advance. The film does not appear in the research reports.
 
+## Experience
+
+**Confidence: medium.** Present-day evidence is four 20th-anniversary pieces from June 2022 (The A.V. Club, Gizmodo, Film Stories, and an Entertainment Weekly rewatch by Leah Greenblatt and Darren Franich, read on Yahoo) and Metacritic's user reviews: I read all 25 dated reviews from February 2021 to November 2026 on the newest-first page, plus the negative and mixed filters. Wish fulfilment rests on one source; the other lines rest on two or more.
+
+**Wear.** Historical originality 4, freshness today 4 (whole): no gap; viewers and critics find that it has not aged, because the watched, targeted world it imagined has partly arrived.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 4 | the spider drones scanning the tenement | 4 | Gizmodo finds on rewatch that it has not aged at all (2022); on Metacritic Virtualnerd says it feels made yesterday (1 December 2022) and FilmLove that it has not aged (2 January 2024); royalguy07 finds it silly and ugly (2 June 2024) |
+| Suspense | 5 | Anderton reaching the foreseen hotel room | 4 | On Metacritic glenpolin finds thrills from start to finish once it takes off (22 April 2026) and Habibiehakim an exciting, action-packed ride (30 July 2021); Gizmodo calls the action spectacular (2022); M7AMD guessed the ending (9 October 2023) |
+| Mystery | 4 | the staged evidence in the hotel room | 3 | Gizmodo praises a many-layered story of twists and double-crosses but finds the reveals told twice (2022); in the EW rewatch Greenblatt notes the plot holes and the obvious set-up in the hotel (2022); M7AMD guessed the ending (Metacritic, 9 October 2023) |
+| Character bond | 4 | Agatha's warnings on the run | 3 | Franich praises Morton for giving Agatha great depths of humanity and names her warning to a stranger as the single best moment (EW, 2022); davidlovesfilm finds the bald Morton shouting at Anderton to run still haunting (Metacritic, 20 December 2024); Franich also calls Dick's story thin on character |
+| Emotional depth | 4 | Agatha's vision of the son's lost life | 3 | The A.V. Club calls the vision in the son's room a touching counterpoint to the visions of violence (2022); FilmLove says it gets you in the heart, the gut and the mind (Metacritic, 2 January 2024); liamexe finds it too gritty to enjoy fully (Metacritic, 4 September 2022) |
+| Weight | 4 | Anderton sealed in the halo prison | 3 | The A.V. Club traces Anderton learning the harm his chase does to others (2022); Greenblatt finds the film glosses over how the precogs were used (EW, 2022); KalKenobi83 finds its moral questions strikingly relevant (Metacritic, 30 June 2025) |
+| Absorption | 5 | the spider drones scanning the tenement | 4 | The A.V. Club finds it "fascinatingly immersive" and praises the overhead drone shot (2022); Gizmodo wants to linger in the world's design (2022); on Metacritic M7AMD finds it too long (9 October 2023), drlowdon too full of exposition (19 October 2024), and royalguy07 tired by the grey light (2 June 2024) |
+| Awe | 4 | the ads that call Anderton by name | 3 | Film Stories says its predictions of authoritarian technology have only grown more accurate (2022); Sosmooth1982 expects our world to end up this way (Metacritic, 5 January 2023); KalKenobi83 links it to today's mass surveillance (Metacritic, 30 June 2025) |
+| Wish fulfilment | 3 | Anderton conducting the visions with his hands | 2 (low confidence) | Gizmodo remembers chiefly the memes of Cruise moving video with his hands and wants to explore the cool technology (2022); no other source speaks of longing to live it |
+| Freedom (lived) | 5 | Anderton choosing not to shoot at the foreseen moment | 3 (low confidence) | The A.V. Club says Agatha reminds Anderton that knowing the future lets him choose otherwise (2022). Reading: for most of the film he is hunted and runs, and the choice comes only at the peak |
+| Competence (lived) | 3 | Anderton reading the vision to find the address | 2 | Gizmodo notes that Witwer, not Anderton, solves the mystery first (2022); Greenblatt mocks the super cop who cannot wait ten minutes to beat the prophecy (EW, 2022) |
+| Connectedness (lived) | 4 | Anderton and Agatha in the son's room | 3 | The A.V. Club on Anderton admitting his grief and connecting with Agatha, and his reunion with his wife (2022); Greenblatt notes the reunited couple and the precogs' quiet exile (EW, 2022) |
+| Afterglow | 5 | Agatha shouting at Anderton to run | 4 | On Metacritic davidlovesfilm finds it still haunting and impossible to forget (20 December 2024), KalKenobi83 says it lingers and keeps resonating (30 June 2025), and Virtualnerd finds it still very relevant (1 December 2022); the A.V. Club returns to it at length twenty years on, weighing its ending (2022); Gizmodo says it has not stuck with the writer (2022) |
+| Talk value | 5 | the halo prison and the ending that may be a dream | 4 | The A.V. Club weighs the theory that the third act is the captured Anderton's dream (2022); Film Stories and Gizmodo on talk of what it predicted (2022); Karl_Maks watched it in an applied data science and AI class (Metacritic, 19 September 2024) |
+
+**Splits tested.** Of the 25 dated Metacritic reviews since February 2021, 14 score it 8 or higher, 9 score it 6 or 7, and 2 score it lower (ryguyreiser, 2021; geewah, 2021); the negative and mixed filters add no other reviews from that span. The middling reviews fault length, exposition, grey light or a guessable ending, not a whole dimension; on afterglow the one dissent (Gizmodo) is 1 of 5 responses (see Anchors), and the critics' retrospectives agree on both its strengths and its third-act faults. No dimension shows two camps two steps apart, so there is no split.
+
+**Anchors.** Freshness today: set at Journey's 4, below Severance's 5; viewers find it unaged, but its world is now familiar. Absorption: set at Journey's 4, below Avatar's 5; the critics are held, while three of the middling viewers note drag, at about Narnia's 3. Freedom (lived): whole set at Narnia's 3, below Avatar's 4; the choice at the foreseen moment is the film's peak, but Anderton spends most of it running from a fixed path. Competence (lived): set at Up's 2; he is skilled from the start and the sources note others outthink him. Afterglow: set at Elite's 4, below Up's 5. Of 5 responses that speak to whether it stays, 4 say it does, at about 4 (davidlovesfilm, KalKenobi83, Virtualnerd, the A.V. Club) and 1 says it did not, at about 2 (Gizmodo); 1 in 5 is under a quarter, so there is no split and the whole sits where most lie. drqshadow's review (8 December 2024) speaks to the film's predictions, not to whether it stays. Talk value: set at Up's 4, below Severance's 5; the dream reading and its predictions are discussed, but it is not a puzzle-box.
+
+**Techniques.**
+
+- `future-shown-as-warning` — Anderton is shown himself killing a stranger, and the A.V. Club notes that Agatha reminds him the foresight is a chance to choose otherwise (2022), which drives the weight and suspense of the hotel room.
+- `fixed-date-countdown` — The vision fixes the hour of the killing, and the story runs toward the foreseen moment in the hotel room (the record's plot summary; Gizmodo on the question of whether he must go through with it, 2022), which drives suspense.
+
 ## Sources
 
 - [Minority Report (film) (Wikipedia)](https://en.wikipedia.org/wiki/Minority_Report_(film)) — plot, source and differences from it, the scientists' panel, premiere date, reviews, CinemaScore, later honours, the television series
@@ -59,3 +114,8 @@ The premise comes from Philip K. Dick's story "The Minority Report" (1956), name
 - [Minority Report (Rotten Tomatoes)](https://www.rottentomatoes.com/m/minority_report) — critic and audience scores and the critics' consensus
 - [Minority Report (Metacritic)](https://www.metacritic.com/movie/minority-report/) — Metascore
 - [Minority Report (Roger Ebert)](https://www.rogerebert.com/reviews/minority-report-2002) — the 2002 review: the noir comparison and the contrast with Blade Runner
+- [Minority Report User Reviews — Metacritic](https://www.metacritic.com/movie/minority-report/user-reviews/) — 25 dated user reviews, February 2021 to November 2026, read in full, plus the negative and mixed filters; reviewers cited by name and date
+- [Minority Report at 20 — The A.V. Club](https://avclub.com/minority-report-anniversary-steven-spielberg-tom-cruise-1849089207) — a 20th-anniversary essay by Mustafa Yasar II (2022): immersive, the drone shot, Agatha and the son's room, the choice, the dream theory of the third act
+- [Minority Report Remains a Flawed But Fantastic Sci-Fi Noir — Gizmodo](https://gizmodo.com/minority-report-retro-review-tom-cruise-steven-spielber-1849077356) — a 20th-anniversary rewatch by Germain Lussier (2022): unaged, spectacular action, twists told twice, Witwer solves it first, the world's design, not stuck with him
+- [Minority Report, 20 years on: a movie that got a whole lot right — Film Stories](https://filmstories.co.uk/news/minority-report-20-years-on-a-movie-that-got-a-whole-lot-right/) — a 20th-anniversary piece (2022) on the predictions that came true
+- [2002 rewatch: The infinite influence and disappointment of Minority Report — Entertainment Weekly, via Yahoo](https://www.yahoo.com/entertainment/2002-rewatch-infinite-influence-disappointment-203744007.html) — a 2022 rewatch dialogue by Leah Greenblatt and Darren Franich: Greenblatt on plot holes and the precogs' treatment glossed over, Franich on Morton's Agatha

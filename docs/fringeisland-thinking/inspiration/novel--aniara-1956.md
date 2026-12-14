@@ -16,12 +16,31 @@ status: new
 promoted_to: ""
 notes: "Full title: Aniara: en revy om människan i tid och rum ('a revue of man in time and space'). A book-length epic poem in 103 cantos, filed as novel for want of a kind; the first 29 cantos appeared in 1953. Paraphrased only; no line of the poem is quoted."
 analysed: 2026-12-02
-checked: 2026-12-02
+checked: 2026-12-14
 sources:
   - https://en.wikipedia.org/wiki/Aniara
   - https://sv.wikipedia.org/wiki/Aniara
   - https://sf-encyclopedia.com/entry/martinson_harry
   - https://www.nobelprize.org/prizes/literature/1974/martinson/facts/
+  - https://www.goodreads.com/book/show/1138948.Aniara
+confidence: medium
+experience:
+  freshness_today: {peak: 5, peak_at: "the Mima breaking down after Dorisburg's destruction", whole: 4}
+  suspense: {peak: 3, peak_at: "the evasive turn that throws the ship off course", whole: 2, confidence: low}
+  mystery: {peak: 3, peak_at: "the Mima and the scenes she gathers", whole: 2, confidence: low}
+  character_bond: {peak: 3, peak_at: "the Mima's end", whole: 2, confidence: low}
+  emotional_depth: {peak: 5, peak_at: "the Mima breaking down after Dorisburg's destruction", whole: 4}
+  weight: {peak: 5, peak_at: "the news of Dorisburg's destruction", whole: 4}
+  absorption: {peak: 4, peak_at: "the opening cantos of the flight from Earth", whole: 3}
+  awe: {peak: 5, peak_at: "the ship falling out of the Solar System with no way back", whole: 4}
+  wish_fulfilment: {peak: 2, peak_at: "the Mima's scenes of the lost Earth", whole: 1, basis: reading, confidence: low}
+  freedom: {mode: lived, peak: 2, peak_at: "the passengers turning to cults, dances and pleasure", whole: 1}
+  competence: {mode: lived, peak: 2, peak_at: "the narrator tending the Mima", whole: 1, basis: reading, confidence: low}
+  connectedness: {mode: lived, peak: 3, peak_at: "the passengers gathering in the Mima hall for comfort", whole: 2, confidence: low}
+  afterglow: {peak: 5, peak_at: "the Mima breaking down after Dorisburg's destruction", whole: 4}
+  talk_value: {peak: 4, peak_at: "the Mima as a thinking machine that frightens its maker", whole: 3}
+techniques: [ending-known-in-advance]
+experience_rated: 2026-12-14
 ---
 
 ## The idea
@@ -51,9 +70,39 @@ Martinson had forerunners in theme: Wikipedia's article notes likenesses to Olaf
 
 **My suggestion:** Keep Aniara as a reference for mood and for one warning, and take nothing of its plot. The mood is the dark future told without villains, which may help whoever writes Marath's furthest reaches avoid monsters where emptiness would say more. The warning is the Mima: an instrument that people come to worship, and that leaves them helpless when it stops. It is a useful test for the Gimbal and its AI, which must stay an extension of human capability. Take both from Martinson's poem itself; it has no single older source. Caveats: the poem is in copyright and is a national classic in Sweden, so it should be read and respected, not mined. No line of it is quoted here, and the summary rests on encyclopaedia accounts, not on a reading of the full text. It was written under the shadow of nuclear weapons and of real wartime atrocities, and commentators link the name of its asteroid to the Japanese island where an atomic bomb fell; FringeIsland's fiction never names a real country or war. It ends in mass death and includes self-destruction, which calls for care and must never be used as a hook. Sources differ on a detail: Wikipedia has the ship nearly collide with the asteroid, the Encyclopedia of Science Fiction has it collide. Martinson and Aniara do not appear in the research reports or the discovery file.
 
+## Experience
+
+**Confidence: medium.** The evidence is the twelve dated Goodreads reviews from 1 January 2021 to September 2026 on the book page, which is every present-day review the page shows; ten of them speak to a dimension and are cited, in English, Swedish, Spanish, Italian and Dutch (the language is named where it is not English). The page is sorted by helpfulness, so it may lean positive, but it includes a two-star review. Wish fulfilment and competence are readings. LibraryThing's recent-review list for the work returned no reviews, and web search was unavailable, so no present-day critic or retrospective is included. Suspense, mystery, character bond and connectedness rest on one or two remarks each.
+
+**Wear.** Historical originality 4, freshness today 4: the gap is narrow, and readers in 2022 to 2026 still say they have never read anything like it.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 5 | the Mima breaking down after Dorisburg's destruction | 4 | Adam (Goodreads, 2026-09-06) singles out a machine dying of second-hand trauma in 1956, long before others in the genre tried it. Natalia (2026-06-10, Swedish) and Karishma (2026-05-16) each say they have never read anything like it; Clara (2022-03-27, Swedish) finds it unique; Robin Dronsfield (2024-06-10, Swedish) keeps finding it very modern |
+| Suspense | 3 | the evasive turn that throws the ship off course | 2 (low confidence) | Adam says the premise is the whole plot and that a reader who wants drive will feel the drift, calling the book "more mood board than momentum"; Ajeje Brazov (2024-09-05, Italian) found the middle exhausting and put the book aside |
+| Mystery | 3 | the Mima and the scenes she gathers | 2 (low confidence) | Sara (2022-01-21) finds the poem a little more mysterious than the 2018 film; Clara had to look up what Aniara and the Mima hall were. Readers' puzzlement is mostly about the verse, not about a hidden truth |
+| Character bond | 3 | the Mima's end | 2 (low confidence) | Adam says the most intimate presence in the book is the void, not a person; Robin Dronsfield notes how far the narrator's identity is kept from the reader, while seeing the narrator as the one who meets the loss every day |
+| Emotional depth | 5 | the Mima breaking down after Dorisburg's destruction | 4 | Karishma calls it "a beautiful and tragic way to capture the human condition"; Sara finds it as depressing as the film but also moving and beautiful; Ignacio (2023-07-28, Spanish) finds it tremendously lyrical and Natalia warns it makes the reader deeply existential. Nina! (2026-02-26, Swedish) was moved only by the school excerpt and got nothing from the whole |
+| Weight | 5 | the news of Dorisburg's destruction | 4 | Adam finds the drift more unsettling than a haunted house because physics does not negotiate, and feels every page already past rescue; Robin Dronsfield finds the suicides, madness and parties an uncomfortable reminder of meaninglessness |
+| Absorption | 4 | the opening cantos of the flight from Earth | 3 | Ajeje Brazov found the opening dazzling, then drifted away and only got in on a second attempt; Clara lost patience before being drawn into the flow; Natalia and Robin Dronsfield both found it hard going but at times remarkable; Nina! could not follow the plot at all, while Adam calls it worth every minute adrift |
+| Awe | 5 | the ship falling out of the Solar System with no way back | 4 | Ignacio describes the universe the poem watches as beautiful and terrifying; Adam finds the void patient, infinite and indifferent; Karishma sees the lost ship as no different from us circling the sun; Robin Dronsfield is struck by how alone we are in the universe |
+| Wish fulfilment | 2 | the Mima's scenes of the lost Earth | 1 (low confidence) | Reading, no present-day source: the passengers' only comfort is the Mima's pictures of a home they can never reach, and once she dies even that is gone, so nothing longed for is lived. |
+| Freedom (lived) | 2 | the passengers turning to cults, dances and pleasure | 1 | Adam stresses that there is no fuel to turn back and no course that ends anywhere; Karishma calls the ship an inescapable vessel where the passengers can only do what they can to survive |
+| Competence (lived) | 2 | the narrator tending the Mima | 1 (low confidence) | Reading, no present-day source: the narrator can tend the Mima but cannot save her, and no one on board can steer, mend or turn the ship, so no one grows able. |
+| Connectedness (lived) | 3 | the passengers gathering in the Mima hall for comfort | 2 (low confidence) | Robin Dronsfield sees the narrator as the one who comforts the passengers; Sara's verdict on humanity is bleak. The ship's people are seen as a crowd more than a community |
+| Afterglow | 5 | the Mima breaking down after Dorisburg's destruction | 4 | Karishma says the existential depth has stuck; Laurent De Maertelaer (2024-06-07, Dutch) wants to reread it at once; Ajeje Brazov wants to reread it several times; Clara could read it again; Robin Dronsfield dog-eared many pages |
+| Talk value | 4 | the Mima as a thinking machine that frightens its maker | 3 | Robin Dronsfield links the Mima's maker to today's warnings from AI builders, and Laurent De Maertelaer and Sara call it eerily topical; Ignacio regrets that the canon has forgotten it, and Nina! thinks it would be better discussed in a book club |
+
+**Anchors.** Absorption: set at Narnia (3), between Klara (2) and Journey (4), because most readers describe resistance that gives way only at times. Awe: set at Ico (4) below Journey (5); readers name the void and the cosmos often, but the reading effort keeps the whole below the peak. Weight: set at Up (4), below 11/22/63, as readers feel the doom strongly but more as mood than as consequences followed one by one. Talk value: set at Narnia (3), not Up (4), because the talk found is mostly about topicality, not argument over the work itself.
+
+**Techniques.**
+
+- `ending-known-in-advance` — the ship loses its course early and the poem makes clear it can never arrive, so readers such as Adam feel every page already past rescue: it drives weight and drains suspense.
+
 ## Sources
 
 - [Aniara (Wikipedia)](https://en.wikipedia.org/wiki/Aniara) — the poem's story and form, the Mima and what moves her to end herself, the 1953 first cantos, sales and translations, the reviews of 1956 and later, Stapledon, the works it influenced, the opera and film
 - [Aniara (Swedish Wikipedia)](https://sv.wikipedia.org/wiki/Aniara) — the Mima as a store of human memory treated as a goddess, who breaks down and dies of grief at what she knows of human deeds; the narrator as her keeper
 - [Martinson, Harry (The Encyclopedia of Science Fiction)](https://sf-encyclopedia.com/entry/martinson_harry) — the emigrants bound for Mars, the asteroid, the Mima ending herself after seeing Dorisburg destroyed, the passengers' fate, the translations
 - [Harry Martinson, facts (NobelPrize.org)](https://www.nobelprize.org/prizes/literature/1974/martinson/facts/) — the shared 1974 Nobel Prize; Aniara as his best-known work
+- [Aniara (Goodreads)](https://www.goodreads.com/book/show/1138948.Aniara) — present-day reader reviews, read on 2026-12-14: Adam (2026-09-06), Natalia (2026-06-10, Swedish), Karishma (2026-05-16), Nina! (2026-02-26, Swedish), Ajeje Brazov (2024-09-05, Italian), Robin Dronsfield (2024-06-10, Swedish), Laurent De Maertelaer (2024-06-07, Dutch), Ignacio (2023-07-28, Spanish), Clara (2022-03-27, Swedish), Sara (2022-01-21)

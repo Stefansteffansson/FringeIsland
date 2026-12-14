@@ -16,12 +16,34 @@ status: new
 promoted_to: ""
 notes: "Republic, Book VII, 514a-520a, told by Socrates to Plato's brother Glaucon; the passage on education as turning the soul follows at 518b-d. Year is the date Wikipedia gives for the Republic, as in myth--myth-of-er, the tale that closes the same book. Root of film--the-matrix-1999 (I0139). No root named: a 2023 study announced by the University of Würzburg's classics institute argues that Plato reworked an older cosmic image of a cave found in Empedocles; that is one scholar's argument and is recorded in the text. Not in the research reports: research--growth--what-fills-a-life.md mentions Plato only for Socrates' inner voice and the Myth of Er. Not in the discovery file. The Würzburg page names no author. Relation to myth--myth-of-er: both come from the Republic and both end in a return (Er comes back from death to report, the freed prisoner goes back down); the cave is about seeing in this life, Er about choosing before the next."
 analysed: 2026-12-03
-checked: 2026-12-03
+checked: 2026-12-13
 sources:
   - https://en.wikipedia.org/wiki/Allegory_of_the_cave
   - https://en.wikipedia.org/wiki/Republic_(Plato)
   - https://scu.edu/character/resources/education-in-platos-republic
   - https://klassphil.uni-wuerzburg.de/aktuelles/meldungen/single/news/the-cave-before-plato
+  - https://www.goodreads.com/book/show/46030376
+  - https://philosophynow.org/issues/165/Platos_Cave_and_Social_Media
+  - https://www.noemamag.com/how-we-became-captives-of-social-media/
+confidence: low
+experience:
+  freshness_today: {peak: 4, peak_at: "education as turning the eye, not filling it", whole: 3}
+  suspense: {peak: 2, peak_at: "the freed man going back down into the dark", whole: 1, basis: reading, confidence: low}
+  mystery: {peak: 3, peak_at: "the shadows taken for the whole of the world", whole: 2, confidence: low}
+  character_bond: {peak: 3, peak_at: "the freed prisoner dazzled in the sunlight", whole: 2, confidence: low}
+  emotional_depth: {peak: 3, peak_at: "the return, when the others would kill him", whole: 2}
+  weight: {peak: 4, peak_at: "the others ready to kill whoever frees them", whole: 3, basis: reading, confidence: low}
+  absorption: {peak: 3, peak_at: "the climb out of the cave into the sun", whole: 2}
+  awe: {peak: 4, peak_at: "the freed man looking at last at the sun", whole: 3}
+  wish_fulfilment: {peak: 3, peak_at: "being the one who walks out into daylight", whole: 2, confidence: low}
+  freedom: {mode: lived, peak: 2, peak_at: "the chains taken off", whole: 1, basis: reading, confidence: low}
+  competence: {mode: lived, peak: 3, peak_at: "reflections, then things, then the sun", whole: 2, basis: reading, confidence: low}
+  connectedness: {mode: lived, peak: 3, peak_at: "going back down to the others", whole: 2, confidence: low}
+  afterglow: {peak: 4, peak_at: "asking afterwards whether one has left the cave", whole: 4}
+  talk_value: {peak: 5, peak_at: "the shadow show on the wall", whole: 4}
+techniques: [question-to-audience, world-resists-change]
+experience_rated: 2026-12-13
+experienced_through: "Plato's Republic, Book VII (514a-520a), often read on its own as The Allegory of the Cave"
 ---
 
 ## The idea
@@ -52,9 +74,47 @@ Plato did not work from nothing: a study announced in 2023 by the University of 
 
 **My suggestion:** The frame, a false world below and a true one above, does not fit as it stands; keep the shape of a turn, a climb and a return, and change who moves the climber. In Plato someone else unchains the prisoner and drags him; in FringeIsland the FIM would turn by their own choice, with the Whisp naming what it sees, and the dazzle and the wish to go back would be honoured as part of the zones rather than overridden. The line on education as turning a sight already present (Republic 518b-d) is the strongest single gift and could inform how the Whisp is described. Drop the chains, the force, the rule of those who have climbed, and the claim that daily life is a shadow, which sits badly with worlds laid over daily life while the body stays there. Take it from Plato's text, not from its film descendants: The Matrix (`film--the-matrix-1999`) uses the frame in its harshest form. Two caveats. The image is so well known that any direct use will be recognised at once. And what the allegory means is disputed among scholars, as is whether Plato invented the cave, so present it as one reading, not as settled.
 
+## Experience
+
+**Confidence: low.** Rated through the passage in Republic Book VII, which most readers now meet on its own as a short text. Present-day evidence is the 19 reviews from 2021 to 2026 on the first page of the Goodreads edition (five of them in Spanish, Portuguese or German, several from students who read it for class) and two essays that read the cave as social media (Philosophy Now, issue 165; Noema, 2025). Readers write about the idea and how hard or easy the text is, rarely about suspense, bond or agency, so four lines rest on a reading.
+
+**Wear.** Historical originality 5, freshness today 3: a wide gap, because the shadows on the wall are known to most readers before they open the text, and the surprise now lies in the details around the image rather than the image itself.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 4 | education as turning the eye, not filling it | 3 | Irina Gonçalves (Goodreads, 25 June 2026, in Portuguese) already knew the allegory and was held instead by Plato's point that education turns the soul rather than fills it; Haven Albright (Goodreads, 30 December 2025) first met it on Tumblr. The two essays find it newly current as a picture of feeds (Philosophy Now; Noema, 2025). |
+| Suspense | 2 | the freed man going back down into the dark | 1 (reading, low confidence) | Reading, no present-day source: Socrates sets out each step as a supposition that Glaucon agrees to, so nothing is held back for the end. |
+| Mystery | 3 | the shadows taken for the whole of the world | 2 (low confidence) | Haven Albright (Goodreads, 30 December 2025) is left asking how anyone can know they have left the cave, and not just moved to another one; the passage itself explains what the shadows are as it goes. |
+| Character bond | 3 | the freed prisoner dazzled in the sunlight | 2 (low confidence) | Haven Albright (Goodreads, 30 December 2025) once read it feeling like one of the few who had escaped, and as an adult identifies with those still watching the shadows; the prisoners have no names and no lives beyond the image. |
+| Emotional depth | 3 | the return, when the others would kill him | 2 | Irina Gonçalves (Goodreads, 25 June 2026) calls the central idea simple and devastating; Haven Albright (Goodreads, 30 December 2025) feels a wave of empathy for those still in the cave. Most recent readers speak of interest, not feeling. |
+| Weight | 4 | the others ready to kill whoever frees them | 3 (reading, low confidence) | Reading, no present-day source on this dimension: the cost of the climb is pain and blindness, and the cost of the return is death at the hands of those he came to free. |
+| Absorption | 3 | the climb out of the cave into the sun | 2 | J9 (Goodreads, 15 June 2021) found it beautifully written and Daniel Ray (Goodreads, 31 December 2025) praises the deep thought packed into half an hour; dani (Goodreads, 3 September 2023), Nina Anastasi (Goodreads, 4 February 2024), ariana (Goodreads, 31 January 2025) and Nathalie Gonçalves (Goodreads, 28 January 2023, in Portuguese, rereading sentences many times) understood little or lost the thread. |
+| Awe | 4 | the freed man looking at last at the sun | 3 | J9 (Goodreads, 15 June 2021) finds the truth of self and light packed into the little story; Daniel Ray (Goodreads, 31 December 2025) calls it incredible for its age; Julia (Goodreads, 25 February 2021) reads it as the gap between those who have woken and those who have not. |
+| Wish fulfilment | 3 | being the one who walks out into daylight | 2 (low confidence) | Haven Albright (Goodreads, 30 December 2025) remembers the pleasure of feeling like one of the enlightened few, a feeling the adult reader now doubts. |
+| Freedom (lived) | 2 | the chains taken off | 1 (reading, low confidence) | Reading, no present-day source: the prisoner does not choose; he is released, made to turn and dragged up the steep way against his will. |
+| Competence (lived) | 3 | reflections, then things, then the sun | 2 (reading, low confidence) | Reading, no present-day source: the freed man's eyes grow used to the light in stages until he can look at the sun, a growing ability the text shows briefly. |
+| Connectedness (lived) | 3 | going back down to the others | 2 (low confidence) | Haven Albright (Goodreads, 30 December 2025) reads the return as a duty to go back to the others with a light, since knowledge is worth little unless shared; in the text the others reject him. |
+| Afterglow | 4 | asking afterwards whether one has left the cave | 4 | Haven Albright (Goodreads, 30 December 2025) comes back to it as an adult with new doubts; Irina Gonçalves (Goodreads, 25 June 2026) names two ideas that stayed with the reader; Julia (Goodreads, 25 February 2021) came to it through another book that used it. |
+| Talk value | 5 | the shadow show on the wall | 4 | Present-day writers keep applying it: to algorithm-curated feeds (Seán Radcliffe, Philosophy Now, issue 165), to social media as voluntary captivity, giving it an "arguably more urgent resonance" (Mike Mariani, Noema, 2025), and to politics (Realini Ionescu, Goodreads, 19 June 2025). Many recent readers meet it in class (Nessa, Goodreads, 23 June 2024, in Spanish; dani, 2023). |
+
+**Anchors.**
+- Freshness today: set at Avatar (3), below Journey (4); readers know the image already but can still be caught by what surrounds it.
+- Mystery: set with The Matrix (2), below Ico (3); the passage explains its own shadows, and only the open question of whether one has left the cave lingers.
+- Absorption: set with Klara (2), below Narnia (3). Not a split: of seven readers who speak to it, three were held and four lost the thread or understood little, and the two camps lie one step apart (3 and 2), with no one calling it gripping.
+- Awe: set at Up (3), below Ico (4); the sun and the sense of waking reach readers, but briefly, in a short passage.
+- Afterglow: set at Elite (4), below Up (5); readers return to it and apply it, but the evidence is a handful of reviews.
+- Talk value: set at Up (4), below Severance (5); essays and reviews keep reapplying it, but the talk is about the image more than about the text.
+
+**Techniques.**
+- `question-to-audience` — the allegory turns at once on the reader, who is asked whether they too are watching shadows; readers in 2025 and 2026 take it that way, which drives its afterglow and talk.
+- `world-resists-change` — the prisoners mock the returning man and would kill anyone who tried to free them, which gives the end its weight.
+
 ## Sources
 
 - [Allegory of the cave, Wikipedia](https://en.wikipedia.org/wiki/Allegory_of_the_cave) — the allegory (Republic 514a-520a): prisoners, fire, shadows, the forced release, the climb by stages, the return and the threat of death; the link to the Forms, the sun and the divided line; the Nettleship and Ferguson readings; Heidegger and Arendt; Bacon's idols of the cave; films that model it; Fahrenheit 451
 - [Republic (Plato), Wikipedia](https://en.wikipedia.org/wiki/Republic_(Plato)) — the date of about 375 BCE; philosopher-kings
 - [Education in Plato's Republic, Ariel Dillon, Santa Clara University](https://scu.edu/character/resources/education-in-platos-republic) — the passage at 518c: education does not put knowledge into the soul, like "putting sight into blind eyes", but turns a power already in it
 - [The Cave Before Plato, University of Würzburg, Institute of Classical Philology](https://klassphil.uni-wuerzburg.de/aktuelles/meldungen/single/news/the-cave-before-plato) — the argument that the cave reworks an older cosmic image, with a precedent in Empedocles
+- [The Allegory of the Cave (Jowett translation), Goodreads](https://www.goodreads.com/book/show/46030376) — experience: reviews on the first page from J9 (15 June 2021), Julia (25 February 2021), Nathalie Gonçalves (28 January 2023, Portuguese), dani (3 September 2023), Nina Anastasi (4 February 2024), Nessa (23 June 2024, Spanish), ariana (31 January 2025), Realini Ionescu (19 June 2025), Haven Albright (30 December 2025), Daniel Ray (31 December 2025), Irina Gonçalves (25 June 2026, Portuguese)
+- [Plato's Cave & Social Media, Seán Radcliffe, Philosophy Now, issue 165](https://philosophynow.org/issues/165/Platos_Cave_and_Social_Media) — experience: the cave read as algorithm-curated social media
+- [How We Became Captives Of Social Media, Mike Mariani, Noema (2025)](https://www.noemamag.com/how-we-became-captives-of-social-media/) — experience: the allegory's new resonance (the phrase quoted) as a picture of social media

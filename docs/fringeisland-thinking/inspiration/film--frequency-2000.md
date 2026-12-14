@@ -16,13 +16,34 @@ status: new
 promoted_to: ""
 notes: "Stefan's own candidate. Year 2000 confirmed (US release 28 April 2000, per Wikipedia). Adapted as an American TV series on The CW (2016-2017, one season of 13 episodes, per Wikipedia); the series gets no entry of its own. The Korean series Signal (tvN, 2016) is a loose adaptation, per SlashFilm. No root named: sending messages to change the past is older (Benford's Timescape, 1980), but no page read says the film drew on it, so it is a precedent, not a root. Timeline type: one mutable timeline whose changes overwrite memory, as in Back to the Future, against the fixed loops of Dark and 12 Monkeys; it is not a bootstrap paradox and not many worlds. Roger Ebert's review page refused an automated fetch (HTTP 403); his view is taken from the Wikipedia reception section. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-03
+checked: 2026-12-14
 sources:
   - https://en.wikipedia.org/wiki/Frequency_(2000_film)
   - https://en.wikipedia.org/wiki/Frequency_(TV_series)
   - https://www.slashfilm.com/1854150/dennis-quaid-sci-fi-movie-frequency-influence-k-drama-signal
   - https://filmstories.co.uk/news/frequency-revisiting-a-mix-of-nostalgic-sci-fi-and-murder-mysterythriller/
   - https://en.wikipedia.org/wiki/Timescape
+  - https://www.slashfilm.com/2026897/dennis-quaid-sci-fi-thriller-frequency
+  - https://www.joblo.com/frequency-what-happened/
+  - https://www.metacritic.com/movie/frequency/user-reviews/
+confidence: low
+experience:
+  freshness_today: {peak: 4, peak_at: "John first hears his father's voice on the radio", whole: 3, confidence: low}
+  suspense: {peak: 5, peak_at: "the fight with the killer in 1969 and 1999 at once", whole: 4}
+  mystery: {peak: 3, peak_at: "the hunt for the Nightingale killer", whole: 2, confidence: low}
+  character_bond: {peak: 5, peak_at: "father and son talk baseball over the radio", whole: 4}
+  emotional_depth: {peak: 5, peak_at: "the first talk across thirty years", whole: 4}
+  weight: {peak: 4, peak_at: "John learns his mother is now a murder victim", whole: 3, confidence: low}
+  absorption: {peak: 4, peak_at: "the first talk across thirty years", whole: 4, confidence: low}
+  awe: {peak: 3, peak_at: "the aurora over Queens wakes the radio", whole: 2, basis: reading, confidence: low}
+  wish_fulfilment: {peak: 5, peak_at: "Frank survives the warehouse fire", whole: 4}
+  freedom: {mode: lived, peak: 4, peak_at: "Frank decides to trust the voice and take another way out of the fire", whole: 3, basis: reading, confidence: low}
+  competence: {mode: lived, peak: 3, peak_at: "father and son hunt the killer across the two years", whole: 3, basis: reading, confidence: low}
+  connectedness: {mode: lived, peak: 4, peak_at: "the closing ball game, the family together", whole: 4}
+  afterglow: {peak: 4, peak_at: "the closing ball game, the family together", whole: 3}
+  talk_value: {peak: 4, peak_at: "the fight with the killer in 1969 and 1999 at once", whole: 3}
+techniques: [call-across-time]
+experience_rated: 2026-12-14
 ---
 
 ## The idea
@@ -52,6 +73,37 @@ The core device has a clear precedent: Gregory Benford's award-winning novel Tim
 
 **My suggestion:** Drop the frame, a thriller in which a son coaches his dead father to rewrite the past, and keep three strands. The first is the voice alone crossing time while the body stays where it is, a plain and moving picture of the future reaching back. The second is the open future: each change brings costs nobody foresaw, which suits the rule that every wound in Nalome has a cause in Marath, a cause not always obvious at first. The third is the old set that comes back to life, a useful note for how the Gimbal is first found to work. Change one thing above all: whoever speaks from the future must not know the answers, as the Whisp starts empty and never steers. How time is travelled is open (Open W-10), so none of this settles how a portal to another time works. The ham radio woken by a freak of the weather and the double fight across two years are too recognisably this film's. The film names the New York police and its plot hangs on a real World Series; FringeIsland's fiction names no real agency. No root is named; Timescape is an earlier version of the device, not a documented source. The film is not in the research reports or the discovery file.
 
+## Experience
+
+**Confidence: low.** Evidence is two present-day critics' retrospectives (Jeremy Smith in Slashfilm, November 2025; A J Black in Film Stories, September 2025), Mike Holtz's 2026 JoBlo making-of feature, and the Metacritic user reviews dated 2021 or later: drlowdon (August 2022), eva3si0n (March 2022) and Brandana (28 March 2021, added in this touch-up; the page carries it and it falls inside the window). A September 2024 review by drqshadow is left out, because that user's reviews of that month include reposted older text and this one gives no sign of being written after 2020; a November 2026 review by famfacat is skipped as machine-like. Letterboxd and IMDb refuse fetches, Rotten Tomatoes' audience reviews do not load, and two searches found no discussion threads, so the sample is small; awe, freedom and competence are readings. Viewers agree on the father and son; most also enjoy the thriller half, with one critic dissenting.
+
+**Wear.** Historical originality 3, freshness today 3 (whole): no wear; the radio across time was never new, and viewers now find it neither stale nor surprising, though one critic sees it as tied to its pre-millennium moment.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 4 | John first hears his father's voice on the radio | 3 (low confidence) | Film Stories (Black, 2025) calls it a different shade of time-travel story but one locked into its pre-millennium place; Slashfilm (Smith, 2025) calls it the kind of well-made studio film rarely seen now |
+| Suspense | 5 | the fight with the killer in 1969 and 1999 at once | 4 | Slashfilm (2025) says it keeps its footing when it turns into a straight thriller; Metacritic users drlowdon (Aug 2022) calls it an enjoyable sci-fi thriller, eva3si0n (Mar 2022) sees a sound detective-thriller base, and Brandana (28 Mar 2021) found it suspenseful and so intense they were unprepared for it. Film Stories (2025) finds the murder mystery of the second half lacklustre |
+| Mystery | 3 | the hunt for the Nightingale killer | 2 (low confidence) | Slashfilm (2025) says the time-travel logic makes no sense and asks viewers to let it slide; no review speaks of wanting to know what is really true |
+| Character bond | 5 | father and son talk baseball over the radio | 4 | Slashfilm (2025) expects the bond the two men form over the radio to move any viewer to tears; Film Stories (2025) praises Quaid's sincerity and Caviezel's quiet hurt; Metacritic user drlowdon (Aug 2022) calls it heart-warming |
+| Emotional depth | 5 | the first talk across thirty years | 4 | Slashfilm (2025) places it among male weepies that make you miss your father; Film Stories (2025) asks who has not wished to talk to a lost parent again; JoBlo (Holtz, 2026) wonders whether audiences forgave the premise because they were too busy crying; Metacritic user Brandana (28 Mar 2021) calls it emotional |
+| Weight | 4 | John learns his mother is now a murder victim | 3 (low confidence) | Film Stories (2025) sees the rewritten past as showing that we are haunted by our choices, but feels the serial-killer plot cheapens the family story |
+| Absorption | 4 | the first talk across thirty years | 4 (low confidence) | Film Stories (2025) finds it slow and quiet in many places yet entertaining and well built throughout; Slashfilm (2025) says it simply works once you accept its logic; responses speak of enjoyment more than of losing oneself |
+| Awe | 3 | the aurora over Queens wakes the radio | 2 (reading, low confidence) | Reading, no present-day source: the aurora is the only marvel, and the film keeps its science in the background |
+| Wish fulfilment | 5 | Frank survives the warehouse fire | 4 | Film Stories (2025) names the wish to change one's own history as a core of the film and calls it pure fantasy on an emotional level; Slashfilm (2025) says it hits hardest for those whose fathers have died |
+| Freedom (lived) | 4 | Frank decides to trust the voice and take another way out of the fire | 3 (reading, low confidence) | Reading, no present-day source: each man chooses what to change and lives with what follows, but the killer plot soon drives their choices |
+| Competence (lived) | 3 | father and son hunt the killer across the two years | 3 (reading, low confidence) | Reading, no present-day source: a detective and a firefighter use the skills they already have; neither grows into new ability |
+| Connectedness (lived) | 4 | the closing ball game, the family together | 4 | Film Stories (2025) sees John renewed by talking to his father, and a story saying you can go home again; Slashfilm (2025) calls the bond meaningful |
+| Afterglow | 4 | the closing ball game, the family together | 3 | Slashfilm (2025) calls it somewhat forgotten but a cult favourite and too good to be forgotten; JoBlo (2026) calls it a modern classic still believable twenty-five years on; Film Stories (2025) notes it stayed in mind long enough to be remade for TV |
+| Talk value | 4 | the fight with the killer in 1969 and 1999 at once | 3 | Slashfilm (2025) picks at the time logic; JoBlo (2026) devotes a feature to how far its science holds up |
+
+**Splits.** None. Suspense comes closest: of five present-day responses that speak to the thriller half, four find it gripping or sound (Slashfilm, drlowdon, eva3si0n, Brandana) and one finds it lacklustre (Film Stories). One in five is under a quarter, so the whole is rated where most of it lies. The sample is small.
+
+**Anchors.** Wish fulfilment: set with Narnia (4), below The Matrix (5); the wish to save a dead father is the film's pull, but it is granted early and then complicated. Character bond: set with Ico (4), below Up (5); the radio talks are warmly praised, but the responses are few and speak of warmth more than of lasting devotion. Afterglow: set with Narnia (3), below Elite (4); critics plead that it not be forgotten, which says it largely has been.
+
+**Techniques.**
+
+- `call-across-time` — An old ham radio links John in 1999 with his father in 1969, and every word changes John's present; this drives the suspense of the second half and the talk about its time logic.
+
 ## Sources
 
 - [Frequency (2000 film), Wikipedia](https://en.wikipedia.org/wiki/Frequency_(2000_film)) — release date, makers, plot, Rotten Tomatoes, Metacritic and CinemaScore figures, the views of Ebert and McCarthy, the 2016 series
@@ -59,3 +111,7 @@ The core device has a clear precedent: Gregory Benford's award-winning novel Tim
 - [An Underrated Dennis Quaid Sci-Fi Movie Influenced One Of The Most Beloved K-Dramas Ever, SlashFilm](https://www.slashfilm.com/1854150/dennis-quaid-sci-fi-movie-frequency-influence-k-drama-signal) — Signal (2016) as a loose adaptation, its detectives talking across decades by walkie-talkie
 - [Frequency: Revisiting a mix of nostalgic sci-fi and murder mystery thriller, Film Stories](https://filmstories.co.uk/news/frequency-revisiting-a-mix-of-nostalgic-sci-fi-and-murder-mysterythriller/) — the retrospective view of its restrained, human take on time travel and the old radio as a bridge between eras
 - [Timescape, Wikipedia](https://en.wikipedia.org/wiki/Timescape) — Benford's 1980 novel of messages sent back to the early 1960s, and its awards
+- [Dennis Quaid's 25-Year-Old Sci-Fi Thriller Is Way Too Good To Be Forgotten, SlashFilm](https://www.slashfilm.com/2026897/dennis-quaid-sci-fi-thriller-frequency) — Jeremy Smith (November 2025) on the film as a cult favourite and a father-son weepie, its loose time logic and its thriller half
+- [How Frequency Mixed Time Travel, Mystery, and Family Into a Modern Classic, JoBlo](https://www.joblo.com/frequency-what-happened/) — Mike Holtz (2026) on the film as a modern classic, its emotional pull and its science
+- [Frequency user reviews, Metacritic](https://www.metacritic.com/movie/frequency/user-reviews/) — present-day user reviews by drlowdon (Aug 2022), eva3si0n (Mar 2022) and Brandana (Mar 2021)
+- [Frequency: Revisiting a mix of nostalgic sci-fi and murder mystery thriller, Film Stories](https://filmstories.co.uk/news/frequency-revisiting-a-mix-of-nostalgic-sci-fi-and-murder-mysterythriller/) — A J Black (September 2025) on wish fulfilment, the lost parent, the lacklustre murder plot, the slow and quiet pace, and the film's place in its time

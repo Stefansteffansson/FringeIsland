@@ -16,13 +16,33 @@ status: new
 promoted_to: ""
 notes: "Original title: Piknik na obochine (Пикник на обочине)."
 analysed: 2026-12-02
-checked: 2026-12-02
+checked: 2026-12-13
 sources:
   - https://en.wikipedia.org/wiki/Roadside_Picnic
   - https://strangehorizons.com/wordpress/non-fiction/reviews/roadside-picnic-by-arkady-boris-strugatsky/
   - https://www.avclub.com/a-brief-history-of-the-zone-the-sci-fi-idea-that-swall-1838901974
   - https://www.denofgeek.com/culture/get-in-the-zone-the-many-adaptations-of-roadside-picnic/
   - https://www.goodreads.com/book/show/331256
+  - https://vintagepopfictions.blogspot.com/2025/11/arkady-and-boris-strugatskys-roadside.html
+  - https://dontcountusoutyet.substack.com/p/sci-fi-book-review-roadside-picnic
+confidence: medium
+experience:
+  freshness_today: {peak: 5, peak_at: "Pillman's picnic theory, told to Noonan", whole: 4}
+  suspense: {peak: 4, peak_at: "Red's last trip, with Arthur, to the Golden Sphere", whole: 3}
+  mystery: {peak: 5, peak_at: "Pillman's picnic theory, told to Noonan", whole: 4}
+  character_bond: {peak: 4, peak_at: "Red at the Golden Sphere", whole: 3}
+  emotional_depth: {peak: 5, peak_at: "Red's cry of happiness for everyone at the Sphere", whole: 4}
+  weight: {peak: 5, peak_at: "Arthur running ahead into the trap", whole: 4}
+  absorption: {peak: 5, peak_at: "the night trips into the Zone", whole: 4}
+  awe: {peak: 5, peak_at: "Pillman's picnic theory, told to Noonan", whole: 4}
+  wish_fulfilment: {peak: 3, peak_at: "reaching the Golden Sphere", whole: 2, confidence: low}
+  freedom: {mode: lived, peak: 4, peak_at: "Red's choice at the Golden Sphere", whole: 2}
+  competence: {mode: lived, peak: 4, peak_at: "Red guiding others past the Zone's traps", whole: 3}
+  connectedness: {mode: lived, peak: 4, peak_at: "Red going back into the Zone for his family", whole: 3, basis: reading, confidence: low}
+  afterglow: {peak: 5, peak_at: "Red's cry of happiness for everyone at the Sphere", whole: 4}
+  talk_value: {peak: 5, peak_at: "the open ending at the Golden Sphere", whole: 4}
+techniques: [slow-drip-reveal, question-to-audience]
+experience_rated: 2026-12-13
 ---
 
 ## The idea
@@ -53,6 +73,46 @@ The novel is not without precedent. Jonathan McCalmont, reviewing it for Strange
 
 **My suggestion:** Take the novel's background logic, not its plot: a place marked by those who came before, whose leavings still work, still harm, and are used by people who do not understand them. That is the strongest outside model found so far for the older mythology and for the finder's work on the Gimbal, and it shows how to tell such a history through objects and rumours and never through explanation. Which of the older mythology's facts are fixed points is open (Open S-13). The dangerous, looted Zone itself suits the travellers of the older mythology, who had no Whisp and no cord, far more than a FIM's experience today; for a FIM it would have to become ground that is tended, with the risk carried by the Whisp. Take Red's wordless moment at the Sphere as a second view of the founding question "What do I want?", beside the Room in `film--stalker-1979`; the film's idea that the hidden wish is the one granted is its own addition, and the novel's is simply that a person may not know. Leave out the sacrifice of the young man and the harm to Red's daughter. Leave out the names Zone, stalker, Visitation and Golden Sphere, which are too recognisably the Strugatskys'; the novel is in copyright. Two cautions on names: the real Chernobyl exclusion zone, the site of a disaster with many victims, is now tied to this novel in the public mind and in the S.T.A.L.K.E.R. games, so FringeIsland should not lean on that link; and the 2018 film Annihilation, a descendant of this idea, calls its own zone "the Shimmer" according to the A.V. Club, which is worth knowing given FringeIsland's own Shimmer. The novel sits near `novel--solaris-1961`: both refuse to explain their visitors. It is not in the research reports or the discovery file.
 
+## Experience
+
+**Confidence: medium.** Present-day evidence is nine Goodreads reader reviews from 2021 to 2026 (one in Bulgarian, one a single line in Italian, one a 2021 reread note added to a review first posted in 2012), a 2023 Substack review and a 2025 blog review. The thirty reviews Goodreads shows first lean positive, and its star filter returned the same list, so I searched separately for recent negative responses; the 2025 blog review is the one found. Most dimensions rest on two or more readers; wish fulfilment rests on one, and connectedness on a reading of the novel, since no recent reader speaks to Red's bonds themselves.
+
+**Wear.** Historical originality 5, freshness today 4: a narrow gap, because readers meeting the book now still find the indifferent visitors new, even after the many Zones that copied it.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 5 | Pillman's picnic theory, told to Noonan | 4 | Kevin Kuhn found aliens who simply ignore us more believable than any other first contact (Goodreads, 18 October 2021); Kay calls it a refreshing view (Goodreads, 10 May 2021); Igor Zveglic says the premise is so original that it outweighs the weaker points (Goodreads, 9 July 2024); V.D. Taylor was pleasantly surprised (Goodreads, 8 November 2025). |
+| Suspense | 4 | Red's last trip, with Arthur, to the Golden Sphere | 3 | Kevin Kuhn flew through it (Goodreads, 18 October 2021) and Michael Maag found it fast paced (Don't Count Us Out Yet!, 11 January 2023); the 2025 blog review grants it some excitement and suspense, as death comes without warning (Vintage Pop Fictions, 15 November 2025), but Murray finds it slow at times (Goodreads, 28 March 2026). |
+| Mystery | 5 | Pillman's picnic theory, told to Noonan | 4 | Kevin Kuhn wanted more after the end, asking what the Zones and objects are (Goodreads, 18 October 2021); Michael Maag calls it mysterious (Don't Count Us Out Yet!, 11 January 2023); Murray describes learning of the Visit only in pieces, through bar talk, memories and artefacts (Goodreads, 28 March 2026). |
+| Character bond | 4 | Red at the Golden Sphere | 3 | V.D. Taylor counts Red among the deepest characters in science fiction (Goodreads, 8 November 2025), but others meet him at a distance: Murray had a great deal of trouble feeling for him (Goodreads, 28 March 2026), Nataliya calls him ordinary and unlikable (2021 reread note, Goodreads), and Henry Avila says he falls short as a hero (Goodreads, 27 December 2023). |
+| Emotional depth | 5 | Red's cry of happiness for everyone at the Sphere | 4 | Nataliya, rereading in 2021, finds the book's soul in the tortured scream at the end (Goodreads, 2021 reread note); Velislav Varbanov, rereading, writes in Bulgarian of being gripped again by very strong emotions (Goodreads, 26 May 2023); V.D. Taylor reads it as a painful reflection on human nature (Goodreads, 8 November 2025). The 2025 blog review finds the ending "bitterly disappointing" (Vintage Pop Fictions, 15 November 2025). |
+| Weight | 5 | Arthur running ahead into the trap | 4 | Murray finds the real horror in children changing under the Zone's influence before their families' eyes (Goodreads, 28 March 2026); Igor Zveglic lists Red's changed daughter and his dead father's return and says the book reaches very hard moral themes (Goodreads, 9 July 2024); V.D. Taylor sees the Zone warping those who exploit it (Goodreads, 8 November 2025). |
+| Absorption | 5 | the night trips into the Zone | 4 | Henry Avila calls the trips into the Zone, with their fogs, lightning and smells, always exciting (Goodreads, 27 December 2023); Velislav Varbanov praises the mysterious, frightening atmosphere (Goodreads, 26 May 2023, in Bulgarian); Murray compares the opening walk to the start of Alien and says the Zone is worth walking through (Goodreads, 28 March 2026). |
+| Awe | 5 | Pillman's picnic theory, told to Noonan | 4 | V.D. Taylor calls the idea both humiliating and brilliant, placing humanity at the universe's margins (Goodreads, 8 November 2025); Igor Zveglic is left asking how small our race is beside such beings (Goodreads, 9 July 2024); Krell75 sums it up in one Italian line: when giants pass, ants gather the crumbs (Goodreads, 26 September 2025). |
+| Wish fulfilment | 3 | reaching the Golden Sphere | 2 (low confidence) | Igor Zveglic notes the legend of a Sphere that grants any wish (Goodreads, 9 July 2024), but no recent reader describes longing to live Red's life; the book gives the wish and withholds its fulfilment. |
+| Freedom (lived) | 4 | Red's choice at the Golden Sphere | 2 | V.D. Taylor sees Red driven by necessity as much as by curiosity (Goodreads, 8 November 2025); Igor Zveglic finds him reluctant, going in to support his troubled family (Goodreads, 9 July 2024). His one free choice is the wish at the end. |
+| Competence (lived) | 4 | Red guiding others past the Zone's traps | 3 | Henry Avila says Red never lacks courage and is well paid when he guides others in and stays clear of the police (Goodreads, 27 December 2023); Igor Zveglic calls him very tough (Goodreads, 9 July 2024). The book shows him already expert, not growing able. |
+| Connectedness (lived) | 4 | Red going back into the Zone for his family | 3 (reading, low confidence) | Reading, no present-day source: Red goes back into the Zone for his wife Guta and his changed daughter and mourns his friend Kirill, but in the Zone he is mostly alone; recent reviews name the family only as his reason for going (Igor Zveglic, Goodreads, 9 July 2024; Henry Avila, Goodreads, 27 December 2023). |
+| Afterglow | 5 | Red's cry of happiness for everyone at the Sphere | 4 | Alice keeps coming back to it out of plain love (Goodreads, 27 January 2022); Nataliya reread it and finds that it still speaks (Goodreads, 2021 reread note); Velislav Varbanov writes after a reread (Goodreads, 26 May 2023); Michael Maag says the ending's ambiguity will "resonate and reverberate" (Don't Count Us Out Yet!, 11 January 2023). |
+| Talk value | 5 | the open ending at the Golden Sphere | 4 | Recent readers argue over the ending, from lasting resonance (Don't Count Us Out Yet!, 11 January 2023) to a disappointment that robs the book of greatness (Vintage Pop Fictions, 15 November 2025); V.D. Taylor notes the book poses its last question and refuses to answer it (Goodreads, 8 November 2025). Kay and Igor Zveglic came to it, or point others to it, through the S.T.A.L.K.E.R. games and Tarkovsky's Stalker (Goodreads, 10 May 2021; 9 July 2024). |
+
+**Anchors.**
+- Freshness today: set at Journey (4), below Severance (5); still new to readers now, but its Zone is familiar from the works it fathered.
+- Mystery: set between Ico (3) and Severance (5) at 4; the Visit is never explained, but the story is about the scavengers, not the riddle.
+- Character bond: set at Narnia (3), below Ico (4). Of six present-day readers who speak to Red, V.D. Taylor (5) and Kevin Kuhn (4) are drawn to him, three meet him with mixed feelings (3: Nataliya finds him unlikable yet human, Henry Avila a hero who falls short but is interesting, Igor Zveglic a very tough man under heavy strain), and Murray could hardly feel for him (2). Only V.D. Taylor stands two steps above the middle group and only Murray one step below it, each one reader in six and so under a quarter, so it is not a split; the whole sits with the middle group, where most readers are.
+- Emotional depth: set at Up (4), below After Life (5); the ending shakes most readers who speak of it, and one finds it a letdown.
+- Weight: set at Up (4), below 11/22/63 (5); the costs are felt, but readers dwell on the ideas as much as on the losses.
+- Absorption: set at Journey (4), below Avatar (5); the Zone's atmosphere grips, with slow stretches between trips.
+- Awe: set at Ico (4), below Journey (5); the picnic image makes readers feel small, mostly in one scene.
+- Freedom (lived): set at Ant-Man (2), below Narnia (3); Red is pushed by need until the final choice.
+- Afterglow: set at Elite (4), below Up (5); readers return and reread, though fewer say it changed them.
+- Talk value: set at Up (4), below Severance (5); a lively argument over the ending and a long line of games and films that keep the book in view.
+
+**Techniques.**
+
+- `slow-drip-reveal` — the Visit and the Zone are pieced together from bar talk, memories and objects across eight years, which Kevin Kuhn and Murray both name as a pull; it drives the mystery.
+- `question-to-audience` — the book ends on Red's unanswered wish and leaves the reader to answer it, as V.D. Taylor notes; it drives the afterglow and the argument over the ending.
+
 ## Sources
 
 - [Roadside Picnic — Wikipedia](https://en.wikipedia.org/wiki/Roadside_Picnic) — the plot (six Zones, the two-day Visitation, Harmont, the institute, the stalkers, the eight years, the Golden Sphere and the ending), the picnic analogy, first publication in 1972, the Campbell Award second place, 55 publications in 22 countries, the 2012 translation from a restored text, the later works it influenced, and the word "stalker" entering Russian
@@ -60,3 +120,6 @@ The novel is not without precedent. Jonathan McCalmont, reviewing it for Strange
 - [A brief history of The Zone, the sci-fi idea that swallows everything — The A.V. Club](https://www.avclub.com/a-brief-history-of-the-zone-the-sci-fi-idea-that-swall-1838901974) — the line of later Zones (Stalker, the S.T.A.L.K.E.R. games, Metro, the Southern Reach trilogy and Annihilation's "Shimmer"), the link to the Chernobyl exclusion zone, people compared to ants at a picnic's leftovers
 - [Get in the Zone: The Many Adaptations of Roadside Picnic — Den of Geek](https://www.denofgeek.com/culture/get-in-the-zone-the-many-adaptations-of-roadside-picnic/) — the Golden Sphere as a legendary object said to grant a person's deepest desire
 - [Roadside Picnic — Goodreads](https://www.goodreads.com/book/show/331256) — the 4.11 average from about 98,000 ratings; readers' reviews contrasting the novel with invasion stories since H. G. Wells and comparing its aliens to Solaris
+- [Roadside Picnic, reader reviews — Goodreads](https://www.goodreads.com/book/show/331256) — for the experience block, reviews by Kay (10 May 2021), Kevin Kuhn (18 October 2021), Alice (27 January 2022), Velislav Varbanov (26 May 2023, in Bulgarian), Henry Avila (27 December 2023), Igor Zveglic (9 July 2024), Krell75 (26 September 2025, in Italian), V.D. Taylor (8 November 2025) and Murray (28 March 2026), and Nataliya's 2021 reread note added to a review first posted in 2012
+- [Arkady and Boris Strugatsky's Roadside Picnic, Vintage Pop Fictions (15 November 2025)](https://vintagepopfictions.blogspot.com/2025/11/arkady-and-boris-strugatskys-roadside.html) — imaginative and with some suspense, but the ending a letdown that robs it of greatness
+- [Sci-Fi Book Review: Roadside Picnic, by Michael Maag, Don't Count Us Out Yet! (11 January 2023)](https://dontcountusoutyet.substack.com/p/sci-fi-book-review-roadside-picnic) — fast paced and mysterious; the ending's ambiguity lasting

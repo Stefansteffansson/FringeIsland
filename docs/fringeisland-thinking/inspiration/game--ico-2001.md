@@ -16,11 +16,32 @@ status: new
 promoted_to: ""
 notes: "PlayStation 2; released in North America in September 2001, Japan in December 2001 and Europe in March 2002; remastered for PlayStation 3 in 2011. Spiritual successor: Shadow of the Colossus (2005). Root of The Last of Us (I0246). Ueda's sparks, a television advert of a woman leading a child by the hand and the manga Galaxy Express 999, are named in the text only: one has no title and the other gave a part, not the game's key idea. Not in the research reports or the discovery file."
 analysed: 2026-12-08
-checked: 2026-12-08
+checked: 2026-12-13
 sources:
   - https://en.wikipedia.org/wiki/Ico
   - https://en.wikipedia.org/wiki/Galaxy_Express_999
   - https://www.nme.com/news/gaming-news/creator-hidetaka-miyazaki-credits-ico-for-dark-souls-existence-3112251
+  - https://www.pushsquare.com/features/ico-at-21-remembering-fumito-uedas-seminal-ps2-classic
+  - https://www.nme.com/features/ico-minimalist-masterclass-in-cinematic-and-emotional-storytelling-3050647
+  - https://videogameschronicle.com/news/top-game-designers-pay-tribute-to-ico-on-its-20th-anniversary-in-japan
+confidence: medium
+experience:
+  freshness_today: {peak: 4, peak_at: "first taking Yorda's hand", whole: 4, confidence: low}
+  suspense: {peak: 3, peak_at: "shadows dragging Yorda toward the pools", whole: 2, confidence: low}
+  mystery: {peak: 4, peak_at: "waking in the castle with no one to explain it", whole: 3}
+  character_bond: {peak: 5, peak_at: "resting side by side on the stone bench", whole: 4}
+  emotional_depth: {peak: 5, peak_at: "the ending", whole: 4}
+  weight: {peak: 4, peak_at: "the shadows taking Yorda", whole: 3, confidence: low}
+  absorption: {peak: 5, peak_at: "exploring the castle's linked halls and battlements", whole: 4}
+  awe: {peak: 5, peak_at: "the views from the battlements", whole: 4}
+  wish_fulfilment: {peak: 3, peak_at: "leading Yorda to safety", whole: 2, confidence: low}
+  freedom: {mode: played, peak: 3, peak_at: "roaming the connected castle", whole: 2, confidence: low}
+  competence: {mode: played, peak: 3, peak_at: "solving the castle's large rooms", whole: 2, confidence: low}
+  connectedness: {mode: played, peak: 5, peak_at: "holding hands as the shadows close in", whole: 4}
+  afterglow: {peak: 5, peak_at: "a feeling players carry for years", whole: 4}
+  talk_value: {peak: 4, peak_at: "the designers' anniversary tributes", whole: 3}
+techniques: [wordless-companion, mutual-need, senses-before-explanation, sketch-leaves-gaps, rest-together-to-save]
+experience_rated: 2026-12-13
 ---
 
 ## The idea
@@ -50,8 +71,55 @@ Ueda's first spark, by Wikipedia's account, was a television advert of a woman l
 
 **My suggestion:** Leave the frame, a castle escape from a sorceress, and take three strands from the game itself: the bond shown through a held hand and not through words; the key that is a person's own; and rest built into the play, as the bench where two sit down together. None is a backdrop truth; they belong to design and to stories told along a line, and the wordless method is a lesson for whoever writes FringeIsland's stories. The game's look, its horned boy and its glowing girl are very recognisable and belong to Sony. Two cautions: the story begins with a child sacrificed for being born different, which needs care in any echo, and the image of the strong one pulling the weak one along should not slip into how FIMs are shown to each other. No root is named; Ueda's advert and Galaxy Express 999 gave him a picture and a pairing, not the game's key idea. The game is not in the research reports or the discovery file.
 
+## Experience
+
+**Confidence: medium.** The present-day evidence is a 2023 Push Square retrospective with its reader comments, a 2021 NME feature and the 2021 twentieth-anniversary tributes from game designers reported by VGC. Most dimensions rest on one or two of these. The one present-day dissent is a reader who first played it in March 2023 and found it no longer overwhelming, with middling combat; other complaints about the combat and escorting found in the search are older or undated. Freshness, suspense, weight, wish fulfilment, freedom and competence are thin.
+
+**Wear.** Historical originality 5, freshness today 4: the gap is narrow for a game whose companion design was widely borrowed, because present-day players who meet it late still find little like it.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 4 | first taking Yorda's hand | 4 (low confidence) | A reader playing it for the first time in March 2023 says it no longer overwhelmed them twenty years on, but still felt refreshing beside today's huge games; another reader finds its spare design stands out more now that games are long and bloated (Push Square, 2023). |
+| Suspense | 3 | shadows dragging Yorda toward the pools | 2 (low confidence) | In NME's account, one of the hand's jobs is rescue: catching Yorda before the shadows pull her under (NME, 2021). No source speaks of wanting to know how it ends. |
+| Mystery | 4 | waking in the castle with no one to explain it | 3 | For Push Square, the castle's past is never told: the player starts below ground and pieces it together alone (Push Square, 2023); NME notes Yorda's words go untranslated at first (NME, 2021). |
+| Character bond | 5 | resting side by side on the stone bench | 4 | NME's writer felt the pull of the bond through touch, and saw Yorda more as an older sister than a love interest (NME, 2021); a 2023 reader recalls sitting on the save bench for hours, resting with the two characters (Push Square, 2023). |
+| Emotional depth | 5 | the ending | 4 | The Push Square writer names it one of only two games that have made them cry, and two 2023 readers say its ending moved them to tears (Push Square, 2023); Neil Druckmann says its story, joined to the play, moves the player deeply (VGC, 2021). |
+| Weight | 4 | the shadows taking Yorda | 3 (low confidence) | NME contrasts Ico with later games whose companions are invincible in a fight, which it says lowers their stakes; in Ico the hand is needed to pull Yorda back from the shadows' portals (NME, 2021). |
+| Absorption | 5 | exploring the castle's linked halls and battlements | 4 | No other game world has come so close to persuading the Push Square writer that it is real (Push Square, 2023); NME praises how little screen clutter breaks the spell (NME, 2021). NME also finds the running hand in hand can look clumsy (NME, 2021). |
+| Awe | 5 | the views from the battlements | 4 | Push Square dwells on the castle's height and its joined courtyards, bridges and walls (Push Square, 2023); a reader recalls a whole studio gasping at each new view on first release (Push Square, 2023). |
+| Wish fulfilment | 3 | leading Yorda to safety | 2 (low confidence) | NME reads the pairing as the familiar hero guarding a frail girl, but finds it more an outcasts' story than a boy-meets-girl one (NME, 2021). |
+| Freedom (played) | 3 | roaming the connected castle | 2 (low confidence) | Push Square stresses that the castle is one connected place, not a string of closed-off areas (Push Square, 2023); the way out is still one road. |
+| Competence (played) | 3 | solving the castle's large rooms | 2 (low confidence) | A 2023 reader remembers swinging at the shadows and working out the castle's intricate puzzles, while a first-time player that year found the combat middling (Push Square, 2023); NME notes the hand-holding is also a working tool for climbing and rescue (NME, 2021). |
+| Connectedness (played) | 5 | holding hands as the shadows close in | 4 | Druckmann credits the hand-holding and the puzzles with "a sense of bonding" no other medium offers (VGC, 2021); for NME, touch carries the relationship, and the controller's quiet rumble adds to it (NME, 2021). |
+| Afterglow | 5 | a feeling players carry for years | 4 | The Push Square writer says the feeling has never left them and it tops their all-time list; 2023 readers call it unforgettable and ask for a remake (Push Square, 2023). Druckmann names it his favourite game (VGC, 2021). |
+| Talk value | 4 | the designers' anniversary tributes | 3 | Its twentieth year drew tributes from Druckmann, Sakurai, Suda 51 and others (VGC, 2021) and anniversary features (NME, 2021; Push Square, 2023); most of the talk is designers' praise and calls for a remake, with less theorising. |
+
+**Anchors.**
+- Freshness today: set at Journey (4), above Avatar (3); a 2023 first-time player found it refreshing but not overwhelming, which by itself reads nearer 3, while another reader finds its spareness stands out more today. With two thin voices I hold 4 and mark it low.
+- Mystery: set at Ico's own cell (3), above The Matrix (2) and below Severance (5); the castle's history draws questions, but the game is short and players do not hunt answers. It matches the cell, reached without it.
+- Character bond: set at Ico's own cell (4), below Up (5); strong, but the bond is with a girl who never speaks your language.
+- Emotional depth: set at Up (4), below After Life (5); several present-day voices cried at the end, though the evidence comes from fans.
+- Weight: set at Avatar (3), below Up (4); the stakes are felt in play, but only one source speaks to it.
+- Absorption: set at Journey (4), below Avatar (5); a world players half believe in, with some clumsiness in the movement.
+- Awe: set at Ico's own cell (4), below Journey (5) as I rated it; the castle's scale draws wonder, but the game is about a bond first.
+- Wish fulfilment: set at Ico's own cell (2), above Klara (1) and below After Life (3); thin evidence.
+- Competence (played): set at Ico's own cell (2), above Journey (1); simple combat and puzzles.
+- Connectedness (played): set at Journey (4), above Elite (1).
+- Afterglow: set at Elite and Journey (4), below Up (5); the strongest voices come from players who love it most.
+- Talk value: set at Narnia (3), below Up (4).
+
+**Techniques.**
+- `wordless-companion` — Yorda speaks a language the player cannot read, so the bond runs through the hand alone (NME, 2021), which drives its character bond and mystery.
+- `mutual-need` — Yorda's light opens the castle's gates and Ico must guard her from the shadows, so neither can leave alone, which drives its connectedness.
+- `senses-before-explanation` — nothing tells the player what the castle is; Push Square recalls learning it by sound and space, echoing steps and moving air (Push Square, 2023), which drives its awe and absorption.
+- `sketch-leaves-gaps` — a spare design with little on screen and an open ending leaves the history and the end to the player (NME, 2021; Push Square, 2023), which drives absorption and afterglow.
+- `rest-together-to-save` — the game is saved only when Ico and Yorda sit together on a stone bench, and a 2023 reader recalls lingering there for hours (Push Square, 2023), which drives its character bond and connectedness.
+
 ## Sources
 
 - [Ico — Wikipedia](https://en.wikipedia.org/wiki/Ico) — release dates, developer, director and producer; the plot and the open ending; the hand-holding play, the gates only Yorda opens, the shadow creatures and the save benches; Ueda's 1997 concept, the advert, Galaxy Express 999, Another World and Prince of Persia; the untranslated language; design by subtraction and no on-screen display; sales of 700,000 by 2009; the Metacritic score, cult following, greatest-games lists and games-as-art debate; comparisons with Prince of Persia and Tomb Raider; David Smith's IGN verdict; Herold's review and later comment, the phrase quoted; Naughty Dog, Jenova Chen, Brothers and Rime as later works it shaped
 - [Galaxy Express 999 — Wikipedia](https://en.wikipedia.org/wiki/Galaxy_Express_999) — the manga dates from 1978
 - [Creator Hidetaka Miyazaki credits Ico for Dark Souls' existence — NME](https://www.nme.com/news/gaming-news/creator-hidetaka-miyazaki-credits-ico-for-dark-souls-existence-3112251) — Miyazaki's Famitsu tribute for the 20th anniversary, the phrase quoted, and his move to FromSoftware
+- [ICO at 21: Remembering Fumito Ueda's Seminal PS2 Classic (Push Square, 2023)](https://www.pushsquare.com/features/ico-at-21-remembering-fumito-uedas-seminal-ps2-classic) — a late first play in 2013 that found it barely dated; the castle as a believable place with secrets left to the player; tears; its lasting place on the writer's list; 2023 reader comments on the bench, the puzzles, tears at the ending, companions now common, and calls for a remake
+- [20 years later, 'Ico' remains a minimalist masterclass in cinematic and emotional storytelling (NME, 2021)](https://www.nme.com/features/ico-minimalist-masterclass-in-cinematic-and-emotional-storytelling-3050647) — the hand-holding as tender and practical, sometimes clumsy; the controller's feedback; untranslated speech; the uncluttered screen; the outcast pair; later companions who cannot die
+- [Top game designers pay tribute to Ico on its 20th anniversary in Japan (VGC, 2021)](https://videogameschronicle.com/news/top-game-designers-pay-tribute-to-ico-on-its-20th-anniversary-in-japan) — tributes from Neil Druckmann (his favourite game; a bond only a game can give; deeply emotional), Masahiro Sakurai and Suda 51

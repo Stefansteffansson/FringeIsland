@@ -16,11 +16,30 @@ status: new
 promoted_to: ""
 notes: "The root of film--minority-report-2002 (I0146). First published in Fantastic Universe, January 1956 (the Encyclopedia of Science Fiction gives the month; Wikipedia gives the year and the magazine). Wikipedia calls it a novelette; the slug uses story, as I0146 records. Rated on the story's own reception: the review record is thin, and the strongest evidence is Wikipedia's statement that Dick coined the term pre-crime, now a critical term in scholarship on criminal justice. Orwell's thoughtcrime (1949) is named by Wikipedia as a similar earlier concept, not as Dick's source, so roots is empty. The precogs are described in the story as deformed and intellectually disabled, which needs care in any borrowing. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-03
+checked: 2026-12-13
 sources:
   - https://en.wikipedia.org/wiki/The_Minority_Report
   - https://en.wikipedia.org/wiki/Pre-crime
   - https://sf-encyclopedia.com/entry/dick_philip_k
+  - https://www.goodreads.com/book/show/16150351
+confidence: low
+experience:
+  freshness_today: {peak: 4, peak_at: "the three precogs' reports turning out to be three different futures", whole: 3}
+  suspense: {peak: 4, peak_at: "Anderton on the run from his own Precrime police", whole: 3}
+  mystery: {peak: 5, peak_at: "the three precogs' reports turning out to be three different futures", whole: split, split_high: 4, share_high: "2 in 4", split_low: 2, share_low: "2 in 4", divides: "whether the reader already knows the twist from the film or sees the ending coming"}
+  character_bond: {peak: 3, peak_at: "Anderton choosing between his safety and the system", whole: 2, confidence: low}
+  emotional_depth: {peak: 3, peak_at: "Anderton and Lisa leaving for exile", whole: 2, basis: reading, confidence: low}
+  weight: {peak: 4, peak_at: "Anderton shooting Kaplan to save Precrime", whole: 3, confidence: low}
+  absorption: {peak: 4, peak_at: "Anderton on the run from his own Precrime police", whole: 3}
+  awe: {peak: 4, peak_at: "the three precogs' reports turning out to be three different futures", whole: 3, confidence: low}
+  wish_fulfilment: {peak: 2, peak_at: "Anderton escaping arrest", whole: 1, basis: reading, confidence: low}
+  freedom: {mode: lived, peak: 4, peak_at: "Anderton shooting Kaplan to save Precrime", whole: 3, confidence: low}
+  competence: {mode: lived, peak: 3, peak_at: "Anderton working out the three reports", whole: 2, basis: reading, confidence: low}
+  connectedness: {mode: lived, peak: 3, peak_at: "Anderton and Lisa leaving for exile", whole: 2, basis: reading, confidence: low}
+  afterglow: {peak: 4, peak_at: "Anderton shooting Kaplan to save Precrime", whole: 3}
+  talk_value: {peak: 5, peak_at: "the opening tour of Precrime", whole: 4}
+techniques: [future-shown-as-warning, irreversible-choice]
+experience_rated: 2026-12-13
 ---
 
 ## The idea
@@ -49,8 +68,41 @@ Punishing a crime before it happens had forerunners: Wikipedia sets Dick's Precr
 
 **My suggestion:** Take the idea in the title and leave the police state, taking it from the story rather than the film, since only the story has the split prophecy in its strict form: three readings that differ because each reacts to the knowledge of the others. That supports how a glimpse of the dark future could be told to a FIM, as one reading among several that changes the moment it is known, and never as a verdict. It agrees with I0146's suggestion and sharpens it. Do not take the ending, in which a man fulfils the forecast to protect an institution, except as a warning. Caveats: the story is in copyright, and pre-crime, precogs and the minority report are widely known through the film and its series, so the names should not be borrowed; the precogs are written as disabled people used by the state, which any echo must avoid; and FringeIsland's own fiction never names a real agency, country or war.
 
+## Experience
+
+**Confidence: low.** Present-day evidence is Goodreads reader reviews from 2021 to 2026 on the story's main page (the first 30 reviews, sorted by Goodreads' default, on a collection edition; only reviews that speak to the title story and are no older than 2021 are used), several in Spanish, Portuguese and Persian. The team's web search was nearly used up, so no recent critics' essays were found. Readers talk mostly about the twist, the premise, its link to surveillance now and the comparison with the 2002 film; nobody speaks to emotion, longing, skill or Anderton's marriage, which are rated as readings.
+
+**Wear.** Historical originality 4, freshness today 3 (whole): a one-step gap; most readers come to it through the film and know its premise, but the story's three diverging reports still surprise some of them.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 4 | the three precogs' reports turning out to be three different futures | 3 | On Goodreads, Juan Fernández says film viewers will not be surprised by the main turn (in Spanish, 2026-08-20); Cláudia Azevedo found it surprising (in Portuguese, 2025-06-25); Raymond finds it very different from the film (2024-03-20) |
+| Suspense | 4 | Anderton on the run from his own Precrime police | 3 | Cristina Miru calls it a "paranoid thrill ride" (2026-05-22); Cláudia Azevedo found it fun (in Portuguese, 2025-06-25); the Persian-language reader رزی - Woman, Life, Liberty finds the endings predictable and advises enjoying the road, not the end (2021-08-13) |
+| Mystery | 5 | the three precogs' reports turning out to be three different futures | split: 4 (2 in 4) / 2 (2 in 4) | Cristina Miru says it breaks the reader's brain in the best way (2026-05-22); Cláudia Azevedo found it surprising (2025-06-25); Juan Fernández says knowing the film takes the twist away (2026-08-20) and رزی - Woman, Life, Liberty saw the ending coming (in Persian, 2021-08-13) |
+| Character bond | 3 | Anderton choosing between his safety and the system | 2 (low confidence) | Algernon heads the review with Anderton's conclusion that a system that jails the innocent should fall (2023-07-25); no recent reader says they cared for Anderton, and the story keeps its people thin around the idea |
+| Emotional depth | 3 | Anderton and Lisa leaving for exile | 2 (low confidence) | Reading, no present-day source: the story closes with Anderton and his wife going into exile, told briskly and without lingering on loss |
+| Weight | 4 | Anderton shooting Kaplan to save Precrime | 3 (low confidence) | Algernon reads it against today's surveillance and asks whether we are already there (2023-07-25); Jonfaith notes the entitled retired officers behind the plot (2023-11-12) |
+| Absorption | 4 | Anderton on the run from his own Precrime police | 3 | Cristina Miru was swept along by it (2026-05-22); Alejandro finds book and film both really good (2026-11-27) |
+| Awe | 4 | the three precogs' reports turning out to be three different futures | 3 (low confidence) | Cristina Miru calls it Dick at his most existential (2026-05-22); Algernon is led to think about where society is heading (2023-07-25) |
+| Wish fulfilment | 2 | Anderton escaping arrest | 1 (low confidence) | Reading, no present-day source: the story gives no life a reader would long for; its hero is hunted and ends in exile |
+| Freedom (lived) | 4 | Anderton shooting Kaplan to save Precrime | 3 (low confidence) | Cristina Miru centres the review on a future that seems fixed and is not (2026-05-22); Anderton is free to choose, yet chooses to fulfil the forecast |
+| Competence (lived) | 3 | Anderton working out the three reports | 2 (low confidence) | Reading, no present-day source: Anderton sees through the reports and outwits the plot against him, but he is old, already expert and gains nothing new |
+| Connectedness (lived) | 3 | Anderton and Lisa leaving for exile | 2 (low confidence) | Reading, no present-day source: Anderton suspects his wife of plotting against him, and they are reconciled only at the end |
+| Afterglow | 4 | Anderton shooting Kaplan to save Precrime | 3 | Algernon uses it to look at present-day surveillance (2023-07-25); Cristina Miru jokes that the precogs will arrest readers for thinking about it (2026-05-22) |
+| Talk value | 5 | the opening tour of Precrime | 4 | Readers compare it with the film at length (Raymond 2024-03-20, Alejandro 2026-11-27, Juan Fernández 2026-08-20); Algernon ties it to the surveillance state (2023-07-25); Wikipedia records pre-crime as a term now used in academic writing |
+
+**Splits.** Mystery: of 4 present-day Goodreads reviews that speak to the title story's twist or puzzle, 2 are caught by it at about 4 (Cristina Miru 2026, Cláudia Azevedo 2025, in Portuguese) and 2 are not, at about The Matrix's 2 (Juan Fernández 2026, in Spanish, because he knew the film; رزی - Woman, Life, Liberty 2021, in Persian, who saw the end coming in all three stories of the edition read, this one included). Each camp holds half, which meets the rule. The page is a collection edition; I read the first 30 reviews, the negative and mixed ones included, and kept only those that speak to the title story.
+
+**Anchors.** Freshness today: set at Avatar's 3, below Journey's 4; most readers already know the premise. Suspense: set at Narnia's 3, below 11/22/63's 4; a short chase that some find a thrill and one finds predictable. Absorption: set at Narnia's 3, below Journey's 4; readers enjoy it but as a short read. Talk value: set at Up's 4, below Severance's 5; it is talked about as the source of a famous film and of a term, less as a puzzle of its own.
+
+**Techniques.**
+
+- `future-shown-as-warning` — Anderton is shown a future in which he kills, and the minority report proves it could be changed by knowing it, the point Cristina Miru centres on (2026), which drives suspense and weight.
+- `irreversible-choice` — Anderton shoots Kaplan to keep Precrime alive and must leave for exile, which drives the weight of the ending.
+
 ## Sources
 
 - [The Minority Report — Wikipedia](https://en.wikipedia.org/wiki/The_Minority_Report) — the 1956 publication in Fantastic Universe, the plot (Precrime, the precogs, the two-week forecasts, thirty years of operation, Anderton, Kaplan, the three reports made in sequence, the minority report, the shooting, the exile), the reading of authority against autonomy and free will, the self-fulfilling prophecy, the precogs as deformed and disabled, the film, series and stage version
 - [Pre-crime — Wikipedia](https://en.wikipedia.org/wiki/Pre-crime) — the term coined by Dick and its growing use in academic writing, Orwell's thoughtcrime (1949) and Lombroso's born criminals as earlier ideas, the film bringing the concept to wide attention
 - [Dick, Philip K. — The Encyclopedia of Science Fiction](https://sf-encyclopedia.com/entry/dick_philip_k) — first appearance in Fantastic Universe, January 1956; the story as the basis of the 2002 film
+- [Minority Report reviews (Goodreads)](https://www.goodreads.com/book/show/16150351) — dated reader reviews: Algernon (2023-07-25), Jonfaith (2023-11-12), Raymond (2024-03-20), Cláudia Azevedo (2025-06-25, in Portuguese), Cristina Miru (2026-05-22), Juan Fernández (2026-08-20, in Spanish), Alejandro (2026-11-27) and رزی - Woman, Life, Liberty (2021-08-13, in Persian)

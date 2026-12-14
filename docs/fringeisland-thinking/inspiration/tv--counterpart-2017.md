@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "Two seasons, 20 episodes, first shown in December 2017. No root: the series is an original script, and the works critics compare it with (le Carré's spy fiction, Fringe, His Dark Materials) are comparisons, not sources its makers name in the pages read. The series calls a secret agent 'Shadow' and names a real international body and a former real state; none of that is canon, and the canon's Shadow is kept apart here."
 analysed: 2026-12-03
-checked: 2026-12-03
+checked: 2026-12-14
 sources:
   - https://en.wikipedia.org/wiki/Counterpart_(TV_series)
   - https://www.theringer.com/2018/01/22/tv/counterpart-review-starz
@@ -24,6 +24,27 @@ sources:
   - https://en.wikipedia.org/wiki/Fringe_(TV_series)
   - https://en.wikipedia.org/wiki/The_Spy_Who_Came_in_from_the_Cold
   - https://en.wikipedia.org/wiki/His_Dark_Materials
+  - https://www.bgr.com/2328382/jk-simmons-sci-fi-thriller-series-counterpart-deserved-more-respect/
+  - https://www.slashfilm.com/1911204/severance-fans-need-watch-jk-simmons-sci-fi-series-counterpart
+  - https://www.metacritic.com/tv/counterpart/user-reviews/
+confidence: low
+experience:
+  freshness_today: {peak: 4, peak_at: "the first episode, Howard meeting his counterpart", whole: 3}
+  suspense: {peak: 4, peak_at: "the season 1 finale", whole: 3}
+  mystery: {peak: 4, peak_at: "season 1, the split of 1987 and the plague's cause coming to light", whole: 4}
+  character_bond: {peak: 5, peak_at: "season 1, the two Howards side by side", whole: 4}
+  emotional_depth: {peak: 4, peak_at: "the series finale", whole: 3, confidence: low}
+  weight: {peak: 5, peak_at: "season 2, the other world's plan to strike back with a plague", whole: 4}
+  absorption: {peak: 4, peak_at: "season 1, the first crossings to the other side", whole: 4}
+  awe: {peak: 3, peak_at: "the first episode, the passage under the office", whole: 2, confidence: low}
+  wish_fulfilment: {peak: 4, peak_at: "season 1, Howard living his counterpart's life", whole: 3, confidence: low}
+  freedom: {mode: lived, peak: 3, peak_at: "season 1, Howard choosing to cross over in his double's place", whole: 2, basis: reading, confidence: low}
+  competence: {mode: lived, peak: 4, peak_at: "season 1, Howard passing as his double in the other world", whole: 3, basis: reading, confidence: low}
+  connectedness: {mode: lived, peak: 4, peak_at: "season 1, Howard at Emily's bedside", whole: 3, basis: reading, confidence: low}
+  afterglow: {peak: 4, peak_at: "the series finale", whole: 3}
+  talk_value: {peak: 3, peak_at: "the first episode, Howard meeting his counterpart", whole: 2}
+techniques: [slow-drip-reveal, doubles-in-the-other-world, one-actor-plays-the-copies]
+experience_rated: 2026-12-14
 ---
 
 ## The idea
@@ -54,6 +75,37 @@ Both halves of the idea are old, and the reviewers say so. Alison Herman of The 
 
 **My suggestion:** Part of the frame can be taken, with real changes. Keep the shape: two worlds that began as one and drifted apart, a single crossing between them, a harm on one side whose cause lies on the other, and the shock of meeting oneself as one might have become. The canon already has three of these parts: worlds laid over daily life, one membrane between them, and the rule that every wound in Nalome has a cause in Marath. It does not say that Nalome and Marath began as one world or split from the Ordinary World, so a shared origin would be an addition and not canon. The series is therefore most useful as a worked example of how such a world feels from inside, above all the slow, clue-by-clue way the audience learns the rules. Turn the central idea round: the series says one self must destroy the other, and FringeIsland's answer is the transfer, where what Mara held is seen, kept as knowledge and emptied of authority. Drop the spying, the killing and the war between the worlds, which pull against the core. The series is an original work owned by its makers and is not widely known, so the shape is safe to learn from, but its names and offices are not to be copied; it also names a real international body and a former real state, and FringeIsland's fiction never names a real agency, country or war.
 
+## Experience
+
+**Confidence: low.** The series is little seen, and present-day responses (2021 on) are few: two critics' retrospectives (Slashfilm, July 2025; BGR, November 2026) and two short Metacritic user reviews (DeathTheHusky, April 2021; Surg3on, November 2023). The rest of the Metacritic list is from 2020 or earlier, and the season 2 finale reviews found by search are all from 2019, so none of them count. Trakt, Serializd, FanFare and IMDb returned bot checks, errors or empty pages. Both critics speak to the whole two-season run; neither user review names a season. Four lines are readings.
+
+**Wear.** Historical originality 3, freshness today 3 (whole): BGR notes that stories of other selves in parallel worlds are now common and that later shows have done it better, so the series now meets viewers as a well-made version of a familiar idea, as new as it was in its time and no newer.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 4 | the first episode, Howard meeting his counterpart | 3 | BGR (2026) says parallel-world stories are now "a dime a dozen" and that later shows have done it better, though the series was unusual in 2017; Slashfilm (2025) still pitches it to Severance fans as a cerebral premise ([BGR](https://www.bgr.com/2328382/jk-simmons-sci-fi-thriller-series-counterpart-deserved-more-respect/); [Slashfilm](https://www.slashfilm.com/1911204/severance-fans-need-watch-jk-simmons-sci-fi-series-counterpart)). |
+| Suspense | 4 | the season 1 finale | 3 | Slashfilm (2025) calls the two seasons exciting and the espionage thrilling; BGR (2026) finds the conspiracies and murders the less gripping side of a slow-burn show; Surg3on (Metacritic, Nov 2023) says characters do foolish things just to keep the plot going ([Slashfilm](https://www.slashfilm.com/1911204/severance-fans-need-watch-jk-simmons-sci-fi-series-counterpart); [BGR](https://www.bgr.com/2328382/jk-simmons-sci-fi-thriller-series-counterpart-deserved-more-respect/); [Metacritic](https://www.metacritic.com/tv/counterpart/user-reviews/)). |
+| Mystery | 4 | season 1, the split of 1987 and the plague's cause coming to light | 4 | Slashfilm (2025) calls it a twisty mystery that lets its truths emerge slowly and never rushes them; BGR (2026) praises the grim look and lighting that give scene after scene a heavy air of mystery ([Slashfilm](https://www.slashfilm.com/1911204/severance-fans-need-watch-jk-simmons-sci-fi-series-counterpart); [BGR](https://www.bgr.com/2328382/jk-simmons-sci-fi-thriller-series-counterpart-deserved-more-respect/)). |
+| Character bond | 5 | season 1, the two Howards side by side | 4 | BGR (2026) says the differences between the two Howards are the engine of the series and praises Simmons as magnetic in one role and gently charming in the other; Slashfilm (2025) dwells on the same man shaped by two different lives ([BGR](https://www.bgr.com/2328382/jk-simmons-sci-fi-thriller-series-counterpart-deserved-more-respect/); [Slashfilm](https://www.slashfilm.com/1911204/severance-fans-need-watch-jk-simmons-sci-fi-series-counterpart)). |
+| Emotional depth | 4 | the series finale | 3 | BGR (2026) says the two Howards give the series its emotional core and that its personal drama is explored in painstaking detail ([BGR](https://www.bgr.com/2328382/jk-simmons-sci-fi-thriller-series-counterpart-deserved-more-respect/)). One source. |
+| Weight | 5 | season 2, the other world's plan to strike back with a plague | 4 | Slashfilm (2025) describes two worlds that sabotage each other until one pays a terrible price, and one world's resentment after its pandemic; BGR (2026) says the two Howards' pasts give everything its stakes and meaning ([Slashfilm](https://www.slashfilm.com/1911204/severance-fans-need-watch-jk-simmons-sci-fi-series-counterpart); [BGR](https://www.bgr.com/2328382/jk-simmons-sci-fi-thriller-series-counterpart-deserved-more-respect/)). |
+| Absorption | 4 | season 1, the first crossings to the other side | 4 | Slashfilm (2025) recommends it to anyone who binges with close attention; BGR (2026) finds the direction and lighting haunting throughout; DeathTheHusky (Metacritic, Apr 2021) watched it all and loved it ([Slashfilm](https://www.slashfilm.com/1911204/severance-fans-need-watch-jk-simmons-sci-fi-series-counterpart); [BGR](https://www.bgr.com/2328382/jk-simmons-sci-fi-thriller-series-counterpart-deserved-more-respect/); [Metacritic](https://www.metacritic.com/tv/counterpart/user-reviews/)). |
+| Awe | 3 | the first episode, the passage under the office | 2 | Slashfilm (2025) says it makes the viewer think more deeply about the world it builds ([Slashfilm](https://www.slashfilm.com/1911204/severance-fans-need-watch-jk-simmons-sci-fi-series-counterpart)). One source, and it speaks more to thought than to wonder. |
+| Wish fulfilment | 4 | season 1, Howard living his counterpart's life | 3 | BGR (2026) names the fantasy of meeting another version of oneself as a lasting allure that the series leans into for everyone in it ([BGR](https://www.bgr.com/2328382/jk-simmons-sci-fi-thriller-series-counterpart-deserved-more-respect/)). One source. |
+| Freedom (lived) | 3 | season 1, Howard choosing to cross over in his double's place | 2 | Reading, no present-day source: Howard is moved by his agency and his double for most of the run, though he chooses to cross over and take the other man's place. |
+| Competence (lived) | 4 | season 1, Howard passing as his double in the other world | 3 | Reading, no present-day source: the clerk who never knew what his job was learns to pass as a spy in the other world, but stays outmatched by the professionals around him. |
+| Connectedness (lived) | 4 | season 1, Howard at Emily's bedside | 3 | Reading, no present-day source: Howard's bond with his wife drives him, and he is tied to his double by need, but trust between anyone in the series is fragile. |
+| Afterglow | 4 | the series finale | 3 | Both critics still champion it years after its cancellation, BGR (2026) as a series that deserved more respect and Slashfilm (2025) as an underrated show worth seeking out; neither reports viewers returning to it ([BGR](https://www.bgr.com/2328382/jk-simmons-sci-fi-thriller-series-counterpart-deserved-more-respect/); [Slashfilm](https://www.slashfilm.com/1911204/severance-fans-need-watch-jk-simmons-sci-fi-series-counterpart)). |
+| Talk value | 3 | the first episode, Howard meeting his counterpart | 2 | BGR (2026) says most people still do not know the series existed; Slashfilm (2025) frames it as underrated, a show to be told about rather than one already talked about ([BGR](https://www.bgr.com/2328382/jk-simmons-sci-fi-thriller-series-counterpart-deserved-more-respect/); [Slashfilm](https://www.slashfilm.com/1911204/severance-fans-need-watch-jk-simmons-sci-fi-series-counterpart)). |
+
+**Anchors.** Character bond set at Ico (4), not Up (5): both critics put the two Howards at the heart of the series, but the evidence is two critics, not a wide audience. Talk value set at Avatar (2): a show its champions say almost nobody knows. Weight set at Up (4): two critics name real stakes and a terrible price, with no wider audience evidence for 11/22/63's level. Awe set at Klara (2): only one critic speaks to anything near it.
+
+**Techniques.**
+
+- `slow-drip-reveal` — the split of 1987, the plague and the other world's plans come out piece by piece, which Slashfilm describes as truths left to emerge slowly; it drives mystery.
+- `doubles-in-the-other-world` — everyone born before 1987 has a counterpart across the passage, and Slashfilm notes that every character, not only Howard, must face who they became; it drives character bond.
+- `one-actor-plays-the-copies` — J.K. Simmons plays both Howards, and BGR singles out the contrast between his hard spy and his gentle clerk; it drives character bond.
+
 ## Sources
 
 - [Counterpart (TV series) — Wikipedia](https://en.wikipedia.org/wiki/Counterpart_(TV_series)) — the premise (Howard's job, the 1987 experiment, the passage, the plague and the blame for it), the creator, the seasons and episodes, the Rotten Tomatoes and Metacritic figures, a character's claim that two versions of one life cannot both last
@@ -62,3 +114,6 @@ Both halves of the idea are old, and the reviewers say so. Alison Herman of The 
 - [Fringe (TV series) — Wikipedia](https://en.wikipedia.org/wiki/Fringe_(TV_series)) — the series ran from 2008 to 2013
 - [The Spy Who Came in from the Cold — Wikipedia](https://en.wikipedia.org/wiki/The_Spy_Who_Came_in_from_the_Cold) — the novel dates from 1963
 - [His Dark Materials — Wikipedia](https://en.wikipedia.org/wiki/His_Dark_Materials) — the trilogy's first volume dates from 1995
+- [J.K. Simmons' 2-Season Sci-Fi Thriller Series Deserved More Respect From Audiences, by Akos Peterbencze — BGR (2026-11-28)](https://www.bgr.com/2328382/jk-simmons-sci-fi-thriller-series-counterpart-deserved-more-respect/) — present-day retrospective: parallel worlds now common, the two Howards as the engine and emotional core, the look and atmosphere, Simmons, the fantasy of another self, the show still little known
+- [Severance Fans Need To Watch This Underrated Sci-Fi Series Starring J.K. Simmons, by Debopriyaa Dutta — Slashfilm (2025-07-19)](https://www.slashfilm.com/1911204/severance-fans-need-watch-jk-simmons-sci-fi-series-counterpart) — present-day retrospective: the twisty, unhurried mystery, the price one world pays, the binge recommendation, the thoughtful world
+- [Counterpart User Reviews — Metacritic](https://www.metacritic.com/tv/counterpart/user-reviews/) — the user reviews (read 2026-12-14); only DeathTheHusky (Apr 2021) and Surg3on (Nov 2023) fall in the present-day window

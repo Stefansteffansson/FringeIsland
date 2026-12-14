@@ -16,13 +16,38 @@ status: new
 promoted_to: ""
 notes: "Dates: 99% Invisible puts the invitation to the panel in 1990 and captions a photograph of the panel November 1991; the report (SAND92-1382) is dated November 1993. The queue row said 1991-1993 and the file name keeps 1991. A real agency and a real site are named here as source facts only."
 analysed: 2026-12-02
-checked: 2026-12-02
+checked: 2026-12-14
 sources:
   - https://www.osti.gov/biblio/10117359
   - https://en.wikipedia.org/wiki/Long-term_nuclear_waste_warning_messages
   - https://99percentinvisible.org/episode/ten-thousand-years/
   - https://www.bbc.com/future/article/20200731-how-to-build-a-nuclear-warning-for-10000-years-time
   - https://en.wikipedia.org/wiki/Human_Interference_Task_Force
+  - https://knowyourmeme.com/memes/this-place-is-not-a-place-of-honor
+  - https://thestrand.ca/this-is-not-a-place-of-honour/
+  - https://www.thomasnet.com/insights/nuclear-semiotics/
+  - https://reactormag.com/this-place-is-best-shunned-david-erik-nelson/
+  - https://danielnobbs.substack.com/p/a-warning-across-deep-time-how-to
+  - https://www.damninteresting.com/this-place-is-not-a-place-of-honor/
+confidence: low
+experience:
+  freshness_today: {peak: 5, peak_at: "the opening lines: this place is not a place of honor", whole: 4}
+  suspense: {peak: 3, peak_at: "the line that the danger is unleashed only if disturbed", whole: 2, confidence: low}
+  mystery: {peak: 3, peak_at: "the danger described but never named", whole: 2, basis: reading, confidence: low}
+  character_bond: {peak: 3, peak_at: "the senders: we considered ourselves a powerful culture", whole: 2, basis: reading, confidence: low}
+  emotional_depth: {peak: 4, peak_at: "the danger is still present, in your time, as it was in ours", whole: 3, confidence: low}
+  weight: {peak: 4, peak_at: "the danger is to the body, and it can kill", whole: 3, confidence: low}
+  absorption: {peak: 3, peak_at: "the opening lines", whole: 2, basis: reading, confidence: low}
+  awe: {peak: 5, peak_at: "a message spoken across ten thousand years", whole: 4}
+  wish_fulfilment: {peak: 2, peak_at: "being the far-off reader the message is for", whole: 1, basis: reading, confidence: low}
+  freedom: {mode: lived, peak: 3, peak_at: "the closing plea: best shunned and left uninhabited", whole: 3, confidence: low}
+  competence: {mode: lived, peak: 2, peak_at: "the levels of message, from feeling to text", whole: 1, basis: reading, confidence: low}
+  connectedness: {mode: lived, peak: 4, peak_at: "sending this message was important to us", whole: 3, confidence: low}
+  afterglow: {peak: 5, peak_at: "the opening lines: this place is not a place of honor", whole: 4}
+  talk_value: {peak: 5, peak_at: "the opening lines: this place is not a place of honor", whole: 4}
+techniques: []
+experience_rated: 2026-12-14
+experienced_through: "The report's long-term warning message ('This place is not a place of honor'), as passed around online"
 ---
 
 ## The idea
@@ -53,6 +78,33 @@ The question was not asked here first: the Human Interference Task Force put it 
 
 **My suggestion:** Take the problem, not the answers: how do you leave a true message for someone who shares nothing with you, and what happens when a warning becomes a lure? It suits the older mythology well. What the old project left behind when it was shut down, beyond a wound and a door perhaps not properly closed, belongs to the older mythology's open parts (Open S-13), so anything here is an offer to an open point: marks at several depths, some felt before they are read, would make good breadcrumbs for the finder and for FIMs afterwards. The layered message is worth taking for the backdrop in general. Take the root from the 1981 task force as well as from the Sandia report, since the priesthood and the cats come from there. Caveats: this entry names a real laboratory, a real government programme and a real site as source facts, and FringeIsland's own fiction never names a real agency or country, so nothing of that may pass into the story. The site is a working store for weapons waste with real neighbours, and 99% Invisible notes that people are being harmed by such waste now, so it is not a subject for play. The spike designs and the "not a place of honor" wording are widely known and belong to this report: do not echo them. Do not take the fear.
 
+## Experience
+
+**Confidence: low.** Most people meet this event through the message itself, the report's sample wording that opens "This place is not a place of honor", copied around the internet as a copypasta, wall hanging and Tumblr feature (Know Your Meme traces the spread up to 2020 and 2021, so it is background here). Present-day responses found are three: a March 2023 essay by Kieran Guimond in *The Strand*, an August 2024 column by Brooklyn Kiosow on Thomasnet, and David Erik Nelson's July 2022 story on Reactor (formerly Tor.com), which builds its plot on the report. Later, a Substack essay by Daniel Nobbs (22 March 2024) and dated reader comments (2022 to 2024) on Damn Interesting's 2006 article were added. The web-search budget ran out twice while this was drafted, so the search was narrow. One more search aimed at emotional depth, weight, mystery and character bond found responses for weight (and freedom) only; nothing dated turned up for mystery or character bond. Five lines are a reading. The record draws on a real site with real neighbours and on real harm from nuclear waste; the block rates how readers meet the message, not the site or the people near it.
+
+**Wear.** Historical originality 4, freshness today 4 (whole): no gap; the message still stops present-day readers short.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 5 | the opening lines: this place is not a place of honor | 4 | Kiosow (2024) came across nuclear semiotics recently and could not stop thinking about it; Guimond (2023) has been turning the message over while thinking about haunted places. |
+| Suspense | 3 | the line that the danger is unleashed only if disturbed | 2 (low confidence) | Kiosow (2024) ends hoping to live long enough to see which message is finally chosen; the message itself has no story to wait on. One source only. |
+| Mystery | 3 | the danger described but never named | 2 (low confidence) | Reading, no present-day source: the message hides nothing on purpose; the only open question is what "an emanation of energy" would mean to a reader who has no word for it. |
+| Character bond | 3 | the senders: we considered ourselves a powerful culture | 2 (low confidence) | Reading, no present-day source: the senders speak as "we" and show a little pride and fear, but remain a faceless culture. |
+| Emotional depth | 4 | the danger is still present, in your time, as it was in ours | 3 (low confidence) | Guimond (2023) moves from the message to ancestors haunting the land, people's marks left in pottery and walls, and whether anything will be left to remember. One source only. |
+| Weight | 4 | the danger is to the body, and it can kill | 3 (low confidence) | Nobbs (Substack, March 2024) is struck that the whole effort exists to save the lives of future people nobody will ever meet, and that a finder who dug could meet disaster; nobody in the message suffers before the reader's eyes. One source only. |
+| Absorption | 3 | the opening lines | 2 (low confidence) | Reading, no present-day source: a short text of a few dozen lines; it grips for a minute rather than holding a reader for long. |
+| Awe | 5 | a message spoken across ten thousand years | 4 | Guimond (2023) asks what the world will look like in a thousand years and whether we will haunt the landscape as our ancestors haunt us; Kiosow (2024) calls the search for a language that lasts for ever "endlessly interesting". |
+| Wish fulfilment | 2 | being the far-off reader the message is for | 1 (low confidence) | Reading, no present-day source: nothing in the message is a life to long for. |
+| Freedom (lived) | 3 | the closing plea: best shunned and left uninhabited | 3 (low confidence) | Nobbs (2024) doubts any finder would obey: in Nobbs's view, people like us faced with strange monoliths and writing would dig anyway, as they did in Egypt's tombs. The message can only plead. One source only. |
+| Competence (lived) | 2 | the levels of message, from feeling to text | 1 (low confidence) | Reading, no present-day source: the finder is given knowledge, not skill. |
+| Connectedness (lived) | 4 | sending this message was important to us | 3 (low confidence) | Guimond (2023) reads it as a tie between generations: our ancestors haunt us, and we may haunt those who come after. One source only. |
+| Afterglow | 5 | the opening lines: this place is not a place of honor | 4 | Kiosow (2024) could not stop thinking about it; Guimond (2023) had been thinking about it for some time before writing. |
+| Talk value | 5 | the opening lines: this place is not a place of honor | 4 | Nelson (Reactor, 2022) wrote a story around the report, Guimond (2023) an essay, Kiosow (2024) a column and Nobbs (2024) a Substack piece; readers of Damn Interesting's page on the message still post their own fixes and doubts (Logan, 29 August 2022; jcochran, 14 December 2022; pigpen, 30 April 2024); Know Your Meme records the wording turned into a copypasta and wall hangings before 2021. |
+
+**Anchors.** Freshness today: Journey (4), with the opening lines at Severance's peak. Awe: Ico (4) for the whole, Journey (5) for the peak. Afterglow: Elite (4) rather than Up (5), as the evidence is three writers. Talk value: Up (4) rather than Severance (5), since the present-day talk found is a handful of pieces and the meme's height came before 2021.
+
+**Techniques.** None. The message speaks straight to its reader in "your time", which is close to `steps-out-of-frame`, but that slug is for a fiction reaching past its own frame, and this text has no frame to step out of.
+
 ## Sources
 
 - [Expert judgment on markers to deter inadvertent human intrusion into the Waste Isolation Pilot Plant — OSTI (Sandia report SAND92-1382)](https://www.osti.gov/biblio/10117359) — the authors and the November 1993 date, the panel's seven principles, the judgement that markers lose effect over time and that a 10,000-year marker needs further study
@@ -60,3 +112,9 @@ The question was not asked here first: the Human Interference Task Force put it 
 - [Ten Thousand Years — 99% Invisible](https://99percentinvisible.org/episode/ten-thousand-years/) — the 1990 invitation and the make-up of the panel, the 10,000-year brief, why language and symbols were ruled out, Mike Brill's field of spikes, the worry that it would attract visitors, present-day harm from nuclear waste
 - [How to build a nuclear warning for 10,000 years' time — BBC Future](https://www.bbc.com/future/article/20200731-how-to-build-a-nuclear-warning-for-10000-years-time) — the site, the later plan of granite columns, earth wall and information rooms, the 1981 task force and nuclear semiotics, the burial-mound comparison, the tsunami stones, artists' work on the problem
 - [Human Interference Task Force — Wikipedia](https://en.wikipedia.org/wiki/Human_Interference_Task_Force) — the earlier task force and its purpose
+- [This Place Is Not a Place of Honor, Know Your Meme](https://knowyourmeme.com/memes/this-place-is-not-a-place-of-honor) — the message as a copypasta and wall hanging, and its spread online up to 2020 and 2021 (background)
+- [Kieran Guimond, "This is not a place of honour", The Strand (26 March 2023)](https://thestrand.ca/this-is-not-a-place-of-honour/) — an essay setting the message beside haunted places, ancestors and the world a thousand years on
+- [Brooklyn Kiosow, "Will Nuclear Semiotics Create an Everlasting Language?", Thomasnet (15 August 2024)](https://www.thomasnet.com/insights/nuclear-semiotics/) — a column by a writer who could not stop thinking about the subject and hopes to see the final message
+- [David Erik Nelson, "This Place Is Best Shunned", Reactor (27 July 2022)](https://reactormag.com/this-place-is-best-shunned-david-erik-nelson/) — a short story built on the Sandia report, its spike earthworks and its warning wording
+- [Daniel Nobbs, "A Warning Across Deep Time: How to Warn The Future About Nuclear Waste", Substack (22 March 2024)](https://danielnobbs.substack.com/p/a-warning-across-deep-time-how-to) — saving lives of people never met; the doubt that any finder would stay away
+- [This Place Is Not a Place of Honor, Damn Interesting (2006), reader comments](https://www.damninteresting.com/this-place-is-not-a-place-of-honor/) — dated comments by Logan (29 August 2022), jcochran (14 December 2022) and pigpen (30 April 2024) proposing fixes and doubting the markers would last

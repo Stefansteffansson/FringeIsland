@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: ""
 analysed: 2026-12-02
-checked: 2026-12-02
+checked: 2026-12-13
 sources:
   - https://en.wikipedia.org/wiki/British_Premonitions_Bureau
   - https://en.wikipedia.org/wiki/Aberfan_disaster
@@ -28,6 +28,28 @@ sources:
   - https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/central-premonitions-registry
   - https://www.pedestrian.tv/news/history-premonitions-register-bureau/
   - https://en.wikipedia.org/wiki/J._W._Dunne
+  - https://www.goodreads.com/book/show/61654309
+  - https://thepsychologist.bps.org.uk/data-bank-nations-dreams-and-visions
+  - https://shkspr.mobi/blog/?p=45175
+confidence: medium
+experience:
+  freshness_today: {peak: 4, peak_at: "learning in the first chapter that the bureau was real", whole: 3}
+  suspense: {peak: 4, peak_at: "the percipients foreseeing Barker's own death", whole: 2}
+  mystery: {peak: 4, peak_at: "the Aberfan dreams of a black mass over the school", whole: 3}
+  character_bond: {peak: 3, peak_at: "Barker's last months", whole: 2}
+  emotional_depth: {peak: 4, peak_at: "the Aberfan chapter", whole: 2}
+  weight: {peak: 4, peak_at: "the Aberfan chapter", whole: 3}
+  absorption: {peak: 4, peak_at: "the opening on Aberfan and the bureau's launch", whole: split, split_high: 4, share_high: "6 in 22", split_low: 2, share_low: "10 in 22", divides: "whether the digressions are a fascinating ramble or a disjointed mess; a middle 6 in 22 found it readable but dry or uneven"}
+  awe: {peak: 3, peak_at: "the chapters on Dunne, time and free will", whole: 2}
+  wish_fulfilment: {peak: 2, peak_at: "the percipients' hits on air crashes", whole: 1, confidence: low}
+  freedom: {mode: lived, peak: 3, peak_at: "Barker launching the bureau against his profession's advice", whole: 2}
+  competence: {mode: lived, peak: 2, peak_at: "the bureau's first apparent hits", whole: 1}
+  connectedness: {mode: lived, peak: 3, peak_at: "Barker with his two main percipients", whole: 2, confidence: low}
+  afterglow: {peak: 3, peak_at: "the ending: Barker dead and nothing prevented", whole: 2}
+  talk_value: {peak: 3, peak_at: "whether the hits were more than chance", whole: 2}
+techniques: []
+experience_rated: 2026-12-13
+experienced_through: "Sam Knight's book The Premonitions Bureau (2022)"
 ---
 
 ## The idea
@@ -57,6 +79,35 @@ Belief in forewarning dreams is very old, and J. W. Dunne's *An Experiment with 
 
 **My suggestion:** Take several strands, as a shape and never as a retelling. First, the idea of an office that files messages from a possible future, dated and waiting to be checked: it could inform how breadcrumbs of the backdrop are left and found, since the backdrop is discovered breadcrumb by breadcrumb, never told. Second, the bureau's honest failure: it warned no one in time, which suits a universe where the human, not the system, has to act. Third, the outline of a brief project that closed and left its files behind, as texture for the older mythology (its open parts are Open S-13). The frame needs real adaptation, because the bureau ran on dread of disaster and FringeIsland cannot. Caveats, and they are heavy. The bureau began with the Aberfan disaster, in which 116 children died; families and survivors are living, and the disaster must never be used, named or echoed for effect. Barker, Fairley and the correspondents were real people; none should be named or portrayed. Nothing here is evidence that anyone can foresee the future: sceptics explain the hits by confirmation bias, and the bureau's own count was 18 in 723. The best source to work from is Knight's book, not the legend. No fiction based on the bureau turned up in the research. A possible root idea, the dream experiment of J. W. Dunne, was not shown to have influenced Barker, so it is not listed as a root. The research reports and the discovery file do not mention the bureau, Barker or Aberfan.
 
+## Experience
+
+**Confidence: medium.** The block rates the bureau as most people meet it today, through Sam Knight's book (2022). The evidence is about 30 dated Goodreads reviews from 2022 to 2026 (the page as served on 2026-12-13, which carries the community reviews of all editions; four are in Polish), Richard Wiseman's review in The Psychologist (2022) and Terence Eden's blog review (2023). Engagement and mystery are well covered; wish fulfilment and the bond between Barker and his correspondents are thin.
+
+**Wear.** Historical originality 4, freshness today 3 (whole): one step; the bureau itself still surprises readers who did not know it existed, but the book that carries it leaves many unsure what it adds up to.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 4 | learning in the first chapter that the bureau was real | 3 | Terence Eden realised part-way through chapter one that it was all true (2023); Catriona on Goodreads finds the idea so far-fetched that it is enticing (2022-02-22); Moore Flannery finds it does not add up to the book promised (2023-09-04) |
+| Suspense | 4 | the percipients foreseeing Barker's own death | 2 | Wiseman notes that frequent contributors seemed to predict Barker's death (2022); Lamia on Goodreads, in Polish, finds that nothing follows from the book as a whole (2024-12-31); Nick finds nothing in it genuinely eerie (2022-06-27) |
+| Mystery | 4 | the Aberfan dreams of a black mass over the school | 3 | Marika_reads, in Polish, retells the girl's dream of her school buried under something black (2024-02-06); Peter Boyle, a sceptic, read it to test his doubts and found it intriguing (2023-05-07); Nick puts the hits down to a selection effect (2022-06-27) |
+| Character bond | 3 | Barker's last months | 2 | Claire Fuller finds the book more about Barker than the bureau, and fascinating (2022-05-23); Wiseman calls Barker's life the backbone of the book (2022); Brian Hanson finds him an unremarkable doctor (2022-06-03) |
+| Emotional depth | 4 | the Aberfan chapter | 2 | Jillian liked the Aberfan sections best but found the book dry (2023-12-08); Eden calls it in the end a biography of tragedy (2023); Brian Hanson finds the accounts of tragedies close to exploitative (2022-06-03) |
+| Weight | 4 | the Aberfan chapter | 3 | Eden reads it as a story of mental-health failings and wasted lives (2023); Wiseman notes that no report was ever used to prevent a disaster (2022) |
+| Absorption | 4 | the opening on Aberfan and the bureau's launch | split: 4 (6 in 22) / 2 (10 in 22) | Max Gwynne devoured it (2022-04-25) and Lewis Bailey could not put it down (2022-02-04); Kate Potapenko found it unengaging (2022-05-29), AltLovesBooks found it boring (2022-09-26) and Stacia calls it a jumble (2025-04-23) |
+| Awe | 3 | the chapters on Dunne, time and free will | 2 | Wiseman values its excursions into Dunne, Priestley, Jung and the mind's urge to predict (2022); Max Gwynne notes its turn to philosophy and free will (2022-04-25) |
+| Wish fulfilment | 2 | the percipients' hits on air crashes | 1 (low confidence) | K.J. Charles wishes the bureau had been a crime-fighting office, and is annoyed it was not (2022-06-07); no other reader speaks of living a wish through it |
+| Freedom (lived) | 3 | Barker launching the bureau against his profession's advice | 2 | Wiseman notes senior figures tried to talk Barker out of the work (2022); Maine Colonial notes it got him into trouble with the medical authorities (2022-05-08) |
+| Competence (lived) | 2 | the bureau's first apparent hits | 1 | Wiseman: over nine in ten reports matched nothing and none prevented a disaster (2022); Barbara K notes the hits were not statistically significant (2022-11-19) |
+| Connectedness (lived) | 3 | Barker with his two main percipients | 2 (low confidence) | Eden sees mutual exploitation between Barker and the would-be seers, though none meant harm (2023) |
+| Afterglow | 3 | the ending: Barker dead and nothing prevented | 2 | Eden came away fascinated (2023); Peter Boyle was not changed by it (2023-05-07); Vanessa felt she had not read the book she picked up (2024-09-30) |
+| Talk value | 3 | whether the hits were more than chance | 2 | Senga, in Polish, cannot see why it was shortlisted for the Kapuściński award (2025-05-09); Boyle and Nick weigh whether precognition explains anything (2023, 2022) |
+
+**Splits.** Absorption: of 22 responses (21 Goodreads reviews and Eden) that speak to whether the book held them, 6 found it riveting or fascinating (Max Gwynne, Lewis Bailey, Claire Fuller, Lois, Catriona and Eden) and 10 found it disjointed, dull or a mess, or gave up (Jodie Cotgreave, Pat, Kate Potapenko, Nick, Stacia, Brian Hanson, Moore Flannery, AltLovesBooks, Vanessa, and Made by Caroline, who stopped at 30%, 2024-08-26); a middle 6 found it readable but dry or uneven (Peter Boyle, Sarah, josie, The Girl with the Sagittarius Tattoo, Monique, Jillian). I sampled the page's reviews as served, which include recent negatives from 2024 to 2026; star ratings were not counted.
+
+**Anchors.** Suspense: set at Klara's 2, below Narnia's 3; the predicted death is a real hook, but readers say nothing comes of it. Mystery: set at Ico's 3; readers want to know whether premonitions are real, but the book's own count deflates it. Weight: set at Avatar's 3; the dead of Aberfan weigh, but the bureau's own stakes fade. Competence (lived): set at 1, below Up's 2; Barker never succeeds and the book shows it. Afterglow and talk value: set at 2, below Narnia's 3; a smaller readership, and many say it does not add up.
+
+**Techniques.** None from the vocabulary clearly applies.
+
 ## Sources
 
 - [British Premonitions Bureau (Wikipedia)](https://en.wikipedia.org/wiki/British_Premonitions_Bureau) — Barker and Fairley, the 76 letters after Aberfan, no disaster prevented, closure after Barker's death in 1968; gives 1966 as the founding year
@@ -69,3 +120,6 @@ Belief in forewarning dreams is very old, and J. W. Dunne's *An Experiment with 
 - [Central Premonitions Registry (Encyclopedia.com)](https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/central-premonitions-registry) — the New York registry of 1968
 - [The history of premonitions registers (Pedestrian)](https://www.pedestrian.tv/news/history-premonitions-register-bureau/) — some 5,000 predictions and 50 fulfilled in New York; both offices fading out
 - [J. W. Dunne (Wikipedia)](https://en.wikipedia.org/wiki/J._W._Dunne) — *An Experiment with Time* (1927) and its dream experiment
+- [The Premonitions Bureau, Goodreads community reviews (page as served on 2026-12-13; the Dutch edition's page carries all editions' reviews)](https://www.goodreads.com/book/show/61654309) — the dated reader reviews named in the Experience table and the Splits line, four of them in Polish
+- [A data bank for the nation's dreams and visions, The Psychologist (Richard Wiseman, 2022)](https://thepsychologist.bps.org.uk/data-bank-nations-dreams-and-visions) — the predicted death of Barker, the failure rate, colleagues' attempts to dissuade him, Barker's life as the book's backbone, its chapters on Dunne and the predicting mind
+- [Book Review: The Premonitions Bureau, Terence Eden's Blog (2023)](https://shkspr.mobi/blog/?p=45175) — the surprise that it is true, a biography of tragedy, mutual exploitation, coming away fascinated

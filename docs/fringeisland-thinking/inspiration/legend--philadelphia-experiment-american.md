@@ -16,13 +16,36 @@ status: new
 promoted_to: ""
 notes: "The root of legend--montauk-project-american (I0120), which presents itself as this experiment carried on. A hoax legend, treated here as a story and never as fact: the sources read find nothing that documents it. The year is that of the first mailings; the sources differ on the order (Wikipedia puts the annotated book in late 1955 and the letters a little later; the Encyclopedia of Occultism and Parapsychology puts the letters first, in 1956). The legend names a real navy, a real ship and real people, now dead; the entry names only the originator, the UFO author he wrote to and the 1979 authors, and no real agency or country may enter FringeIsland's own fiction. The originator's health is discussed in some sources; the entry leaves it out. The Naval History and Heritage Command's own page could not be fetched (a certificate error), so the Navy's statements are taken from Wikipedia and the encyclopedia. Not in the research reports, the discovery file or the bible."
 analysed: 2026-12-03
-checked: 2026-12-03
+checked: 2026-12-14
 sources:
   - https://en.wikipedia.org/wiki/Philadelphia_Experiment
   - https://skeptoid.com/episodes/4016
   - https://encyclopedia.com/arts/culture-magazines/philadelphia-experiment
   - https://www.military.com/off-duty/2020/05/04/truth-behind-wwiis-creepy-philadelphia-experiment.html
   - https://en.wikipedia.org/wiki/The_Montauk_Project:_Experiments_in_Time
+  - https://en.wikipedia.org/wiki/The_Philadelphia_Experiment_(film)
+  - https://vodzilla.co/?p=107993
+  - https://www.metacritic.com/movie/the-philadelphia-experiment/user-reviews/
+  - https://www.rottentomatoes.com/m/philadelphia_experiment
+confidence: low
+experience:
+  freshness_today: {peak: 3, peak_at: "the opening: the Eldridge vanishing with David and Jim aboard", whole: 2}
+  suspense: {peak: 4, peak_at: "David's return into the vortex to shut down the Eldridge's generator", whole: 3}
+  mystery: {peak: 3, peak_at: "the Eldridge vanishing in the opening", whole: 2}
+  character_bond: {peak: 3, peak_at: "David and Allison on the run together", whole: 3}
+  emotional_depth: {peak: 3, peak_at: "the elderly Jim refusing to speak to David through a window", whole: 2, basis: reading, confidence: low}
+  weight: {peak: 3, peak_at: "Jim's wife telling David that he never came back in 1943", whole: 2, basis: reading, confidence: low}
+  absorption: {peak: 4, peak_at: "the chases after the jump to 1984", whole: 3}
+  awe: {peak: 3, peak_at: "the vortex storm over the vanished town", whole: 2, confidence: low}
+  wish_fulfilment: {peak: 3, peak_at: "David going back to 1984 and Allison at the end", whole: 2, basis: reading, confidence: low}
+  freedom: {mode: lived, peak: 4, peak_at: "David choosing at the end to return to 1984 and Allison", whole: 2, basis: reading, confidence: low}
+  competence: {mode: lived, peak: 3, peak_at: "David shutting down the generator aboard the Eldridge", whole: 2, basis: reading, confidence: low}
+  connectedness: {mode: lived, peak: 3, peak_at: "the visit to Jim's wife in Santa Paula", whole: 3, confidence: low}
+  afterglow: {peak: 3, peak_at: "the closing line", whole: 2}
+  talk_value: {peak: 3, peak_at: "the 1943 experiment aboard the Eldridge in the opening", whole: 2}
+techniques: [away-a-night-home-years-pass]
+experience_rated: 2026-12-14
+experienced_through: "Stewart Raffill's film The Philadelphia Experiment (1984)"
 ---
 
 ## The idea
@@ -52,6 +75,36 @@ The story grew out of 1950s UFO writing: the margin notes in Jessup's 1955 book 
 
 **My suggestion:** Take nothing by name, and treat this as the source of a shape canon already holds. The older mythology has its own secret wartime-style project, its own travellers who vanished or came back changed, and its own records that stop before the end; the legend shows how much such a story gains from one strange, concrete image and from a question even skeptics cannot quite close. If anything is borrowed, let it be that method: a single fixed point and a loose end, left for FIMs to find. Do not borrow the fused sailors, the field around a ship or the moving body, which clash with the cord and the body that stays. Caveats: this is a hoax about a real navy, a real ship and real people now dead, and it still has believers, so FringeIsland must keep the older mythology plainly inside the fiction; and the legend is widely known through the 1984 film and the Montauk tales, so a close likeness would read as borrowing.
 
+## Experience
+
+**Confidence: low.** The block rates the legend as most people meet it on screen today, through Stewart Raffill's film *The Philadelphia Experiment* (1984): it carried the tale to a mass audience, still streams, and draws present-day reviews, while the 1979 book could not be reached (Goodreads returned an empty page). The evidence is Matthew Turner's review on VODzilla (24 June 2021), one Metacritic user review (eva3si0n, 9 January 2022) and six Rotten Tomatoes audience reviews from June to October 2026, read as the excerpts the film's page shows. Letterboxd refused the fetch (403), IMDb's review page came back empty and Rotten Tomatoes' full review lists load only by script. Plot points come from Wikipedia's article on the film. One reviewer cited below believes the legend; the record cites that review only as a response to the film and does not endorse any claim that the experiment happened. This record names a real navy and real people now dead; the block rates how audiences meet the film, not them.
+
+**Wear.** Historical originality 3, freshness today 2 (whole): one step; the legend's premise still interests viewers, but the film's time-travel trappings now read as standard 1980s fare.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 3 | the opening: the Eldridge vanishing with David and Jim aboard | 2 | Turner scores its time-travel tropes 5 of 10 (2021); eva3si0n finds the time theme never fully worked out and the film worth one viewing (2022-01-09); Max M. loved it on cable as a child but not now (2026-06-14); Jennifer A finds it still good in 2026 (2026-10-30) |
+| Suspense | 4 | David's return into the vortex to shut down the Eldridge's generator | 3 | Erin M praises its many chase scenes and suspense (2026-06-27); Turner finds it an engaging thriller with a steady run of action (2021); eva3si0n calls it mostly passing (2022-01-09) |
+| Mystery | 3 | the Eldridge vanishing in the opening | 2 | Erin M was held by the question of what the experiment was (2026-06-27); Turner finds the script far less interested in its science fiction than in its two leads (2021); eva3si0n finds it sometimes defies logic (2022-01-09) |
+| Character bond | 3 | David and Allison on the run together | 3 | Turner finds Paré and Allen likeable (2021); Valerie B enjoyed Paré's performance (2026-06-16); eva3si0n finds the cast weak (2022-01-09) |
+| Emotional depth | 3 | the elderly Jim refusing to speak to David through a window | 2 (low confidence) | Reading, no present-day source: the one moving beat is David finding his friend's wife old and his friend unwilling to face him; the rest is chase and romance |
+| Weight | 3 | Jim's wife telling David that he never came back in 1943 | 2 (low confidence) | Reading, no present-day source: a world-swallowing vortex is the stake, but crashes and gunfire pass without cost to anyone the film dwells on |
+| Absorption | 4 | the chases after the jump to 1984 | 3 | Turner says it keeps moving (2021); Erin M enjoyed its chases and its mid-film song (2026-06-27); eva3si0n finds it mostly passing (2022-01-09); Max M. found it weaker as an adult (2026-06-14) |
+| Awe | 3 | the vortex storm over the vanished town | 2 (low confidence) | Turner enjoys the "gloriously over-the-top" effects but scores them 6 of 10 (2021); Valerie B finds time travel a fascinating subject (2026-06-16); L G says no current film handles cloaking, time travel and teleportation as well (2026-07-26) |
+| Wish fulfilment | 3 | David going back to 1984 and Allison at the end | 2 (low confidence) | Reading, no present-day source: a sailor out of his time finds love and a new life, but most of the film is flight from the military |
+| Freedom (lived) | 4 | David choosing at the end to return to 1984 and Allison | 2 (low confidence) | Reading, no present-day source: David is hunted and pushed by events until the last choice, which is his own |
+| Competence (lived) | 3 | David shutting down the generator aboard the Eldridge | 2 (low confidence) | Reading, no present-day source: David grows from bewildered to the one man who can close the vortex, but only because the field binds him to the ship |
+| Connectedness (lived) | 3 | the visit to Jim's wife in Santa Paula | 3 (low confidence) | Turner reads it as a love story stranded in another time, carried by its two leads (2021) |
+| Afterglow | 3 | the closing line | 2 | Turner praises the last line (2021); eva3si0n would not watch it twice (2022-01-09); Max M.'s fondness rests on childhood viewings (2026-06-14); Jennifer A still rates it highly in 2026 (2026-10-30) |
+| Talk value | 3 | the 1943 experiment aboard the Eldridge in the opening | 2 | L G argues with the page's other reviewers and points them to Montauk testimony about what "really happened" (2026-07-26); eva3si0n frames it as a film on a common conspiracy legend (2022-01-09) |
+
+**Splits.** None found. Of the eight responses, four are warm (Turner, Jennifer A, Erin M, Valerie B), three are lukewarm (eva3si0n, B P, Max M.) and one is a believer's defence (L G); no dimension shows two camps two steps apart. The sample is small and partly excerpted, so a split may be hidden.
+
+**Anchors.** Freshness today: set at Elite's 2, below Avatar's 3; viewers enjoy it as an 1980s time piece, not as something new. Suspense and absorption: set at Narnia's 3; a steady chase film that holds but rarely grips. Character bond: Narnia's 3; likeable leads, a cast some find weak. Awe: set at Klara's 2; its praise is for the subject, not for a felt sense of scale. Connectedness (lived): Narnia's 3, below Up's 4.
+
+**Techniques.**
+- `away-a-night-home-years-pass`: David leaves 1943 in a moment and lands in 1984, where his friend's wife is old and his friend will not face him (Wikipedia's plot); it gives the film its one weighted, sad scene.
+
 ## Sources
 
 - [Philadelphia Experiment — Wikipedia](https://en.wikipedia.org/wiki/Philadelphia_Experiment) — the alleged 1943 test, the Norfolk version, the crew's fates, the late-1955 package and later letters, the margin notes on saucer propulsion and aliens, the unified field theory framing, the 1965 book, the 1978 novel, the 1979 book's popularisation, the 1984 film, the 1996 research office statement, the 1999 veterans' reunion, its standing as a hoax
@@ -59,3 +112,7 @@ The story grew out of 1950s UFO writing: the margin notes in Jessup's 1955 book 
 - [The Philadelphia Experiment — Encyclopedia of Occultism and Parapsychology, Encyclopedia.com](https://encyclopedia.com/arts/culture-magazines/philadelphia-experiment) — Allen's claim to have watched from a merchant ship, his 1956 letters to Jessup, the 1979 book by Berlitz and Moore, his 1969 confession and later retraction
 - [This Is the Truth Behind WWII's Creepy Philadelphia Experiment — Military.com](https://www.military.com/off-duty/2020/05/04/truth-behind-wwiis-creepy-philadelphia-experiment.html) — the tale classed among military urban legends, its date and the glow, the ship seen in Virginia
 - [The Montauk Project: Experiments in Time — Wikipedia](https://en.wikipedia.org/wiki/The_Montauk_Project:_Experiments_in_Time) — the Montauk legend presented as a continuation of this one
+- [The Philadelphia Experiment (film) — Wikipedia](https://en.wikipedia.org/wiki/The_Philadelphia_Experiment_(film)) — the film's plot: the jump to 1984, Jim's aged wife, the elderly Jim refusing to speak, the vortex, David's return to the Eldridge
+- [VOD film review: The Philadelphia Experiment (1984), by Matthew Turner — VODzilla (24 June 2021)](https://vodzilla.co/?p=107993) — tropes and effects scores, a love story more than science fiction, likeable leads, steady action, the last line, the phrase quoted
+- [The Philadelphia Experiment, user reviews — Metacritic (page as served on 2026-12-14)](https://www.metacritic.com/movie/the-philadelphia-experiment/user-reviews/) — eva3si0n (2022-01-09): a passing film on a common conspiracy legend, its time theme not fully explored, worth one viewing
+- [The Philadelphia Experiment — Rotten Tomatoes (page as served on 2026-12-14)](https://www.rottentomatoes.com/m/philadelphia_experiment) — audience reviews by Jennifer A (2026-10-30), B P (2026-09-04), L G (2026-07-26), Erin M (2026-06-27), Valerie B (2026-06-16) and Max M. (2026-06-14), read as the excerpts the page shows; the phrase quoted from L G

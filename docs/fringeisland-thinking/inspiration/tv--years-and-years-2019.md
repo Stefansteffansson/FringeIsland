@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "One six-episode series, aired on BBC One from 14 May to 18 June 2019 and on HBO from 24 June 2019. Davies says he carried the idea for decades; no outside source of the key idea is documented, so roots is empty. Cast members called it Our Friends in the North (1996) meets Black Mirror (2011); both are precedents, not sources. The chronicles are cited from the discovery file's Cornerstone 1, row 1.1 (ruled 2026-12-09, locked 2026-12-10), which the bible does not hold yet. Not in the research reports or the discovery file."
 analysed: 2026-12-13
-checked: 2026-12-13
+checked: 2026-12-14
 sources:
   - https://en.wikipedia.org/wiki/Years_and_Years_(TV_series)
   - https://theconversation.com/years-and-years-russell-t-davies-drama-gazes-into-near-future-with-unmissable-dread-119486
@@ -27,6 +27,30 @@ sources:
   - https://gizmodo.com/the-idea-behind-russell-t-davies-new-dystopian-drama-wa-1835272373
   - https://www.bgr.com/2180816/hbo-dystopian-sci-fi-series-years-and-years-underrated-critical-praise/
   - https://henryjenkins.org/blog/2021/4/4/i-dont-want-to-be-flesh-feminist-transhuman-futures-in-years-and-years-part-one
+  - https://www.rottentomatoes.com/tv/years_and_years/s01
+  - https://www.metacritic.com/tv/years-and-years/user-reviews/
+  - https://hellomagazine.com/film/828104/netflix-dramas-shockingly-accurate-predictions-of-future
+  - https://tyla.com/entertainment/tv-and-film/years-and-years-bbc-reviews-prediction-489783-20241031
+  - https://www.thecanary.co/uk/analysis/2026/06/02/bbc-drama-years-and-years/
+  - https://www.aol.com/articles/hbos-near-perfect-6-part-223312721.html
+confidence: medium
+experience:
+  freshness_today: {peak: 5, peak_at: "the first episode's leap from 2019 to 2024", whole: 4}
+  suspense: {peak: 4, peak_at: "Daniel and Viktor's crossing, fourth episode", whole: 3, basis: reading, confidence: low}
+  mystery: {peak: 3, peak_at: "the last episode, whether Edith's copied mind took", whole: 2, basis: reading, confidence: low}
+  character_bond: {peak: 4, peak_at: "the Lyons round Muriel's table", whole: split, split_high: 4, share_high: "1 in 2", split_low: 2, share_low: "1 in 2", divides: "whether the Lyons feel like a family to care for or a set of unlikable mouthpieces", confidence: low}
+  emotional_depth: {peak: 4, peak_at: "the last episode", whole: 4}
+  weight: {peak: 5, peak_at: "Muriel's speech to her family, last episode", whole: 5, confidence: low}
+  absorption: {peak: 4, peak_at: "the first two episodes", whole: split, split_high: 4, share_high: "2 in 3", split_low: 2, share_low: "1 in 3", divides: "whether it holds the attention to the end or rambles", confidence: low}
+  awe: {peak: 4, peak_at: "the first episode's rush of years", whole: 4}
+  wish_fulfilment: {peak: 3, peak_at: "Daniel and Viktor falling in love", whole: 2, basis: reading, confidence: low}
+  freedom: {mode: lived, peak: 4, peak_at: "the family breaking open the camp, last episode", whole: 2, basis: reading, confidence: low}
+  competence: {mode: lived, peak: 3, peak_at: "the family exposing the camp, last episode", whole: 2, basis: reading, confidence: low}
+  connectedness: {mode: lived, peak: 4, peak_at: "the Lyons gathering at Muriel's house", whole: 4, confidence: low}
+  afterglow: {peak: 4, peak_at: "Muriel's speech to her family, last episode", whole: 4}
+  talk_value: {peak: 5, peak_at: "the first episode's leap from 2019 to 2024", whole: 4}
+techniques: [future-shown-as-warning, question-to-audience, years-pass-between-episodes]
+experience_rated: 2026-12-14
 ---
 
 ## The idea
@@ -53,6 +77,39 @@ Critics placed the series between two earlier British works, and its own cast su
 
 **My suggestion:** Take Muriel's speech as an image, not a model: the thought that a dark future is built from many people's small daily choices belongs to the collective immunity to change in §5.7 and could colour how a chronicle shows the road into Marath. Take the craft as well: watch a slide only through the lives of one household, in jumps of a year, with ordinary acts at the end able to turn it. Leave the frame, which is political satire of 2019 Britain, and leave Bethany's upload. Caveats: the series names real politicians, real countries and a real war's refugees, and FringeIsland's fiction must never do so; it shows camps and deportations that draw on real atrocities, which need care; its transhuman plot has been read as transphobic, so anything taken from it needs a careful hand; and its warnings are tied to the news of 2019, which ages fast.
 
+## Experience
+
+**Confidence: medium.** The evidence is about eighteen dated present-day responses: six Rotten Tomatoes audience reviews (September 2023 to July 2025), one Metacritic user review (June 2025; the rest there date from 2019), four viewers' posts quoted by Hello! when the series reached Netflix (April 2025), Reddit comments quoted by Tyla (October 2024), and critics' and writers' pieces from 2021 to 2026 (Henry Jenkins, 2021; Billy Fellows, 2026; Vic Hood, BGR, 2026; Yousra Samir Imran, The Canary, 2026). Most of it speaks to the series' politics and its predictions; little speaks to suspense, mystery or the characters' own agency, and those lines are readings. The series draws on real politics, real countries and real refugees: the block rates how viewers meet the series, never the real people or events it echoes, and two reviews that are mainly political jabs are counted only where they speak to a dimension.
+
+**Wear.** Historical originality 3, freshness today 4: freshness has grown rather than worn, because viewers meeting it now find that much of its near future has arrived, which lends it a jolt it did not have in 2019.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 5 | the first episode's leap from 2019 to 2024 | 4 | Karen S (RT, Jun 2025), watching late, found it more brilliant for how much of it is now real; viewers quoted by Hello! (Apr 2025) found the first episode's predictions shockingly accurate; Fellows (via AOL, Feb 2026) says it hits harder seven years on. Mooski (Metacritic, Jun 2025) found it a rambling fever dream. |
+| Suspense | 4 | Daniel and Viktor's crossing, fourth episode | 3 (low confidence) | Reading, no present-day source: each leap of a year leaves the family's next loss open, but the world's slide is signalled well ahead, so the pull is more dread than not knowing. |
+| Mystery | 3 | the last episode, whether Edith's copied mind took | 2 (low confidence) | Reading, no present-day source: the series hides little; its one open question is whether Edith survives as data, which it leaves unanswered. |
+| Character bond | 4 | the Lyons round Muriel's table | split: 4 (1 in 2) / 2 (1 in 2) (low confidence) | Charles A (RT, Jul 2025) grew very attached to the characters, Karen S (RT, Jun 2025) was invested in all of them and felt their struggles, and Fellows (via AOL, Feb 2026) finds the family deeply relatable. Michael S (RT, Jan 2024) stopped caring what happened to the family, finding most of them self-centred, and Mooski (Metacritic, Jun 2025) found the characters unlikable. |
+| Emotional depth | 4 | the last episode | 4 | A viewer quoted by Hello! (Apr 2025) was both entertained and thoroughly devastated, and Jenkins (2021) says it touched many raw nerves; Hood (BGR, 2026) warns it is less devastating than Black Mirror at its saddest. |
+| Weight | 5 | Muriel's speech to her family, last episode | 5 (low confidence; a split may exist) | Viewers quoted by Hello! (Apr 2025) found it scary and depressingly prophetic; Imran (The Canary, 2026) finds its predictions terrifyingly fulfilled; Fellows (via AOL, 2026) says its warnings feel more pertinent each day. David W (RT, Jun 2024) found it overly didactic, and another RT reviewer (Apr 2025) dismissed it as fear-mongering. |
+| Absorption | 4 | the first two episodes | split: 4 (2 in 3) / 2 (1 in 3) (low confidence) | Hood (BGR, 2026) calls it addictive, Fellows (via AOL, 2026) a fascinating narrative, a viewer quoted by Hello! (Apr 2025) was truly entertained, and Karen S (RT, Jun 2025) watched all six hours in two days. Michael S (RT, Jan 2024) was bored from the third episode on and Mooski (Metacritic, Jun 2025) found the plot rambling; David W (RT, Jun 2024) found it watchable once. |
+| Awe | 4 | the first episode's rush of years | 4 | Fellows (via AOL, 2026) says it gives plenty to think about; Jenkins (2021) found it caught the feeling of the present moment better than anything else watched that year; Imran (The Canary, 2026) calls it an oracle; a viewer quoted by Hello! (Apr 2025) was left more frightened of real politics. |
+| Wish fulfilment | 3 | Daniel and Viktor falling in love | 2 (low confidence) | Reading, no present-day source: the series offers a few longed-for things (a love across borders, a family that holds) and takes most of them away. |
+| Freedom (lived) | 4 | the family breaking open the camp, last episode | 2 (low confidence) | Reading, no present-day source: the Lyons mostly react to forces far above them, banks, a demagogue, a war, until the last episode, when they choose to act together. |
+| Competence (lived) | 3 | the family exposing the camp, last episode | 2 (low confidence) | Reading, no present-day source: ordinary people lose jobs, savings and footing; only at the end do Edith's know-how and the family's phones become a weapon. |
+| Connectedness (lived) | 4 | the Lyons gathering at Muriel's house | 4 (low confidence) | Fellows (via AOL, 2026) sees the family drawn together under one roof and tested by its quarrels. One source. |
+| Afterglow | 4 | Muriel's speech to her family, last episode | 4 | Jenkins (2021) found it hard to shake and kept thinking about it over the following year; Imran (The Canary, 2026) has watched it turn into an oracle since first seeing it in 2019; viewers quoted by Hello! (Apr 2025) came back to it on Netflix. David W (RT, Jun 2024) has no wish to see it again. |
+| Talk value | 5 | the first episode's leap from 2019 to 2024 | 4 | Reddit users quoted by Tyla (Oct 2024) name it among strangely prophetic shows; Imran (The Canary, 2026) sets its predictions beside The Simpsons'; viewers quoted by Hello! (Apr 2025) recommend it on social media; Fellows (via AOL, 2026) lists what it gives viewers to think over. |
+
+**Splits.** Shares are counted only from unfiltered sources: the Metacritic user list (one present-day review) and the dated critics and writers read on their own pages (Fellows, Imran, Hood). The Rotten Tomatoes audience reviews are excerpts on the season page, and the viewers quoted by Hello! are the magazine's pick; both are selections and are not counted in shares. Character bond: of 2 such responses, 1 (Fellows) finds the family relatable and 1 (Mooski) found the characters unlikable; on RT, Charles A and Karen S care for the Lyons and Michael S found them self-centred. The base is very small, hence low confidence. Remarks on performances alone are not counted. Absorption: of 3 such responses, 2 (Hood, Fellows) were held and 1 (Mooski) was not; on RT, Karen S was held, Michael S bored and David W in between. Low confidence for the small base. Weight: a split may exist. Both unfiltered responses (Imran, Fellows) feel its warnings as a real threat and none dissents, so the whole goes to that camp at low confidence; but two RT reviewers (David W and one from April 2025) found it didactic or fear-mongering, which may mean a low camp the unfiltered sources don't show.
+
+**Anchors.** Awe is set at Ico (4): the larger thing viewers feel is the shape of their own times, and it makes them rethink. Talk value is set at Up (4), below Severance: the talk is lively and still running in 2026, but it centres on a single theme, the predictions. Freshness is set at Journey (4), above Avatar, because present-day viewers say it surprises them more now than it would have in 2019. Weight is set at 11/22/63 (5), as the viewers in the larger camp feel the consequences as their own.
+
+**Techniques.**
+
+- `future-shown-as-warning` — the series shows the audience a likely future built from present choices, and Fellows (2026) reads it as a warning of where today's choices lead.
+- `question-to-audience` — Muriel's last-episode speech, blaming the family's everyday shrugs, is aimed past the Lyons at the viewers, as Mellor read it.
+- `years-pass-between-episodes` — each episode jumps a year or more ahead in the Lyons' lives, so the world's slide arrives in sudden steps, which Fellows (2026) credits for showing the process rather than only its outcome.
+
 ## Sources
 
 - [Years and Years (TV series), Wikipedia](https://en.wikipedia.org/wiki/Years_and_Years_(TV_series)) — plot, characters, years covered, air dates, production, the Rotten Tomatoes and Metacritic scores
@@ -64,3 +121,11 @@ Critics placed the series between two earlier British works, and its own cast su
 - [Gizmodo: the idea behind Years and Years was almost a Torchwood ending](https://gizmodo.com/the-idea-behind-russell-t-davies-new-dystopian-drama-wa-1835272373) — Davies's idea carried for decades, his own
 - [BGR: the HBO miniseries that flew under the radar](https://www.bgr.com/2180816/hbo-dystopian-sci-fi-series-years-and-years-underrated-critical-praise/) — small US audience, later cult standing
 - [Pop Junctions (Henry Jenkins, with Daisy Reid): Feminist transhuman futures in Years and Years](https://henryjenkins.org/blog/2021/4/4/i-dont-want-to-be-flesh-feminist-transhuman-futures-in-years-and-years-part-one) — the This Is Us framing; Reid's reading of Bethany's arc and of new devices becoming part of the family's everyday life
+- [Years and Years: Season 1, Rotten Tomatoes](https://www.rottentomatoes.com/tv/years_and_years/s01) — experience: audience reviews by Charles A (Jul 2025), Karen S (Jun 2025), David W (Jun 2024), Michael S (Jan 2024), David M (Sep 2023)
+- [Years and Years user reviews, Metacritic](https://www.metacritic.com/tv/years-and-years/user-reviews/) — experience: Mooski (Jun 2025); the other user reviews date from 2019 and are not counted
+- [BGR (Vic Hood): the HBO miniseries that flew under the radar (2026)](https://www.bgr.com/2180816/hbo-dystopian-sci-fi-series-years-and-years-underrated-critical-praise/) — experience: still worth watching in 2026, addictive, less devastating than Black Mirror at its saddest
+- [Hello! (Emmy Griffiths): viewers amazed by drama's accurate predictions (April 2025)](https://hellomagazine.com/film/828104/netflix-dramas-shockingly-accurate-predictions-of-future) — experience: four viewers' posts on rewatching it on Netflix
+- [Tyla (Rhiannon Ingle): viewers reckon dark miniseries predicted real events (October 2024)](https://tyla.com/entertainment/tv-and-film/years-and-years-bbc-reviews-prediction-489783-20241031) — experience: Reddit users naming it as prophetic
+- [The Canary (Yousra Samir Imran): BBC drama Years and Years (June 2026)](https://www.thecanary.co/uk/analysis/2026/06/02/bbc-drama-years-and-years/) — experience: a viewer since 2019 on its predictions coming true, compared with The Simpsons
+- [AOL (Billy Fellows): HBO's near-perfect six-part political thriller hits harder seven years later (February 2026)](https://www.aol.com/articles/hbos-near-perfect-6-part-223312721.html) — experience: warnings more pertinent, a relatable family, plenty to think about
+- [Pop Junctions (Henry Jenkins, with Daisy Reid), April 2021](https://henryjenkins.org/blog/2021/4/4/i-dont-want-to-be-flesh-feminist-transhuman-futures-in-years-and-years-part-one) — experience: Jenkins's own introduction: raw nerves, hard to shake, the feeling of the moment

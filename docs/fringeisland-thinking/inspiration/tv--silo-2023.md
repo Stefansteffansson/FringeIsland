@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "Adapts Hugh Howey's Silo trilogy (Wool, Shift, Dust). The root slug uses 2011, the year Wool first appeared as a self-published short story. Three seasons had aired on the day of writing; a fourth and final season is announced for 9 July 2027. Re-rated on 2026-12-03 under the rule that an adaptation is rated as a work in its own right: uniqueness stays at 2, now on the reception of the series itself. Slant Magazine and RogerEbert.com refused the fetch, so their reviews are not cited directly."
 analysed: 2026-12-03
-checked: 2026-12-03
+checked: 2026-12-13
 sources:
   - https://en.wikipedia.org/wiki/Silo_(TV_series)
   - https://en.wikipedia.org/wiki/Silo_(series)
@@ -27,6 +27,25 @@ sources:
   - https://www.digitaltrends.com/movies/silo-2023-tv-review/
   - https://en.wikipedia.org/wiki/Fallout_(franchise)
   - https://en.wikipedia.org/wiki/Snowpiercer
+  - https://www.metacritic.com/tv/silo/user-reviews/
+confidence: medium
+experience:
+  freshness_today: {peak: 4, peak_at: "the first cleaning, seen from inside (season 1, episode 1)", whole: 3}
+  suspense: {peak: 5, peak_at: "Juliette sent out to clean (season 1 finale)", whole: 3}
+  mystery: {peak: 5, peak_at: "the helmet's false green world and the other silos (season 1 finale)", whole: 4}
+  character_bond: {peak: 4, peak_at: "Juliette and Solo in silo 17 (season 2)", whole: split, split_high: 4, share_high: "about 1 in 2", split_low: 2, share_low: "about 1 in 2", divides: "whether the characters feel real or flat"}
+  emotional_depth: {peak: 3, peak_at: "Holston's walk out after Allison (season 1, episode 1)", whole: 2}
+  weight: {peak: 4, peak_at: "the cleanings watched by the whole silo", whole: 3}
+  absorption: {peak: 4, peak_at: "the opening episodes of season 1", whole: split, split_high: 4, share_high: "about 2 in 5", split_low: 2, share_low: "about 1 in 3", divides: "slow burn or plain slow; a middle quarter was held by season 1 and cooled later"}
+  awe: {peak: 4, peak_at: "Juliette sees the field of silos over the hill (season 1 finale)", whole: 3}
+  wish_fulfilment: {peak: 3, peak_at: "Juliette surviving outside the silo (season 1 finale)", whole: 2, basis: reading, confidence: low}
+  freedom: {mode: lived, peak: 4, peak_at: "Juliette walks over the hill instead of dying (season 1 finale)", whole: 3, confidence: low}
+  competence: {mode: lived, peak: 4, peak_at: "Juliette fixing her way through silo 17 (season 2)", whole: 3, confidence: low}
+  connectedness: {mode: lived, peak: 4, peak_at: "Juliette and Solo in silo 17 (season 2)", whole: 3}
+  afterglow: {peak: 4, peak_at: "the field of silos (season 1 finale)", whole: 3}
+  talk_value: {peak: 4, peak_at: "why the silos were built (end of season 3)", whole: 3}
+techniques: [mystery-box, slow-drip-reveal, refuge-turns-cage, world-explained-in-one-scene]
+experience_rated: 2026-12-13
 ---
 
 ## The idea
@@ -56,6 +75,40 @@ Reviewers of the series found its frame familiar: Andrew Murray of The Upcoming 
 
 **My suggestion:** Take little, and take it from Howey's Wool, which is the source. Two strands are worth keeping. The first is the feel of a sealed place whose makers and purpose have been forgotten, where left-behind objects are the only evidence and each one answers a small question: that is good texture for the older mythology and the finder's story. The second is the series' own lesson in pacing: hold one large truth back, and let a character reach it through a private question, which may help when the personal reveal is designed (that design is open, Open S-11). Leave the frame: the bunker, the ruling lie, the cleaning and the suit are a dystopia run on fear, and they are Howey's and Apple's property and very recognisable. One more caution: the later story ties the silo's origin to real countries and a real capital, and FringeIsland's fiction never names a real agency, country or war.
 
+## Experience
+
+**Confidence: medium.** The block rests on one unfiltered, newest-first Metacritic user-review page for the series (about 50 dated reviews, September 2023 to December 2026) and on the critic summaries for all three seasons in Wikipedia's article (reviews from 2023, 2024 and 2025). Responses speak to seasons 1 to 3; the fourth and final season has not aired and is not rated. Wish fulfilment is a reading; freedom and competence rest on one source each. Several users also complain that the picture is too dark to see (shekt, 31 Aug 2026; lisaruby, 24 Nov 2024); those complaints are about the image, not the story, and are not counted towards absorption.
+
+**Wear.** Historical originality 2, freshness today 3 (whole): the gap runs the other way, since the frame was familiar from the start, but today's viewers still single out the buried city as a setting they have not met before.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 4 | the first cleaning, seen from inside (S1E1) | 3 | Some users find a new take on the post-apocalypse and a unique setting (ASATC, 20 Apr 2025; Robobob, 11 Aug 2025); others place it among older works, from Lost and Fallout (Faxthtax, 31 Oct 2025) to Oblivion and Frostpunk (tibzoid, 7 Dec 2024) and Orwell's 1984 (MickeyFinn, 9 Feb 2025). |
+| Suspense | 5 | Juliette sent out to clean (S1 finale) | 3 | A user marvels that suspense holds between weekly episodes (eva3si0n, 24 Aug 2024, on season 2), another praises its suspense (GabrieDCejas, 4 Feb 2025, in Spanish), and Radio Times found season 2 pacy (Wikipedia). Against that, Empire's Latif found season 3 glacial and RogerEbert.com's Tallerico found it a slow setup season (Wikipedia). |
+| Mystery | 5 | the helmet's false world and the other silos (S1 finale) | 4 | Users praise its mystique and secrets (Faxthtax, 31 Oct 2025; Ali06, 31 Jan 2025), and IGN's Fowler praised season 3's balance of mysteries and answers (Wikipedia). A small group feels teased and let down (MovieMax55, 19 Feb 2025) or finds an early info dump undoes the mystery (wheredookie, 11 Dec 2023); CNN's Lowry found the mystery stretched (Wikipedia). Some enjoyed it until the season 3 answer (BananaFloat, 31 Aug 2026). |
+| Character bond | 4 | Juliette and Solo in silo 17 (S2) | split: 4 (about 1 in 2) / 2 (about 1 in 2) | Fans say every character feels like a lead (pawnshoped, 24 Nov 2026) and praise Ferguson's Juliette (LordRater, 22 Dec 2024; Broker2022, 26 Feb 2024); Radio Times liked Ferguson and Zahn together (Wikipedia). Others find the characters paper-thin and cartoonish (nhand42, 3 Feb 2025), archetypal (wheredookie, 11 Dec 2023) or the lead miscast (Miladb01, 30 Oct 2026); CNN's Lowry found the characters do not pop (Wikipedia). |
+| Emotional depth | 3 | Holston's walk out after Allison (S1E1) | 2 | The users who speak to feeling find the drama forced: an excess of overly dramatic scenes and dialogue (JoaoRodarte, 2 Mar 2025), and a show that tries hard to create drama and fails (D2td, 31 Oct 2026). No sampled review speaks of being moved. |
+| Weight | 4 | the cleanings watched by the whole silo | 3 | Users read it as fear used to keep control, with propaganda and destroyed history (Hereditarystar, 30 Jun 2026), and as a metaphor for the rat race (AnActorExplains, 13 Nov 2024). Others find the drama strained and the logic too loose to matter (SirDammed, 27 Dec 2025; zexxx, 1 Feb 2025). |
+| Absorption | 4 | the opening episodes of S1 | split: 4 (about 2 in 5) / 2 (about 1 in 3) | Some were hooked or binged it (Daley_, 31 Oct 2024; kwstas24294, 30 Nov 2024) and call the slow burn worth it (redflares, 18 Jul 2026). A third find it slow, boring or full of filler from early on (firehud, 1 Aug 2026; nhand42, 3 Feb 2025; hudsuckerproxy, 29 Aug 2026). Between them, a middle group was held by season 1 and cooled in season 2 or mid-season (ASATC, 20 Apr 2025; valeriiege, 2 Feb 2025; 52Reviews, 8 Dec 2026). |
+| Awe | 4 | the field of silos over the hill (S1 finale) | 3 | Critics called season 1 a feat of production design, with meticulous world-building (Vanity Fair's Lawson, The Guardian's Mangan, in Wikipedia); a user calls the cinematography the best they have seen (AnActorExplains, 13 Nov 2024). |
+| Wish fulfilment | 3 | Juliette surviving outside the silo (S1 finale) | 2 | Reading, no present-day source: the silo is a place to escape, not to wish for; the one longing it serves is to get out, and Juliette does. |
+| Freedom (lived) | 4 | Juliette walks over the hill instead of dying (S1 finale) | 3 | A user notes how the silo runs on fear and control (Hereditarystar, 30 Jun 2026); Juliette's refusals stand against that. Only one source speaks to it. |
+| Competence (lived) | 4 | Juliette fixing her way through silo 17 (S2) | 3 | A user jokes that Juliette plays Minecraft for a whole episode as she builds her way through silo 17 (onurcan, 19 Jan 2025); no other sampled response speaks to her skill. |
+| Connectedness (lived) | 4 | Juliette and Solo in silo 17 (S2) | 3 | Radio Times praised the Ferguson and Zahn pairing, while The Daily Beast found Juliette cut off from the other characters (both in Wikipedia, season 2); a fan feels the whole cast matters (pawnshoped, 24 Nov 2026). |
+| Afterglow | 4 | the field of silos (S1 finale) | 3 | One user ranks it among their top three shows (tN_Ruroc, 14 Jul 2025) and another expects a satisfying finish (kevscorner, 1 Jun 2025). Others forgot it at once (hudsuckerproxy, 29 Aug 2026) or will skip season 4 (BananaFloat, 31 Aug 2026). |
+| Talk value | 4 | why the silos were built (end of S3) | 3 | Users argue over how much a mystery owes its answers (redflares, 18 Jul 2026), over the season 3 reveal (BananaFloat, 31 Aug 2026) and over its borrowings, down to Plato's cave (Mauro_Lanari, 3 Sep 2026). |
+
+**Splits.** Counted from the Metacritic page newest first, unfiltered, with the critics in Wikipedia. Character bond: of about 14 responses about the characters, about 7 are warm (pawnshoped, LordRater, Broker2022, Faxthtax, and Radio Times, Vanity Fair and The Globe and Mail on Ferguson) and 7 find them flat, archetypal or miscast; complaints only about one supporting actor, rants and The Daily Beast's point (counted under connectedness) are left out. Absorption: of about 25 responses about pace or being held, about 10 were held throughout, about 7 form a middle that was held by season 1 and cooled later (52Reviews, Signal1, valeriiege, ASATC, PeppoPig, Robobob, carlossolrac), and about 8 found it slow or padded from early on (firehud, hudsuckerproxy, nhand42, Mauro_Lanari, RicIann23, D2td, tibzoid, wheredookie). Complaints that the picture is too dark to see are not counted. Mystery is no longer split: of about 14 responses, about 9 enjoy it, 2 cooled only at a later answer (BananaFloat, valeriiege) and 3 feel let down, under a quarter.
+
+**Anchors.** Mystery: at 4, below Severance (5), because even fans speak of mystique more than of needing the answer. Emotional depth: at Ant-Man (2), since the only responses about feeling find it forced. Suspense: whole at Narnia (3), between tense finales and long slow middles. Awe: at Ico (3), for design that impresses without prompting anyone to rethink. Freshness: at Avatar (3), between familiar frame and distinctive setting.
+
+**Techniques.**
+
+- `mystery-box` — The truth about the outside is held back across the first season (the Rotten Tomatoes consensus calls it a mystery box, in Wikipedia); it drives mystery and talk value, and drains absorption for the slow camp.
+- `slow-drip-reveal` — The silo's history leaks out through a forbidden hard drive and relics, one small answer at a time; it drives mystery.
+- `refuge-turns-cage` — The silo that keeps its people alive is the thing that holds them, run on fear and control (Hereditarystar, 30 Jun 2026); it drives weight.
+- `world-explained-in-one-scene` — For one user, an info dump in the fifth episode explains the antagonist and drains the mystery (wheredookie, 11 Dec 2023).
+
 ## Sources
 
 - [Silo (TV series) — Wikipedia](https://en.wikipedia.org/wiki/Silo_(TV_series)) — the premise (10,000 people, 144 levels), the lost records and the Pact, the cleaning, the first-season ending, the creator, the seasons and the announced final season, the Rotten Tomatoes and Metacritic figures, the consensus quoted, Tallerico's view of the third season
@@ -67,3 +120,5 @@ Reviewers of the series found its frame familiar: Andrew Murray of The Upcoming 
 - [Silo review: a watchable, well-paced sci-fi thriller — Digital Trends](https://www.digitaltrends.com/movies/silo-2023-tv-review/) — the series as one of many recent dystopias in an overcrowded genre
 - [Fallout (franchise) — Wikipedia](https://en.wikipedia.org/wiki/Fallout_(franchise)) — the game series began in 1997
 - [Snowpiercer — Wikipedia](https://en.wikipedia.org/wiki/Snowpiercer) — the film dates from 2013
+- [Silo (TV series) — Wikipedia](https://en.wikipedia.org/wiki/Silo_(TV_series)) — for the experience block: the critic summaries for seasons 1 to 3 (Lawson, Mangan, Lowry, Radio Times' Griffin, the Daily Beast's Schager, IGN's Fowler, Empire's Latif, Tallerico)
+- [Silo user reviews — Metacritic](https://www.metacritic.com/tv/silo/user-reviews/) — dated user reviews, newest first, September 2023 to December 2026, read 2026-12-13

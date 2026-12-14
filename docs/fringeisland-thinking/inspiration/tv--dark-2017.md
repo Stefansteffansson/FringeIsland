@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "Three seasons, 2017, 2019 and 2020; Netflix's first German-language original series. Root: Wikipedia names the bootstrap paradox (a thing or person with no origin outside a loop in time) as the device the plot is built on; its best-known early uses in fiction are Robert Heinlein's By His Bootstraps (1941) and All You Zombies (1958), which are precedents for the paradox entry, not separate roots. Critics' comparisons with Twin Peaks and Stranger Things concern mood and setting, not the key idea. The makers' own list of sources, given in a Netflix interview reported by La Tercera, names films and books (Back to the Future, Memento, Harry Potter, Edge of Tomorrow, Blade Runner, Wall-E) and no theory or philosopher. Not in the research reports or the discovery file (searched for the title, the town and the paradox)."
 analysed: 2026-12-03
-checked: 2026-12-03
+checked: 2026-12-13
 sources:
   - https://en.wikipedia.org/wiki/Dark_(TV_series)
   - https://en.wikipedia.org/wiki/List_of_Dark_characters
@@ -27,6 +27,26 @@ sources:
   - https://www.latercera.com/finde/noticia/las-cartas-del-tarot-terminator-los-creadores-de-dark-revelan-las-influencias-de-la-serie/
   - https://www.gamesradar.com/the-creators-behind-creepy-new-netflix-drama-dark-explain-why-their-show-is-more-twin-peaks-than-stranger-things
   - https://www.hollywoodreporter.com/live-feed/dark-final-season-explained-baran-bo-odar-jantje-friese-interview-1302171
+  - https://www.metacritic.com/tv/dark/user-reviews/
+  - https://www.inverse.com/culture/dark-five-year-anniversary
+confidence: medium
+experience:
+  freshness_today: {peak: 5, peak_at: "the season 2 finale, Adam shown to be the oldest Jonas", whole: 4}
+  suspense: {peak: 5, peak_at: "the season 2 finale, the apocalypse of 2020", whole: 4}
+  mystery: {peak: 5, peak_at: "seasons 1 and 2, the family tree knotting across 1953, 1986 and 2019", whole: 5}
+  character_bond: {peak: 4, peak_at: "Jonas and Martha's last scene together in the final episode", whole: 3}
+  emotional_depth: {peak: 4, peak_at: "the final episode, the crash prevented and the worlds gone", whole: 3}
+  weight: {peak: 5, peak_at: "the final episode, the heroes choosing never to exist", whole: 4}
+  absorption: {peak: 5, peak_at: "the season 2 run of episodes toward the apocalypse", whole: 4}
+  awe: {peak: 4, peak_at: "the final episode, Tannhaus's world shown as the origin of both", whole: 3}
+  wish_fulfilment: {peak: 2, peak_at: "Jonas and Martha's brief time together in season 1", whole: 1, basis: reading, confidence: low}
+  freedom: {mode: lived, peak: 3, peak_at: "the final episode, the choice to stop the crash", whole: 1}
+  competence: {mode: lived, peak: 3, peak_at: "season 3, Jonas learning how the knot was tied", whole: 2, basis: reading, confidence: low}
+  connectedness: {mode: lived, peak: 4, peak_at: "Jonas and Martha in the final episode", whole: 3}
+  afterglow: {peak: 5, peak_at: "the final episode", whole: 4}
+  talk_value: {peak: 5, peak_at: "the season 2 finale's revelations", whole: 4}
+techniques: [mystery-box, slow-drip-reveal, world-resists-change]
+experience_rated: 2026-12-13
 ---
 
 ## The idea
@@ -57,6 +77,37 @@ The loop itself is old: Robert Heinlein's novella "By His Bootstraps" (1941) alr
 
 **My suggestion:** Don't take the frame: a closed loop in which nobody can choose is the opposite of a universe where the human decides. Take three strands. First, as a warning for the personal reveal (Open S-11): Dark shows how frightening a future self becomes once it wants a particular outcome, which is a strong argument for keeping the Whisp free of any preferred answer even after a FIM learns what it is. Second, for the time portals (Open W-10): the series' fixed step between years and its one hidden door give a time crossing weight and rules, which is worth studying before that box is settled; the paradox itself belongs to the root idea, not to this series. Third, for the older mythology: a catastrophe that began as one person's grief, not as malice, fits a Marath that is evil at first sight but not at last sight. Canon says the older project was shut down for a cause no one knows, so giving it a cause in grief would be new lore, and that is Stefan's call. Caveats: the series is well known and its images are easy to recognise; and it deals at length with the abduction and death of children, so it is a reference for structure, not for tone.
 
+## Experience
+
+**Confidence: medium.** The evidence is the fifty newest Metacritic user reviews (August 2022 to December 2026 counted; older ones and off-topic or empty ones left out), most about the whole three-season run and one (52Reviews) about season 1 only, plus Inverse's five-year retrospective (2022). Present-day critics are thin, and Reddit and Rotten Tomatoes' audience pages could not be read; web search was used up after two searches, so the agency lines rest on few voices. About one reviewer in seven finds the series slow, confusing or cold (Jamplass, icotzabb, Jacksaha, Gemini_Blood), and several fans fault season 3 or the ending (BluReviews, TobiasKing12, strangebrew123, Dzonii) while still rating the whole highly; neither group reaches a quarter or sits two steps from the rest, so there is no split.
+
+**Wear.** Historical originality 3, freshness today 4 (whole): the parts were borrowed, but present-day viewers meet the strictness and scale of the build as something they have not seen elsewhere, so the series feels newer than it was.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 5 | the season 2 finale, Adam shown to be the oldest Jonas | 4 | Recent users call it unlike anything they had watched (vedubhaii, Dec 2025) and say it changed how they see fiction on television (Cassasi, Aug 2023); NewNewAmsterdam (Aug 2026) sets its precision against Stranger Things ([Metacritic user reviews](https://www.metacritic.com/tv/dark/user-reviews/)). |
+| Suspense | 5 | the season 2 finale, the apocalypse of 2020 | 4 | marius7777 (Sep 2025) says that once started "you desperately want to know" what comes next; Dhanrajk16 (Jul 2024) meant to try one episode and watched all three seasons in three days; Jamplass (Sep 2026) dissents: the plot took far too long to grow interesting ([Metacritic](https://www.metacritic.com/tv/dark/user-reviews/)). |
+| Mystery | 5 | seasons 1 and 2, the family tree knotting across 1953, 1986 and 2019 | 5 | Inverse (2022) says every revelation deepens the mystery and the puzzle is worth the effort; users praise a cryptic plot unravelled slowly but surely (SaintDantalion, Mar 2025) and answers that open new questions (52Reviews, Dec 2026, season 1) ([Inverse](https://www.inverse.com/culture/dark-five-year-anniversary); [Metacritic](https://www.metacritic.com/tv/dark/user-reviews/)). |
+| Character bond | 4 | Jonas and Martha's last scene together in the final episode | 3 | Narga (Aug 2023) ranks the characters among the show's best parts and anaseris (Jan 2026) praises morally grey people with human motives; marius7777 (Sep 2025) misses a clear protagonist in so large a cast, and Jamplass (Sep 2026) did not care about the characters at all ([Metacritic](https://www.metacritic.com/tv/dark/user-reviews/)). |
+| Emotional depth | 4 | the final episode, the crash prevented and the worlds gone | 3 | DHReviews (Oct 2022) calls the story intimate and about time, love and being human; Gemini_Blood (Dec 2022), a detractor, found the final minutes engaging; Jacksaha (Jul 2025) calls the emotion artificial ([Metacritic](https://www.metacritic.com/tv/dark/user-reviews/)). Few reviews speak to being moved. |
+| Weight | 5 | the final episode, the heroes choosing never to exist | 4 | Inverse (2022) names generational trauma among the show's subjects; beast18 (Aug 2022) says it keeps asking about fate and the meaning of our actions ([Inverse](https://www.inverse.com/culture/dark-five-year-anniversary); [Metacritic](https://www.metacritic.com/tv/dark/user-reviews/)). Thin on the felt cost itself. |
+| Absorption | 5 | the season 2 run of episodes toward the apocalypse | 4 | YureVersalhes (Jul 2025) says it starts with impact and never loses its grip; the three-day binge of Dhanrajk16 (Jul 2024); Inverse (2022) finds the slow burn never overwhelming. icotzabb (Jan 2025) found it dull and repetitive ([Metacritic](https://www.metacritic.com/tv/dark/user-reviews/); [Inverse](https://www.inverse.com/culture/dark-five-year-anniversary)). |
+| Awe | 4 | the final episode, Tannhaus's world shown as the origin of both | 3 | YureVersalhes (Jul 2025) describes something that feels beyond ordinary logic and constantly invites thought; DHReviews (Oct 2022) speaks of profound ideas about time ([Metacritic](https://www.metacritic.com/tv/dark/user-reviews/)). |
+| Wish fulfilment | 2 | Jonas and Martha's brief time together in season 1 | 1 | Reading, no present-day source: the series offers no life anyone would want to live; its one longing, Jonas and Martha's love, is forbidden and ends in both never existing. |
+| Freedom (lived) | 3 | the final episode, the choice to stop the crash | 1 | Users read it as a story about fate and whether free will exists (anaseris, Jan 2026; beast18, Aug 2022) ([Metacritic](https://www.metacritic.com/tv/dark/user-reviews/)); every attempt to change events fails until the last choice, which is the hero choosing to vanish. |
+| Competence (lived) | 3 | season 3, Jonas learning how the knot was tied | 2 | Reading, no present-day source: Jonas comes to understand the loop and finally acts on it, but for most of the run his knowledge only drives the loop on. |
+| Connectedness (lived) | 4 | Jonas and Martha in the final episode | 3 | DHReviews (Oct 2022) counts love among the story's themes and marius7777 (Sep 2025) stresses the families' relations as the thread to hold ([Metacritic](https://www.metacritic.com/tv/dark/user-reviews/)); the four families bind everyone, often against their will. |
+| Afterglow | 5 | the final episode | 4 | Cassasi (Aug 2023) did not know where to go after it; YureVersalhes (Jul 2025) says it keeps inviting thought; Inverse (2022), five years on, calls it "still worth puzzling out" ([Metacritic](https://www.metacritic.com/tv/dark/user-reviews/); [Inverse](https://www.inverse.com/culture/dark-five-year-anniversary)). |
+| Talk value | 5 | the season 2 finale's revelations | 4 | Inverse (2022) advises keeping a pen and paper to hand; Gemini_Blood (Dec 2022) jokes about needing a multi-page spreadsheet of characters; marius7777 (Sep 2025) says you must track names and family ties ([Inverse](https://www.inverse.com/culture/dark-five-year-anniversary); [Metacritic](https://www.metacritic.com/tv/dark/user-reviews/)). |
+
+**Anchors.** Mystery set at Severance (5), not The Matrix (2): the puzzle carries all three seasons and reviewers credit the answers as well as the questions. Freedom (lived) set at Klara (1): the characters' efforts to change events keep failing. Talk value set between Up (4) and Severance (5): present-day evidence shows viewers charting and puzzling, but no live theory culture today, so 4. Afterglow set at Elite (4), not Up (5): it stays with viewers who finish it, and a minority leave it as a chore.
+
+**Techniques.**
+
+- `mystery-box` — answers about the families and the caves are held back season by season, and Inverse sets it beside Lost's mystery box; it drives mystery and talk value.
+- `slow-drip-reveal` — the family tree is pieced together from small signs over three seasons, which reviewers praise as a cryptic plot slowly unravelled; it drives mystery.
+- `world-resists-change` — every attempt to undo the disappearances and the apocalypse closes the loop instead, which drives suspense and holds freedom down.
+
 ## Sources
 
 - [Dark (TV series) — Wikipedia](https://en.wikipedia.org/wiki/Dark_(TV_series)) — premise, years and setting; the bootstrap paradox, named in the opening paragraph; makers and release; the comparisons with Twin Peaks and Stranger Things; the Vox criticism; scores and consensus for each season; the BBC ranking
@@ -68,3 +119,5 @@ The loop itself is old: Robert Heinlein's novella "By His Bootstraps" (1941) alr
 - [Los creadores de Dark revelan las influencias de la serie — La Tercera](https://www.latercera.com/finde/noticia/las-cartas-del-tarot-terminator-los-creadores-de-dark-revelan-las-influencias-de-la-serie/) — the makers' own list of films and books that shaped the series, from a Netflix interview (in Spanish)
 - [The creators behind Dark explain why their show is more Twin Peaks than Stranger Things — GamesRadar+](https://www.gamesradar.com/the-creators-behind-creepy-new-netflix-drama-dark-explain-why-their-show-is-more-twin-peaks-than-stranger-things) — Odar on science against monsters; the Twin Peaks comparison
 - ['Dark' Final Season, Explained: Baran bo Odar and Jantje Friese Interview — The Hollywood Reporter](https://www.hollywoodreporter.com/live-feed/dark-final-season-explained-baran-bo-odar-jantje-friese-interview-1302171) — Friese on free will and the ending
+- [Dark User Reviews — Metacritic](https://www.metacritic.com/tv/dark/user-reviews/) — the fifty newest user reviews (read 2026-12-13, newest first), cited by reviewer name and date; Portuguese and Turkish reviews among them counted but not quoted
+- [Netflix's most inscrutable time travel show is still worth puzzling out — Inverse, Dais Johnston (2022-12-02)](https://www.inverse.com/culture/dark-five-year-anniversary) — five-year retrospective: the deepening mystery, the slow burn, the comparison with Lost, the pen and paper

@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "Original title \"Der Ziegenhirt\", in Volcks-Sagen (Bremen, 1800), the earliest printing found. Edgar Taylor's 1839 revision renames the goatherd Karl Katz."
 analysed: 2026-12-10
-checked: 2026-12-10
+checked: 2026-12-14
 sources:
   - https://de.wikisource.org/wiki/Der_Ziegenhirt
   - https://en.wikipedia.org/wiki/Peter_Klaus
@@ -28,6 +28,26 @@ sources:
   - https://storyoftheweek.loa.org/2019/06/rip-van-winkle.html
   - https://en.wikisource.org/wiki/The_Sketchbook_of_Geoffrey_Crayon_(1819)/Rip_Van_Winkle
   - https://www.encyclopedia.com/arts/culture-magazines/rip-van-winkle
+  - https://doi.org/10.18172/cif.5405
+confidence: low
+experience:
+  freshness_today: {peak: 3, peak_at: "oats falling from the cave roof as horses stamp overhead", whole: 2, basis: reading, confidence: low}
+  suspense: {peak: 3, peak_at: "following the stray goat through the crack", whole: 2, basis: reading, confidence: low}
+  mystery: {peak: 4, peak_at: "twelve silent knights at skittles", whole: 3, basis: reading, confidence: low}
+  character_bond: {peak: 3, peak_at: "Peter crying out that he is the lost father", whole: 2, basis: reading, confidence: low}
+  emotional_depth: {peak: 4, peak_at: "his daughter telling of the father lost when she was seven", whole: 2, basis: reading, confidence: low}
+  weight: {peak: 4, peak_at: "the village of strangers and the neighbours dead", whole: 3, basis: reading, confidence: low}
+  absorption: {peak: 3, peak_at: "the walled lawn inside the hill", whole: 2, basis: reading, confidence: low}
+  awe: {peak: 3, peak_at: "the hidden court inside the pasture hill", whole: 2, basis: reading, confidence: low}
+  wish_fulfilment: {peak: 3, peak_at: "the jug of wine that never empties", whole: 2, basis: reading, confidence: low}
+  freedom: {mode: lived, peak: 2, peak_at: "choosing to squeeze after the goat", whole: 1, basis: reading, confidence: low}
+  competence: {mode: lived, peak: 2, peak_at: "setting up the pins for the knights", whole: 1, basis: reading, confidence: low}
+  connectedness: {mode: lived, peak: 4, peak_at: "the neighbours' voices welcoming him home", whole: 2, basis: reading, confidence: low}
+  afterglow: {peak: 3, peak_at: "waking with a long beard on the old grass", whole: 2, basis: reading, confidence: low}
+  talk_value: {peak: 3, peak_at: "waking twenty years later to a changed village", whole: 2, confidence: low}
+techniques: [away-a-night-home-years-pass]
+experience_rated: 2026-12-14
+experienced_through: "Nachtigal's 'Der Ziegenhirt' (1800, as Otmar), read in English as 'Peter Klaus the Goatherd' in 19th-century translations now free online"
 ---
 
 ## The idea
@@ -58,6 +78,37 @@ FringeIsland has not studied the legend; its descendant is in the library as `st
 
 **My suggestion:** Take two textures from Nachtigal's own text, which is in the public domain: the hidden household behind a crack in walls passed every day, as an image for a near side or a sealed place met as a breadcrumb toward the older mythology, and the homecoming that is finished only when a daughter and a village name the returner, as material for the parked thread on how the taken come home (Y-7). Take them from the German tale, not from Irving, since the village's recognition is the German tale's own and Irving's version is the one readers know. Leave the sleeping-emperor frame behind: in the 19th and early 20th centuries Barbarossa was turned into a political symbol by the Wilhelmine government and by the National Socialist movement, and his legend carries that history, while FringeIsland's fiction never names a real country, agency or war. The Seven Sleepers belong to living Christian and Islamic traditions and Oisín to living Irish heritage; mention them only as background, with respect. A long sleep in a mountain followed by a return to strangers reads at once as Rip pastiche, so borrow the feel, not the plot. If the taken's homecoming draws on this, the discovery file's care rules for bodies in long-term care apply: nothing may invite a FIM to look for signs in their own relatives in coma or care.
 
+## Experience
+
+**Confidence: low.** Rated through Nachtigal's "Der Ziegenhirt" (1800), the telling the record itself rests on, which English readers meet as "Peter Klaus the Goatherd" in old translations reprinted online (World of Tales, Project Gutenberg's *Folk-lore and Legends: German*). No present-day reader response to the tale was found: two web searches turned up only translations, encyclopedia pages and older scholarship; Goodreads returned empty pages during this run. The one present-day source is a 2023 scholarly article on "Rip Van Winkle" (Joaquín José Cuéllar Trasorras, *Cuadernos de Investigación Filológica* 53), in Spanish, which meets the tale only as the base Irving built on. "Rip Van Winkle", the better-known telling built on this tale, has its own record in the library (`story--rip-van-winkle-1819`), so this block rates Nachtigal's tale. Almost every line is therefore a reading of Nachtigal's text; the ratings say what the tale offers, not how readers today respond.
+
+**Wear.** Historical originality 2, freshness today 2: no gap, because the motif was already widely shared when the tale was printed, and today its plot is known to most readers through Irving's retelling.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 3 | oats falling from the cave roof as horses stamp overhead | 2 (reading, low confidence) | Reading, no present-day source: its outline, a night among strange company and a waking twenty years on, is the outline of "Rip Van Winkle", which most readers know first; only small details such as the falling oats and the silent skittles are its own. |
+| Suspense | 3 | following the stray goat through the crack | 2 (reading, low confidence) | Reading, no present-day source: the tale is a few pages long and moves from cave to waking with little delay or danger. |
+| Mystery | 4 | twelve silent knights at skittles | 3 (reading, low confidence) | Reading, no present-day source: who the silent knights are and why they play is never said, though the Kyffhäuser setting hints at the sleeping emperor's court. |
+| Character bond | 3 | Peter crying out that he is the lost father | 2 (reading, low confidence) | Reading, no present-day source: Peter is sketched only as a careful herdsman; his inner life shows once, in the cry of recognition. |
+| Emotional depth | 4 | his daughter telling of the father lost when she was seven | 2 (reading, low confidence) | Reading, no present-day source: the daughter's story and the welcome carry the only feeling, in the last lines. |
+| Weight | 4 | the village of strangers and the neighbours dead | 3 (reading, low confidence) | Reading, no present-day source: twenty years and the old neighbours are gone, and the tale lets that loss register before the welcome. |
+| Absorption | 3 | the walled lawn inside the hill | 2 (reading, low confidence) | Reading, no present-day source: a brief, plainly told anecdote with a few vivid details, too short to lose oneself in. |
+| Awe | 3 | the hidden court inside the pasture hill | 2 (reading, low confidence) | Reading, no present-day source: the court behind the crack is strange more than vast, and is left quickly. |
+| Wish fulfilment | 3 | the jug of wine that never empties | 2 (reading, low confidence) | Reading, no present-day source: the endless wine is the one pleasure, and it is what costs him twenty years. |
+| Freedom (lived) | 2 | choosing to squeeze after the goat | 1 (reading, low confidence) | Reading, no present-day source: after one choice to follow the goat, he is led, set to work in silence and put to sleep. |
+| Competence (lived) | 2 | setting up the pins for the knights | 1 (reading, low confidence) | Reading, no present-day source: he learns and masters nothing; he only stands up pins and drinks. |
+| Connectedness (lived) | 4 | the neighbours' voices welcoming him home | 2 (reading, low confidence) | Reading, no present-day source: he is alone through the tale until the closing welcome by his daughter and the village. |
+| Afterglow | 3 | waking with a long beard on the old grass | 2 (reading, low confidence) | Reading, no present-day source: what lingers of the tale today lingers through Irving's story, not the German original. |
+| Talk value | 3 | waking twenty years later to a changed village | 2 (low confidence) | Cuéllar Trasorras (2023, Spanish) discusses it only within the long debate over what Irving borrowed; no other present-day discussion of the tale was found. |
+
+**Anchors.**
+- Mystery: set at Ico (3), below 5; the silent court is never explained, but the tale does not dwell on the question.
+- Weight: set at Avatar (3), below Up (4); twenty years lost and neighbours dead, felt in a few lines.
+
+**Techniques.**
+
+- `away-a-night-home-years-pass` — Peter sleeps what seems one night among the knights and wakes to find twenty years gone and his daughter grown; the loss of those years is the tale's weight.
+
 ## Sources
 
 - [Der Ziegenhirt, Otmar (J. C. C. Nachtigal), Volcks-Sagen, 1800 (German Wikisource)](https://de.wikisource.org/wiki/Der_Ziegenhirt) — the plot: Sittendorf and the Kyffhäuser, the goat through the crack, the oats and the horses, the squire, twelve silent knights at skittles, the never-empty jug, the waking, the strangers, the daughter Marie who was seven, the neighbours' welcome after twenty years; printed in Bremen in 1800
@@ -70,3 +121,4 @@ FringeIsland has not studied the legend; its descendant is in the library as `st
 - [Story of the Week: Rip Van Winkle (Library of America)](https://storyoftheweek.loa.org/2019/06/rip-van-winkle.html) — "Peter Klaus the Goatherd" in Volkssagen (1800) as the tale Irving built his plot on; Burstein's verdict on the borrowings
 - [Rip Van Winkle, in The Sketchbook of Geoffrey Crayon (1819) (Wikisource)](https://en.wikisource.org/wiki/The_Sketchbook_of_Geoffrey_Crayon_(1819)/Rip_Van_Winkle) — Irving's closing note pointing to the German superstition about Frederick der Rothbart and the Kyffhäuser
 - [Rip Van Winkle (Gale essay, Encyclopedia.com)](https://www.encyclopedia.com/arts/culture-magazines/rip-van-winkle) — Irving borrowed and Americanized "Peter Klaus", and his substantive changes are the true source of the story's originality
+- [Joaquín José Cuéllar Trasorras, "Rip Van Winkle: una obra maestra de la historia corta estadounidense de interés etnográfico", Cuadernos de Investigación Filológica 53 (2023)](https://doi.org/10.18172/cif.5405) — a present-day scholar meeting the tale as the base of Irving's story, retold in summary, with the judgement that Irving's tale is not a copy

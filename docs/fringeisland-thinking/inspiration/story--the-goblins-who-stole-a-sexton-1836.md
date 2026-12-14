@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "An inset tale, told by Mr Wardle at Dingley Dell, in chapter 29 of The Posthumous Papers of the Pickwick Club. It came out in the tenth monthly part, issued on 31 December 1836 and dated January 1837; some sources therefore give 1837."
 analysed: 2026-12-10
-checked: 2026-12-10
+checked: 2026-12-14
 sources:
   - https://standardebooks.org/ebooks/charles-dickens/the-pickwick-papers/text/chapter-29
   - https://victorianweb.org/authors/dickens/xmas/pva13.html
@@ -26,6 +26,32 @@ sources:
   - https://en.wikipedia.org/wiki/Rip_Van_Winkle
   - https://www.goodreads.com/author_blog_posts/23204374-goblins-in-dickens-s-pickwick-papers-and-tolkien-s-the-hobbit?tab=book
   - https://www.goodreads.com/book/show/6582734
+  - https://www.goodreads.com/review/show/4928515360
+  - https://www.goodreads.com/review/show/4923951344
+  - https://www.goodreads.com/review/show/4743707339
+  - https://www.goodreads.com/review/show/6019318586
+  - https://www.goodreads.com/review/show/6075874532
+  - https://www.goodreads.com/review/show/7062810150
+  - https://www.goodreads.com/review/show/7116732790
+  - https://www.goodreads.com/review/show/9155058356
+confidence: low
+experience:
+  freshness_today: {peak: 3, peak_at: "the goblin answering Grub's laugh in the churchyard", whole: 2}
+  suspense: {peak: 3, peak_at: "Grub digging the grave alone on Christmas Eve", whole: 2, confidence: low}
+  mystery: {peak: 3, peak_at: "the town's rival explanations of where Grub went", whole: 2, basis: reading, confidence: low}
+  character_bond: {peak: 3, peak_at: "Grub coming home poor and at peace after ten years", whole: 2}
+  emotional_depth: {peak: 3, peak_at: "the pictures of the poor family who stay loving through a death", whole: 2}
+  weight: {peak: 3, peak_at: "Grub leaving the town rather than face its mockery", whole: 2}
+  absorption: {peak: 4, peak_at: "the opening at the grave on Christmas Eve", whole: 3}
+  awe: {peak: 3, peak_at: "the descent through the earth to the goblins' cavern", whole: 2, basis: reading, confidence: low}
+  wish_fulfilment: {peak: 2, peak_at: "Grub waking free of his bitterness", whole: 1, basis: reading, confidence: low}
+  freedom: {mode: lived, peak: 2, peak_at: "Grub choosing to leave the town", whole: 1, basis: reading, confidence: low}
+  competence: {mode: lived, peak: 2, peak_at: "Grub weighing the world and reaching his own verdict", whole: 1, basis: reading, confidence: low}
+  connectedness: {mode: lived, peak: 2, peak_at: "the pictures of the poor family's love", whole: 1, confidence: low}
+  afterglow: {peak: 3, peak_at: "the Christmas Eve telling at Dingley Dell", whole: 2}
+  talk_value: {peak: 3, peak_at: "Grub's likeness to Scrooge", whole: 3}
+techniques: [reformed-by-others-lives]
+experience_rated: 2026-12-14
 ---
 
 ## The idea
@@ -55,6 +81,35 @@ FringeIsland has not studied this tale; its successor, *A Christmas Carol*, is i
 
 **My suggestion:** Take the tale's ending, not its goblins: a man returns after ten years with a story some accept as history and others explain away, which is a good model for how a single traveller's fate might surface as a breadcrumb in the older mythology, in rival versions and never resolved. How the taken come home is a thread in the discovery file (Candidate Y, row Y-7), not canon, and Stefan has parked it; the tale offers a texture for it rather than an answer. A Grub-like figure, whose change of heart a FIM witnesses rather than undergoes, would suit an authored NPC. Take this from Dickens's own text, which is in the public domain; the reformation-by-visions frame is better known through the *Carol*, so borrowing it would read as a Christmas pastiche. One caveat: the tale is a Christian Christmas story, and Grub is named for the archangel Gabriel, so any borrowing should stay secular and respectful.
 
+## Experience
+
+**Confidence: low.** The evidence is the eight reviews dated 2021 or later on the tale's own Goodreads page that speak to the story (read in the page's default, popular-first order, one of them in Spanish; two more present-day entries carry no text or only a plot summary, and one attacks Dickens's private life rather than the tale, so none of the three is counted). One web search found no present-day critic or discussion of the tale, so freshness and feeling rest on a handful of readers, and mystery, awe, wish fulfilment, freedom and competence are readings.
+
+**Wear.** Historical originality 4, freshness today 2: readers now meet the tale almost only as a sketch for *A Christmas Carol*, so its reformation by visions reads as the familiar pattern in a rougher first form.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 3 | the goblin answering Grub's laugh in the churchyard | 2 | Readers meet it as the forerunner of Scrooge that will never outdo the *Carol* (Lori Keeton, 2022), very like the *Carol* but without its sense of class (Silvia Tamayo, 2023, in Spanish), a cute precursor (Bailee Parkes, 2024). All Goodreads. |
+| Suspense | 3 | Grub digging the grave alone on Christmas Eve | 2 | One reader found the sense of horror well built in the opening (Bailee Parkes, Goodreads, 2024); no present-day reader speaks of wanting to know how it ends. |
+| Mystery | 3 | the town's rival explanations of where Grub went | 2 | Reading, no present-day source: the closing doubt over whether goblins or gin took Grub is raised and left in a few lines. |
+| Character bond | 3 | Grub coming home poor and at peace after ten years | 2 | One reader felt the tale lacked the *Carol*'s personal connection (Bailee Parkes, Goodreads, 2024); another felt for Grub against the tale, an old man with a hard life who is kicked and sent off (Shuggy L., Goodreads, 2026). |
+| Emotional depth | 3 | the pictures of the poor family who stay loving through a death | 2 | It reads as "a postcard for the Christmas spirit" (Bailee Parkes, Goodreads, 2024) and a cute short story for Christmas morning (weemarie, Goodreads, 2024); one reader was moved by Dickens's Christmas passage around it in the novel, not by the tale cut loose from it (Bern, Goodreads, 2023). |
+| Weight | 3 | Grub leaving the town rather than face its mockery | 2 | Readers find the change cheap or unfair: no good spreads out from it (Bailee Parkes, Goodreads, 2024), it lacks class consciousness (Silvia Tamayo, Goodreads, 2023), and it is hard on an old man made to leave the place he has always lived (Shuggy L., Goodreads, 2026). |
+| Absorption | 4 | the opening at the grave on Christmas Eve | 3 | Readers praise the atmosphere: great description as he digs the grave (Bailee Parkes, Goodreads, 2024), an atmospheric Christmas Eve ghost story (Shuggy L., Goodreads, 2026), an entertaining tale for Christmas Eve or Halloween (Connie G, Goodreads, 2022). |
+| Awe | 3 | the descent through the earth to the goblins' cavern | 2 | Reading, no present-day source: the cavern and the storehouse of pictures are told briefly and comically, more pantomime than wonder. |
+| Wish fulfilment | 2 | Grub waking free of his bitterness | 1 | Reading, no present-day source: Grub is seized, kicked and lamed for life, and nothing in the tale invites a reader to want his place. |
+| Freedom (lived) | 2 | Grub choosing to leave the town | 1 | Reading, no present-day source: Grub is taken as the goblins' prize and changed by force; his only choice is to leave afterwards. |
+| Competence (lived) | 2 | Grub weighing the world and reaching his own verdict | 1 | Reading, no present-day source: Grub gains no skill; his one act is to judge the world decent after all. |
+| Connectedness (lived) | 2 | the pictures of the poor family's love | 1 | One reader notes the tale has no personal tie like Scrooge's to the Cratchits and no good that ripples out to others (Bailee Parkes, Goodreads, 2024); Grub returns alone. |
+| Afterglow | 3 | the Christmas Eve telling at Dingley Dell | 2 | Readers keep it as a seasonal short read: picked from a book of Christmas stories for Christmas morning (weemarie, Goodreads, 2024), fun to read on Christmas Eve (Connie G, Goodreads, 2022); none speaks of it staying with them beyond that. |
+| Talk value | 3 | Grub's likeness to Scrooge | 3 | Readers trace its parallels with the *Carol* (weemarie, 2024; Lori Keeton, 2022) and its borrowing from Rip Van Winkle (Sara, 2022, who finds it fascinating to see the early ideas), and argue over its class politics (Silvia Tamayo, 2023) and its harshness to an old man (Shuggy L., 2026). All Goodreads. |
+
+**Anchors.** Freshness today set at Elite (2): a pattern so absorbed by its successor that it now reads as a sketch. Absorption set at Narnia (3): atmosphere praised, but in a few minutes' read. Wish fulfilment, freedom, competence and connectedness set at 1, below the lowest filled anchors in their rows, because Grub is taken, kicked and sent off with nothing gained but a changed view. Talk value set at Narnia (3): talk is mostly comparison with the *Carol*.
+
+**Techniques.**
+
+- `reformed-by-others-lives` — the goblin king carries Grub below the churchyard and shows him scenes of poor families who stay loving through hardship until he judges the world decent after all; readers find the change empty of wider good or harsh on an old man kicked into it (Bailee Parkes, 2024; Shuggy L., 2026), which keeps weight and freedom low.
+
 ## Sources
 
 - [The Pickwick Papers, chapter 29 (Standard Ebooks)](https://standardebooks.org/ebooks/charles-dickens/the-pickwick-papers/text/chapter-29) — the plot: Wardle's frame of the great-grandfathers' belief; the goblins naming Grub their prize; the descent through the earth to the cavern; the pictures and the kicks; his own conclusion about the world; the ten-year absence, the return and the rival explanations; the rheumatism moral
@@ -65,3 +120,11 @@ FringeIsland has not studied this tale; its successor, *A Christmas Carol*, is i
 - [Rip Van Winkle (Wikipedia)](https://en.wikipedia.org/wiki/Rip_Van_Winkle) — Irving's 1819 story: strange men at ninepins, their liquor, the long sleep and the return; its likely source in the German tale of Peter Klaus
 - [Goblins in Dickens's Pickwick Papers and Tolkien's The Hobbit, Dimitra Fimi (blog, from her 2012 Tolkien Society conference paper)](https://www.goodreads.com/author_blog_posts/23204374-goblins-in-dickens-s-pickwick-papers-and-tolkien-s-the-hobbit?tab=book) — the comparison of Dickens's and Tolkien's goblins: rough handling of captives and the "Ho, ho!" laugh; the tale known as the Carol's prototype
 - [The Story of the Goblins Who Stole a Sexton (Goodreads)](https://www.goodreads.com/book/show/6582734) — 3.40 from 836 ratings; reviewers on the parallels with Scrooge; one reviewer finding it harsh on a poor old man
+- [Review by Sara, Goodreads (16 August 2022)](https://www.goodreads.com/review/show/4923951344) — parallels with the Carol, Rip Van Winkle in mind, fascinating to see the early ideas (talk value)
+- [Review by Lori Keeton, Goodreads (18 August 2022)](https://www.goodreads.com/review/show/4928515360) — a predecessor of Scrooge that will never outdo the Carol (freshness, talk value)
+- [Review by Connie G, Goodreads (20 August 2022)](https://www.goodreads.com/review/show/4743707339) — entertaining, fun on Christmas Eve or Halloween (absorption, afterglow)
+- [Review by Bern, Goodreads (2 December 2023)](https://www.goodreads.com/review/show/6019318586) — more affecting inside the novel, moved by the Christmas passage around it (emotional depth)
+- [Review by Silvia Tamayo, Goodreads (24 December 2023, in Spanish)](https://www.goodreads.com/review/show/6075874532) — very like the Carol but without class consciousness (freshness, weight, talk value)
+- [Review by Bailee Parkes, Goodreads (6 December 2024)](https://www.goodreads.com/review/show/7062810150) — a cute precursor, no personal connection, no good rippling out, a postcard, well-built horror and atmosphere in the opening (freshness, suspense, character bond, emotional depth, weight, absorption, connectedness)
+- [Review by weemarie, Goodreads (25 December 2024)](https://www.goodreads.com/review/show/7116732790) — a cute short read for Christmas morning, enjoyed the Scrooge parallels (emotional depth, afterglow, talk value)
+- [Review by Shuggy L., Goodreads (4 December 2026)](https://www.goodreads.com/review/show/9155058356) — atmospheric, biased against an old man with a hard life (character bond, weight, absorption, talk value)

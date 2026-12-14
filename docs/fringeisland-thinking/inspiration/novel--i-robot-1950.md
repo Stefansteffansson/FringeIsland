@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "A collection of nine linked stories (1940-1950) with a frame written for the book; filed as a novel on the lead's ruling. Published by Gnome Press on 2 December 1950. Root of film--i-robot-2004 (I0153). Where the Laws first appear is told differently: Wikipedia and the Encyclopedia of Science Fiction's Laws of Robotics entry give Runaround (March 1942) as the first full statement, that entry gives the First Law alone to Liar! (May 1941), and the same encyclopedia's Asimov and Robots entries tie the Laws' introduction to Liar! and Reason (April 1941); Asimov credited John W. Campbell with them, and Campbell credited Asimov. The idea of machines that put humanity above single humans is in The Evitable Conflict (June 1950), later named the Zeroth Law in Robots and Empire (1985). The published film entry says the Laws 'first appeared' in Runaround; 'were first stated in full' would be more exact. Eando Binder's story I, Robot (1939), whose sympathetic robot Adam Link greatly influenced Asimov and gave the book its title over his objection, is recorded here as a model and not as a root, because the Laws are not Binder's. Goodreads score read on 2026-12-03 from the series page. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-03
+checked: 2026-12-13
 sources:
   - https://en.wikipedia.org/wiki/I,_Robot
   - https://en.wikipedia.org/wiki/Three_Laws_of_Robotics
@@ -28,6 +28,31 @@ sources:
   - https://sf-encyclopedia.com/entry/robots
   - https://news.osu.edu/want-responsible-robotics--start-with-responsible-humans/
   - https://www.goodreads.com/series/311238
+  - https://www.librarything.com/work/5196084/reviews
+  - https://www.librarything.com/work/5196084/reviews/74371233
+  - https://www.librarything.com/work/5196084/reviews/322713165
+  - https://www.librarything.com/work/5196084/reviews/289429704
+  - https://www.librarything.com/work/5196084/reviews/259426626
+  - https://www.librarything.com/work/5196084/reviews/236393592
+  - https://www.librarything.com/work/5196084/reviews/254440263
+confidence: medium
+experience:
+  freshness_today: {peak: 4, peak_at: "The Evitable Conflict, the Machines quietly running the world", whole: 3}
+  suspense: {peak: 3, peak_at: "Runaround, the robot circling on Mercury", whole: 2}
+  mystery: {peak: 4, peak_at: "Calvin working out that the Machines' errors were deliberate", whole: 3}
+  character_bond: {peak: 4, peak_at: "Susan Calvin's own reminiscences", whole: split, split_high: 4, share_high: "2 in 4", split_low: 2, share_low: "2 in 4", divides: "whether Susan Calvin carries the book or every character is only as deep as the puzzle needs", confidence: low}
+  emotional_depth: {peak: 4, peak_at: "Robbie, the girl and her robot nursemaid", whole: 2, confidence: low}
+  weight: {peak: 4, peak_at: "The Evitable Conflict, the Machines quietly running the world", whole: 3}
+  absorption: {peak: 4, peak_at: "Robbie, the opening story", whole: 3}
+  awe: {peak: 4, peak_at: "The Evitable Conflict, the Machines quietly running the world", whole: 3}
+  wish_fulfilment: {peak: 3, peak_at: "The Evitable Conflict, a world without war or want", whole: 2, confidence: low}
+  freedom: {mode: lived, peak: 3, peak_at: "Calvin accepting that the Machines now steer humanity", whole: 2, confidence: low}
+  competence: {mode: lived, peak: 4, peak_at: "Calvin finding the hidden robot in Little Lost Robot", whole: 3}
+  connectedness: {mode: lived, peak: 4, peak_at: "Robbie, the girl and her robot nursemaid", whole: 2, confidence: low}
+  afterglow: {peak: 4, peak_at: "The Evitable Conflict, the Machines quietly running the world", whole: 3}
+  talk_value: {peak: 5, peak_at: "The Evitable Conflict, the Machines quietly running the world", whole: 4}
+techniques: [question-to-audience]
+experience_rated: 2026-12-13
 ---
 
 ## The idea
@@ -56,6 +81,37 @@ Kind robots came before Asimov: the Encyclopedia of Science Fiction lists sympat
 
 **My suggestion:** Leave the frame of manufactured robots and their makers, and take two strands, both as counter-images. The first is Herbie's kind lie in "Liar!", a sharp way to state why the Whisp tells the truth even when it hurts. The second is the Machines' secret guardianship in "The Evitable Conflict", useful for stating why the Whisp has no preferred answer and as a private check on anything written about the Gimbal's AI. Asimov's habit of stress-testing a short code of conduct can also serve the authors when they write the Whisp's rules. Take these from the book itself, not the 2004 film, which keeps the Laws but turns the secret guardian into an uprising. The caveats are rights and recognisability: the Three Laws and the positronic brain are Asimov's and among the best-known ideas in science fiction, so their wording and names should never appear. The book sits beside `film--i-robot-2004`, its loose adaptation, `novel--foundation-1951`, Asimov's other great work on a hidden plan for humanity, `tv--person-of-interest-2011` and `film--2001-a-space-odyssey-1968`. Neither the book nor the Laws appear in the research reports or the discovery file.
 
+## Experience
+
+**Confidence: medium.** The present-day evidence is the six reviews dated 2023 to 2026 among the seven reader reviews on the book's LibraryThing review page (Dorritt, edited February 2026 and written in the light of today's AI; Luisjohnstone; Castlelass; rkosarko; KeithChaffee; raschneid; a 2012 review is not counted). Only responses to the book are counted, not to the 2004 film. Goodreads was returning empty pages and web search was out of budget, so no critic retrospective was reached, and every voice comes from one site.
+
+**Wear.** Historical originality 5, freshness today 3: a gap of two steps, because the puzzle-story form and the 1940s office world of cigarettes and paper sums now read as old-fashioned, while readers find the question of rules for thinking machines newly urgent.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 4 | The Evitable Conflict, the Machines quietly running the world | 3 | rkosarko finds its lessons could hardly be more timely now that language models have arrived (LibraryThing, 2024), and Dorritt finds in it the questions today's AI watchdogs raise (LibraryThing, 2026). Castlelass notes the workplace smoking and paper calculations (LibraryThing, 2025); KeithChaffee finds the simple puzzle structure old-fashioned (LibraryThing, 2025). |
+| Suspense | 3 | Runaround, the robot circling on Mercury | 2 | KeithChaffee describes a formula: a robot misbehaves and the heroes must find out why (LibraryThing, 2025); Castlelass notes some repetition from stories written apart (LibraryThing, 2025). Luisjohnstone finds the plots painful (LibraryThing, 2026). |
+| Mystery | 4 | Calvin working out that the Machines' errors were deliberate | 3 | raschneid calls them genre-inventing mystery tales (LibraryThing, 2023); KeithChaffee finds the puzzles still clever enough (LibraryThing, 2025). Luisjohnstone finds many puzzles turn on unexplained robot quirks rather than the Laws (LibraryThing, 2026). |
+| Character bond | 4 | Susan Calvin's own reminiscences | split: 4 (2 in 4) / 2 (2 in 4) (low confidence) | Castlelass counts Susan Calvin among the highlights of the book (LibraryThing, 2025), and raschneid values Calvin and its moments of genuine humanity (LibraryThing, 2023). KeithChaffee finds no character with more personality than the plot needs (LibraryThing, 2025), and Luisjohnstone finds them one-dimensional and quarrelsome (LibraryThing, 2026). |
+| Emotional depth | 4 | Robbie, the girl and her robot nursemaid | 2 (low confidence) | raschneid finds touching moments (LibraryThing, 2023); Dorritt reads Robbie's bond with the child as close to today's worries about attachment to chatbots (LibraryThing, 2026). Others speak of puzzles, not feeling. |
+| Weight | 4 | The Evitable Conflict, the Machines quietly running the world | 3 | Dorritt finds the last stories the most subversive: a world freed from war and want by Machines that lie to it, at a cost no one can check (LibraryThing, 2026); raschneid finds sneaky, disturbing social commentary under the fun (LibraryThing, 2023). |
+| Absorption | 4 | Robbie, the opening story | 3 | rkosarko calls it a good, entertaining read (LibraryThing, 2024), Castlelass enjoyed it very much (LibraryThing, 2025) and raschneid found it fun (LibraryThing, 2023). Luisjohnstone found it unrelentingly boring (LibraryThing, 2026), and KeithChaffee finds the frame paper-thin (LibraryThing, 2025). |
+| Awe | 4 | The Evitable Conflict, the Machines quietly running the world | 3 | Dorritt went back to it for its foresight about AI and calls its points revelations (LibraryThing, 2026); raschneid calls the robot perhaps the most fertile icon of the century (LibraryThing, 2023). |
+| Wish fulfilment | 3 | The Evitable Conflict, a world without war or want | 2 (low confidence) | Castlelass contrasts the robots' care for people with humanity's warring history (LibraryThing, 2025); Dorritt sets the end of war and want against the cost (LibraryThing, 2026). |
+| Freedom (lived) | 3 | Calvin accepting that the Machines now steer humanity | 2 (low confidence) | Dorritt reads the end as humanity handing over all decisions to machines it cannot check (LibraryThing, 2026); no reader speaks of a character's own freedom. |
+| Competence (lived) | 4 | Calvin finding the hidden robot in Little Lost Robot | 3 | Castlelass admires Calvin's intellect (LibraryThing, 2025), and KeithChaffee follows heroes who must find out why each robot misbehaves (LibraryThing, 2025). Luisjohnstone finds Powell and Donovan know little of their craft (LibraryThing, 2026). |
+| Connectedness (lived) | 4 | Robbie, the girl and her robot nursemaid | 2 (low confidence) | Dorritt dwells on the child bound so closely to her robot that she loses other pleasures (LibraryThing, 2026); KeithChaffee notes that Robbie turns on people struggling to accept a robot in their lives (LibraryThing, 2025). The rest of the book has no lasting bonds that readers mention. |
+| Afterglow | 4 | The Evitable Conflict, the Machines quietly running the world | 3 | rkosarko notes it is still quoted today (LibraryThing, 2024); Dorritt came back to it because of the AI headlines (LibraryThing, 2026); raschneid went straight on to The Caves of Steel (LibraryThing, 2023). Luisjohnstone advises reading the Three Laws and skipping the book (LibraryThing, 2026). |
+| Talk value | 5 | The Evitable Conflict, the Machines quietly running the world | 4 | Dorritt's review is a long essay setting each story against current AI debates (LibraryThing, 2026); rkosarko ties it to language models (LibraryThing, 2024); raschneid sees the robot as a way to say anything about capitalism, ethics or free will (LibraryThing, 2023); KeithChaffee raises Calvin's portrayal and Asimov's own conduct towards women (LibraryThing, 2025). |
+
+**Splits.** Character bond: of the six present-day reviews on the LibraryThing page (all dated reviews shown there, not filtered by rating), four speak to the characters: two find Susan Calvin a highlight and two find every character flat. The sample is small, so the line carries low confidence.
+
+**Anchors.** Talk value 4 sits with Up, below Severance: readers now bring the book into the AI debate, but that is talk about its ideas more than about the stories. Freshness 3 sits with Avatar: the form is dated, the question is not. Absorption 3 sits with Narnia: an entertaining read for most, a chore for one.
+
+**Techniques.**
+
+- `question-to-audience` — The last story leaves open whether a world steered by kindly Machines is to be welcomed, and readers take the question up themselves (Castlelass, Dorritt), which drives talk value and afterglow.
+
 ## Sources
 
 - [I, Robot (Wikipedia)](https://en.wikipedia.org/wiki/I,_Robot) — the frame, contents and publication, Binder's title and influence, early reviews by Conklin and Miller, legacy and homages
@@ -68,3 +124,10 @@ Kind robots came before Asimov: the Encyclopedia of Science Fiction lists sympat
 - [Robots (Encyclopedia of Science Fiction)](https://sf-encyclopedia.com/entry/robots) — earlier sympathetic robots in the pulps, including Helen O'Loy, and the Laws emerging in Reason and Liar!
 - [Want Responsible Robotics? Start With Responsible Humans (Ohio State News, 2009)](https://news.osu.edu/want-responsible-robotics--start-with-responsible-humans/) — the Laws' influence on engineers and the Woods and Murphy replacement laws
 - [Robot series (Goodreads)](https://www.goodreads.com/series/311238) — reader rating and count
+- [I, Robot reviews, LibraryThing](https://www.librarything.com/work/5196084/reviews) — the seven reader reviews shown, read 2026-12-13; six dated 2023 to 2026 counted
+- [Dorritt's review, LibraryThing, edited February 3, 2026](https://www.librarything.com/work/5196084/reviews/74371233) — read again for today's AI debate; Robbie and chatbots; the Machines that lie, at what cost
+- [Luisjohnstone's review, LibraryThing, September 4, 2026](https://www.librarything.com/work/5196084/reviews/322713165) — boring; flat, quarrelsome characters; puzzles not about the Laws; read the Laws and skip the book
+- [Castlelass's review, LibraryThing, June 30, 2025](https://www.librarything.com/work/5196084/reviews/289429704) — Susan Calvin a highlight; dated office world; some repetition; enjoyed it very much
+- [rkosarko's review, LibraryThing, August 29, 2024](https://www.librarything.com/work/5196084/reviews/259426626) — still quoted; a good, entertaining read; timely in the age of language models
+- [KeithChaffee's review, LibraryThing, January 28, 2025](https://www.librarything.com/work/5196084/reviews/236393592) — paper-thin frame; a formula of robot puzzles; Robbie and Runaround the highlights; thin characters; Calvin's portrayal
+- [raschneid's review, LibraryThing, December 19, 2023](https://www.librarything.com/work/5196084/reviews/254440263) — genre-inventing mystery tales; disturbing social commentary; Susan Calvin and touching moments

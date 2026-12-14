@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "A novella, filed as a story (the Library has no novella kind). First a shorter story in New Worlds, April 1969 (Encyclopedia of Science Fiction; Wikipedia), expanded to novella length the same year in The Beast That Shouted Love at the Heart of the World (Wikipedia). Won the Nebula Award for Best Novella (1969) and was nominated for the 1970 Hugo. Later stories in the same world: Eggsucker (1977) and Run, Spot, Run (1980), gathered with a 1977 teleplay in Blood's a Rover (2018). The root of I0166 (the 1975 film). Not in the research reports or the discovery file."
 analysed: 2026-12-08
-checked: 2026-12-08
+checked: 2026-12-14
 sources:
   - https://en.wikipedia.org/wiki/A_Boy_and_His_Dog
   - https://www.encyclopedia.com/arts/culture-magazines/boy-and-his-dog
@@ -27,6 +27,26 @@ sources:
   - https://locusmag.com/2018/06/paul-di-filippo-reviews-harlan-ellisons-bloods-a-rover
   - https://en.wikipedia.org/wiki/The_Penultimate_Truth
   - https://en.wikipedia.org/wiki/A_Boy_and_His_Dog_(1975_film)
+  - https://www.goodreads.com/book/show/30462666
+  - https://www.goodreads.com/author_blog_posts/24526336-on-rereading-the-best-of-the-nebulas-edited-by-ben-bova-part-two
+confidence: medium
+experience:
+  freshness_today: {peak: 3, peak_at: "Vic's last words on why he chose Blood", whole: 2}
+  suspense: {peak: 3, peak_at: "Vic and Quilla June climbing back to find Blood starving", whole: 2}
+  mystery: {peak: 3, peak_at: "Vic learning what the town below wants him for", whole: 2, basis: reading, confidence: low}
+  character_bond: {peak: 3, peak_at: "Vic and Blood's bickering on the surface", whole: 2}
+  emotional_depth: {peak: 5, peak_at: "Vic killing Quilla June to feed Blood", whole: 4}
+  weight: {peak: 4, peak_at: "Vic killing Quilla June to feed Blood", whole: 4}
+  absorption: {peak: 3, peak_at: "Vic and Blood scavenging the ruined surface", whole: 2}
+  awe: {peak: 2, peak_at: "the buried Topeka, a copy of a small town before the world wars", whole: 1, basis: reading, confidence: low}
+  wish_fulfilment: {peak: 2, peak_at: "Vic and Blood roaming the surface on their own terms", whole: 1}
+  freedom: {mode: lived, peak: 4, peak_at: "Vic's escape from the town below", whole: 3, basis: reading, confidence: low}
+  competence: {mode: lived, peak: 3, peak_at: "Vic and Blood fighting off a roverpak", whole: 2, basis: reading, confidence: low}
+  connectedness: {mode: lived, peak: 4, peak_at: "Vic choosing Blood over Quilla June", whole: 4}
+  afterglow: {peak: 4, peak_at: "Vic's last words on why he chose Blood", whole: 4}
+  talk_value: {peak: 5, peak_at: "Vic killing Quilla June to feed Blood", whole: 4}
+techniques: [mutual-need]
+experience_rated: 2026-12-14
 ---
 
 ## The idea
@@ -54,6 +74,35 @@ Its parts had forerunners: Philip K. Dick had already put a deceived population 
 
 **My suggestion:** Take nothing of the frame, and at most one strand: the novella's Downunder, a Topeka kept as a mock-innocent copy of a safer past, run by a council that lures an outsider down only to use him (Wikipedia), as a picture of how Mara's old rules can feel like safety from inside. As with the film, that strand is better drawn from works where it stands alone, such as the sealed silos and vaults already in the Library. None of it is a backdrop truth; the reversed partnership and the frozen worlds belong only to the work. The caveat is plain: the story's hero sets out to rape and ends by killing the woman, and its treatment of women is widely criticised; the setting is also a named real country after a nuclear war, which FringeIsland's fiction never names.
 
+## Experience
+
+**Confidence: medium.** The block rates the novella, not the 1975 film, and it rates readers' responses to the story; it says nothing about the people the story depicts. Present-day evidence is the Goodreads page for the Open Road edition (ID 30462666), whose default, popular-first list shows 30 of 244 reviews; I read all 30 and counted the twelve first posted in 2021 or later that speak to the story: Mikaela (2021), Degenerate Chemist (2021), Sergiu (2021), Charles van Buren (2021, a reread), Jane Dukes (2022), one more reader in 2022 (counted, not named or quoted), Corinne (2023), Samuel (2023), Matthew (2023), Shauny (2024), Kenton (2024) and Zanny (2024); Jaclyn Finger's two-word review (2023) is not counted. Allen McLean's review shows 2020 and is left out; so is Hákon Gunnarsson's, whose shown date (2019) and permalink number disagree. I added one present-day critic: John Walters, rereading the Best of the Nebulas anthology on his Goodreads author blog (2024). Readers respond most to the story's treatment of women, and I counted reviews only for the dimensions they speak to. Because the list is popular-first, I give wholes, never split shares; the list leans negative: seven of the twelve counted readers dislike the story, one is torn, three read it warmly or closely, and one only sums it up. Mystery, awe, freedom and competence are readings. Worlds Without End and StoryGraph refused the connection.
+
+**Wear.** Historical originality 3, freshness today 2 (whole): a one-step gap; what shocked in 1969 now reads to several readers as dated or juvenile, with many imitators since.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 3 | Vic's last words on why he chose Blood | 2 | John Walters, rereading, finds it "somewhat dated" after many imitators in print and games (2024-02-21); Degenerate Chemist finds nothing shocking in it now and asks whether it was subversive then (2021-09-29); Matthew hears its slang as late-1960s edge (2023-11-25); Shauny alone finds the world vivid and fascinating (2024-03-19) |
+| Suspense | 3 | Vic and Quilla June climbing back to find Blood starving | 2 | Degenerate Chemist finds the ending predictable given the story's slant (2021-09-29); Sergiu found it not interesting and was glad it was short (2021-11-06); Shauny found it utterly compelling (2024-03-19) |
+| Mystery | 3 | Vic learning what the town below wants him for | 2 (low confidence) | Reading, no present-day source: the only hidden thing is why the buried town lured Vic down, and the story tells it plainly once he is there |
+| Character bond | 3 | Vic and Blood's bickering on the surface | 2 | Charles van Buren likes none of the characters, the dog included (2021-12-09); Samuel stopped at 40 per cent over one of the most unlikable heroes they had met (2023-03-17); Degenerate Chemist sees an amoral man-child (2021-09-29); Shauny finds the young man and his dog very funny together (2024-03-19) |
+| Emotional depth | 5 | Vic killing Quilla June to feed Blood | 4 | Three readers who speak to feeling are shaken or moved: Corinne finds it psychotic and harrowing (2023-05-10); a reader in 2022 found it painful to read; Shauny finds the ending surprisingly beautiful (2024-03-19). Two are left cold: Degenerate Chemist found the shocks more exhausting than anything (2021-09-29), and Sergiu was only glad it was short (2021-11-06) |
+| Weight | 4 | Vic killing Quilla June to feed Blood | 4 | Zanny reads both worlds as treating sex as a scarce commodity used by selfish people, and the buried town as privilege (2024-05-10); Corinne finds it says women are worth nothing (2023-05-10); against them, Degenerate Chemist finds the shock built into the ending more exhausting than horrifying (2021-09-29), and Matthew finds the satire rushed and threadbare (2023-11-25) |
+| Absorption | 3 | Vic and Blood scavenging the ruined surface | 2 | Sergiu did not enjoy it and found it interesting only in its setting (2021-11-06); Samuel gave up at 40 per cent (2023-03-17); Matthew calls it sloppy and lazy (2023-11-25); Shauny was gripped (2024-03-19); John Walters still finds it succinct and powerful (2024-02-21) |
+| Awe | 2 | the buried Topeka, a copy of a small town before the world wars | 1 (low confidence) | Reading, no present-day source: the story is bleak and close to the ground, and nothing in it opens onto anything larger; the buried town is satire, not wonder |
+| Wish fulfilment | 2 | Vic and Blood roaming the surface on their own terms | 1 | Corinne sees the story dressed up as a pornographic fantasy, and rejects it (2023-05-10); Charles van Buren says it needs a hero to rise above the squalor (2021-12-09) |
+| Freedom (lived) | 4 | Vic's escape from the town below | 3 (low confidence) | Reading, no present-day source: Vic roams the surface at will and breaks out of the town that would use him, but hunger and the gangs fence him in |
+| Competence (lived) | 3 | Vic and Blood fighting off a roverpak | 2 (low confidence) | Reading, no present-day source: Vic can fight and survive, but Blood does his thinking, and he grows no further in the story |
+| Connectedness (lived) | 4 | Vic choosing Blood over Quilla June | 4 | Kenton reads it as the boy's love for his dog, friendship set against romance (2024-04-15); Zanny sees Vic without human ties, with Blood the one constant in his life (2024-05-10); Shauny enjoys the pair's partnership (2024-03-19); Degenerate Chemist sees the love for the dog as the intended message, buried under the rest (2021-09-29) |
+| Afterglow | 4 | Vic's last words on why he chose Blood | 4 | John Walters has carried it since the early seventies and still prefers it to the film (2024-02-21); Charles van Buren came back to it after decades, liking it no better (2021-12-09); Shauny now wants the film, prequel and sequel (2024-03-19); against them, Sergiu was glad it was short (2021-11-06) and Samuel gave up at 40 per cent (2023-03-17) |
+| Talk value | 5 | Vic killing Quilla June to feed Blood | 4 | Zanny argues against readers who see only misogynist brutality (2024-05-10); Degenerate Chemist asks whether it was subversive in its day (2021-09-29); Matthew reads it as a writer's self-set challenge that failed (2023-11-25); Jane Dukes sums it up as a jab at society (2022-03-30) |
+
+**Anchors.** Freshness today: set at Elite's 2, below Avatar's 3; readers now find it dated or familiar. Emotional depth: set at Up's 4, below After Life's 5; of five readers who speak to feeling, three are shaken or moved (Corinne and the 2022 reader by its brutality, Shauny by the ending) and two are left cold (Degenerate Chemist, Sergiu), so most lie at 4, whether they hate the story or love it. Weight: set at Up's 4, above Avatar's 3; four counted readers speak to it, two high (Zanny, Corinne, who spell out what the story's choices cost) and two low (Degenerate Chemist, Matthew, who find the shock and the satire hollow), none at 3; with exact halves either step is defensible, and the whole goes to 4 because the high readers speak to the consequences themselves and the low ones to how they are delivered, never to a 3 between the camps. Connectedness: set at Up's 4, above Narnia's 3; with Kenton added, three of four readers who speak to the bond (Kenton, Zanny, Shauny) feel the boy's tie to the dog as the story's centre, and only Degenerate Chemist finds it buried. Afterglow: set at Elite's 4, below Up's 5; of five counted readers who speak to it, three sit high (John Walters, who has kept it for fifty years; Charles van Buren, who came back to it after decades though still disliking it; Shauny, who wants more of the world) and two low (Sergiu, Samuel), none at 3, so most lie at 4. Talk value: set at Up's 4, below Severance's 5; readers argue over its treatment of women and its satire.
+
+**Techniques.**
+
+- `mutual-need` — Vic feeds Blood and Blood finds Vic food, women and safety, and at the end Vic chooses the starving dog over the girl; Zanny (2024) sees Blood as the one constant in Vic's life, and the bond drives the connectedness and weight of the ending.
+
 ## Sources
 
 - [A Boy and His Dog, Wikipedia](https://en.wikipedia.org/wiki/A_Boy_and_His_Dog) — publication in New Worlds and the expanded novella of 1969, the later stories and Blood's a Rover, Vic and Blood's bargain, the Topeka downunder and its council, the growing sterility, the escape and Quilla June's plea to leave Blood, the Nebula win and Hugo nomination
@@ -65,3 +114,5 @@ Its parts had forerunners: Philip K. Dick had already put a deceived population 
 - [Paul Di Filippo Reviews Blood's a Rover, Locus](https://locusmag.com/2018/06/paul-di-filippo-reviews-harlan-ellisons-bloods-a-rover) — the novella called a classic; the later stories and teleplay around it
 - [The Penultimate Truth, Wikipedia](https://en.wikipedia.org/wiki/The_Penultimate_Truth) — Dick's 1964 novel of people kept in underground shelters, drawn from "The Defenders" (1953)
 - [A Boy and His Dog (1975 film), Wikipedia](https://en.wikipedia.org/wiki/A_Boy_and_His_Dog_(1975_film)) — George Miller's and a Fallout developer's debts to the film
+- [A Boy and His Dog, Goodreads (Open Road edition)](https://www.goodreads.com/book/show/30462666) — the default, popular-first list of 30 reviews read in full; present-day reviews cited by name and first-posted date: Mikaela (2021-02-02), Degenerate Chemist (2021-09-29), Sergiu (2021-11-06), Charles van Buren (2021-12-09), Jane Dukes (2022-03-30), Corinne (2023-05-10), Samuel (2023-03-17), Matthew (2023-11-25), Shauny, shown as Shauny Free Palestine (2024-03-19), Kenton (2024-04-15), Zanny (2024-05-10); one more 2022 review counted but not named
+- [On Rereading The Best of the Nebulas, Part Two, John Walters's Goodreads author blog](https://www.goodreads.com/author_blog_posts/24526336-on-rereading-the-best-of-the-nebulas-edited-by-ben-bova-part-two) — a 2024 reread: the novella now somewhat dated after many imitators, first read in the early seventies, preferred to the film

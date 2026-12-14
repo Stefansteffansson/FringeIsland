@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "Root of idea--dialogical-self. Set out in Problemy tvorchestva Dostoevskogo (Problems of Dostoevsky's Creative Art, Leningrad, 1929), revised and enlarged in 1963 as Problemy poetiki Dostoevskogo (Problems of Dostoevsky's Poetics); the 1963 version is the one best known in the West. English translations: R. William Rotsel, 1973; Caryl Emerson, 1984. The queue hook is right. One point to add: Bakhtin's voices belong to different people in a novel, and it was Hermans who later moved them inside one self. No root: the word is a metaphor from music, and Dostoevsky's novels are the subject, not a source of the theory. Not in the research reports."
 analysed: 2026-12-03
-checked: 2026-12-03
+checked: 2026-12-13
 sources:
   - https://en.wikipedia.org/wiki/Polyphony_(literature)
   - https://en.wikipedia.org/wiki/Problems_of_Dostoevsky%27s_Poetics
@@ -26,6 +26,27 @@ sources:
   - https://www.bu.edu/partisanreview/books/PR1985V52N4/HTML/files/assets/basic-html/page140.html
   - https://en.wikipedia.org/wiki/Mikhail_Bakhtin
   - https://en.wikipedia.org/wiki/Dialogical_self
+  - https://www.goodreads.com/en/book/show/18816
+  - https://reference-global.com/article/10.2478/bsmr-2021-0009
+confidence: low
+experience:
+  freshness_today: {peak: 4, peak_at: "chapter 1, the polyphonic novel set out", whole: 3}
+  suspense: {peak: 1, peak_at: "none; an argument without a plot", whole: 1, basis: reading, confidence: low}
+  mystery: {peak: 2, peak_at: "whether Dostoevsky really gives up the last word", whole: 1, basis: reading, confidence: low}
+  character_bond: {peak: 3, peak_at: "the reading of the Underground Man's voice in chapter 5", whole: 2}
+  emotional_depth: {peak: 3, peak_at: "meeting Dostoevsky's own words again in the book's quotations", whole: 2, confidence: low}
+  weight: {peak: 2, peak_at: "the hero on the threshold of a final decision", whole: 1, basis: reading, confidence: low}
+  absorption: {peak: 3, peak_at: "chapters 1 to 3", whole: 2}
+  awe: {peak: 4, peak_at: "truth arising only between voices", whole: 3}
+  wish_fulfilment: {peak: 2, peak_at: "a world in which no one is summed up from outside", whole: 1, basis: reading, confidence: low}
+  freedom: {mode: lived, peak: 3, peak_at: "the hero's inner freedom from the author, in chapter 2", whole: 2, confidence: low}
+  competence: {mode: lived, peak: 3, peak_at: "the polyphonic novel as a way to read any fiction", whole: 2}
+  connectedness: {mode: lived, peak: 3, peak_at: "a self that exists only in dialogue with others", whole: 2, basis: reading, confidence: low}
+  afterglow: {peak: 4, peak_at: "the idea of polyphony itself", whole: 3}
+  talk_value: {peak: 4, peak_at: "the claim that the author gives up the last word", whole: 3}
+techniques: [method-taken-outside]
+experience_rated: 2026-12-13
+experienced_through: "Mikhail Bakhtin's book Problems of Dostoevsky's Poetics (1963; English translation by Caryl Emerson, 1984)"
 ---
 
 ## The idea
@@ -56,6 +77,41 @@ The claim met its main objection at once: reviewing the book in 1929, Anatoly Lu
 
 **My suggestion:** Take the author's stance and leave the endless argument. The stance is this: to be present in someone's story as a voice that answers and tells the truth, and never as the judge who closes the case. It suits the Whisp, and it suits whoever writes FringeIsland's stories, as a test to put to any scene: is this figure a person speaking, or the writer's lesson in costume? Take it from Bakhtin's own book, in Emerson's translation. For the step from a novel of many people to one self of several voices, use the dialogical self entry, which borrowed that step from here; this entry adds what that one leaves out, namely the position of the author and the rule that no one is summed up from outside. Do not take the claim that the voices must stay unmerged for ever, since the canon ends in wholeness, and do not take the equal standing of all voices. Caveats: this is literary theory, not psychology, and its use for inner voices is a later borrowing; critics from 1929 on have said it overstates Dostoevsky's novelty and understates his control; the words "polyphony", "dialogic" and "unfinalizable" are Bakhtin's and should stay beneath the universe's own language. Bakhtin was a real person who suffered arrest and exile; that is background, not story material.
 
+## Experience
+
+**Confidence: low.** The idea is met through Bakhtin's own book, an academic study. Its Goodreads page (1,221 ratings, 90 reviews, read 2026-12-13) holds about ten reviews from 2021 to 2026, several in Italian, Romanian, Estonian, Finnish and Persian; a 2021 game-studies paper shows the idea still carried into new fields. No recent essays or discussion threads could be read: Reddit, LibraryThing and one magazine refused the fetch. Several lines are readings of the book.
+
+**Wear.** Historical originality 4, freshness today 3: a narrow gap; polyphony is now standard vocabulary in criticism, yet readers meeting the first chapters in 2026 still find the theory new.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 4 | chapter 1, the polyphonic novel set out | 3 | A Finnish reader calls the first three chapters excellent theory that feels new, with the polyphonic novel clearly argued (Goodreads, Susu Liski, December 2026); a 2021 paper takes the idea into game studies to read a hero split into many voices (Vella and Cielecka, Baltic Screen Media Review, 2021). |
+| Suspense | 1 | none; an argument without a plot | 1 (reading, low confidence) | Reading, no present-day source: the book builds a case chapter by chapter, and there is no outcome a reader waits for. |
+| Mystery | 2 | whether Dostoevsky really gives up the last word | 1 (reading, low confidence) | Reading, no present-day source: the thesis is stated at the start and then shown; the only open question is whether it holds, which is a matter of argument, not a hidden truth. |
+| Character bond | 3 | the reading of the Underground Man's voice in chapter 5 | 2 | Readers bond more with Bakhtin's devotion than with any figure: one calls him a critic who plainly loves Dostoevsky (Goodreads, Stephen S, August 2024), another jokes about 400 pages of admiration (Goodreads, Emely Wong, October 2023), and an Italian reader values how he shows Dostoevsky's "living men" (Goodreads, Leonardo Di Giorgio, January 2022). |
+| Emotional depth | 3 | meeting Dostoevsky's own words again in the book's quotations | 2 (low confidence) | An Estonian reader describes repeated moments of recognition, seeing how much of Dostoevsky they had taken into their own thinking (Goodreads, Triinu Lume, December 2025). Others respond to the argument, not with feeling. |
+| Weight | 2 | the hero on the threshold of a final decision | 1 (reading, low confidence) | Reading, no present-day source: the stakes Bakhtin describes belong to Dostoevsky's characters and are analysed, not lived through. |
+| Absorption | 3 | chapters 1 to 3 | 2 | Readers find it hard going: a 2026 reviewer calls it a puzzle to get through, tiring in its exhaustive system (Goodreads, Ignacio Gasca, July 2026); a Finnish reader finds the clarity lost when the later chapters on carnival wander (Goodreads, Susu Liski, December 2026); an Italian reader calls it complex and pedantic (Goodreads, Leonardo Di Giorgio, January 2022). |
+| Awe | 4 | truth arising only between voices | 3 | A reader says you will never read Dickens or Austen the same way again (Goodreads, Stephen S, August 2024); a Romanian reader calls it a fundamental landmark in reading Dostoevsky (Goodreads, Valeriu Gherghel, February 2021); the Estonian reader says it shows Dostoevsky's genius as an innovator (Goodreads, Triinu Lume, December 2025). |
+| Wish fulfilment | 2 | a world in which no one is summed up from outside | 1 (reading, low confidence) | Reading, no present-day source: the book describes a way of writing, not a life the reader can live through anyone. |
+| Freedom (lived) | 3 | the hero's inner freedom from the author, in chapter 2 | 2 (low confidence) | A 2026 reader singles out Bakhtin's picture of characters with their own voices on a plane equal to the author's, free and independent of him (Goodreads, Ignacio Gasca, July 2026); the freedom is described, not followed through a life. |
+| Competence (lived) | 3 | the polyphonic novel as a way to read any fiction | 2 | Readers come away with a tool: one says it changes how you read any novel (Goodreads, Stephen S, August 2024); a 2021 paper uses it as a lens on a video game (Vella and Cielecka, 2021). |
+| Connectedness (lived) | 3 | a self that exists only in dialogue with others | 2 (reading, low confidence) | Reading, no present-day source: Bakhtin's person exists only in answering others, but the book argues this rather than showing a bond a reader shares. |
+| Afterglow | 4 | the idea of polyphony itself | 3 | The Estonian reader enjoyed rereading Dostoevsky's thoughts through it (Goodreads, Triinu Lume, December 2025); a reader says it changes every later reading (Goodreads, Stephen S, August 2024); a 2021 paper still builds on it (Vella and Cielecka, 2021). |
+| Talk value | 4 | the claim that the author gives up the last word | 3 | The thesis still draws dissent: a 2023 reader says Bakhtin forces his categories on Dostoevsky, who does give his own beliefs (Goodreads, Illiterate, September 2023); the Estonian reader objects to its attacks on other scholars (Goodreads, Triinu Lume, December 2025); scholars carry it into new media (Vella and Cielecka, 2021). |
+
+**Anchors.**
+- Freshness today: set at Avatar (3), below Journey (4); new-feeling to some 2026 readers, but standard vocabulary in the field.
+- Character bond: set at Avatar (2); the bond readers report is with the critic's devotion, not with a figure seen from within.
+- Absorption: set at Klara (2), below Narnia (3); readers describe effort, with the first chapters the clearest.
+- Awe: set at Up (3), below Ico (4); readers say it changes how they read, which is a rethinking short of wonder.
+- Competence (lived): set at Up (2); the gain is a reader's method, not a hero's growth.
+- Afterglow: set at Narnia (3), below Elite (4); kept and reread by some, but within a small readership.
+- Talk value: set at Narnia (3), below Up (4); debated by scholars and some readers, not in wide public talk.
+
+**Techniques.**
+- `method-taken-outside` — readers take polyphony away as a way of reading other novels and even games (Goodreads, Stephen S, August 2024; Vella and Cielecka, 2021), which drives competence and afterglow.
+
 ## Sources
 
 - [Polyphony (literature) — Wikipedia](https://en.wikipedia.org/wiki/Polyphony_(literature)) — the claim, the musical metaphor, monologic against polyphonic authorship, truth arising between minds, the author as one speaker who does not know the outcome, Emerson's summary
@@ -66,3 +122,5 @@ The claim met its main objection at once: reviewing the book in 1929, Anatoly Lu
 - [Review of Problems of Dostoevsky's Poetics — Partisan Review, vol. 52 no. 4, 1985, p. 454](https://www.bu.edu/partisanreview/books/PR1985V52N4/HTML/files/assets/basic-html/page140.html) — Fridlender's objection, the unease of Wellek and Frank
 - [Mikhail Bakhtin — Wikipedia](https://en.wikipedia.org/wiki/Mikhail_Bakhtin) — the arrest and exile, the rediscovery in the 1960s, the 1929 and 1963 editions
 - [Dialogical self — Wikipedia](https://en.wikipedia.org/wiki/Dialogical_self) — the polyphonic novel as a source for Hermans, Kempen and Van Loon
+- [Problems of Dostoevsky's Poetics — Goodreads](https://www.goodreads.com/en/book/show/18816) — 1,221 ratings and 90 reviews, read 2026-12-13; reviews by Valeriu Gherghel (February 2021, Romanian), Leonardo Di Giorgio (January 2022, Italian), Illiterate (September 2023), Emely Wong (October 2023), Stephen S (August 2024), Triinu Lume (December 2025, Estonian), Ignacio Gasca (July 2026) and Susu Liski (December 2026, Finnish); sampled all reviews on the first page, sorted by Goodreads' default, and kept those from 2021 on
+- [Daniel Vella and Magdalena Cielecka, "You Won't Even Know Who You Are Anymore": Bakhtinian Polyphony and the Challenge to the Ludic Subject in Disco Elysium — Baltic Screen Media Review, December 2021](https://reference-global.com/article/10.2478/bsmr-2021-0009) — polyphony applied to a game whose hero is split into conflicting voices

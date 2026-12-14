@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "Date checked: Janet's first papers on the subject are from 1886 and 1887; the year given is that of his thesis, L'Automatisme psychologique (1889), the main statement. Root of idea--hidden-observer: van der Hart and Horst say Hilgard's theory was directly inspired by Janet. The queue hook is right in outline; two points to add: Janet was not the first to use the concept (Moreau de Tours, 1845), and for him the split-off part keeps an awareness of its own. Earlier users of the term are precursors, not roots worth queuing. Real patients are involved; see the caveat. Not in the research reports."
 analysed: 2026-12-03
-checked: 2026-12-03
+checked: 2026-12-14
 sources:
   - https://www.onnovdhart.nl/articles/dissociationtheory.pdf
   - https://link.springer.com/article/10.1007/BF00974598
@@ -24,6 +24,29 @@ sources:
   - https://en.wikipedia.org/wiki/Pierre_Janet
   - https://en.wikipedia.org/wiki/Dissociation_(psychology)
   - https://cris.maastrichtuniversity.nl/en/publications/the-trauma-model-of-dissociation-inconvenient-truths-and-stubborn/
+  - https://www.goodreads.com/book/show/18693771
+  - https://magazine.theaca.net.au/collections/summer2022-2023/book-review-5dee
+  - https://www.motherjones.com/media/2024/12/trauma-body-keeps-the-score-van-der-kolk-psychology-therapy-ptsd/
+  - https://www.cambridge.org/core/journals/bjpsych-bulletin/article/evaluating-evidence-behind-popular-trauma-narratives-neurobiological-and-treatment-claims-in-the-body-keeps-the-score/5DE000F0254747495B1CAFF4051C3B75
+confidence: low
+experience:
+  freshness_today: {peak: 4, peak_at: "the claim that the body holds what the mind split off", whole: 2, confidence: low}
+  suspense: {peak: 3, peak_at: "the opening story of a veteran returning from war", whole: 2, basis: reading, confidence: low}
+  mystery: {peak: 3, peak_at: "the chapters on traumatic memory", whole: 2}
+  character_bond: {peak: 4, peak_at: "the patients' case stories", whole: 3, basis: reading, confidence: low}
+  emotional_depth: {peak: 5, peak_at: "the claim that the body holds what the mind split off", whole: 4}
+  weight: {peak: 5, peak_at: "the chapters on traumatic memory", whole: 4}
+  absorption: {peak: 3, peak_at: "the patients' case stories", whole: 2, basis: reading, confidence: low}
+  awe: {peak: 4, peak_at: "the claim that the body holds what the mind split off", whole: 3}
+  wish_fulfilment: {peak: 4, peak_at: "the chapters on healing", whole: 3, confidence: low}
+  freedom: {mode: lived, peak: 3, peak_at: "patients choosing their own way back in the chapters on healing", whole: 2, basis: reading, confidence: low}
+  competence: {mode: lived, peak: 4, peak_at: "the chapters on traumatic memory", whole: 3}
+  connectedness: {mode: lived, peak: 5, peak_at: "the claim that the body holds what the mind split off", whole: 4}
+  afterglow: {peak: 5, peak_at: "the claim that the body holds what the mind split off", whole: 4}
+  talk_value: {peak: 5, peak_at: "the claim that the body keeps the score of trauma", whole: 5}
+techniques: []
+experience_rated: 2026-12-14
+experienced_through: "Bessel van der Kolk's bestselling book The Body Keeps the Score (2014), mainly about his own work, in which Janet's dissociation is one strand: trauma split off from awareness and held in the body; it is how most readers meet the idea today"
 ---
 
 ## The idea
@@ -54,6 +77,43 @@ Janet did not invent the concept: Onno van der Hart and Rutger Horst trace it to
 
 **My suggestion:** Take two strands and leave the clinical frame, which is why the relevance is 3 and not 4. The first is the picture of a fixed idea: something experience wrote in that keeps running by itself until it is seen. The second is the direction of the cure: the part is joined back to the person and not cut out, so the knowledge is kept. Both can serve as background for how the team thinks about Mara and the transfer, and as period colour for the older mythology. Take them from Janet, through van der Hart and Horst's summary, and not from later popular writing on trauma. Keep the theory out of anything a FIM reads. The canon's substrate is Kegan's Immunity to Change, "informed by, never equal to", and Janet's theory should not stand beside it as science. Caveats: the science is contested, as the uniqueness paragraph shows, and the central role of trauma is disputed. The cases are real people: women treated in a French hospital in the 1880s, known only by the first names Janet gave them, studied under hypnosis by the standards of that time. They deserve respect, and their stories should not be retold or reused as fiction. Dissociation is also a present-day clinical term for real distress; FringeIsland makes no health claim and must not use the word to describe a FIM. "Hysteria" is a diagnosis no longer in use. Janet is the root of the hidden observer entry (`idea--hidden-observer`). He does not appear in the research reports.
 
+## Experience
+
+**Confidence: low.** Rated through Bessel van der Kolk's The Body Keeps the Score (2014), not Janet's thesis of 1889, which almost no one reads now. The book is mainly about van der Kolk's own research and treatments; Janet's dissociation is one strand in it, the idea that trauma too great to take in splits off from awareness and is held in the body. A 2022–23 review confirms that the book presents Janet as the discoverer of dissociation (Elizabeth Aplin, Australian Counselling Association), and it is the most-read book on trauma of its time, with more than three million copies sold (Emi Nietfeld, Mother Jones, 2024). This replaces an earlier draft that rated the thesis as a reading (FIX by checker-6, 2026-12-13). Following the lead's ruling, only responses that speak to that idea, whether or not they name Janet, are counted: from the Goodreads reviews dated 2021 to 2026 that the page carries, Rachel (2021), Warren Fournier (2021), Dalia Nourelden (2024, Arabic), Lisa of Troy (2025) and Dream.M (2026, Persian), read in the original; and two present-day critics, Nietfeld (2024) and Michael Scheeringa (BJPsych Bulletin, 2025). Responses on the therapies, the author's manner, his portrayal of patients or the book's sales are context only and not counted; one review is left out because it attacks a real patient. A 2022 essay by Nick Haslam (The Conversation, via the University of Melbourne's copy) refused the fetch and is not used. Scheeringa (2025) found that the book's key claims, that trauma damages the brain and that body-based treatments work uniquely well, are not supported by current research; the block rates how readers meet the telling, not whether its science is right. Agency is read through the patients whose stories carry the idea, and through readers who find their own lives in it. The book tells real patients' trauma, and several reviewers write as survivors of their own; the block rates the telling, never the patients, the reviewers or what they suffered, and reviewers' own histories are left undescribed here.
+
+**Wear.** Historical originality 4, freshness today 2: a wide gap; the idea of trauma split off and held in the body, carried by this book, has become so common that readers now meet it as familiar.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 4 | the claim that the body holds what the mind split off | 2 (low confidence) | The responses that speak to newness point to the familiar: a journalist finds trauma now the default explanation for anything (Emi Nietfeld, Mother Jones, 2024); one reader argues trauma has become a word for everything (Dream.M, Goodreads, 2026, Persian); a psychiatrist warns readers not to expect secrets known only to a few (Warren Fournier, Goodreads, 2021). Two readers describe coming to understand their own lives (Rachel, Goodreads, 2021; Lisa of Troy, Goodreads, 2025), which speaks to understanding, not surprise. |
+| Suspense | 3 | the opening story of a veteran returning from war | 2 (reading, low confidence) | Reading, no present-day source: the case stories carry some pull, but the idea is set out as an argument with known conclusions. |
+| Mystery | 3 | the chapters on traumatic memory | 2 | Readers say the book explains rather than withholds: much makes more sense after it (Lisa of Troy, Goodreads, 2025); it showed one reader deeper levels of what they have lived through (Rachel, Goodreads, 2021). |
+| Character bond | 4 | the patients' case stories | 3 (reading, low confidence) | Reading, no present-day source: the idea reaches the reader through a few patients followed closely through memory loss and recovery, among many briefer cases. |
+| Emotional depth | 5 | the claim that the body holds what the mind split off | 4 | Readers are moved by the idea as it touches their own lives: it hit home hard and gave one reader hope (Rachel, Goodreads, 2021); passages resonated and were shared with loved ones (Lisa of Troy, Goodreads, 2025); one reader feels close to its account of trauma in the body and doubts other claims (Dream.M, Goodreads, 2026, Persian); a psychiatrist warns its accounts can re-traumatise (Warren Fournier, Goodreads, 2021). |
+| Weight | 5 | the chapters on traumatic memory | 4 | Readers feel the stakes: a psychiatrist explains how the mind cuts off traumatic memory and warns of harm to readers (Warren Fournier, Goodreads, 2021); one reader writes of trauma's effects on the body and nervous system as a lived matter (Dream.M, Goodreads, 2026, Persian); the idea, through a therapist, shaped one survivor's own treatment until the writer broke with it (Emi Nietfeld, Mother Jones, 2024). |
+| Absorption | 3 | the patients' case stories | 2 (reading, low confidence) | Reading, no present-day source: the idea is told in long chapters of neuroscience and research history between case stories, which hold attention better than the surveys. |
+| Awe | 4 | the claim that the body holds what the mind split off | 3 | Readers rethink their own lives rather than wonder at something vast: much makes more sense (Lisa of Troy, Goodreads, 2025); one learned how the body holds pain (Rachel, Goodreads, 2021); for one, trauma's mark on the body is no mere attractive hypothesis but lived fact (Dream.M, Goodreads, 2026, Persian). |
+| Wish fulfilment | 4 | the chapters on healing | 3 (low confidence) | One reader came away hopeful that the hold of the past can loosen (Rachel, Goodreads, 2021). |
+| Freedom (lived) | 3 | patients choosing their own way back in the chapters on healing | 2 (reading, low confidence) | Reading, no present-day source: the patients are mostly shown as held by what split off in them, and their choices come only in the healing chapters. |
+| Competence (lived) | 4 | the chapters on traumatic memory | 3 | Readers grow in understanding: one learned much about how the body holds the past (Rachel, Goodreads, 2021); for one, much about their own life now makes sense (Lisa of Troy, Goodreads, 2025); one finds the account can show that one's feelings have causes (Dalia Nourelden, Goodreads, 2024, Arabic). |
+| Connectedness (lived) | 5 | the claim that the body holds what the mind split off | 4 | Readers find themselves in it: "I feel seen, heard, understood, known" (Rachel, Goodreads, 2021); it can make a reader feel not alone (Dalia Nourelden, Goodreads, 2024, Arabic); one shared passages with loved ones (Lisa of Troy, Goodreads, 2025). |
+| Afterglow | 5 | the claim that the body holds what the mind split off | 4 | Readers stay with it: one marked it with many flags over a year (Rachel, Goodreads, 2021); one shared passages with family (Lisa of Troy, Goodreads, 2025); one came back years later and reread it to test its claims (Emi Nietfeld, Mother Jones, 2024). |
+| Talk value | 5 | the claim that the body keeps the score of trauma | 5 | Widely argued over: a critic disputes its claim that the flesh remembers harm the mind does not, and reports a psychology professor's online debunking of trauma stored in the hips (Emi Nietfeld, Mother Jones, 2024); a journal paper weighs its brain claims and why they persuade the public (Michael Scheeringa, BJPsych Bulletin, 2025); one reader argues point by point that trauma has become a word for everything and the past is not always to blame (Dream.M, Goodreads, 2026, Persian); a psychiatrist sets out his own account of how trauma cuts off memory (Warren Fournier, Goodreads, 2021). |
+
+**Splits.** None counted. The Goodreads list is popular-first, so no shares can be counted (brief, line 54). Readers divide over how the book portrays its patients, but that is outside the idea rated here.
+
+**Anchors.**
+- Freshness today: set at Elite (2), below Avatar (3); three responses find the idea familiar or everywhere, and the two readers who gained from it describe understanding, not surprise (team lead's ruling, 2026-12-14).
+- Emotional depth: set at Up (4), below After Life (5); readers are moved, one strongly, one with doubts.
+- Weight: set at Up (4), below 11/22/63 (5); real lives at stake and felt, though carried by an argument.
+- Awe: set at Up (3), below Ico (4); a rethinking of the reader's own life, not wonder.
+- Competence: set at Narnia (3), above Up (2); understanding grows, not skill.
+- Connectedness: set at Up (4); three readers feel less alone or share it.
+- Afterglow: set at Elite (4), below Up (5); readers keep and share it, and come back to test it.
+- Talk value: set at Severance (5); a decade of argument among readers, clinicians and critics.
+
+**Techniques.** None from the vocabulary fits a popular-science book built on case stories.
+
 ## Sources
 
 - [Onno van der Hart and Rutger Horst, "The Dissociation Theory of Pierre Janet", Journal of Traumatic Stress 2(4), 1989 (first author's own copy)](https://www.onnovdhart.nl/articles/dissociationtheory.pdf) — the theory and its nine concepts; the precursors Moreau de Tours, Taine and Richet; Janet's papers of 1886 and 1887; the patient whose hand wrote under another name; fixed ideas and the role of violent emotion; restoring the synthesis in therapy; Breuer and Freud in 1893; Hilgard's debt to Janet
@@ -62,3 +122,7 @@ Janet did not invent the concept: Onno van der Hart and Rutger Horst trace it to
 - [Pierre Janet (Wikipedia)](https://en.wikipedia.org/wiki/Pierre_Janet) — the claim that he coined "dissociation" and "subconscious"; William James's "The Hidden Self" (1890); Jung's study with him in 1902 and the link between the complex and the fixed idea
 - [Dissociation (psychology) (Wikipedia)](https://en.wikipedia.org/wiki/Dissociation_(psychology)) — Janet as author of the concept; the reading that he saw constitutional weakness, not defence; the fall in interest after 1900
 - [Lynn, Lilienfeld, Merckelbach and others, "The trauma model of dissociation: inconvenient truths and stubborn fictions" (Psychological Bulletin, 2014; abstract on Maastricht University's research pages)](https://cris.maastrichtuniversity.nl/en/publications/the-trauma-model-of-dissociation-inconvenient-truths-and-stubborn/) — the present-day dispute over whether trauma is the central cause of dissociation, and the 2012 review it answers
+- [The Body Keeps the Score — Goodreads](https://www.goodreads.com/book/show/18693771) — about 318,000 ratings; nine dated reviews from 2021 to 2026, of which five speak to the idea and are counted (Rachel, 2021; Warren Fournier, 2021; Dalia Nourelden, 2024, Arabic; Lisa of Troy, 2025; Dream.M, 2026, Persian); the other four speak to other matters or give only a rating; popular-first list
+- [Elizabeth Aplin, book review of The Body Keeps the Score, Australian Counselling Association magazine, summer 2022–23](https://magazine.theaca.net.au/collections/summer2022-2023/book-review-5dee) — the book's arc from Janet, named as discoverer of dissociation, to body therapies (context: confirms Janet's place in the telling)
+- [Emi Nietfeld, "What the most famous book about trauma gets wrong", Mother Jones (December 2024)](https://www.motherjones.com/media/2024/12/trauma-body-keeps-the-score-van-der-kolk-psychology-therapy-ptsd/) — sales; trauma as the default explanation of the post-Covid era; the book's claim that the flesh remembers; its effect on the writer's own therapy and the reread; a psychology professor's online debunking of trauma stored in the hips
+- [Michael S. Scheeringa, "Evaluating evidence behind popular trauma narratives", BJPsych Bulletin (November 2025)](https://www.cambridge.org/core/journals/bjpsych-bulletin/article/evaluating-evidence-behind-popular-trauma-narratives-neurobiological-and-treatment-claims-in-the-body-keeps-the-score/5DE000F0254747495B1CAFF4051C3B75) — 122 claims weighed; key claims on trauma-induced brain damage and body-based treatment found unsupported; why its narratives appeal

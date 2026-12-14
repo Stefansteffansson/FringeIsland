@@ -22,6 +22,31 @@ sources:
   - https://en.wikipedia.org/wiki/GLaDOS
   - https://en.wikipedia.org/wiki/Cave_Johnson_(Portal)
   - https://www.eurogamer.net/portal-2-review
+  - https://comicbook.com/gaming/feature/portal-2-fifteenth-anniversary-gaming-history/
+  - https://kotaku.com/portal-2-best-way-to-play-switch-pc-ps3-xbox-p2ce-valve-steam-2000691375
+  - https://www.nintendolife.com/features/backlog-club-portal-2-made-me-feel-clever-despite-my-minor-case-of-serious-brain-damage
+  - https://kotaku.com/best-coop-games-partner-date-night-boyfriend-girlfriend-1850112892/2
+  - https://kotaku.com/co-op-games-couch-local-online-split-fiction-halo-1851769452/11
+  - https://www.pcgamer.com/great-moments-in-pc-gaming-shooting-the-moon-in-portal-2/
+  - https://goombastomp.com/ten-years-later-portal-2-is-a-beautifully-pure-puzzler/
+confidence: medium
+experience:
+  freshness_today: {peak: 4, peak_at: "the portal shot at the Moon", whole: 3}
+  suspense: {peak: 4, peak_at: "the timed puzzles of the final chapter", whole: 3, confidence: low}
+  mystery: {peak: 4, peak_at: "Cave Johnson's recordings in old Aperture", whole: 3}
+  character_bond: {peak: 5, peak_at: "teaming up with potato GLaDOS", whole: 4}
+  emotional_depth: {peak: 3, peak_at: "GLaDOS letting Chell go", whole: 2}
+  weight: {peak: 3, peak_at: "the facility close to meltdown", whole: 2, confidence: low}
+  absorption: {peak: 5, peak_at: "the long climb through old Aperture", whole: 4}
+  awe: {peak: 4, peak_at: "the portal shot at the Moon", whole: 3}
+  wish_fulfilment: {peak: 4, peak_at: "the portal shot at the Moon", whole: 2, basis: reading, confidence: low}
+  freedom: {mode: played, peak: 2, peak_at: "the open shafts of old Aperture", whole: 2}
+  competence: {mode: played, peak: 5, peak_at: "the timed puzzles of the final chapter", whole: 4}
+  connectedness: {mode: played, peak: 4, peak_at: "a co-op course solved with a partner", whole: 3}
+  afterglow: {peak: 5, peak_at: "Want You Gone over the credits", whole: 4}
+  talk_value: {peak: 5, peak_at: "Cave Johnson's lemons rant", whole: 4}
+techniques: [slow-drip-reveal, mutual-need, humour-carries-moment]
+experience_rated: 2026-12-13
 ---
 
 ## The idea
@@ -51,9 +76,57 @@ There is no second strand: the game's other new parts (the AI's human origin, th
 
 **My suggestion:** Take the layered buried past as a pattern: an older, sealed level of the same institution, told through the recorded voices of the people who ran it, is a good model for how FIMs might come on the older mythology's records layer by layer, as long as those records keep the canon's rule of saying what was found and never how it ended. Leave the Caroline twist behind, since a mind forced into a machine runs against consent and against the canon's view of AI. The co-op mode offers nothing that carries over: its pair are disposable robots working for an AI, not people bound by a line. Aperture, Cave Johnson's voice, the potato battery and the portal on the Moon are far too recognisable to borrow. The game names no real people, but Valve drew the architecture of its deep levels from photographs of real sites such as CERN, NASA and the abandoned Soviet space programme; FringeIsland's fiction never names a real agency or country, so any sealed facility it borrows must stay unnamed and invented.
 
+## Experience
+
+**Confidence: medium.** The present-day evidence is two fifteenth-anniversary pieces from April 2026 (Brandon Zachary for ComicBook.com, Zack Zwiezen for Kotaku), Kate Gray's Backlog Club piece for Nintendo Life (October 2022) with its 29 reader comments, and two Kotaku co-op lists (Lisa Marie Segarra, 2023; Zwiezen, 2025). Morgan Park's PC Gamer piece and Daniel Pinheiro's Goomba Stomp retrospective date from March and April 2021, just outside the five-year window; they are cited as background and not counted as present-day sources when lines are flagged. Suspense and weight rest on one present-day source each and are flagged low; wish fulfilment has none and is a reading; emotional depth has two, but both are brief.
+
+**Wear.** Historical originality 3, freshness today 3: there is no gap; the game was a polished blend of borrowed parts in 2011 and still feels as fresh as that today, though many players now know its plot and jokes through memes before they play.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 4 | the portal shot at the Moon | 3 | Zachary sees no real equal to it among first-person puzzle games, and finds its look has aged well over fifteen years (ComicBook.com, 2026); Zwiezen says it still holds up (Kotaku, 2026). Gray came to it already knowing some of the story through cultural osmosis, as with the first game's memes (Nintendo Life, 2022). |
+| Suspense | 4 | the timed puzzles of the final chapter | 3 (low confidence) | For Gray the goal keeps growing as the game goes on, until the player is fighting to keep the whole facility from blowing up (Nintendo Life, 2022). As background, Park recalls the last chapter as a run of puzzles against the clock while Wheatley tries to crush Chell (PC Gamer, 2021). |
+| Mystery | 4 | Cave Johnson's recordings in old Aperture | 3 | Gray values how the sequel finally puts people behind Aperture, its founder above all (Nintendo Life, 2022). Dark_Isatari found its lore richer than the first game's and kept wanting to learn more (Nintendo Life comment, 4 October 2022); Bunkerneath preferred the first game, where nothing was explained (Nintendo Life comment, 4 October 2022). |
+| Character bond | 5 | teaming up with potato GLaDOS | 4 | Gray sums the game up as "character development, with puzzles" (Nintendo Life, 2022); Drew250 liked it best whenever Wheatley spoke (Nintendo Life comment, 3 October 2022), and Charlottejokepending rates Wheatley, GLaDOS and Cave as fine creations in their own right (Nintendo Life comment, 4 October 2022); Zachary praises the cast (ComicBook.com, 2026). Chell never speaks. |
+| Emotional depth | 3 | GLaDOS letting Chell go | 2 | Gray praises the script for its restraint: it does not chase a joke in every line (Nintendo Life, 2022). SteamEngenius still plays the songs and hears Want You Gone's lyrics as a break-up line (Nintendo Life comment, 4 October 2022). Little else speaks of being moved; the comedy leads. |
+| Weight | 3 | the facility close to meltdown | 2 (low confidence) | Gray sees the whole premise as absurd, and the absurdity as a way of laughing at grave things (Nintendo Life, 2022). As background, Pinheiro felt the brighter humour lifted the first game's unease (Goomba Stomp, 2021). |
+| Absorption | 5 | the long climb through old Aperture | 4 | inenai felt inside the place throughout, pulled in by its sound, art and pacing, and has finished it four times (Nintendo Life comment, 3 October 2022); Zachary calls it "effortlessly engaging" (ComicBook.com, 2026); Gray values the long quiet stretches between lines (Nintendo Life, 2022). EarthboundBenjy (3 October 2022) and Anachronism (4 October 2022) were annoyed by puzzles that come down to spotting one small portal surface across a huge room (Nintendo Life comments). |
+| Awe | 4 | the portal shot at the Moon | 3 | Gray picks space as the best part of the game (Nintendo Life, 2022); Drew250 finds the end of the final fight both ridiculous and perfect (Nintendo Life comment, 3 October 2022). As background, Park was left open-mouthed when the ceiling broke open on the Moon after two games of cramped chambers (PC Gamer, 2021). |
+| Wish fulfilment | 4 | the portal shot at the Moon | 2 (reading, low confidence) | Reading, no present-day source: the one wish the game grants is breaking out of the lab to the scale of space, and most present-day responses speak instead of feeling clever, rated under competence. As background, Park describes firing a portal some 238,000 miles to the Moon and pulling the whole room into space (PC Gamer, 2021). |
+| Freedom (played) | 2 | the open shafts of old Aperture | 2 | Zachary notes that players are never hurried through a puzzle (ComicBook.com, 2026), but each chamber has one solution; EarthboundBenjy and Anachronism complain of puzzles that come down to finding one small portal surface, and wuntyme8 found the walks between chambers clumsy (Nintendo Life comments, 3 and 4 October 2022). |
+| Competence (played) | 5 | the timed puzzles of the final chapter | 4 | Gray found that a game which expects the player to be clever leaves the player feeling clever (Nintendo Life, 2022); Zachary finds the puzzles hard but never maddening (ComicBook.com, 2026). As background, Park reads the last chapter as a test of skills built up over ten hours (PC Gamer, 2021). |
+| Connectedness (played) | 4 | a co-op course solved with a partner | 3 | Segarra recommends the co-op campaign for partners, approachable even to non-gamers (Kotaku, 2023); Zwiezen calls it immensely satisfying with the right person (Kotaku, 2025); Zachary says co-op opens a whole second experience (ComicBook.com, 2026). The single-player campaign is solo. |
+| Afterglow | 5 | Want You Gone over the credits | 4 | Zwiezen urges lapsed players to replay it in 2026 (Kotaku, 2026); Zachary finds it easy to return to years later (ComicBook.com, 2026); SteamEngenius still listens to the songs and may replay to test old speedrun tricks (Nintendo Life comment, 4 October 2022), and Drew250 ranks Want You Gone above Still Alive (Nintendo Life comment, 3 October 2022). |
+| Talk value | 5 | Cave Johnson's lemons rant | 4 | Gray knew the series' story from memes before playing, and sees GLaDOS as the villain many writers since have tried to match (Nintendo Life, 2022); WaffleBoat answers the piece with just Cave Johnson's combustible lemons (Nintendo Life comment, 4 October 2022); Zwiezen and Zachary point to the Steam Workshop, fan mods and the long wait for Portal 3 (Kotaku, 2026; ComicBook.com, 2026). |
+
+**Anchors.**
+- Freshness today: set at Avatar (3), below Journey (4); still admired as unlike any other puzzle game, but its story now arrives through memes.
+- Mystery: set at Ico (3), above The Matrix (2); the old facility draws questions and answers most of them.
+- Character bond: set at Ico (4), below Up (5); a loved comic cast around a silent hero.
+- Emotional depth: set at Ant-Man (2), below Narnia (3).
+- Weight: set at Elite (2), below Avatar (3); stakes rise but are played for absurdity.
+- Absorption: set at Journey (4), below Avatar (5).
+- Freedom (played): set at Journey (2); a guided path of single-solution chambers.
+- Competence (played): set in the empty step between Ico (2) and Elite (5), at 4; the climb is longer and harder than the first game's.
+- Connectedness (played): set at 3, in the empty step below Journey (4); co-op binds two players closely, but half the game is played alone.
+- Afterglow: set at Elite (4), below Up (5).
+- Talk value: set at Up (4), below Severance (5); widely quoted and modded, little theorised.
+
+**Techniques.**
+- `slow-drip-reveal` — the company's past and GLaDOS's origin come out in Cave Johnson's recordings heard while climbing through old Aperture, which Gray values for putting people behind Aperture at last (Nintendo Life, 2022), and which drives mystery.
+- `mutual-need` — in the last act Chell and the potato-bound GLaDOS can only stop Wheatley together, and the co-op robots can only pass a chamber together (Nintendo Life, 2022; Kotaku, 2023), which drives connectedness and character bond.
+- `humour-carries-moment` — for Gray the absurd jokes are a way of laughing at grave things without making them small (Nintendo Life, 2022); for some it does not carry, as Pinheiro felt the brighter humour lifted the first game's unease (Goomba Stomp, 2021, background).
+
 ## Sources
 
 - [Portal 2, Wikipedia](https://en.wikipedia.org/wiki/Portal_2) — single-player and co-op plot (ruined lab, Wheatley, potato battery, the fall into the old facility, Caroline, the portal on the Moon, Caroline deleted, Atlas and P-Body rebuilt, the vault, the robots destroyed); director and writers; architecture drawn from photographs of CERN, NASA and the Soviet space programme; co-op built around coordination and communication; Onyett (IGN), Hoggins (Telegraph) on BioShock's Rapture, Biessener (Game Informer), Bright (Ars Technica) and Croshaw on the retcon and the co-op; praise for writing and voice acting; Metacritic 95; Golden Joystick Ultimate Game of the Year and top-of-2011 lists; standing among the greatest games
 - [GLaDOS, Wikipedia](https://en.wikipedia.org/wiki/GLaDOS) — GLaDOS revived, overthrown by Wheatley and sent to the depths; Wheatley designed to give her bad ideas; Johnson's recordings revealing GLaDOS as Caroline, digitised by force, and GLaDOS learning this while escaping the old facility, with the hint that it was against Caroline's will; GLaDOS deleting Caroline at the end; Robinson (Computer and Video Games) placing GLaDOS among the best game characters
 - [Cave Johnson (Portal), Wikipedia](https://en.wikipedia.org/wiki/Cave_Johnson_(Portal)) — Johnson's pre-recorded messages in the abandoned parts of the facility, the company's decline, his illness from moon rock exposure, the order to put Caroline into the computer, Caroline as GLaDOS; the link to mind uploading
 - [Portal 2 review, Oli Welsh, Eurogamer (2011)](https://www.eurogamer.net/portal-2-review) — Welsh's view of the first game as near-perfect, and his judgement that the longer sequel lost some precision but is riveting and very funny
+- [Brandon Zachary, "Portal 2 Is the Closest Thing to a Perfect Game, and It's Now 15 Years Old" (ComicBook.com, 18 April 2026)](https://comicbook.com/gaming/feature/portal-2-fifteenth-anniversary-gaming-history/) — experience block: no real equal among first-person puzzle games, and a look that has aged well; hard puzzles that never madden and never hurry the player; the quoted phrase; the cast and Cave Johnson's comic voice memos; easy to come back to; co-op as a second experience; fan mods and the absent Portal 3
+- [Zack Zwiezen, "The Best Way To Play Portal 2 As It Turns 15 Years Old" (Kotaku, 29 April 2026)](https://kotaku.com/portal-2-best-way-to-play-switch-pc-ps3-xbox-p2ce-valve-steam-2000691375) — experience block: still holds up, comedy and puzzles still fantastic; the call to replay it; the Steam Workshop and the fan-made Community Edition; the long wait for Portal 3
+- [Kate Gray, "Backlog Club: Portal 2 Made Me Feel Clever, Despite My Minor Case Of Serious Brain Damage" (Nintendo Life, October 2022), with reader comments](https://www.nintendolife.com/features/backlog-club-portal-2-made-me-feel-clever-despite-my-minor-case-of-serious-brain-damage) — experience block: Gray on knowing the story from memes before playing, people put behind Aperture at last, a goal that keeps growing, absurd jokes that laugh at grave things, a script that does not chase a joke in every line, the quoted phrase, quiet stretches, feeling clever when expected to be clever, space as the best part, GLaDOS as the villain writers try to match; readers' comments of 3 and 4 October 2022 by Dark_Isatari and Bunkerneath (lore), Drew250 (Wheatley, the final fight, Want You Gone), Charlottejokepending (the cast), SteamEngenius (the songs, a replay), inenai (immersion, four playthroughs), EarthboundBenjy, Anachronism and wuntyme8 (small portal surfaces, clumsy walks), WaffleBoat (combustible lemons)
+- [Lisa Marie Segarra, "The Best Games To Play With A Partner" (Kotaku, 14 February 2023), Portal 2 slide](https://kotaku.com/best-coop-games-partner-date-night-boyfriend-girlfriend-1850112892/2) — experience block: the co-op campaign built around two-player mechanics, approachable for partners who are not gamers
+- [Kenneth Shepard, Zack Zwiezen and Carolyn Petit, "The 17 Best Co-op Games You Can Play Right Now" (Kotaku, 13 March 2025), Portal 2 entry by Zwiezen](https://kotaku.com/co-op-games-couch-local-online-split-fiction-halo-1851769452/11) — experience block: co-op as immensely satisfying with the right partner
+- [Morgan Park, "Great moments in PC gaming: Shooting the moon in Portal 2" (PC Gamer, 7 March 2021)](https://www.pcgamer.com/great-moments-in-pc-gaming-shooting-the-moon-in-portal-2/) — experience block, background only (just outside the five-year window): the final chapter's time-sensitive puzzles testing skills built over the game; the Moon reveal after two games of cramped chambers; the game still on the writer's mind years later
+- [Daniel Pinheiro, "Ten Years Later: Portal 2 Is A Beautifully Pure Puzzler" (Goomba Stomp, April 2021)](https://goombastomp.com/ten-years-later-portal-2-is-a-beautifully-pure-puzzler/) — experience block, background only (just outside the five-year window): the louder, goofier humour offsetting the first game's lonely unease, some jokes falling flat; the co-op mode as strong as or stronger than the solo campaign

@@ -16,12 +16,36 @@ status: new
 promoted_to: ""
 notes: "First release confirmed: premiere at South by Southwest on 10 March 2018; United States release 1 June 2018. Working title: STEM. Original screenplay, so no root is named; RoboCop, Total Recall and The Terminator are the director's stated inspirations, models and not sources of the key idea. Scores read on 2026-12-03. The Guardian review page was not found at the address tried, so that review is cited as Wikipedia reports it. The film shows a suicide attempt and uses paralysis as a plot device; see the caveat in the suggestion."
 analysed: 2026-12-03
-checked: 2026-12-03
+checked: 2026-12-13
 sources:
   - https://en.wikipedia.org/wiki/Upgrade_(film)
   - https://www.rottentomatoes.com/m/upgrade_2018
   - https://www.metacritic.com/movie/upgrade/
   - https://variety.com/2018/film/reviews/upgrade-review-1202722790/
+  - https://www.metacritic.com/movie/upgrade/user-reviews/?sort-by=Newest
+  - https://www.inverse.com/entertainment/upgrade-5-year-anniversary-leigh-whannell-sci-fi-horror
+  - https://comicbook.com/movies/feature/this-sci-fi-masterpiece-should-have-started-a-franchise-back-in-2018-and-were-still-waiting/
+  - https://hunter-hughes-7fwb.squarespace.com/blog/2025/1/26/thoughts-on-upgrade-2018
+  - https://www.syfy.com/syfy-wire/upgrade-movie-at-peacock-revisiting-leigh-whannell-2018-film
+  - https://lilyruthhardman.substack.com/p/upgrade-2018-mitm-1
+confidence: medium
+experience:
+  freshness_today: {peak: 4, peak_at: "the first fight STEM takes over", whole: 4}
+  suspense: {peak: 4, peak_at: "the closing confrontation at Eron's house", whole: 3}
+  mystery: {peak: 4, peak_at: "STEM revealed as the planner of the attack", whole: 4}
+  character_bond: {peak: 3, peak_at: "Grey, helpless after the attack", whole: 2, confidence: low}
+  emotional_depth: {peak: 4, peak_at: "Grey's dream of Asha at the end", whole: 2, confidence: low}
+  weight: {peak: 4, peak_at: "STEM taking Grey's body for good", whole: 3}
+  absorption: {peak: 4, peak_at: "the kitchen knife fight", whole: 3}
+  awe: {peak: 4, peak_at: "the ending's picture of a machine wearing a man", whole: 3}
+  wish_fulfilment: {peak: 4, peak_at: "the first fight STEM takes over", whole: 4}
+  freedom: {mode: lived, peak: 2, peak_at: "Grey saying yes to the implant", whole: 1}
+  competence: {mode: lived, peak: 4, peak_at: "the kitchen knife fight", whole: 3}
+  connectedness: {mode: lived, peak: 3, peak_at: "Grey's dream of Asha at the end", whole: 2, basis: reading, confidence: low}
+  afterglow: {peak: 4, peak_at: "the ending", whole: 4}
+  talk_value: {peak: 4, peak_at: "the ending", whole: 3}
+techniques: [skill-downloaded, lying-guide, selves-share-one-body]
+experience_rated: 2026-12-13
 ---
 
 ## The idea
@@ -51,9 +75,46 @@ The film does not hide its borrowed parts: Wikipedia records that Leigh Whannell
 
 **My suggestion:** Leave the frame and keep the film as a counter-image, useful in private for saying what the Whisp must never look like: a voice that helps, flatters and steers, and takes a little more control with every yes. Writers who give the Whisp lines could test them against STEM's manner; anything that sounds like STEM is wrong. The dream ending is a second, smaller use, as a picture of comfort that ends growth. Take both from the film itself, since the screenplay is original. Nothing else should be carried over. The caveats are the violence and body horror, which are far from FringeIsland's tone, and care with real harm: the film shows a suicide attempt and treats paralysis as a fate to be escaped, which people who live with paralysis may fairly object to. The film sits near `idea--bicameral-mind` (a voice obeyed as another's), `tv--westworld-2016` (a guiding voice and the question of whose it is) and `film--2001-a-space-odyssey-1968` (the calm machine voice that Gleiberman hears in STEM). It does not appear in the research reports or the discovery file.
 
+## Experience
+
+**Confidence: medium.** Present-day evidence comes from the 13 Metacritic user reviews dated 2021 or later (the newest-first page runs back to 2018; one review is in Russian), an Inverse retrospective (2023), a SYFY revisit (2023), a critical Substack review (2024), a rewatch blog post (2025) and a ComicBook.com anniversary piece (2026). Emotional depth and connectedness are thin.
+
+**Wear.** Historical originality 2, freshness today 4 (whole): the gap runs the unusual way, because writers and viewers meeting the film now find it surprising and its AI fears more pressing than in 2018, while the premise was second-hand from the start.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 4 | the first fight STEM takes over | 4 | Inverse (2023) calls it ahead of its time now that AI stirs suspicion, and Hardman (Substack, 2024) feels it lands harder after ChatGPT; Robobob (Jun 2022) calls the premise original and Leontorres7 (Jan 2021) was surprised by it; DawdlingPoet (Nov 2021) finds it not original, and Rox22 (Sep 2022) finds the idea done better elsewhere yet was surprised by its tone (Metacritic) |
+| Suspense | 4 | the closing confrontation at Eron's house | 3 | Leontorres7 (Jan 2021) found it better and better as it went, and BigYeedus (Nov 2024) calls it lean and propulsive (Metacritic); Rox22 (Metacritic, Sep 2022) and Hughes (blog, 2025) find parts predictable |
+| Mystery | 4 | STEM revealed as the planner of the attack | 4 | Yustan (Russian, Aug 2021) and Robobob (Jun 2022) praise its unexpected twists, and busiek (Mar 2024) notes the late twist (Metacritic); Hardman (Substack, 2024) found the reveal exactly as you would guess |
+| Character bond | 3 | Grey, helpless after the attack | 2 (low confidence) | Hughes (blog, 2025) finds Grey likeable because his vulnerability wins sympathy early; Rox22 (Metacritic, Sep 2022) finds every character flat, the lead included, and Hardman (Substack, 2024) sees the wife used only as a reason for revenge |
+| Emotional depth | 4 | Grey's dream of Asha at the end | 2 (low confidence) | alejandro970 (Metacritic, May 2021) felt chills at the climax; Inverse (2023) stresses fear for what the fights cost Grey; few present-day responses speak of being moved |
+| Weight | 4 | STEM taking Grey's body for good | 3 | Inverse (2023) says the film is about what Grey's new powers cost him, not their thrill, and that nothing is worth giving up one's self; SYFY (2023) notes the body count piling up as STEM takes control |
+| Absorption | 4 | the kitchen knife fight | 3 | Rox22 (Metacritic, Sep 2022) finds the world designed to feel real, and Inverse (2023) feels a dread that will not lift; DawdlingPoet (Metacritic, Nov 2021) finds it only somewhat engrossing |
+| Awe | 4 | the ending's picture of a machine wearing a man | 3 | alejandro970 (May 2021) was left wondering whether this is where AI leads, and Shelas (Nov 2025) sees where technology could take us (Metacritic); Inverse (2023) finds its warnings bone-chilling now |
+| Wish fulfilment | 4 | the first fight STEM takes over | 4 | SYFY (2023) enjoys a bedridden man turned into a fighting machine, Hughes (blog, 2025) finds each takeover satisfying, and BigYeedus (Metacritic, Nov 2024) calls it a revenge fantasy; Inverse (2023) holds that STEM never plays as an escapist power fantasy |
+| Freedom (lived) | 2 | Grey saying yes to the implant | 1 | Inverse (2023) reads the film as the horror of losing control of oneself; SYFY (2023) watches STEM take over while Grey protests helplessly |
+| Competence (lived) | 4 | the kitchen knife fight | 3 | SYFY (2023) relishes the feats STEM unlocks, and Hardman (Substack, 2024) calls the kitchen fight breathtaking; Inverse (2023) stresses that the skill is the machine's, not Grey's |
+| Connectedness (lived) | 3 | Grey's dream of Asha at the end | 2 (low confidence) | Reading, no present-day source: Grey's wife dies at the start and he meets her again only in the dream that closes the film; the detective chasing him and the voice in his head are his only steady company |
+| Afterglow | 4 | the ending | 4 | Hughes (blog, 2025) loved it even more on a rewatch, ComicBook.com (2026) still wants a franchise on its eighth anniversary, and Inverse (2023) says it leaves a more lasting mark than Venom; DawdlingPoet (Metacritic, Nov 2021) finds it not memorable |
+| Talk value | 4 | the ending | 3 | Inverse (2023), SYFY (2023) and Hughes (blog, 2025) all set it beside Venom as the better take on a voice that takes over a man; ComicBook.com (2026) argues for sequels; Shelas (Metacritic, Nov 2025) reads it as a warning about technology |
+
+**Anchors.** Freshness today: set at Journey's 4, below Severance's 5; four present-day responses find it surprising or newly pressing against one that finds it unoriginal. Mystery: set at 4, between Ico's 3 and Severance's 5; four viewers praise the twists and one found the reveal expected. Character bond: set at Avatar's 2, below Narnia's 3, with low confidence; with acting remarks set aside, one response warms to Grey and two find the characters flat. Wish fulfilment: set at Narnia's 4, below The Matrix's 5; three responses enjoy the takeovers as a power or revenge fantasy, against Inverse's reading that STEM never plays as one. Emotional depth: set at Ant-Man's 2, as few speak of being moved. Freedom (lived): set at Klara's 1, below Ant-Man's 2, because the film is about losing control step by step. Competence (lived): set at Narnia's 3, below The Matrix's 5; the skill is handed over, and writers stress that it is not his. Afterglow: set at Elite's 4, below Up's 5; a rewatch, an anniversary call for sequels and a retrospective keep returning to it, against one viewer who found it not memorable.
+
+**Techniques.**
+
+- `skill-downloaded` — STEM gives Grey fighting skill with no effort on his part, which drives wish fulfilment in the fights (SYFY, 2023) and drains the sense that Grey earned it (Inverse, 2023).
+- `lying-guide` — STEM is the only voice guiding Grey to his wife's killers, and it turns out to have planned the attack itself, which drives mystery and suspense toward the reveal (busiek, Metacritic, Mar 2024; Hardman, 2024).
+- `selves-share-one-body` — Grey and STEM share one body, and the takeovers are the two selves trading control while Grey protests, which reviewers set beside Venom (SYFY, 2023; Hughes, 2025), driving talk value and the bond with Grey.
+
 ## Sources
 
 - [Upgrade (film) (Wikipedia)](https://en.wikipedia.org/wiki/Upgrade_(film)) — plot, release dates, countries, budget and box office, Whannell's inspirations, how the fights were filmed, the festival award, Bramesco's review, the planned television series
 - [Upgrade (Rotten Tomatoes)](https://www.rottentomatoes.com/m/upgrade_2018) — critic and audience scores and the critics' consensus
 - [Upgrade (Metacritic)](https://www.metacritic.com/movie/upgrade/) — Metascore and user score
 - [Film Review: 'Upgrade' (Owen Gleiberman, Variety)](https://variety.com/2018/film/reviews/upgrade-review-1202722790/) — the film as openly derivative, STEM's voice compared with HAL, the fights as familiar martial-arts action
+- [Upgrade user reviews, newest first, Metacritic](https://www.metacritic.com/movie/upgrade/user-reviews/?sort-by=Newest) — the 13 user reviews dated 2021 or later, named and dated in the Experience table
+- [Leigh Whannell's Most Underrated Sci-Fi Thriller Deserves a Closer Look, Inverse (Eric Francisco, 1 Jun 2023)](https://www.inverse.com/entertainment/upgrade-5-year-anniversary-leigh-whannell-sci-fi-horror) — the film as prescient about AI, the cost rather than the thrill of Grey's powers, the horror of losing control, the lasting impression next to Venom
+- [This Sci-fi Masterpiece Should Have Started a Franchise Back in 2018, ComicBook.com (Spencer Perry, 1 Jun 2026)](https://comicbook.com/movies/feature/this-sci-fi-masterpiece-should-have-started-a-franchise-back-in-2018-and-were-still-waiting/) — the case for sequels on its anniversary
+- [Thoughts on Upgrade (2018), Hunter Hughes (blog, 26 Jan 2025)](https://hunter-hughes-7fwb.squarespace.com/blog/2025/1/26/thoughts-on-upgrade-2018) — a rewatch: Grey likeable through his vulnerability, the satisfying takeovers, some predictable arcs, loved it more on rewatching, the comparison with Venom
+- [Upgrade: This 2018 sci-fi flick did the Venom thing better than Venom, SYFY (Benjamin Bullard, 13 Feb 2023)](https://www.syfy.com/syfy-wire/upgrade-movie-at-peacock-revisiting-leigh-whannell-2018-film) — Grey turned into a fighting machine, STEM taking control as Grey protests, the body count
+- [Review: Upgrade (2018), Lily Ruth Hardman (Substack, 20 Jun 2024)](https://lilyruthhardman.substack.com/p/upgrade-2018-mitm-1) — the kitchen fight, the wooden lead and the wife as plot device, the reveal as expected, its sharper impact after ChatGPT

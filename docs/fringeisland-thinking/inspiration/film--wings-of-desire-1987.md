@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "Original title: Der Himmel über Berlin."
 analysed: 2026-12-02
-checked: 2026-12-03
+checked: 2026-12-13
 sources:
   - https://en.wikipedia.org/wiki/Wings_of_Desire
   - https://www.rogerebert.com/reviews/great-movie-wings-of-desire-1988
@@ -31,6 +31,30 @@ sources:
   - https://faroutmagazine.co.uk/wim-wenders-film-inspired-by-rainer-maria-rilke/
   - https://en.wikipedia.org/wiki/City_of_Angels_(film)
   - https://en.wikipedia.org/wiki/Faraway,_So_Close!
+  - https://letterboxd.com/film/wings-of-desire/
+  - https://letterboxd.com/film/wings-of-desire/reviews/by/added/
+  - https://letterboxd.com/film/wings-of-desire/reviews/by/activity/
+  - https://letterboxd.com/film/wings-of-desire/reviews/rated/2/by/added/
+  - https://www.flickeringmyth.com/wings-of-desire-35th-anniversary-review/
+  - https://time.com/collection/100-best-movies/6296059/wings-of-desire-1987
+confidence: medium
+experience:
+  freshness_today: {peak: 5, peak_at: "the opening drift through Berlin's overheard thoughts", whole: 4}
+  suspense: {peak: 3, peak_at: "whether Damiel will give up being an angel", whole: 2, basis: reading, confidence: low}
+  mystery: {peak: 3, peak_at: "Peter Falk sensing the unseen angel beside him", whole: 2, basis: reading, confidence: low}
+  character_bond: {peak: 4, peak_at: "Damiel's first hours as a man", whole: 3}
+  emotional_depth: {peak: 5, peak_at: "Damiel's first morning as a man, in colour", whole: 4}
+  weight: {peak: 4, peak_at: "the man on the roof whom the angel cannot stop", whole: 3, confidence: low}
+  absorption: {peak: 5, peak_at: "the first half hour among Berlin's people", whole: 4}
+  awe: {peak: 5, peak_at: "the angels watching from the Victory Column", whole: 4}
+  wish_fulfilment: {peak: 4, peak_at: "the Nick Cave concert where Marion waits", whole: 3}
+  freedom: {mode: lived, peak: 4, peak_at: "Damiel choosing to become mortal", whole: 2}
+  competence: {mode: lived, peak: 3, peak_at: "Damiel learning the names of colours", whole: 2, basis: reading, confidence: low}
+  connectedness: {mode: lived, peak: 4, peak_at: "Marion and Damiel meeting at the bar", whole: 3}
+  afterglow: {peak: 5, peak_at: "the closing dedication to the former angels", whole: 4}
+  talk_value: {peak: 4, peak_at: "Peter Falk revealed as a former angel", whole: 4}
+techniques: [outsider-eyes, immortal-chooses-mortality, colour-marks-the-world]
+experience_rated: 2026-12-13
 ---
 
 ## The idea
@@ -61,6 +85,43 @@ Angels on earth were already familiar in film, as in *Here Comes Mr. Jordan* (19
 
 **My suggestion:** Take several strands from the film itself. First, the look and feel of an unseen layer over a real city, as a reference for the near side; what appears on the near side, and for whom, is still open (Open W-06). Second, the angels' quality of attention, close and without judgement, as a tone for the Whisp's listening; the Whisp also speaks and tells hard truths, and it is the person's own voice. Third, the turn toward daily life as the thing worth wanting. Leave the overhearing of other people's thoughts: it pulls against privacy at the root. The frame needs real adaptation, because the film's listeners are outside beings and FringeIsland has none in that role. Caveats: the film is in copyright and its images are well known (angels in overcoats, a view without colour), so take the principles and not the pictures. Angels belong to living religious traditions; treat them with respect, and note that Wenders drew on Rilke's poetry and not on doctrine. One scene shows a suicide; that needs care and should not be borrowed. Rilke's angels (`idea--rilke-angels`, in the library as I0064) are a source for the film, not a root. The research reports and the discovery file do not mention the film or Wenders.
 
+## Experience
+
+**Confidence: medium.** Evidence is Letterboxd: about 55 dated reviews on the first six pages sorted by newest (September 2025 to 13 December 2026, many in other languages), 25 on the first two pages sorted by activity (2021 to 2025 used; older ones left out), and the newest pages of two-star and lowest-rated reviews, read to sample the negative side. Two present-day critics add to it: Chris Connor's 35th-anniversary review (Flickering Myth, 2022) and Stephanie Zacharek's entry in Time's 100 best films (2023). Suspense, mystery and competence draw almost no comment and rest on a reading.
+
+**Wear.** Historical originality 4, freshness today 4: almost no wear, because new viewers still meet the listening angels and the silver-to-colour turn as something they have not seen before.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 5 | the opening drift through Berlin's overheard thoughts | 4 | riajolie (Letterboxd, 11 December 2026) calls it one of the most interesting ways of telling a story they have seen; ˗ˏˋ suspirliam ˊˎ˗ (Letterboxd, 27 February 2024) finds it of another realm entirely. A minority find the monologues corny or repetitive (leonemj, Letterboxd, 7 December 2026; Catalina Sparkle, 5 December 2026). |
+| Suspense | 3 | whether Damiel will give up being an angel | 2 (reading, low confidence) | Reading, no present-day source: the film drifts among strangers for its first half and only late asks whether Damiel will cross over, with little doubt about the answer. |
+| Mystery | 3 | Peter Falk sensing the unseen angel beside him | 2 (reading, low confidence) | Reading, no present-day source: why Falk can feel the angels is held back until he says he was one, but little else is hidden. |
+| Character bond | 4 | Damiel's first hours as a man | 3 | gigi (Letterboxd, 12 December 2026) jokes that only they and Damiel know immortality is a curse; moomingS2 (Letterboxd, 13 December 2026, in Korean) envied Damiel's childlike purity. Flickering Myth (2022) credits Ganz and Sander with near-silent work that carries the film. Some find Marion thin, a monologuing trapeze girl (𝚮𝖆𝖗𝖑𝖊𝖖𝖚𝖎𝖓𝖆𝖉𝖊, Letterboxd, 12 December 2026). |
+| Emotional depth | 5 | Damiel's first morning as a man, in colour | 4 | leorichardson42 (Letterboxd, 11 December 2026) says it reached them on a hard day and moved them; Quinn712712 (Letterboxd, 12 December 2026) is full of love; Cory (Letterboxd, 25 June 2021) was hit hard; moomingS2 (13 December 2026) nearly cried. Flickering Myth (2022) calls its tone melancholic and deeply touching. |
+| Weight | 4 | the man on the roof whom the angel cannot stop | 3 (low confidence) | human (Letterboxd, 11 December 2026) dwells on angels who hear a man wanting to die and cannot hold his hand. Few other recent reviews speak to what is at stake. |
+| Absorption | 5 | the first half hour among Berlin's people | 4 | Held: moomingS2 (13 December 2026, in Korean) was immersed and did not doze; basedsigma111 (13 December 2026) finds the slow tale superb. Lulled: Seamus_Othot (12 December 2026) found it dull; TWhhh3 (18 September 2025) says the mystical rambling puts you to sleep. Between them, Reverpear (12 December 2026) finds the first half amazing and the rest a drag (all Letterboxd). |
+| Awe | 5 | the angels watching from the Victory Column | 4 | Bobby Wagner (Letterboxd, 16 January 2024) finds it hard not to believe in Something afterwards; ˗ˏˋ suspirliam ˊˎ˗ (27 February 2024) calls it ethereal. Zacharek (Time, 2023) praises its "muted-silver splendor"; Flickering Myth (2022) calls the shift from monochrome to colour stunning. |
+| Wish fulfilment | 4 | the Nick Cave concert where Marion waits | 3 | maria (Letterboxd, 24 March 2024) longs to be a fallen angel at a Nick Cave concert in the 80s; amaya (Letterboxd, 16 October 2021) would give anything for such a show; mary (Letterboxd, 27 January 2023) wishes to smoke and drink coffee with Peter Falk. |
+| Freedom (lived) | 4 | Damiel choosing to become mortal | 2 | Matt! (Letterboxd, 27 December 2022) opens on Damiel's words about being free and able to imagine anything; jude (Letterboxd, 12 December 2026) admires a longing strong enough to choose death in order to live; Kuzey (Letterboxd, 12 December 2026, in Turkish) reads it as a call to choose life rather than watch it. For most of the film the angels can only watch. |
+| Competence (lived) | 3 | Damiel learning the names of colours | 2 (reading, low confidence) | Reading, no present-day source: Damiel learns small human things, colours, coffee, his own blood, as a newcomer, but the film makes nothing of skill. |
+| Connectedness (lived) | 4 | Marion and Damiel meeting at the bar | 3 | Ben (Letterboxd, 12 December 2026) praises its picture of loneliness; basedsigma111 (13 December 2026) names the longing for human connection; Flickering Myth (2022) finds the bond and difference between the two angels the heart of the film. Some find the love story weaker or childish (alya, 12 December 2026, in Russian; moomingS2). |
+| Afterglow | 5 | the closing dedication to the former angels | 4 | davisafinley (Letterboxd, 11 December 2026) calls it unforgettable and adds it to an Advent list; Marcin Siekierka (Letterboxd, 12 December 2026, in Polish) will surely come back to it; Cheep (Letterboxd, 25 May 2022) says it reminds them why they love films; sarahoklm (13 December 2026, in Korean) reads new meaning into the dedication to directors as angels. |
+| Talk value | 4 | Peter Falk revealed as a former angel | 4 | About 212,000 Letterboxd ratings, with dozens of reviews a day in many languages, some written for film clubs (Yiğit Ali Çolakoğlu, 13 December 2026, in Turkish); viewers compare it with City of Angels (Dis_ast3r, 13 December 2026) and Good Omens (Louisa ✪, 26 November 2026), and joke about Falk (Patrick Willems, 8 September 2021; Colin, 12 December 2026). Time ranked it among the 100 best films of the past ten decades (2023). |
+
+**Anchors.**
+- Absorption: set at Journey (4), below Avatar (5). Not a split: of nine reviews in the unfiltered newest-first sample that speak to pace or attention, six were held (moomingS2, basedsigma111, leorichardson42, ashsarina, Quinn712712, riajolie), one praised the first half and tired later (Reverpear), and two found it dull or sleep-inducing (Seamus_Othot, TWhhh3), so the bored camp is 2 in 9, under a quarter. The two-star and lowest-rated pages (sutj, 2 December 2026; srabob, 10 December 2026, in Portuguese; Coolfray, 5 December 2026, in French) show that camp is steady, but they are a filtered sample and are not counted in the shares.
+- Freshness today: set at Journey (4), below Severance (5); still a new kind of film to most first-time viewers, but some find its poetry dated or pretentious.
+- Emotional depth: set at Up (4), below After Life (5); many are moved, a few to tears, but a share stay cool.
+- Awe: set at Ico (4), below Journey (5); awe is the most named response after being moved, yet it comes in passages.
+- Freedom (lived): whole set at Ant-Man (2), below Narnia (3); the one choice is the strongest in the film, but the angels can only watch for most of it.
+- Afterglow: set at Elite (4), below Up (5); viewers mean to return and carry it about, though evidence of actual rewatching is thinner.
+- Talk value: set at Up (4), below Severance (5); widely logged and joked about, little theorising.
+
+**Techniques.**
+- `outsider-eyes` — Damiel meets human life as a newcomer once he falls, learning colours, coffee and cold hands as the viewer sees them fresh, which drives the absorption of the last third.
+- `immortal-chooses-mortality` — Damiel gives up watching for ever to live, love and one day die as a man, which drives the emotional depth and wish fulfilment viewers name in the last third.
+- `colour-marks-the-world` — the angels' Berlin is silver monochrome and the human world breaks into colour when Damiel falls, a contrast Flickering Myth (2022) calls stunning, and which drives the film's awe.
+
 ## Sources
 
 - [Wings of Desire (Wikipedia)](https://en.wikipedia.org/wiki/Wings_of_Desire) — plot, the writers, the Rilke inspiration, Cannes Best Director 1987, standing among films of the 1980s
@@ -76,3 +137,9 @@ Angels on earth were already familiar in film, as in *Here Comes Mr. Jordan* (19
 - [Wings of Desire: the Wim Wenders film inspired by Rainer Maria Rilke (Far Out)](https://faroutmagazine.co.uk/wim-wenders-film-inspired-by-rainer-maria-rilke/) — Wenders's reading of Rilke
 - [City of Angels (Wikipedia)](https://en.wikipedia.org/wiki/City_of_Angels_(film)) — the 1998 remake
 - [Faraway, So Close! (Wikipedia)](https://en.wikipedia.org/wiki/Faraway,_So_Close!) — the 1993 sequel
+- [Wings of Desire (Letterboxd)](https://letterboxd.com/film/wings-of-desire/) — experience: about 212,000 ratings
+- [Wings of Desire, reviews by newest (Letterboxd)](https://letterboxd.com/film/wings-of-desire/reviews/by/added/) — experience: the first six pages, read 13 December 2026: TWhhh3 (18 September 2025); Seamus_Othot, Reverpear, gigi, jude, Ben, Kuzey, Marcin Siekierka, alya, 𝚮𝖆𝖗𝖑𝖊𝖖𝖚𝖎𝖓𝖆𝖉𝖊, Quinn712712 (12 December 2026); human, riajolie, leorichardson42, ashsarina, davisafinley (11 December 2026); moomingS2, basedsigma111, sarahoklm, Dis_ast3r, Yiğit Ali Çolakoğlu (13 December 2026)
+- [Wings of Desire, reviews by activity (Letterboxd)](https://letterboxd.com/film/wings-of-desire/reviews/by/activity/) — experience: Cory (25 June 2021), Patrick Willems (8 September 2021), amaya (16 October 2021), Matt! (27 December 2022), mary (27 January 2023), Bobby Wagner (16 January 2024), ˗ˏˋ suspirliam ˊˎ˗ (27 February 2024), maria (24 March 2024)
+- [Wings of Desire, two-star reviews by newest (Letterboxd)](https://letterboxd.com/film/wings-of-desire/reviews/rated/2/by/added/) — experience, the negative side: Louisa ✪ (26 November 2026), sutj (2 December 2026), Catalina Sparkle and Coolfray (5 December 2026), leonemj (7 December 2026), srabob (10 December 2026)
+- [Wings of Desire 35th anniversary review, Chris Connor (Flickering Myth, 2022)](https://www.flickeringmyth.com/wings-of-desire-35th-anniversary-review/) — experience: the near-silent leads, the monochrome-to-colour shift, the melancholic, touching tone
+- [Wings of Desire (1987), Stephanie Zacharek (Time, 100 Best Movies, 2023)](https://time.com/collection/100-best-movies/6296059/wings-of-desire-1987) — experience: the ranking; Berlin's "muted-silver splendor" (the phrase quoted)

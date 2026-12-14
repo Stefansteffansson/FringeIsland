@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "Guy Ritchie's film, released on 25 December 2009 in the United States and a day later in the United Kingdom. Root: the film is credited as based on Arthur Conan Doyle's Sherlock Holmes and Dr Watson, who first appeared in A Study in Scarlet (1887); that novel is named as the root for the character and is not in the library. The film adapts no single Doyle story. Its debunked-magic plot is, by Wikipedia's account, a nod to The Hound of the Baskervilles; a nod is not a documented source, so it is kept in the text and out of `roots`. Stefan listed the film under steampunk and retrofuturism; none of the reviews read uses that word, and the film's machinery is modest (a chemical device with a radio trigger). Rotten Tomatoes' own page showed 69% of 245 reviews when read; Wikipedia records 70% of 248. The Guardian and RogerEbert.com reviews could not be fetched. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-03
+checked: 2026-12-14
 sources:
   - https://en.wikipedia.org/wiki/Sherlock_Holmes_(2009_film)
   - https://www.rottentomatoes.com/m/sherlock_holmes_2009
@@ -26,6 +26,26 @@ sources:
   - https://en.wikipedia.org/wiki/Sherlock_Holmes
   - https://en.wikipedia.org/wiki/The_Hound_of_the_Baskervilles
   - https://sf-encyclopedia.com/entry/steampunk
+  - https://www.metacritic.com/movie/sherlock-holmes/user-reviews/?sort-by=Newest
+  - https://loudandclearreviews.com/sherlock-holmes-2009-review
+confidence: medium
+experience:
+  freshness_today: {peak: 4, peak_at: "the opening fight, planned in slow motion before it happens", whole: 3}
+  suspense: {peak: 3, peak_at: "the run-up to the gas machine under Parliament", whole: 3, confidence: low}
+  mystery: {peak: 4, peak_at: "Holmes's closing explanation of every trick", whole: 3}
+  character_bond: {peak: 4, peak_at: "Holmes and Watson sniping at each other in Baker Street", whole: 4}
+  emotional_depth: {peak: 2, peak_at: "Watson preparing to leave Baker Street for marriage", whole: 2, confidence: low}
+  weight: {peak: 2, peak_at: "the plot to gas Parliament", whole: 2, confidence: low}
+  absorption: {peak: 4, peak_at: "the opening raid on Blackwood's ritual in night-time London", whole: 3}
+  awe: {peak: 2, peak_at: "the half-built Tower Bridge at the climax", whole: 2, basis: reading, confidence: low}
+  wish_fulfilment: {peak: 4, peak_at: "the bare-knuckle boxing bout Holmes plans in his head", whole: 3}
+  freedom: {mode: lived, peak: 3, peak_at: "Holmes working the case on his own terms, outside Scotland Yard", whole: 3, basis: reading, confidence: low}
+  competence: {mode: lived, peak: 4, peak_at: "the slow-motion fight forecasts", whole: 3}
+  connectedness: {mode: lived, peak: 4, peak_at: "Watson coming back to the case despite his engagement", whole: 3, confidence: low}
+  afterglow: {peak: 3, peak_at: "the slow-motion fight forecasts", whole: 3}
+  talk_value: {peak: 3, peak_at: "the brawling, action-hero Holmes", whole: 3}
+techniques: [friction-as-intimacy, world-explained-in-one-scene, fight-foreseen-then-fought]
+experience_rated: 2026-12-14
 ---
 
 ## The idea
@@ -55,8 +75,41 @@ The film is credited as based on Arthur Conan Doyle's Holmes and Watson, who fir
 
 **My suggestion:** Take two strands and leave the frame. One is the method: a truth that nobody states and that is put together from small, physical traces, which is how FringeIsland's backdrop is meant to be found. The other is the closed order whose rituals hide a working device, as colour for the older mythology and for what the finder came upon. Take both from Doyle's stories, where the method began, and not from the film, which adds pace, fists and a likeable pairing. Leave the debunking, the villain and the fights. Caveats: Holmes is one of the most recognisable characters in fiction, so anything that looks like him will be read as him; the film is in copyright, and the standing of Doyle's stories should be checked before anything is borrowed from them; the film names a real city, parliament and empire and, by Wikipedia's account, models Blackwood partly on the later reputation of a real occultist, and FringeIsland's own fiction never names a real agency, country or war.
 
+## Experience
+
+**Confidence: medium.** The evidence is the newest-first Metacritic user reviews for this film, read on 2026-12-14: about seventeen dated 2021 to 2026, most of them a line or two long, three of them in Turkish, Italian and Portuguese, and two hidden behind spoiler tags and not counted. One machine-like review (famfacat) was skipped. Added to them is Elliott Cuff's review for Loud and Clear (March 2025). Letterboxd refused the fetch and Rotten Tomatoes' audience page loaded empty. Responses speak mostly to the pair, the fights and the fun; emotional depth, weight, awe and freedom are thin.
+
+**Wear.** Historical originality 2, freshness today 3: the gap runs the other way, since the plot was old in 2009 but the slow-motion fight forecasts still strike present-day viewers as lively.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 4 | the opening fight, planned in slow motion before it happens | 3 | Cuff (Loud and Clear, 2025) says the fight forecasts linger in the memory more than the period setting, but the mystery work breaks no new ground; liamexe (Metacritic, 2022) found those fights captivating; H1pPo (Metacritic, 2021) found it predictable. |
+| Suspense | 3 | the run-up to the gas machine under Parliament | 3 (low confidence) | SamuGale99 (Metacritic, 2023, in Italian) says the film flows and makes you want to learn the whole plot behind the ending; Cuff calls the case gripping; H1pPo found it predictable. |
+| Mystery | 4 | Holmes's closing explanation of every trick | 3 | Cuff describes a web of mysteries and seeming resurrection; 52Reviews (Metacritic, 2026) finds the plot overcomplicated; enoquemaciel (Metacritic, 2022, in Portuguese) is tired of lines that explain what the screen already shows. |
+| Character bond | 4 | Holmes and Watson sniping at each other in Baker Street | 4 | 52Reviews calls the pair's banter the heart of the film; Cuff says their camaraderie can "easily and instantaneously be bought into"; CoreGamer1408 (Metacritic, 2023) sees Watson as Holmes's equal; BleedingJester (2025) and SeyeerGame (2021) single out Downey's Holmes. |
+| Emotional depth | 2 | Watson preparing to leave Baker Street for marriage | 2 (low confidence) | Present-day reviews call it a romp and good entertainment (52Reviews; Voodoo123, Metacritic, 2022); only thatsallfolks (Metacritic, 2024) says the film reaches viewers on an emotional level. |
+| Weight | 2 | the plot to gas Parliament | 2 (low confidence) | Cuff finds the world-threatening conspiracy an ambitious fit that doesn't always suit the characters; 52Reviews notes an uneven tone. |
+| Absorption | 4 | the opening raid on Blackwood's ritual in night-time London | 3 | thatsallfolks (Metacritic, 2024) never felt cut off from the period setting; Miyod (Metacritic, 2025) praises the atmosphere; Cuff praises a living Victorian London; against that, 52Reviews finds the tone uneven. |
+| Awe | 2 | the half-built Tower Bridge at the climax | 2 (low confidence) | Reading, no present-day source: the film sets out to debunk every wonder it shows, and reviewers praise the period craft rather than any sense of something larger. |
+| Wish fulfilment | 4 | the bare-knuckle boxing bout Holmes plans in his head | 3 | liamexe enjoyed seeing each fight worked out in the mind before it happens; Cuff describes Holmes taking an opponent apart with calculated precision. |
+| Freedom (lived) | 3 | Holmes working the case on his own terms, outside Scotland Yard | 3 (low confidence) | Reading, no present-day source: Holmes follows the case where he chooses and escapes custody, but the conspiracy sets the course of the plot. |
+| Competence (lived) | 4 | the slow-motion fight forecasts | 3 | liamexe and Cuff on the planned fights; 52Reviews on the manic, eccentric Holmes. Holmes is able from the start and does not grow, so the whole stays lower than the peak. |
+| Connectedness (lived) | 4 | Watson coming back to the case despite his engagement | 3 (low confidence) | Cuff sees a found-fraternal bond that grounds the film; CoreGamer1408 sees a dynamic duo of equals. |
+| Afterglow | 3 | the slow-motion fight forecasts | 3 | 52Reviews says it improves on a second viewing years later; MzK (Metacritic, 2026, in Turkish) has seen it several times and now finds it only average; seanmovies (Metacritic, 2026) prefers the sequel; Cuff says the fight mechanics stay in the memory. |
+| Talk value | 3 | the brawling, action-hero Holmes | 3 | Faithfulness to Doyle is what reviewers argue over: Chaj (Metacritic, 2023), who has read the books, says it does the character justice, while 52Reviews had hoped for a more cerebral, faithful film; Cuff says its standing among adaptations can be debated. |
+
+**Anchors.** Absorption set at Narnia (3) and not Journey (4): reviewers enjoy the setting and pace, but as entertainment, and none says they lost the room. Character bond set at Ico (4): the pair is the reason most present-day reviewers give for liking the film. Competence set at Narnia (3): the skill is vivid, but nothing is learned.
+
+**Techniques.**
+
+- `friction-as-intimacy` — Holmes and Watson bicker over the dog, the flat and Watson's engagement, and reviewers name that sniping as the heart of the film; it drives character bond.
+- `world-explained-in-one-scene` — Holmes explains every one of Blackwood's wonders in one closing scene; it pays off the mystery and ends it, and some viewers find the explaining laboured.
+- `fight-foreseen-then-fought` — in the opening raid and the boxing bout, Holmes's narrated slow-motion plan plays out at full speed exactly as foreseen; reviewers name these fights as what they remember, and they drive competence and wish fulfilment.
+
 ## Sources
 
+- [Sherlock Holmes User Reviews — Metacritic, newest first](https://www.metacritic.com/movie/sherlock-holmes/user-reviews/?sort-by=Newest) — present-day user reviews: 52Reviews (2026-12-01), MzK (2026-06-01, Turkish), seanmovies (2026-04-12), BleedingJester (2025-07-06), Miyod (2025-04-30), thatsallfolks (2024-06-10), SamuGale99 (2023-12-28, Italian), CoreGamer1408 (2023-08-01), Chaj (2023-02-01), liamexe (2022-09-25), Voodoo123 (2022-05-10), enoquemaciel (2022-02-07, Portuguese), H1pPo (2021-06-10), SeyeerGame (2021-06-09)
+- [Sherlock Holmes Review: An Elementary Adaptation — Loud and Clear](https://loudandclearreviews.com/sherlock-holmes-2009-review) — Elliott Cuff (2025) on the pair (the phrase quoted), the fight forecasts, London and the case
 - [Sherlock Holmes (2009 film) — Wikipedia](https://en.wikipedia.org/wiki/Sherlock_Holmes_(2009_film)) — the director, writers and credit to Conan Doyle; the plot; the release dates; Wigram on showing the fights; the nod to The Hound of the Baskervilles and the model for Blackwood; the Metacritic score, the box-office rank and the sequel
 - [Sherlock Holmes — Rotten Tomatoes](https://www.rottentomatoes.com/m/sherlock_holmes_2009) — the critics' and audience scores
 - [Sherlock Holmes Review — Empire](https://www.empireonline.com/movies/reviews/sherlock-holmes-review/) — William Thomas on the pairing (the phrase quoted) and the too-simple story

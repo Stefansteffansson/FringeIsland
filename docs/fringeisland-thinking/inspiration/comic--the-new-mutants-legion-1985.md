@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "The Legion arc of The New Mutants (vol. 1): #25 (March 1985, Legion named in Moira MacTaggert's notes), #26 (April, first full appearance), #27 'Into the Abyss' (May) and #28 'Soulwar' (June). The analysis rates the arc and the character, not the whole series. The Shadow King's possession of David, which the FX series uses, belongs to later comics (by the Muir Island Saga), not to this arc. No documented source for the key idea was found, so roots is empty; Sybil (1973) is a precedent, not a named source."
 analysed: 2026-12-13
-checked: 2026-12-13
+checked: 2026-12-14
 sources:
   - https://en.wikipedia.org/wiki/Legion_(Marvel_Comics)
   - https://uncannyxmen.net/node/12508
@@ -29,6 +29,26 @@ sources:
   - https://en.wikipedia.org/wiki/Legion_(TV_series)
   - https://en.wikipedia.org/wiki/Crazy_Jane
   - https://en.wikipedia.org/wiki/Dreamscape_(1984_film)
+  - https://comicbookroundup.com/comic-books/reviews/marvel-comics/new-mutants-(1983)/25
+  - https://www.librarything.com/work/8228585/reviews
+confidence: low
+experience:
+  freshness_today: {peak: 5, peak_at: "the mindscape city built from Paris and Beirut", whole: 4, basis: reading, confidence: low}
+  suspense: {peak: 4, peak_at: "the climb to the black dome in Soulwar", whole: 3, basis: reading, confidence: low}
+  mystery: {peak: 4, peak_at: "learning inside the dome that Karami has been mending David", whole: 3, basis: reading, confidence: low}
+  character_bond: {peak: 4, peak_at: "the tiny true David calling Xavier father", whole: 3, basis: reading, confidence: low}
+  emotional_depth: {peak: 4, peak_at: "the tiny true David calling Xavier father", whole: 3, basis: reading, confidence: low}
+  weight: {peak: 4, peak_at: "the victims left in comas with their minds gone", whole: 3, basis: reading, confidence: low}
+  absorption: {peak: 4, peak_at: "the crossing into David's psyche", whole: 3, basis: reading, confidence: low}
+  awe: {peak: 5, peak_at: "the mountain that grows taller each time the climbers look up", whole: 4, basis: reading, confidence: low}
+  wish_fulfilment: {peak: 2, peak_at: "the personalities each holding a power", whole: 2, basis: reading, confidence: low}
+  freedom: {mode: lived, peak: 3, peak_at: "Dani choosing to talk instead of kill", whole: 2, basis: reading, confidence: low}
+  competence: {mode: lived, peak: 3, peak_at: "Xavier and Dani finding the defences illusory", whole: 2, basis: reading, confidence: low}
+  connectedness: {mode: lived, peak: 4, peak_at: "Dani talking the rivals into rebuilding David together", whole: 3, basis: reading, confidence: low}
+  afterglow: {peak: 3, peak_at: "the rivals rebuilding David together", whole: 2, basis: reading, confidence: low}
+  talk_value: {peak: 3, peak_at: "the personalities each holding a power", whole: 2, basis: reading, confidence: low}
+techniques: [selves-share-one-body]
+experience_rated: 2026-12-14
 ---
 
 ## The idea
@@ -57,6 +77,44 @@ The premise came out of a vogue: Flora Rheta Schreiber's Sybil (1973) and its 19
 
 **My suggestion:** Take three strands from the comic itself, since they are Claremont and Sienkiewicz's own: inner history drawn as walkable, shifting ground; an adversary who is feared at first sight and understood on a second look; and defences that give way once they are tested. All three are already at home in Marath and the transfer, so the arc is best used as a visual and dramatic reference when designing those places, not as a new mechanic. Leave the frame: many separate persons in one head, a hostile mind absorbed from outside, and a rescue team that walks into someone else's psyche. Caveats: the arc draws on dissociative identity disorder, a real and still debated diagnosis, and mixes it with autism and schizophrenia, so nothing in FringeIsland should echo the idea that a person's alters or symptoms are powers or invaders; the Arab terrorist villain and the Beirut setting tie it to a real conflict and a harmful stereotype; and David Haller, Muir Island and the New Mutants are Marvel's and should not be recognisable. The research reports and the discovery file do not mention the comic.
 
+## Experience
+
+**Confidence: low.** Every line is a reading. What was tried: two web searches (2026-12-14) found no present-day critic piece; the nearest, Comic Book Herald's New Mutants omnibus review, is dated 19 December 2020, just outside the window, and Atomic Junk Shop's 2021 post is a repost of a 2011 essay. Goodreads' pages for the collected volumes (book/show/6373979 and 23827778) returned empty pages on 2026-12-13 and on a retry on 2026-12-14. LibraryThing's pages for New Mutants Classic vols. 3 and 4, the Demon Bear Saga Epic Collection and Omnibus vol. 1 hold three present-day reviews (2022 to 2025), none with text. Comic Book Roundup's pages for #25 to #28 hold five users from 2021 to 2024, scores only, except Mout's one line on #25 (May 08, 2023) preferring the Demon Bear saga before it; one remark is too little to rate a line from. The ratings rest on the plot as the record's sources tell it.
+
+**Wear.** Historical originality 3, freshness today 4 (a reading): the whole sits a step above, because Sienkiewicz's warped, painterly mindscape still looks unlike almost any superhero comic, even though the many-personalities premise is now familiar from the TV series and others.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 5 | the mindscape city built from Paris and Beirut | 4 (low confidence) | Reading, no present-day source: the mind drawn as a broken, painted city of two traumatic places still looks unlike the superhero comics around it, while a personality for each power is now familiar from later works. |
+| Suspense | 4 | the climb to the black dome in Soulwar | 3 (low confidence) | Reading, no present-day source: victims falling into comas and the climb to the dome give the four issues a clear goal and a deadline. |
+| Mystery | 4 | learning inside the dome that Karami has been mending David | 3 (low confidence) | Reading, no present-day source: the arc turns on who wrecked David, and the answer reverses what the heroes were told. |
+| Character bond | 4 | the tiny true David calling Xavier father | 3 (low confidence) | Reading, no present-day source: the powerless child at the core of the mind is the one figure drawn to be cared for; the personalities are sketched. |
+| Emotional depth | 4 | the tiny true David calling Xavier father | 3 (low confidence) | Reading, no present-day source: a father meeting a son he did not know, inside the son's broken mind, is the arc's one strong feeling. |
+| Weight | 4 | the victims left in comas with their minds gone | 3 (low confidence) | Reading, no present-day source: minds are taken and a boy's life has been lost to catatonia, though all is set right by the end. |
+| Absorption | 4 | the crossing into David's psyche | 3 (low confidence) | Reading, no present-day source: the inner city is a place to walk through, but heavy exposition (as the record notes from Burgas's older essay) slows it. |
+| Awe | 5 | the mountain that grows taller each time the climbers look up | 4 (low confidence) | Reading, no present-day source: the shifting, warped ground of a mind, a mountain that will not be climbed and a dome holding the true self, are drawn across whole pages as something larger than the heroes. |
+| Wish fulfilment | 2 | the personalities each holding a power | 2 (low confidence) | Reading, no present-day source: powers come with ruin and fear, little that a reader would long to live. |
+| Freedom (lived) | 3 | Dani choosing to talk instead of kill | 2 (low confidence) | Reading, no present-day source: David is powerless inside his own mind; the one free choice is Dani's refusal to kill. |
+| Competence (lived) | 3 | Xavier and Dani finding the defences illusory | 2 (low confidence) | Reading, no present-day source: the heroes win by seeing through illusions rather than by growing in skill. |
+| Connectedness (lived) | 4 | Dani talking the rivals into rebuilding David together | 3 (low confidence) | Reading, no present-day source: the ending is a joining, rivals and rescuers working together to rebuild the boy. |
+| Afterglow | 3 | the rivals rebuilding David together | 2 (low confidence) | Reading, no present-day source: the arc closes neatly and its sequels change David again, so little is left open to return to. |
+| Talk value | 3 | the personalities each holding a power | 2 (low confidence) | Reading, no present-day source: the premise invites comparison with later works, but its blurring of diagnoses and its villain date it, as the record's own caveats note. |
+
+**Anchors.** With no present-day source, every whole is argued from the comic against the anchors at its step and the steps either side.
+- Freshness 4, with Journey, above Avatar (3), below Severance (5): like Journey, its look still surprises a reader meeting it now, beyond Avatar's familiar spectacle; but its premise is no longer new, as Severance's still is.
+- Awe 4, with Ico, above Up (3), below Journey (5): the mindscape is a whole world made strange, more than Up's single floating house, yet it is seen in four issues of panels rather than lived through at length as in Journey.
+- Absorption 3, with Narnia, below Journey (4), above Klara (2): the inner city pulls the reader in, but long explaining captions keep breaking the flow that Journey never breaks; it is livelier than Klara's quiet narration.
+- Mystery 3, with Ico, above The Matrix (2), below Severance (5; 4 has no anchor): one question, who wrecked David, held for four issues and answered with a reversal, like Ico's quiet unexplained world; nothing like Severance's layered, sustained puzzle, and more than The Matrix, whose mystery is spent once explained.
+- Suspense 3, with Narnia, below 11/22/63 (4), above Klara (2): the comas give a deadline, as Narnia's battle does, but a rescue by the X-Men's founder is never in real doubt, unlike 11/22/63's countdown.
+- Character bond 3, with Narnia, below Ico (4), above Avatar (2): the tiny true David asks for care as Narnia's children do, but he is glimpsed only in the last issues, not held beside the reader throughout as Ico's companion is; more than Avatar's types.
+- Emotional depth 3, with Narnia, below Up (4), above Ant-Man (2): the son calling the father he never knew is a real moment, but it is brief and quickly overtaken by the battle, unlike Up's long, quiet grief.
+- Weight 3, with Avatar, below Up (4), above Elite (2): minds are taken and a boy has lost years, so harm is real, but the victims are restored by the end, unlike Up's loss, which stays.
+- Connectedness 3, with Narnia, below Up (4): the rivals and rescuers join to rebuild David, but these are bonds formed in a few pages, not grown over the story as Carl and Russell's are in Up.
+
+**Techniques.**
+
+- `selves-share-one-body` — David's personalities, among them Jack Wayne and Cyndi, are whole selves with their own names and powers in one body, met by the heroes in an inner place, which drives mystery and character bond.
+
 ## Sources
 
 - [Legion (Marvel Comics) — Wikipedia](https://en.wikipedia.org/wiki/Legion_(Marvel_Comics)) — creators; #25 (March 1985) and #26 (April 1985); the Paris attack, Karami absorbed, the catatonia; personalities each with a power; Jack Wayne and Cyndi; the dissociative identity disorder label
@@ -70,3 +128,5 @@ The premise came out of a vogue: Flora Rheta Schreiber's Sybil (1973) and its 19
 - [Legion (TV series) — Wikipedia](https://en.wikipedia.org/wiki/Legion_(TV_series)) — the 2017 FX series based on the Marvel character
 - [Crazy Jane — Wikipedia](https://en.wikipedia.org/wiki/Crazy_Jane) — Morrison's character (1989), her many personalities with powers, and the memoir When Rabbit Howls as her model
 - [Dreamscape (1984 film) — Wikipedia](https://en.wikipedia.org/wiki/Dreamscape_(1984_film)) — August 1984 release; psychics projecting into the minds of sleepers; Zelazny's outline based partly on The Dream Master (1966)
+- [New Mutants (1983) #25 — Comic Book Roundup](https://comicbookroundup.com/comic-books/reviews/marvel-comics/new-mutants-(1983)/25) — user reviews 2021 to 2023, scores only apart from Mout (May 08, 2023); checked for the experience block, no rating rests on it
+- [X-Men: New Mutants Classic, Vol. 4 — LibraryThing reviews](https://www.librarything.com/work/8228585/reviews) — one present-day review (d00dlebug, Dec 31, 2022) with a rating and no text; checked for the experience block, no rating rests on it

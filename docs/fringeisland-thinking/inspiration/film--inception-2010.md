@@ -16,12 +16,34 @@ status: new
 promoted_to: ""
 notes: "rogerebert.com refused an automated fetch (403), so Roger Ebert's phrase is taken from the search result for his review page. npr.org did not load, so David Edelstein's and David Denby's dissent is taken from Wikipedia's reception section. First release confirmed: world premiere in London on 8 July 2010."
 analysed: 2026-12-03
-checked: 2026-12-03
+checked: 2026-12-14
 sources:
   - https://en.wikipedia.org/wiki/Inception
   - https://www.rottentomatoes.com/m/inception
   - https://www.denofgeek.com/movies/inception-rip-off-paprika-scrooge-mcduck/
   - https://www.rogerebert.com/reviews/inception-2010
+  - https://www.metacritic.com/movie/inception/user-reviews/
+  - https://www.inverse.com/entertainment/inception-15-year-anniversary
+  - https://insessionfilm.com/inception-retrospective-nolans-timeless-rumination-on-time/
+  - https://paulenicola.substack.com/p/inception-at-15-how-i-faked-sick
+confidence: medium
+experience:
+  freshness_today: {peak: 4, peak_at: "the rotating hotel corridor fight", whole: 4}
+  suspense: {peak: 5, peak_at: "the synchronised kicks across the three levels", whole: 4}
+  mystery: {peak: 5, peak_at: "the spinning top in the last shot", whole: 4}
+  character_bond: {peak: 4, peak_at: "Cobb's confession to Ariadne about Mal", whole: 3}
+  emotional_depth: {peak: 4, peak_at: "Cobb coming home to his children", whole: 3}
+  weight: {peak: 4, peak_at: "Cobb's confession in Limbo that he planted the idea in Mal", whole: 3}
+  absorption: {peak: 5, peak_at: "the cross-cut finale on all three levels", whole: 4}
+  awe: {peak: 5, peak_at: "Paris folding over itself as Ariadne learns to build", whole: 4}
+  wish_fulfilment: {peak: 4, peak_at: "Ariadne first shaping a dream city", whole: 3}
+  freedom: {mode: lived, peak: 4, peak_at: "Cobb walking away from the spinning top", whole: 2, confidence: low}
+  competence: {mode: lived, peak: 4, peak_at: "Arthur staging the weightless kick in the hotel", whole: 4}
+  connectedness: {mode: lived, peak: 4, peak_at: "the crew waking together on the plane", whole: 3, confidence: low}
+  afterglow: {peak: 5, peak_at: "the spinning top in the last shot", whole: 4}
+  talk_value: {peak: 5, peak_at: "the spinning top in the last shot", whole: 5}
+techniques: [question-to-audience, planted-clues, burden-made-visible, outsider-eyes, nested-clocks]
+experience_rated: 2026-12-13
 ---
 
 ## The idea
@@ -52,9 +74,46 @@ Getting into another person's dream by machine was an old idea by 2010: Dreamsca
 
 **My suggestion:** Drop the frame, the heist and the act of inception, and keep two strands. The first is Mal as a pattern for how a Shadow can look and behave: a person's own guilt wearing a loved face, turning up uninvited, spoiling the work, and losing its authority once it is faced. Take the moment Cobb makes peace with her, not the moment she is shot; the transfer empties Mara's authority and keeps the knowledge, and nothing is destroyed. The second is the dream crew as colour for the older mythology: skilled travellers, a device, depths where time runs differently, and someone who went too deep and did not come back could be one shape for the wound that project left. Which of the older mythology's facts are fixed is open (Open S-13), so this is a suggestion for that discussion and no more. Mal's death is a suicide; that subject needs care and should not be borrowed. Leave out the spinning top, the folding city, the word "inception" and the name Limbo, which are too recognisably this film's. Shared dreaming by machine is fiction. Lucid dreaming is real and has been verified in the laboratory, and FringeIsland has already studied it: see the Keith Hearne section of `research--worlds--parallel-worlds.md`. `idea--lucid-dreaming` is named as the root. The film itself is not in the research reports or the discovery file.
 
+## Experience
+
+**Confidence: medium.** The evidence is Metacritic's user reviews read newest first (about twenty reviews from July 2024 to November 2026, in English, Portuguese, Spanish and Turkish; reviews that read as machine-written were left out, and so was drqshadow's of 9 September 2024, whose text gives no sign of when it was written while that user's reviews of that month include reposted older blog text), and three fifteenth-anniversary pieces from July 2025 (Inverse, InSession Film, Paul Enicola's Substack). Letterboxd refused the fetch (403) and Rotten Tomatoes' audience reviews did not load, so the audience sample is one site; freedom and connectedness rest on one source each.
+
+**Wear.** Historical originality 3, freshness today 4 (whole): the parts were borrowed in 2010, yet viewers meeting it now still call it one of the most original films they know, so the combination has not worn.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 4 | the rotating hotel corridor fight | 4 | victorreal (Metacritic, 23 Sep 2026, Portuguese) says it has aged well; lakiaslatsos (Metacritic, 2 Aug 2026) calls it the most original idea for a film. Lane Mills (InSession Film, 2025) asks why it still stands when other Nolan films have faded. |
+| Suspense | 5 | the synchronised kicks across the three levels | 4 | Mark Hill (Inverse, 2025) says the thriller keeps raising its stakes; lakiaslatsos (Metacritic, 2 Aug 2026) speaks of edge-of-the-seat action. adblunt (Metacritic, 28 May 2026) found the first hour slow. |
+| Mystery | 5 | the spinning top in the last shot | 4 | Hill (Inverse, 2025) notes the steady stream of "Inception explained" articles and threads; victorreal (Metacritic, 23 Sep 2026) is still puzzled by the ending; 6ond9 (Metacritic, 7 Sep 2024, Portuguese) says the plot has layers that need dissecting. JeBjBo (Metacritic, 17 Mar 2025) says the top question leaves them cold. |
+| Character bond | 4 | Cobb's confession to Ariadne about Mal | 3 | Mills (InSession Film, 2025) ranks Cobb's family arc among Nolan's strongest; Primgame (Metacritic, 11 Oct 2026, Spanish) finds the crew so likeable that nobody wants harm to come to them. adblunt (Metacritic, 28 May 2026) misses depth in everyone but Cobb, and Enicola (2025) reports the lasting complaint of characters as chess pieces. |
+| Emotional depth | 4 | Cobb coming home to his children | 3 | Hill (Inverse, 2025) finds a simple, powerful core in a man who wants to get home to his kids; AlexandreNeres (Metacritic, 18 Aug 2024) was held by feeling to the end. Enicola (2025) says Nolan pulls away from Mal's fall before it can land, and Primgame (Metacritic, 11 Oct 2026) says emotion is what fascinates them least. |
+| Weight | 4 | Cobb's confession in Limbo that he planted the idea in Mal | 3 | Mills (InSession Film, 2025) says the thread of family betrayal and lost love is what defines the film in retrospect; Enicola (2025) thinks Cobb's guilt could have landed harder had the camera stayed. |
+| Absorption | 5 | the cross-cut finale on all three levels | 4 | 6ond9 (Metacritic, 7 Sep 2024, Portuguese) says the film sucks you in and two hours pass like a dream; AlexandreNeres (Metacritic, 18 Aug 2024) kept staring at the screen. |
+| Awe | 5 | Paris folding over itself as Ariadne learns to build | 4 | Enicola (2025) recalls cities folding and gravity twisting down corridors as the shock of the film; lakiaslatsos (Metacritic, 2 Aug 2026) speaks of breathtaking imagery; joshwashere (Metacritic, 22 Nov 2024) of mesmerising visuals. |
+| Wish fulfilment | 4 | Ariadne first shaping a dream city | 3 | InvalidUser (Metacritic, 10 Jun 2026) became obsessed with lucid dreaming through the film and read a book on it; joshwashere (Metacritic, 22 Nov 2024) finds building worlds in dreams fascinating, though the film is darker than they wished. |
+| Freedom (lived) | 4 | Cobb walking away from the spinning top | 2 (low confidence) | Hill (Inverse, 2025) reads the ending as Cobb choosing to stop testing reality once he is home; for the rest Cobb is bound by Saito's job and his guilt. One source. |
+| Competence (lived) | 4 | Arthur staging the weightless kick in the hotel | 4 | Hill (Inverse, 2025) notes the crew is introduced as the best at what they do; Mills (InSession Film, 2025) praises the ensemble carrying the mental load of the plot. |
+| Connectedness (lived) | 4 | the crew waking together on the plane | 3 (low confidence) | Primgame (Metacritic, 11 Oct 2026, Spanish) cares for the crew as a group; Cobb's tie to his children carries the film (Hill, Inverse, 2025), but responses on the bonds within the crew are few. |
+| Afterglow | 5 | the spinning top in the last shot | 4 | InvalidUser (Metacritic, 10 Jun 2026) has rewatched it more than five times; lakiaslatsos (Metacritic, 2 Aug 2026) gets goose bumps on every watch. |
+| Talk value | 5 | the spinning top in the last shot | 5 | Enicola (2025) calls the top "a litmus test" and lists the Reddit threads and essays it still inspires; Hill (Inverse, 2025) treats it as the film that fed the explainer industry; tuamera (Metacritic, 25 Nov 2026, Portuguese) calls the ending one of cinema's most discussed. |
+
+**Anchors.** Freshness today: set at Journey (4), not Severance (5), because the concept is now a shorthand that parody has made familiar (Enicola). Character bond and emotional depth: set at Narnia (3), below Up (4), because the sample splits between viewers held by Cobb's grief and viewers who find the film cool; the cool group is a minority and about one step lower, so this is no split. Competence (lived): between Narnia (3) and The Matrix (5), at 4, since the crew is skilled from the start and only Ariadne grows. Talk value: at Severance (5), for the explainer culture fifteen years on.
+
+**Techniques.**
+
+- `question-to-audience` — the last shot leaves whether Cobb is awake to the viewer, and Inverse and Enicola both say the answer is read as saying something about the one who gives it; it drives afterglow and talk value.
+- `planted-clues` — the totems and the top's last spin are worked over by fans with logic trees and stopwatches (Inverse); it drives talk value.
+- `burden-made-visible` — Cobb's guilt walks into every dream as Mal, whom he drags along until he lets her go in Limbo; it drives weight and emotional depth.
+- `outsider-eyes` — Ariadne is recruited and taught the rules of shared dreaming as the audience learns them; it drives absorption.
+- `nested-clocks` — the van falling in the first level, the weightless hotel in the second and the snow fortress in the third run at ever slower speeds and are cut together towards one shared kick, which Inverse singles out as stakes that keep rising; it drives suspense and absorption.
+
 ## Sources
 
 - [Inception — Wikipedia](https://en.wikipedia.org/wiki/Inception) — the plot (dream-sharing, three levels, time running slower, Limbo, Mal, the planted idea, the top); the London premiere on 8 July 2010; Nolan on conscious dreaming as a skill and on The Matrix, Dark City and The Thirteenth Floor; the heist structure; Mal as a projection of Cobb's guilt; Denby's and Edelstein's reviews; the four Academy Awards; the BBC poll; the South Park parody; the trailer sound
 - [Inception — Rotten Tomatoes](https://www.rottentomatoes.com/m/inception) — 86% from 364 critics, 91% audience score, the critics' consensus
 - [Inception: The Movies and Comics Fans Think It Ripped Off — Den of Geek](https://www.denofgeek.com/movies/inception-rip-off-paprika-scrooge-mcduck/) — Dreamscape (1984) and Paprika (2006, from a 1993 novel) as earlier shared-dream stories; the view that entering a dream by technology was not new
 - [Inception review — Roger Ebert](https://www.rogerebert.com/reviews/inception-2010) — Ebert's phrase "wholly original" (read from the search result; the page refused an automated fetch)
+- [Inception user reviews — Metacritic](https://www.metacritic.com/movie/inception/user-reviews/) — newest-first user reviews, July 2024 to November 2026, named and dated in the Experience table
+- [Christopher Nolan's Best Sci-Fi Thriller Taught Pop Culture The Wrong Lesson — Mark Hill, Inverse, 16 July 2025](https://www.inverse.com/entertainment/inception-15-year-anniversary) — the explainer culture, the emotional core, the ending as Cobb's choice, the crew as the best
+- ['Inception' Retrospective: Nolan's Timeless Rumination on Time — Lane Mills, InSession Film, 16 July 2025](https://insessionfilm.com/inception-retrospective-nolans-timeless-rumination-on-time/) — why the film still stands, Cobb's family arc, the ensemble
+- ['Inception' at 15 — Paul Enicola, Substack, 2025](https://paulenicola.substack.com/p/inception-at-15-how-i-faked-sick) — the folding city, the skeptics' complaints, Mal's fall cut short, the top as a litmus test, the threads and essays it still inspires

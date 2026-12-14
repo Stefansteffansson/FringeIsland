@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "Sources disagree on the start: Wikipedia says 1972, the Psi Encyclopedia says 1973, with the first phenomena about a year later. The file name keeps 1972. Controls were weak; treated here as a study of shared belief, not as proof of anything paranormal."
 analysed: 2026-12-02
-checked: 2026-12-02
+checked: 2026-12-13
 sources:
   - https://en.wikipedia.org/wiki/Philip_experiment
   - https://psi-encyclopedia.spr.ac.uk/articles/philip-psychokinesis-experiments/
@@ -24,6 +24,28 @@ sources:
   - https://en.wikipedia.org/wiki/Ideomotor_phenomenon
   - https://en.wikipedia.org/wiki/Tulpa
   - https://dreadcentral.com/editorials/358897/the-philip-experiment-we-want-ghosts-to-be-real
+  - https://www.goodreads.com/book/show/1757069.Conjuring_up_Philip
+  - https://www.goodreads.com/book/show/2036477.CONJURING_UP_PHILIP_An_Adventure_in_Psychokinesis
+  - https://www.upworthy.com/in-the-70s-scientists-had-a-seance-with-a-made-up-ghost-they-were-shocked-when-it-talked-back/
+confidence: low
+experience:
+  freshness_today: {peak: 4, peak_at: "the first raps answering questions about a man the group had made up", whole: 3}
+  suspense: {peak: 4, peak_at: "the change of method after a year of silence, and the first knock", whole: 2, basis: reading, confidence: low}
+  mystery: {peak: 4, peak_at: "the raps answering in character, knowing only what the group knew", whole: 3, confidence: low}
+  character_bond: {peak: 3, peak_at: "Philip's knocks taking on moods, eager or hesitant", whole: 2, confidence: low}
+  emotional_depth: {peak: 2, peak_at: "the group reading out Philip's tragic invented life", whole: 1, basis: reading, confidence: low}
+  weight: {peak: 2, peak_at: "the question whether the group moved the table with their minds", whole: 1, basis: reading, confidence: low}
+  absorption: {peak: 3, peak_at: "the table sliding and dancing on one leg", whole: 2, confidence: low}
+  awe: {peak: 4, peak_at: "the table sliding and dancing on one leg", whole: 3}
+  wish_fulfilment: {peak: 3, peak_at: "the first knock answering the group", whole: 2, basis: reading, confidence: low}
+  freedom: {mode: lived, peak: 4, peak_at: "the group writing Philip's life story", whole: 3, basis: reading, confidence: low}
+  competence: {mode: lived, peak: 4, peak_at: "the change of method after a year of silence, and the first knock", whole: 3, basis: reading, confidence: low}
+  connectedness: {mode: lived, peak: 4, peak_at: "the sitters singing to Philip round the table", whole: 3, confidence: low}
+  afterglow: {peak: 3, peak_at: "the raps answering in character, knowing only what the group knew", whole: 3, confidence: low}
+  talk_value: {peak: 4, peak_at: "the raps answering in character, knowing only what the group knew", whole: 3, confidence: low}
+techniques: []
+experience_rated: 2026-12-13
+experienced_through: "Iris M. Owen and Margaret Sparrow's book Conjuring Up Philip (1976), the group's own account, and its present-day retellings"
 ---
 
 ## The idea
@@ -53,6 +75,43 @@ The effects were old: table-turning was a Victorian craze, and Wikipedia's artic
 
 **My suggestion:** Take the pattern, not the séance: a group that knowingly makes up a figure, feeds it, and then finds it answering with the group's own knowledge and the group's own mistakes. That is a strong model for a shared Shadow of a pair or a community in Marath, and the detail that the figure can only know what its makers know is a good tell for a story to plant. The bible names the shared Shadow and leaves it open (Open B-15, Shared Shadows: who may face one, and what its members see of it), so this is an offer to an open point and not a fit to settled canon. The switch from solemn effort to play is worth keeping too. Treat the event as a study of shared belief and nothing more: the controls were weak, the main account was written by the sitters themselves, the fullest source is an encyclopedia run by a psychical research society, and unconscious muscle movement is the ordinary explanation for a moving table. Real people took part, and some may still be living; they acted in good faith and should not be named or mocked in any fiction. Leave out Philip's name and life story, which belong to the group's published book, and note that his story is set in a real country and a real war, which FringeIsland's fiction never names. The sources disagree on dates: Wikipedia gives 1972, the Psi Encyclopedia has the group starting in 1973 and still meeting in 1974.
 
+## Experience
+
+**Confidence: low.** The block rates meeting the event through the group's own book, *Conjuring Up Philip* (1976), and the short retellings through which most people now meet it; agency is lived through the sitters. Two searches found no discussion threads. The present-day evidence is four Goodreads reviews of the book dated 2021 or later (Mike Huberty, March 2021; Signor Mambrino, January 2023; Jessica, July 2023; Lisa, September 2026) and Heather Wake's retelling for Upworthy (October 2026). Two other recent pages were found and set aside as machine-made: the Between the Veil podcast (2026), whose Spreaker page says it is produced with the help of AI and voiced by ElevenLabs, and a 2024 blog post linked from the Upworthy piece (C. Wesley Clough), which reads as machine-written. The Dread Central editorial in the record is from 2020 and is not used here. Most reviews are a line or two long, and several dimensions rest on a reading of the account.
+
+**Wear.** Historical originality 3, freshness today 3: there is no gap; the made-up ghost is still the hook every retelling leads with, while the séance around it is old.
+
+| Dimension | Peak | Where the peak lies | Whole | Evidence |
+|---|---|---|---|---|
+| Freshness today | 4 | the first raps answering questions about a man the group had made up | 3 | Wake builds the retelling on the twist that the ghost was invented from the start (Upworthy, October 2026); Jessica (Goodreads, July 2023) and Lisa (Goodreads, September 2026) both call the book intriguing. |
+| Suspense | 4 | the change of method after a year of silence, and the first knock | 2 (low confidence) | Reading, no present-day source: the account's one turn is the year of nothing followed by the first knock; after that the sittings repeat, and the outcome (no apparition, no proof) is known from the start. |
+| Mystery | 4 | the raps answering in character, knowing only what the group knew | 3 (low confidence) | Wake sets out three explanations side by side, the group's unconscious, the ideomotor effect and actual contact, and leaves the choice to the reader (Upworthy, October 2026). Signor Mambrino found the book wholly unconvincing (Goodreads, January 2023). |
+| Character bond | 3 | Philip's knocks taking on moods, eager or hesitant | 2 (low confidence) | Wake writes of the invented ghost with mock tenderness and notes that his knocking seemed to show a personality (Upworthy, October 2026). The sitters themselves stay in the background. |
+| Emotional depth | 2 | the group reading out Philip's tragic invented life | 1 (low confidence) | Reading, no present-day source: Philip's tragic life is known to be fiction from the outset, and the account is a record of sittings, not of feelings. |
+| Weight | 2 | the question whether the group moved the table with their minds | 1 (low confidence) | Reading, no present-day source: nobody is harmed and nothing depends on the outcome beyond the group's claim. |
+| Absorption | 3 | the table sliding and dancing on one leg | 2 (low confidence) | Lisa finds the book a bit repetitive in its anecdotes (Goodreads, September 2026); Jessica calls it silly (Goodreads, July 2023). |
+| Awe | 4 | the table sliding and dancing on one leg | 3 | Mike Huberty says the experiment left the reviewer questioning many earlier beliefs about séances and the power of minds working together (Goodreads, March 2021); Wake concludes that it shows how the mind can make imagined experiences feel real (Upworthy, October 2026). Signor Mambrino, by contrast, found the book wholly unconvincing (Goodreads, January 2023). |
+| Wish fulfilment | 3 | the first knock answering the group | 2 (low confidence) | Reading, no present-day source: the account lets the reader share the wish to call up a ghost and hear it answer, but always with the knowledge that it was made up. |
+| Freedom (lived) | 4 | the group writing Philip's life story | 3 (low confidence) | Reading, no present-day source: the sitters choose everything, the ghost's life, the method and the mood of the sittings, and change course when one way fails. |
+| Competence (lived) | 4 | the change of method after a year of silence, and the first knock | 3 (low confidence) | Reading, no present-day source: a year of failed meditation, then a new method that works, and the group grows practised at drawing raps and movements. |
+| Connectedness (lived) | 4 | the sitters singing to Philip round the table | 3 (low confidence) | Huberty stresses the power of the mind especially in a group (Goodreads, March 2021). The account depends on the group working as one. |
+| Afterglow | 3 | the raps answering in character, knowing only what the group knew | 3 (low confidence) | Huberty was left questioning old beliefs (Goodreads, March 2021); Wake notes that the experiment had faded into obscurity, while retelling it fifty years on (Upworthy, October 2026). |
+| Talk value | 4 | the raps answering in character, knowing only what the group knew | 3 (low confidence) | Wake retells it as a shareable story and lays out the rival explanations for the reader to weigh (Upworthy, October 2026); readers on Goodreads split between intrigue and dismissal (Jessica, July 2023; Signor Mambrino, January 2023). |
+
+**Anchors.**
+- Freshness today: set at Avatar (3), below Journey (4); one fresh twist on an old practice.
+- Suspense: set at Klara (2), above Journey (1).
+- Mystery: set at Ico (3), above the Matrix (2); an open question, but the ordinary explanation is close at hand.
+- Character bond: set at Avatar (2); a ghost known to be fiction, and sitters in the background.
+- Emotional depth: set at Elite (1).
+- Weight: set at Ant-Man (1).
+- Awe: set at Up (3), below Ico (4).
+- Freedom (lived): set at Narnia (3), below Avatar (4).
+- Competence (lived): set at Narnia (3).
+- Connectedness (lived): set at Narnia (3), below Up (4).
+- Afterglow: set at Narnia (3), below Elite (4).
+- Talk value: set at Narnia (3), below Up (4); retold for curiosity, with little present-day debate found.
+
 ## Sources
 
 - [Philip experiment — Wikipedia](https://en.wikipedia.org/wiki/Philip_experiment) — the 1972 date, the Toronto group and its leaders, Philip's invented life, the reported raps and table movements, the criticism of the controls, the later Lilith and Humphrey groups, the two films
@@ -61,3 +120,6 @@ The effects were old: table-turning was a Victorian craze, and Wikipedia's artic
 - [Ideomotor phenomenon — Wikipedia](https://en.wikipedia.org/wiki/Ideomotor_phenomenon) — unconscious movement as the explanation for table-turning; Faraday's apparatus
 - [Tulpa — Wikipedia](https://en.wikipedia.org/wiki/Tulpa) — thought-forms, and Alexandra David-Néel's claim to have made one and her own doubt about it
 - [The Philip Experiment: We Want Ghosts To Be Real — Dread Central](https://dreadcentral.com/editorials/358897/the-philip-experiment-we-want-ghosts-to-be-real) — the experiment as the loose basis of The Apparition (2012) and The Quiet Ones (2014)
+- [Conjuring Up Philip, Iris M. Owen with Margaret Sparrow (Goodreads)](https://www.goodreads.com/book/show/1757069.Conjuring_up_Philip) — reviews by Signor Mambrino (January 2023), Jessica (July 2023) and Lisa (September 2026)
+- [Conjuring Up Philip: An Adventure in Psychokinesis (Goodreads)](https://www.goodreads.com/book/show/2036477.CONJURING_UP_PHILIP_An_Adventure_in_Psychokinesis) — review by Mike Huberty (March 2021)
+- [In the '70s, scientists had a séance with a made-up ghost (Upworthy, Heather Wake, October 2026)](https://www.upworthy.com/in-the-70s-scientists-had-a-seance-with-a-made-up-ghost-they-were-shocked-when-it-talked-back/) — a present-day retelling; Philip's apparent personality; three rival explanations; the experiment's fading from view
