@@ -1,6 +1,6 @@
 # Ecosystem — Open Questions
 
-**Last Updated:** 2026-10-14 (CQ-023, rewards and the internal good, from discovery work on MacIntyre); 2026-09-28 (CQ-022, from Session 06's open threads; the day before, the Session 06 notes on CQ-009 and CQ-021, and CQ-021 itself)
+**Last Updated:** 2026-12-14 (CQ-024, the many taken and AI-written stories, from discovery Session 10); 2026-10-14 (CQ-023, rewards and the internal good, from discovery work on MacIntyre); 2026-09-28 (CQ-022, from Session 06's open threads; the day before, the Session 06 notes on CQ-009 and CQ-021, and CQ-021 itself)
 
 ---
 
@@ -137,6 +137,14 @@ When the Whisp sees signs of a real crisis, the game stops and the person is sho
 **In the bible:** §3.1 holds that channel 2 is "never shown as a score"; maturity shows "as stage, never as worth"; §6.1 holds that "there is no role ladder". These guard the inner work. The question is how far the same guard reaches across the rest of the platform.
 
 FringeIsland is a gamified platform, and points, badges, levels, streaks and ranks are what MacIntyre calls external goods. The overjustification research (Deci, 1971; Lepper, Greene and Nisbett, 1973; the meta-analysis of Deci, Koestner and Ryan, 1999) shows that expected, tangible rewards tied to doing a task undermine intrinsic motivation, while informational feedback and unexpected recognition generally do not. Open: a design rule that every reward, progress marker and recognition must pass ("does it point toward the good inside the activity, or replace it? does it inform, or control?"); which existing or planned mechanics fail it; and how journeys, seasons and the Hub show progress without turning it into the reason to come. The research and the full description are the addendum of 2026-10-14 in `research--growth--thinkers-and-models-behind-the-whisp.md`.
+
+### CQ-024: The Many Taken — Who Writes the Short Stories of Marath's People, and May AI Write Them?
+**Status:** Open — Active (owed before Marath's people are authored at scale)
+**Scope:** Content authoring; NPCs; AI use in the experience layer
+**Raised:** 2026-12-14 (discovery Session 10, S213, S214; Cornerstone 2, rows 2.4 and 2.5)
+**In the bible:** NPCs are authored composites with no Whisp, and AI may produce an NPC's voice (chapter 3; B-17). Cornerstone 2 (candidate) holds two levels of stories for the taken: NPCs with main roles in the chronicles get a thorough background, written by Dreamineers; many others get a short one.
+**Blocks:** authoring Marath's people at scale; the chronicles that hold many of the taken
+**Context:** There are many of the taken in Marath, each with her own Mara to be found and overcome with a FIM's help (row 2.5). Stefan asked whether it is hard to tell all their stories clearly, or whether it is not, with AI. The taken are what remains of real people in the fiction, carry losses (decades of sleep, death on both sides) and must be told with care (rows 2.3, 2.4). Questions: whether AI writes the short stories, from templates within canon, and under which review; how a generated story is kept from echoing a real person or a FIM's own life (the matching rule: the Whisp suggests whom to help, never assigns, and never names a FIM's own challenge, S214); how the care rules of Cornerstone 2 are enforced in generated text; and how this sits with CQ-013 (NPC behaviour authoring) and CQ-021 (telling people they are talking with an AI).
 
 ## Open — Parked
 
