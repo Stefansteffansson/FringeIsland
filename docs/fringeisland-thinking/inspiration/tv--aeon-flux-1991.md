@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 2
 one_liner: "A nearly wordless animated spy story in which the heroine dies at the end of almost every early episode and returns in the next as if nothing happened, and little is ever explained."
 tags: [death-as-loop, ambiguity, unexplained, two-cities, borders, spies, dystopia, biopunk, avant-garde]
-touches: [respawn, whisp, nalome, marath, backdrop]
+touches: [respawn, whisp, nalome, marath, backdrop, fixed-points]
 roots: []
 related: []
 status: new
 promoted_to: ""
 notes: "Three seasons, 21 episodes: six two-minute parts on MTV's Liquid Television (1991), five short episodes and ten half-hour episodes (1995); the first two seasons are silent. A live-action film, Æon Flux (2005), starring Charlize Theron, was made without anyone from the series and is covered inside this entry. Some writers read the title and the Æon-Trevor pair as Gnostic references (aeon, syzygy); that is a reading, not the source of the key idea, so no root is listed."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/%C3%86on_Flux
   - https://www.latimes.com/archives/la-xpm-1995-08-08-ca-32647-story.html
@@ -61,11 +61,11 @@ The pieces have precedents: Wikipedia's article describes Bregna as an Orwellian
 
 - **Death as a pause, not an end.** Æon dies again and again and comes back without penalty, and the story treats it as part of the form. The Whisp can be hurt, die and try again; respawn is the canon's word, and the loop is the medium.
 - **A world that refuses to explain itself.** Chung wanted viewers to wonder about what lies behind the action rather than be told. The canon's backdrop is discovered breadcrumb by breadcrumb, never told, and one principle is to leave something unmapped.
-- **Two neighbouring worlds that are not what they seem.** Bregna presents itself as a utopia and is a cage, and neither city is simply good. Marath is evil at first sight but not at last sight, and Nalome is not a comfort zone, so the canon also resists a plain good world and bad world.
+- **Two neighbouring worlds that are not what they seem.** Bregna presents itself as a utopia and is a cage, and neither city is simply good. Every place in Marath and Nalome can still turn (the open rule of FP-1 and FP-2), the world always lies somewhere between them (row 1.4), and Nalome is not a comfort zone, so the canon also resists a plain good world and bad world.
 
 **Where it clashes:**
 
-- **Two sides at war.** Monica and Bregna fight forever and for nothing. Canon does not set Nalome and Marath up as sides at war. It links them differently: every wound in Nalome has a cause in Marath, and the rule is gardening, not guarding, so nothing is permanently destroyed.
+- **Two sides at war.** Monica and Bregna fight forever and for nothing. Canon does not set Nalome and Marath up as sides at war: they are the two possible futures, poles of one continuum that people's choices move between (row 1.1, FP-1). It links them differently: every wound in Nalome has a cause in Marath, and the rule is gardening, not guarding, so nothing is permanently destroyed.
 - **Death as a careless joke.** Æon often dies by bad luck or her own blunder, violently and with no meaning drawn from it. FringeIsland's stories may put the Whisp in a hard place and let the FIM grieve for it, but never aim at the FIM's fear for themselves, and harm is told in story terms.
 - **Violence, fetish and bodies remade.** The series shows graphic violence, sexual fetish and domination and bodies turned into machinery; Kronke's review describes a kidnapped president whose insides have been turned into a room. None of that suits a universe built on growth, not deficiency, where the human is never the thing at risk.
 

@@ -9,14 +9,14 @@ uniqueness: 5
 relevance: 3
 one_liner: "A world invented in secret and written down as an encyclopedia is found one stray entry at a time, and then its objects and ideas begin to replace the real world."
 tags: [invented-world, breadcrumbs, encyclopedia, secret-society, ideas-shape-reality, hoax, left-behind-things]
-touches: [backdrop, older-mythology, finder, ordinary-world, fringe, beyond, gimbal, nalome]
+touches: [backdrop, older-mythology, upgrader, ordinary-world, fringe, beyond, gimbal, nalome, second-era]
 roots: []
 related: [novel--roadside-picnic-1972, novel--the-invention-of-morel-1940, story--the-house-of-asterion-1947, event--human-interference-task-force-1980, novel--the-manuscript-found-in-saragossa-1805]
 status: new
 promoted_to: ""
 notes: "A short story of about 5,600 words, filed as novel per the queue. First published in the journal Sur, May 1940. The queue hook is right; one point to add: the made-up world is the deliberate work of a secret society over generations, not a place that exists."
 analysed: 2026-12-02
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Tl%C3%B6n,_Uqbar,_Orbis_Tertius
   - https://www.ebsco.com/research-starters/literature-and-writing/tlon-uqbar-orbis-tertius-jorge-luis-borges
@@ -59,9 +59,9 @@ The philosophy inside the story is borrowed and named as such: Tlön's people li
 **Where it fits:**
 
 - **Found a crumb at a time.** Tlön reaches the narrator as one odd article, then one volume, then a letter, then an object. FringeIsland's deep backdrop is discovered breadcrumb by breadcrumb, never told; this story is a model of how such a trail can be laid. Which breadcrumbs, seeded where and when, is open (Open S-11).
-- **An old hidden project.** A secret group worked for generations on something the world did not know of, and its work surfaces long after. That echoes the older mythology, a classified project of centuries ago whose traces the finder later comes upon.
-- **Things that cross over.** A compass and a metal cone from the other world turn up in this one. That is close in feeling to the Gimbal in the fiction, a centuries-old device found in a sealed facility and reverse-engineered by its finder.
-- **A world that needs attention.** In Tlön a thing that is forgotten loses its detail and vanishes. In Nalome everything outside a FIM's own ball can be tended and wounded, and the worst case is "not yet grown".
+- **An old hidden project.** A secret group worked for generations on something the world did not know of, and its work surfaces long after. That echoes the second era, a project of the 1900s shut down and hidden away (row 2.2), whose research the upgrader later took from its hidden facilities (row 5.3).
+- **Things that cross over.** A compass and a metal cone from the other world turn up in this one. That is close in feeling to the old hand-held gimbal in the fiction, built on a first-era design, holding a second-era metal sphere that never glowed, and rebuilt by the upgrader (rows 5.1, 5.3).
+- **A world that needs attention.** In Tlön a thing that is forgotten loses its detail and vanishes. In Nalome everything outside a FIM's own orb can be tended and wounded, and the worst case is "not yet grown".
 
 **Where it clashes:**
 
@@ -70,7 +70,7 @@ The philosophy inside the story is borrowed and named as such: Tlön's people li
 - **Everything is written down.** The encyclopedia aims to describe a whole world in forty volumes. FringeIsland holds to "leave something unmapped", and Nalome's beyond is kept unmapped on purpose.
 - **It does not let go.** The world gives itself over to Tlön. FringeIsland is built to graduate, not to retain.
 
-**My suggestion:** Take the way the story is told, and take it from Borges, since the form is his. The lesson for the backdrop is that a hidden world is most convincing when it arrives in pieces that do not quite fit: an entry that exists in one copy and not another, a volume without its neighbours, an object with no maker. That is a working pattern for breadcrumbs and for the traces of the older mythology, and it keeps the telling inside documents and found things, never in explanation. Do not take the ending. A fiction that swallows the real world is a warning in Borges, and FringeIsland's worlds lie over daily life without replacing it; an echo of Tlön's victory would say the opposite of what the universe means. Leave the names Tlön, Uqbar and Orbis Tertius, the false encyclopedia entry as a device used too plainly, and the story's catalogue of real people. Caveats: the story is in copyright. It is also read as a comment on the political creeds of its decade, and its narrator names them; FringeIsland's own fiction never names a real agency, country or war and should carry none of that across. Berkeley's idealism is philosophy, not canon: nothing here should suggest that FringeIsland's worlds exist only because they are perceived. It sits near `novel--roadside-picnic-1972`, which also tells an unexplained history through objects left behind. The story is not in the research reports or the discovery file.
+**My suggestion:** Take the way the story is told, and take it from Borges, since the form is his. The lesson for the backdrop is that a hidden world is most convincing when it arrives in pieces that do not quite fit: an entry that exists in one copy and not another, a volume without its neighbours, an object with no maker. That is a working pattern for breadcrumbs, each recorded in the breadcrumb register with what it points to (§5.9), and for the traces of the second era and the upgrader's workshop, and it keeps the telling inside documents and found things, never in explanation. Do not take the ending. A fiction that swallows the real world is a warning in Borges, and FringeIsland's worlds lie over daily life without replacing it; an echo of Tlön's victory would say the opposite of what the universe means. Leave the names Tlön, Uqbar and Orbis Tertius, the false encyclopedia entry as a device used too plainly, and the story's catalogue of real people. Caveats: the story is in copyright. It is also read as a comment on the political creeds of its decade, and its narrator names them; FringeIsland's own fiction never names a real agency, country or war and should carry none of that across. Berkeley's idealism is philosophy, not canon: nothing here should suggest that FringeIsland's worlds exist only because they are perceived. It sits near `novel--roadside-picnic-1972`, which also tells an unexplained history through objects left behind. The story is not in the research reports or the discovery file.
 
 ## Experience
 

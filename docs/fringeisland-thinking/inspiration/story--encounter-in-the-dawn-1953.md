@@ -9,14 +9,14 @@ uniqueness: 2
 relevance: 2
 one_liner: "Explorers from a dying civilisation meet a hunter on a young world, are taken for gods, and must leave before they can help, so his people are left to grow up alone; only the last line reveals the world is Earth."
 tags: [first-contact, gods, forerunner, gifts, left-alone, twist-ending, deep-time]
-touches: [backdrop, dark-future, older-mythology]
+touches: [backdrop, dark-future, older-mythology, upgrader, fixed-points]
 roots: []
 related: [film--2001-a-space-odyssey-1968, idea--ancient-astronauts, story--the-sentinel-1951]
 status: new
 promoted_to: ""
 notes: "The root of the opening part of film--2001-a-space-odyssey-1968 (I0129), as I0129's notes record from Wikipedia. First published in Amazing Stories, June-July 1953; reprinted the same year in the collection Expedition to Earth under that title (Clarke preferred 'Encounter in the Dawn'), and later as 'Encounter at Dawn'. The sister root, story--the-sentinel-1951, is drafted in the same batch. The review record is very thin: no critical response was found in Wikipedia, the Encyclopedia of Science Fiction's Clarke entry does not discuss the story, and the only reviews read are a 2016 blog review on the Amazing Stories website and the original magazine blurb as given by the SFandFantasy.co.uk bibliography. The ancient-astronaut idea it uses is a neighbouring theme (already in the library as idea--ancient-astronauts, I0164), not a documented source, so roots is empty. Not in the research reports, the discovery file or the bible."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Encounter_in_the_Dawn
   - https://amazingstories.com/2016/02/79755/
@@ -65,11 +65,11 @@ Visitors from the sky who meet early humans and are remembered as gods were alre
 
 **Where it clashes:**
 
-- **Gods from outside.** The frame is outsiders mistaken for gods who might have lifted humanity up. In FringeIsland the Whisp is the person's own future, whole self, not a visitor, and the human is the saviour.
+- **Gods from outside.** The frame is outsiders mistaken for gods who might have lifted humanity up. In FringeIsland the Whisp is the person's own possible future self, not a visitor (FP-9), and the human is the saviour.
 - **The human as the lesser party.** Yaan understands nothing and can only receive. FringeIsland runs on growth, not deficiency, and never treats a FIM as lacking.
 - **Help as a gift of tools.** Uplift here means handing over knowledge and objects. FringeIsland values lived experience, not instruction, and nothing does a FIM's growing for them.
 
-**My suggestion:** Take little, and take it from the story itself. The one usable strand is the ending's stance: help that withdraws and leaves a people to grow by themselves, told without blame and with a certain tenderness. It could colour how the older mythology's vanished project is felt by those who come after, as something that reached out and then was gone, though what that project left and why it ended are open (Open S-13, the older mythology's open parts). Leave the visitors, the god-mistaking and the uplift. Caveats: the story is in copyright; its premise sits close to the ancient-astronaut idea, which is criticised for taking credit away from real early peoples, so FringeIsland should not echo the notion that human achievement came from outside; and through 2001 a meeting of early humans with a higher power is among the best-known images in film, so a likeness would read as borrowing.
+**My suggestion:** Take little, and take it from the story itself. The one usable strand is the ending's stance: help that withdraws and leaves a people to grow by themselves, told without blame and with a certain tenderness. It could colour how the upgrader is felt by those who come after: someone who built the Gimbal so that it was safe for others, left the drawings and the notes, and is missing today (rows 5.5 and 5.6). What became of the upgrader is a secret of the blueprint (row 5.4), so the stance can be borrowed but nothing in it may point toward an answer. Leave the visitors, the god-mistaking and the uplift. Caveats: the story is in copyright; its premise sits close to the ancient-astronaut idea, which is criticised for taking credit away from real early peoples, so FringeIsland should not echo the notion that human achievement came from outside; and through 2001 a meeting of early humans with a higher power is among the best-known images in film, so a likeness would read as borrowing.
 
 ## Experience
 

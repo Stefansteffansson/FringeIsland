@@ -6,17 +6,17 @@ year: 2024
 creator: "Blake Crouch (creator and showrunner, from his own novel; Apple TV+)"
 origin: "United States"
 uniqueness: 2
-relevance: 2
+relevance: 3
 one_liner: "A man is robbed of his life by the version of himself who made the other choice, and to get home he must walk a corridor of endless doors where the world behind each door answers the state of mind he opens it in."
 tags: [parallel-lives, double, regret, ideal-life, way-home, lost-travellers, thresholds, experiment]
-touches: [portals, older-mythology, cord, backdrop, dark-future, shadow, whisp, mara]
+touches: [portals, older-mythology, cord, backdrop, dark-future, shadow, whisp, mara, ways-of-choosing, second-era, fixed-points]
 roots: [novel--dark-matter-2016, idea--many-worlds-interpretation]
 related: [tv--the-tatami-galaxy-2010, idea--the-double, film--je-taime-je-taime-1968, tv--fringe-2008, novel--dark-matter-2016, idea--many-worlds-interpretation, film--the-prestige-2006]
 status: new
 promoted_to: ""
 notes: "The 2024 Apple TV+ series from Blake Crouch's 2016 novel, not the unrelated 2015 series of the same name. Two seasons and 19 episodes on the day of writing (2024 and 2026); no ending has been confirmed here. After the first check, relevance moved from 3 to 2 (the suggestion takes two strands and leaves the frame). Re-rated on 2026-12-03 under the rule that an adaptation is rated as a work in its own right: uniqueness moved from 1 to 2, on the reception of the series itself. The two strands are among the closer fits in the library for the older mythology. The second root, the many-worlds interpretation of quantum mechanics, is the idea Wikipedia says the novel draws on."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Dark_Matter_(2024_TV_series)
   - https://en.wikipedia.org/wiki/Dark_Matter_(Crouch_novel)
@@ -58,23 +58,25 @@ Jason Dessen teaches physics at a college in Chicago and lives with his wife Dan
 
 By 2024 the frame was crowded, and reviewers of the series said so. Matthew Simpson of Exclaim! headed his review with the verdict that this multiverse "Looks Kinda Like All the Other Ones", and set it beside a run of recent films and series built on parallel worlds, among them Everything Everywhere All at Once, Loki and Devs; Brian Lowry of CNN filed it under "multiverse madness" and found that it wore thin after a promising start. What some critics credit as fresh is the scale: Ryan Britt of Inverse argues that the series gives the multiverse story new life by keeping it grounded, and Lowry grants that it thinks harder and stays closer to ordinary life than the superhero films that used the device. Others saw less: Sam Stone of Den of Geek found that it plays more as a thriller than as science fiction, lifted by its lead actors and in look "reliable though not especially distinct", and Kathryn Porter of Paste found the opening episodes dull, with the science held back too long. The scores are steady, by Wikipedia's figures: 81% approval on Rotten Tomatoes for the first season with a Metacritic score of 64, and for the second season, in 2026, 81% again and 76. The story is Blake Crouch's own novel of 2016, which Wikipedia says draws on the many-worlds interpretation of quantum mechanics; both are named as roots, `novel--dark-matter-2016` and `idea--many-worlds-interpretation`. In short, a known premise whose one fresh part, for the critics who grant it, is its grounded, household scale.
 
-## Relevance to FringeIsland: 2/5
+## Relevance to FringeIsland: 3/5
 
 **Where it fits:**
 
-- **The self who chose otherwise.** The story's other world is not a strange place but the same man's life after a different choice, and it comes looking for him. FringeIsland's deep backdrop also rests on a self from elsewhere on one's own road: the Whisp is the person's own future, whole self reaching back, and Nalome and Marath are a good and a dark future as two poles.
-- **Doors that answer the traveller.** Which world opens depends on the state of mind the traveller brings to the door. That is close to portals the ball opens, and to worlds that resonate with the Whisp and with Mara.
-- **Travel with no lifeline.** Jason goes in drugged, with no guide and no sure way back, and loses himself among worlds. That is the older mythology almost exactly: travellers who went through altered states with no Whisp and no cord, and a project that left a wound.
+- **The self who chose otherwise.** The story's other world is not a strange place but the same man's life after a different choice, and it comes looking for him. FringeIsland's deep backdrop also rests on a self from elsewhere on one's own road: the Whisp is the person's own possible future self reaching back (FP-9).
+- **Worlds made by choices.** Every world behind the doors is what a set of choices made. The blueprint's two worlds are the same idea at the scale of everyone: Marath and Nalome are the two futures, and how people choose, or fail to, decides which way the world leans (rows 1.1, 1.2). In FringeIsland, though, there are two poles and a continuum between them, not endless copies.
+- **Travel with no lifeline.** Jason goes in drugged, with no guide and no sure way back, and loses himself among worlds. That is the second era almost exactly: travellers who went out themselves with no Whisp, no seed and no cord, nothing marking the way back, so that those who went too far into Marath lost sight of the portal home and stayed (rows 2.1, 2.3).
 - **The opening question.** The abductor asks whether Jason is happy in his life. FringeIsland opens on the same ground: Who am I? What do I want?
 
 **Where it clashes:**
+
+- **Doors that answer the traveller's mood.** Which world opens depends on the state of mind the traveller brings to the door. In FringeIsland no inner state decides which world receives you (§5.10), and a portal may wait for what a FIM has done or grown through, never for who she is (row 4.4).
 
 - **The body goes, and can die.** Jason travels in person and is in danger in every world. In FringeIsland the body always stays in the Ordinary World, the Whisp walks on the cord, and the human is never the thing at risk.
 - **The other self is a rival.** The second Jason is an enemy who steals and must be beaten. In FringeIsland the Shadow is the person's own, met through the Whisp, and the end is to be whole, not to win.
 - **The engine is regret.** The story runs on a life measured against the one not lived. FringeIsland rules out motivation by comparison or guilt, and the research behind it holds that wanting is an engine, not a disease.
 - **A drug opens the way.** Crossing needs an induced state. Entry today is chosen and seeded, through the Gimbal and the ball, and nothing ever asks a FIM to induce an altered state.
 
-**My suggestion:** Take two strands, from Crouch's novel, which is their source, and leave the frame of many physical worlds. The first is the corridor: a traveller with no lifeline, facing doors that open on whatever they carry inside them. Use it as a picture of how the older mythology's travellers went, and why they were lost; it shows by contrast what the cord and the Whisp are for. Keep it in the older mythology only, since entry today is not through altered states. The second is the meeting with the self who chose otherwise. FringeIsland can turn it round: the one who comes from the other road is not a thief but the Whisp, the person's own future, whole self, and the question it brings is the abductor's question asked with care. That may be useful when the personal reveal is designed, which is open (Open S-11). Leave the box, the corridor's look and the names, which belong to Crouch and Apple and are recognisable. The physics is a contested interpretation dressed up for a thriller, not something to lean on; FringeIsland is informed by its sources, never equal to them.
+**My suggestion:** Take the frame's core with real adaptation, from Crouch's novel, which is its source: a person's world as the result of choices, and the self who chose otherwise. Leave the many physical worlds. The first strand is the corridor: a traveller with no lifeline, lost among worlds. Use it as a picture of how the second era's travellers went, and why some were lost (rows 2.1, 2.3); it shows by contrast what the cord and the Whisp are for, and why no FIM can ever be trapped (FP-7). Keep it in the older mythology only, since entry today is not through altered states, and drop the idea that the traveller's mood picks the world. The second is the meeting with the self who chose otherwise. FringeIsland can turn it round: the one who comes from the other road is not a thief but the Whisp, the person's own possible future self, and the question it brings is the abductor's question asked with care. That may be useful when the personal reveal is designed, which is open (Open S-11). Leave the box, the corridor's look and the names, which belong to Crouch and Apple and are recognisable. The physics is a contested interpretation dressed up for a thriller, not something to lean on; FringeIsland is informed by its sources, never equal to them.
 
 ## Experience
 

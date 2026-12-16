@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "Released in the United States on 12 June 1987. No root is named: the writers' first draft, titled Hunter, began as a band of alien hunters of several species and was narrowed to one alien hunting humans; the Encyclopedia of Science Fiction names Without Warning (1980) only as a possible influence, so it stays in the text. Rotten Tomatoes' own page showed 65% of 120 reviews and an 87% audience score when read; Wikipedia records 65% of 119. The film names a real agency, a real superpower and a real region, which FringeIsland's fiction never does. Not in the research reports or the discovery file."
 analysed: 2026-12-12
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Predator_(film)
   - https://www.rottentomatoes.com/m/predator

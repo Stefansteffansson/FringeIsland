@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 4
 one_liner: "A ship kept for centuries by replacing every rotten plank asks whether a thing that changes in all its parts is still the same thing, and Hobbes sharpened it by rebuilding a second ship from the old planks."
 tags: [identity, impermanence, thought-experiment, philosophy, copies, memorial, growth]
-touches: [whisp, transfer, mara, respawn, zones, backdrop]
+touches: [whisp, transfer, mara, respawn, zones, backdrop, fixed-points]
 roots: []
 related: [tv--visionquest-2026, myth--the-minotaur-greek]
 status: new
 promoted_to: ""
 notes: "Plutarch, Life of Theseus, chapter 23; the Parallel Lives date from the early 2nd century CE, the date Wikipedia gives, so the year is the earliest attestation of the ship, not of the problem, which Plutarch reports as an old debate among philosophers. Root of tv--visionquest-2026 (I0192), through the Ship of Theseus talk in WandaVision. No root named: Epicharmus's older puzzle of a debtor whose matter has changed is a precedent in the same family, kept in the text. FringeIsland has already studied it: research--growth--thinkers-and-models-behind-the-whisp.md, addendum of 2026-10-11 (the ship of Theseus and Hobbes's second ship, given by Stefan), with Parfit as entry 2 of the same report; this entry builds on that addendum and does not repeat it. Not in the discovery file."
 analysed: 2026-12-08
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Ship_of_Theseus
   - https://en.wikipedia.org/wiki/Parallel_Lives
@@ -63,14 +63,14 @@ The problem is older than the ship: the Stanford Encyclopedia of Philosophy (SEP
 
 **Where it fits:**
 
-- **Changed in every plank, still the same.** The Whisp is the person's own future, whole self: grown, filled, and still the same human. The ship that keeps sailing after every plank has changed is the clearest picture of that claim, and FringeIsland's research has already logged it so (addendum of 2026-10-11).
+- **Changed in every plank, still the same.** The Whisp is the person's own future, whole self: grown, filled, and still the same human. The ship that keeps sailing after every plank has changed is the clearest picture of that claim, and FringeIsland's research has already logged it so (addendum of 2026-10-11). The blueprint sharpens it: the Whisp is the FIM's own possible future self (FP-9), and it recognises its FIM's hand because her past is its past (row 3.2), sameness carried by continuity, not by any plank.
 - **The old planks are kept, not thrown away.** Hobbes's collector keeps every removed plank. It echoes the transfer: what Mara held is not discarded; its authority empties while the knowledge is kept, seen and no longer steering.
 - **Change one piece at a time.** The ship survives because it is mended plank by plank, never rebuilt at once. That sits well with the zones of growth and with anchoring before going further, and in the ship's own terms what wears out is renewed rather than mourned. It also echoes gardening, not guarding: nothing is permanently destroyed.
 - **A Whisp that returns.** A Whisp that is hurt or dies in a story and respawns raises the same question on a small scale, which the research report notes.
 
 **Where it clashes:**
 
-- **Two rival ships.** Hobbes's version ends in two claimants. In FringeIsland the Whisp is not a separate being but the person's own future self; a reading in which the future self is a second, rival person pulls against the deep backdrop.
+- **Two rival ships.** Hobbes's version ends in two claimants. In FringeIsland the Whisp is not a separate being but the person's own possible future self (FP-9); a reading in which the future self is a second, rival person pulls against the deep backdrop.
 - **Repaired by others.** The Athenians replace the planks; the ship does nothing. In FringeIsland growth is the FIM's own work, and the human decides.
 - **A puzzle without an answer.** Philosophers still disagree on what makes the ship the same. FringeIsland's backdrop takes a side (the future self is the person), and its principle is informed by, never equal to: the puzzle can sit beneath the universe, not inside it as a question the FIM must solve.
 

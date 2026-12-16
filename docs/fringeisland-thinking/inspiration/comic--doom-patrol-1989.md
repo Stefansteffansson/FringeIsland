@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 3
 one_liner: "A failing team of damaged superheroes is rebuilt as a home for misfits, among them a woman whose sixty-four personalities each live at their own station on a subway map inside her mind, and a sentient street that takes the outcasts in."
 tags: [many-selves, inner-material-made-visible, outsiders, found-family, mental-distress, home, refuge, genre-mix]
-touches: [mara, shadow, marath, beyond, nalome, home, lines]
+touches: [mara, shadow, marath, beyond, nalome, home, lines, taken, fixed-points]
 roots: [idea--multiplicity-from-inside-truddi-chase]
 related: [idea--dissociation-pierre-janet, idea--dialogical-self, tv--doom-patrol-2019, tv--legion-2017, comic--the-new-mutants-legion-1985, comic--animal-man-1988, idea--multiplicity-from-inside-truddi-chase]
 status: new
 promoted_to: ""
 notes: "Morrison wrote Doom Patrol (vol. 2) #19-63, February 1989 to January 1993, plus the Doom Force Special. The team was created by Arnold Drake, Bob Haney and Bruno Premiani in 1963; the analysis rates Morrison's run. Grant Morrison uses they/them. Root: Truddi Chase's autobiography When Rabbit Howls (1987), named in the afterword of the first trade collection as the basis of Crazy Jane. Root When Rabbit Howls (Truddi Chase) published as I0365, idea--multiplicity-from-inside-truddi-chase, on Stefan's approval, 2026-12-13. Marvel's Legion (1985) is an earlier superpowered character with dissociative identity disorder, a precedent, not a source. The TV series of 2019 (Q342) adapts this run. Not in the research reports or the discovery file."
 analysed: 2026-12-13
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Doom_Patrol
   - https://en.wikipedia.org/wiki/Crazy_Jane
@@ -63,11 +63,11 @@ Morrison built on a 1963 team that Black Gate notes was strikingly like Marvel's
 
 - **An inner life laid out as a place.** Jane's Underground gives each part of her mind a station you can walk to, with its most dangerous figure in the lowest reach. FringeIsland does the same with one voice: Marath is Mara made into a place, met there as the Shadow, and Marath's beyond is Mara at full strength.
 - **A street that takes you in.** Danny the Street is a living place where a team of misfits makes its base, and at the end it becomes Jane's home. That is an image for Nalome, warm and welcoming, and for the homes on its far side.
-- **Standing with a friend.** Cliff looks after Jane from the hospital onward and, in the last issue, goes into another world to bring her back. It is a picture for what friends along a line might do for each other, though what standing with a friend against their Shadow is remains open (Open B-14).
+- **Standing with a friend.** Cliff looks after Jane from the hospital onward and, in the last issue, goes into another world to bring her back. It is a picture for what friends along a line might do for each other, though what standing with a friend against their Shadow is remains open (Open B-14). It is also close to how a FIM helps one of the taken home (rows 2.6–2.7): going to where she is lost and staying beside her, though there the taken must overcome her own Mara herself, and Cliff does more of the carrying.
 
 **Where it clashes:**
 
-- **Many selves, not one person's two voices.** Jane's personalities are separate people with their own names and powers. In FringeIsland the inner voices are the person's own: the Whisp is the human, and Mara is not a separate being.
+- **Many selves, not one person's two voices.** Jane's personalities are separate people with their own names and powers. In FringeIsland the inner voices are the person's own: the Whisp is the human, and Mara is not a separate being (FP-3: Mara is the person's own inner voice, never an outside being).
 - **A real disorder turned into powers.** The run makes a condition born of child abuse into a set of super-abilities. FringeIsland tells harm "always accurate and never stigmatising", so that move cannot be copied.
 
 **My suggestion:** Take the Underground as an image for authors of inner material made into a walkable place, with the dangerous figures in the lowest reach; FringeIsland already does this with Marath and the Shadow, so the comic is an illustration, not a new mechanic. Danny the Street is a fine example of a place that is itself a welcome, worth remembering when picturing Nalome's warmth, and Cliff's care for Jane is a model for friendship stories, with Open B-14 left open. The comic offers no truth for the backdrop: its inner city belongs to one person's illness, not to the cosmology. Everything else belongs only to the work: the superpowers, the Chief's betrayal, the Dada and Scissormen villains. The care points are serious. Crazy Jane rests on a real woman's account of dissociative identity disorder and of sexual abuse in childhood; Truddi Chase died in 2010, and her memoir should be read as her own story. Dissociative identity disorder is a real condition, and any FringeIsland echo must not present a person's parts as superpowers or as a spectacle. The characters are DC property and too recognisable to borrow.

@@ -9,14 +9,14 @@ uniqueness: 2
 relevance: 2
 one_liner: "A school zombie siege in which a few of the bitten stay half-human and must decide whether to obey a hunger they never chose, while the adults outside bomb the city instead of saving it."
 tags: [zombies, sealed-place, coming-of-age, survivors, transformation, enemy-within]
-touches: [transfer, whisp]
+touches: [transfer, whisp, ways-of-choosing]
 roots: []
 related: [tv--all-of-us-are-dead-2022]
 status: new
 promoted_to: ""
 notes: "Korean title 지금 우리 학교는 (Jigeum uri hakgyoneun), literally Now at Our School; an early English translation was titled School Attack. The queue listed it as Now at Our School; the official English title is All of Us Are Dead."
 analysed: 2026-12-08
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/All_of_Us_Are_Dead_(webtoon)
   - https://www.netflix.com/tudum/articles/all-of-us-are-dead-webtoon-show-guide
@@ -57,12 +57,12 @@ Students caught in a zombie outbreak that begins at their school were already in
 
 **Where it fits:**
 
-- **A hunger seen and held.** Nam-ra keeps her mind after the bite and holds her new urges in check, while Gwi-nam lets his run him. A pull that can be seen and resisted, rather than one that runs a person unnoticed, brushes the transfer, where what had a person unseen becomes something they can see, hold and test; in the webtoon the hunger never empties, so the echo is loose.
+- **A hunger seen and held.** Nam-ra keeps her mind after the bite and holds her new urges in check, while Gwi-nam lets his run him. A pull that can be seen and resisted, rather than one that runs a person unnoticed, brushes the transfer, where what had a person unseen becomes something they can see, hold and test; in the webtoon the hunger never empties, so the echo is loose. It also brushes row 1.2's ways of choosing: Gwi-nam lets the pull decide, Nam-ra chooses with her classmates in mind.
 - **Left alone in a hard place.** The students wait for adults who never come and learn to rely on each other. A FringeIsland story may put a FIM's Whisp in a hard place (§5.3), and the felt isolation could colour such an ordeal.
 
 **Where it clashes:**
 
-- **Death for good.** Classmates die and stay dead, and the city is wiped out; FringeIsland holds gardening, not guarding, so nothing in the world is permanently destroyed, and a Whisp that dies comes back by respawn.
+- **Death for good.** Classmates die and stay dead, and the city is wiped out; FringeIsland holds gardening, not guarding, so nothing in the world is permanently destroyed, and a Whisp that dies comes back by respawn. The blueprint does let the taken die on both sides (row 2.5), but always told with care, never as a spectacle, and no FIM is ever harmed (FP-7).
 - **Real harm as horror.** Much of the dread comes from what teenagers do to each other, including Gwi-nam's past attempt at sexual harassment and his killing of female classmates; FringeIsland tells harm in story terms and would not make such real harms its spectacle.
 - **A real sea and a real country.** Mr. Lee's account ties the virus to the East Sea, and the closing coda is set in Japan; FringeIsland's own fiction never names a real country.
 

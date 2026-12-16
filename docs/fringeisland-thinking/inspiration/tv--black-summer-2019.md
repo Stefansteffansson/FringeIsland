@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: ""
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Black_Summer_(TV_series)
   - https://www.tvguide.com/news/black-summer-review-zombie-netflix/

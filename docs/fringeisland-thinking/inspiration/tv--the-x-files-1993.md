@@ -6,17 +6,17 @@ year: "1993-2018"
 creator: "Chris Carter (creator; Ten Thirteen Productions, Fox)"
 origin: "United States"
 uniqueness: 3
-relevance: 2
+relevance: 3
 one_liner: "A believer and a sceptic, written as the two halves of their maker's own mind, take a new unexplained case each week while one hidden conspiracy runs on behind them all."
 tags: [conspiracy, believer-and-sceptic, the-unknowable, anthology, puzzle-box, hidden-knowledge, urban-legends, cult-following]
-touches: [backdrop, older-mythology, finder, stories-seasons-episodes, authoring, whisp, mara]
+touches: [backdrop, older-mythology, upgrader, stories-seasons-episodes, authoring, whisp, mara, second-era, sleepers, counterforce, fixed-points]
 roots: [tv--kolchak-the-night-stalker-1974]
 related: [tv--the-twilight-zone-1959, legend--montauk-project-american, tv--kolchak-the-night-stalker-1974, film--the-night-stalker-1972, idea--ancient-astronauts, novel--the-night-stalker-1973, game--half-life-1998]
 status: new
 promoted_to: ""
 notes: "Nine seasons on Fox, 10 September 1993 to 19 May 2002, then two short revival seasons in 2016 and 2018, and two films (1998, 2008). Root: Kolchak: The Night Stalker, the ABC series of 1974-1975 about a reporter who meets a new monster each week and is never believed; Carter calls it the show that inspired his, and the Encyclopedia of Science Fiction says the same. Kolchak first appeared in the television film The Night Stalker (1972), so the lead may prefer that as the root's first year. Not roots, by Wikipedia's account of the conception: a report on how many Americans believed they had been abducted, the Watergate scandal, The Twilight Zone, Twin Peaks, The Silence of the Lambs and The Avengers, which are sparks or models for parts. Already in the discovery file: item 75 (Stefan's statement of 2026-09-24 on keeping the backdrop untold) cites this series' split between mythology episodes and stand-alone episodes. Not in the research reports."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_X-Files
   - https://sf-encyclopedia.com/entry/x-files_the
@@ -62,22 +62,23 @@ Two federal agents are given the X-Files, a little-known department's pile of un
 
 The parts are borrowed, and their maker says so: Joshua Meyer of Inverse reports Carter naming Kolchak: The Night Stalker (1974), in which a reporter chases a supernatural culprit each week, as the series that inspired his, and the Encyclopedia of Science Fiction adds a debt to Twin Peaks (1990) and an antecedent in Project UFO (1978). What is credited as the series' own is first the pair: Wikipedia quotes Carter saying the two agents came from "My skepticism and my faith", and reports Entertainment Weekly's 2012 judgement that the believer and the sceptic became a pattern television still uses. The second is the structure. For Cindy White of The A.V. Club the lasting thing is the mixed form, a few episodes of continuing story among many that stand alone, which was not Carter's invention but spread through television because of his success, and the encyclopedia counts it among the first genre series to win a mainstream audience and critical praise, with a polish it calls unprecedented. The reception did not hold: the same entry says the writers "had no idea what these secrets were" and that many fans felt betrayed when this became plain, White's verdict is that the series "buckled under its own weight", and Rotten Tomatoes' average across the seasons is 74%. Its influence is not in doubt, since Wikipedia lists Lost (2004) and many other series as directly inspired by it. In short, borrowed parts in a combination that was its own and that television went on to copy, undone in the end by a mystery it could not answer.
 
-## Relevance to FringeIsland: 2/5
+## Relevance to FringeIsland: 3/5
 
 **Where it fits:**
 
-- **A secret behind stand-alone stories.** Most episodes can be watched alone, while a few carry the hidden story forward. That echoes a backdrop that is discovered breadcrumb by breadcrumb, never told, and the discovery file already draws on this split (item 75).
+- **A secret behind stand-alone stories.** Most episodes can be watched alone, while a few carry the hidden story forward. The bible has now taken this split as canon: the mythology arc, or mytharc, a term §5.9 traces to this series, stands beside the free episode, and every planted hint goes into the breadcrumb register.
+- **A hidden project that took people.** The series' hidden story is a secret programme that took people, some by deceit and some without their knowledge, and experimented on them. That is now close to the second era (rows 2.1 and 2.2): a project of the 1900s whose travellers went by choice, were deceived, or could not choose at all, some of whom lie today as the sleepers in hospitals and facilities (FP-6, row 2.4), closed and made to look like an ordinary closure. In FringeIsland it is told only as fiction, with every place invented.
 - **Two voices of one mind.** Carter gave his own belief and his own doubt to two people who argue and stay together. FringeIsland also has two inner voices, the Whisp and Mara, both the person's own, and in the end both are internalised and the FIM is whole. The parallel is loose: neither agent is a Whisp or a Mara.
-- **A shelved project, reopened.** The X-Files are neglected cases that one stubborn man takes up again. The older mythology has a classified project that was shut down, and a finder who later reopened the way.
+- **A shelved project, reopened.** The X-Files are neglected cases that one stubborn man takes up again. In the blueprint the second era's work was shut down and hidden, and the upgrader, self-taught and stubborn, later took it up again (rows 5.3 and 5.6).
 
 **Where it clashes:**
 
-- **The truth is outside.** Everything hidden here is hidden by powerful men, and the work is to expose them. Marath is Mara made into a place, the person's own, and the three founding questions are asked about one's own life.
-- **A real agency and real suspicions.** The heroes work for a named real agency, and the series feeds on real scandals and real abduction claims. FringeIsland's fiction names no real agency, country or war, and the older mythology is always framed as fiction, never as a real-world event.
+- **Villains to expose, and an enemy shown whole.** Everything hidden here is hidden by powerful men, and the work is to expose them; in time the series names and shows the threat behind them. In the blueprint those who ran the project are not labelled and can turn (FP-5, row 1.2), what in Marath wants out is never named or shown whole outside a mythology arc (the open rule of FP-8), and the three founding questions are asked about one's own life.
+- **A real agency and real suspicions.** The heroes work for a named real agency, and the series feeds on real scandals and real abduction claims. FringeIsland's fiction names no real agency, country, war, programme or hospital (the conditions under "How Cornerstone 2 is told"), and the older mythology is always framed as fiction, never as a real-world event.
 - **Made to frighten.** Much of the series is horror, aimed at the viewer's own fear. A FringeIsland story never aims at the FIM's fear for themselves: the world contains threat; the experience does not.
-- **Bodies taken.** People are abducted and experimented on. In FringeIsland the human is never the thing at risk, and a FIM's body always stays in the Ordinary World.
+- **Bodies taken.** People are abducted and experimented on, in the present. In FringeIsland no FIM can be trapped, lost or taken (FP-7), and a FIM's body always stays in the Ordinary World; people were taken only in the second era, as characters, and the universe never suggests that a real person in care or in a coma was one of them.
 
-**My suggestion:** Take the structure and the warning, both from the series itself, and leave the rest. The structure is the split between stories that stand alone and a few that carry the secret, which lets many authors write freely while the backdrop stays held by a few; the discovery file has this already. The warning is the larger lesson: by the critics' account the makers hinted at a secret before they knew what it was, and lost their audience's trust, so FringeIsland's backdrop should be settled before any breadcrumb is laid. The pair of believer and sceptic is a useful picture of an inner dialogue but adds nothing the Whisp and Mara do not have. Leave the conspiracy frame entirely: it names a real agency, it leans on real abduction claims and real political scandal, and belief in such conspiracies can do real harm to real people. The names and images are among the best known in television and belong to their rights holders.
+**My suggestion:** Take the structure, the warning and, since the blueprint, the shape of the hidden story, and leave the rest. The structure is the split between stories that stand alone and a few that carry the secret, which lets many authors write freely while the backdrop stays held by a few; §5.9 has made it canon as the mythology arc and the free episode. The warning is the larger lesson: by the critics' account the makers hinted at a secret before they knew what it was, and lost their audience's trust; §5.9 now rules that the answer exists before the first clue, and row 5.4 that no breadcrumb points toward a secret before its answer is in the breadcrumb register. The shape is a hidden programme that took people, some by deceit, and was buried: a model for how a mythology arc might approach the second era and the sleepers, with every place invented, no real agency or programme pointed at, and those who ran it left able to turn. The pair of believer and sceptic is a useful picture of an inner dialogue but adds nothing the Whisp and Mara do not have. Leave the conspiracy frame entirely: it names a real agency, it leans on real abduction claims and real political scandal, and belief in such conspiracies can do real harm to real people. The names and images are among the best known in television and belong to their rights holders.
 
 ## Experience
 

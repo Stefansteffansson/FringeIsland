@@ -9,14 +9,14 @@ uniqueness: 2
 relevance: 3
 one_liner: "A household time machine in a professor's lab, which began as a screen for watching the past, turns history and fantasy into a backyard trip that the family at home can follow on screen and end with a flash."
 tags: [adventure, time-travel, found-family, inventor, history, humour]
-touches: [portals, cord, gimbal, ball, lines]
+touches: [portals, cord, gimbal, ball, lines, contact-across-time, hard-link, second-era, fixed-points]
 roots: []
 related: [comic--the-adventures-of-tintin-1929]
 status: new
 promoted_to: ""
 notes: "Known in English as Willy and Wanda, Bob and Bobette, Spike and Suzy, and Luke and Lucy; in Swedish (and Danish and Norwegian) as Finn och Fiffi / Finn & Fiffi. First strip 30 March 1945 in De Nieuwe Standaard, as Rikki en Wiske; Suske joined in Het eiland Amoras (1945-46), the first album of the regular series. Still running, past 350 albums. Rated as a series, with focus on Professor Barabas's teletijdmachine (tele-time machine). Not in the research reports or the discovery file. Dutch Wikipedia says, in its account of Jerom's arrival by the machine, that Vandersteen may have been inspired by V. T. Hamlin's Alley Oop (a machine fetching a caveman to the present, 1939), and Lambiek records that Jerom's look was modelled on Alley Oop; neither makes Alley Oop a documented source of the time machine itself, so it is a precedent, not a root."
 analysed: 2026-12-13
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Suske_en_Wiske
   - https://nl.wikipedia.org/wiki/Suske_en_Wiske
@@ -70,16 +70,17 @@ A machine that carries people through time is the premise of H. G. Wells's The T
 
 **Where it fits:**
 
-- **Seeing before crossing.** The teletijdmachine first only shows the past on a screen, and only later lets people go there. FringeIsland separates the two in the same way: the Gimbal sees, and the ball opens portals, some of them to another time. What a time portal is, and whether the past is a place, is open (Open W-10).
+- **Seeing before crossing.** The teletijdmachine first only shows the past on a screen, and only later lets people go there. FringeIsland separates the two in the same way: the Gimbal sees, and the orb opens portals, some of them to another time. The blueprint now says how: a chronicle's past is reached through portals on the near side of today's places, and only a Whisp goes there (Cornerstone 4, rows 4.2 and 4.4).
 - **Watched from home and brought back.** The friends left in the lab follow the travellers on the screen and flash them home when it is time. That partly echoes the cord, the lifeline "kept from the first moment and never severed", but in FringeIsland the FIM holds the cord's dial and reels in, while in the strip someone else decides the return.
 - **Stuck, then rescued.** When the machine breaks, the travellers are stranded until it is mended, and in some stories the friends go after them with whatever device still works. That is close to the bible's case of a Whisp stuck behind a portal that has closed: "Stuck is not lost", for the door can be reopened, and a friend can rescue along a shared line.
 
 **Where it clashes:**
 
-- **The body goes, and is at risk.** The machine sends the children bodily into the past or another world, so it is they who are stranded. In FringeIsland the body always stays in the Ordinary World and only the Whisp crosses; the human is never the thing stuck.
-- **Anyone can use it.** Lambik, a stowaway witch or a tram that rolls in by accident all travel through the same machine. In FringeIsland anyone can build the instrument, but no one gets through without their own ball, which works only in its owner's hands.
+- **The body goes, and is at risk.** The machine sends the children bodily into the past or another world, so it is they who are stranded. In FringeIsland the body always stays in the Ordinary World and only the Whisp crosses; no FIM can ever get stuck (FP-7). A traveller who goes herself and is stranded is nearer the second era's travellers, who went out themselves with no Whisp and no cord (rows 2.1 to 2.3), than any FIM.
+- **Anyone can use it.** Lambik, a stowaway witch or a tram that rolls in by accident all travel through the same machine. In FringeIsland anyone can build the instrument, but no one gets through without their own orb: the hard link, which ties each orb to its owner, means a Gimbal works only with its owner's orb (row 5.3, FP-13).
+- **The past as a playground.** The friends take part in the events of the times they visit. In FringeIsland only a Whisp may travel in time: everyone else leaves signs, and a Whisp in the past can leave a sign but never prevent what happened (FP-14).
 
-**My suggestion:** Take three small mechanics, not the frame: a device that at first can only watch another time before it can open a way there; the people at home who watch the traveller; and the stranded traveller whom a friend sets out to bring back. They sit close to the Gimbal-and-ball split, to the cord and to §2.8's stuck Whisp, and could serve as homely pictures of them once Open W-10 is settled. The frame needs real change: the traveller must be the Whisp, not the body, and the return must stay in the FIM's own hands. Suske en Wiske is a well-known Flemish and Dutch franchise, so none of its names, characters or the teletijdmachine itself should appear. The series has faced criticism over race: in 2017 the writer Dalilla Hermans called a drawing of a Black man in a new album racist and stereotyped, and the publisher apologised; Lambiek also records that some early stories voiced Flemish-nationalist sympathy for wartime collaborators, later removed. Neither should be echoed.
+**My suggestion:** Take three small mechanics, not the frame: a device that at first can only watch another time before it can open a way there; the people at home who watch the traveller; and the stranded traveller whom a friend sets out to bring back. They sit close to the Gimbal-and-ball split, to the cord and to §2.8's stuck Whisp, and could serve as homely pictures of them, now that Cornerstone 4 says how a chronicle's past is reached. The frame needs real change: the traveller must be the Whisp, not the body, the return must stay in the FIM's own hands, and a visit to the past may leave a sign but never change what happened (FP-14). Suske en Wiske is a well-known Flemish and Dutch franchise, so none of its names, characters or the teletijdmachine itself should appear. The series has faced criticism over race: in 2017 the writer Dalilla Hermans called a drawing of a Black man in a new album racist and stereotyped, and the publisher apologised; Lambiek also records that some early stories voiced Flemish-nationalist sympathy for wartime collaborators, later removed. Neither should be echoed.
 
 ## Experience
 

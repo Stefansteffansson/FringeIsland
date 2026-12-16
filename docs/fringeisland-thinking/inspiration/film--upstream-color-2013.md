@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 3
 one_liner: "Two strangers are bound to each other, and to two pigs on a distant farm, by a parasite neither remembers, and they feel as their own what happens somewhere they have never seen."
 tags: [hidden-bond, shared-memory, unseen-cause, breaking-cycles, unexplained]
-touches: [lines, mara, transfer, nalome, marath, backdrop, stories-seasons-episodes, privacy]
+touches: [lines, mara, transfer, nalome, marath, backdrop, stories-seasons-episodes, privacy, fixed-points]
 roots: []
 related: [tv--pluribus-2025]
 status: new
 promoted_to: ""
 notes: "The scout's hook said the two share memories; that comes late. First they share feelings whose cause lies with the pigs, and only near the end do they take each other's memories for their own."
 analysed: 2026-12-02
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Upstream_Color
   - https://www.rottentomatoes.com/m/upstream_color
@@ -66,10 +66,10 @@ Critics placed its style, not its premise, in a tradition: Wikipedia's reception
 
 **Where it clashes:**
 
-- **Everything starts with a violation.** Kris is drugged, robbed and operated on without consent. A FringeIsland story may put a Whisp in a hard place, deceived, drugged or betrayed, but everything offered to the FIM is voluntary, and the human is never the thing at risk.
-- **Selves that blur.** The two lose track of whose memories are whose, and the film treats this as closeness. In FringeIsland each FIM's ball opens only to its own FIM and is inviolable, and privacy is the default; lines join people without merging them.
-- **The cause is an outside organism.** The force that runs their lives is a parasite. Mara is the person's own voice and not a separate being.
-- **A killing as the release.** Kris shoots the Sampler, who watched but did not drug her. In FringeIsland nothing is permanently destroyed, and Mara's authority empties while the knowledge is kept.
+- **Everything starts with a violation.** Kris is drugged, robbed and operated on without consent. A FringeIsland story may put a Whisp in a hard place, deceived, drugged or betrayed, but everything offered to the FIM is voluntary, and the human is never the thing at risk. In the blueprint only the second era's deceived travellers were used without knowing what was done to them (row 2.1), and that is told as the past, never done to a FIM.
+- **Selves that blur.** The two lose track of whose memories are whose, and the film treats this as closeness. In FringeIsland each FIM's orb answers only its own FIM (FP-13) and its signature says whose it is, never what kind of person (FP-11); privacy is the default, and lines join people without merging them.
+- **The cause is an outside organism.** The force that runs their lives is a parasite. Mara is the person's own voice and not a separate being (FP-3).
+- **A killing as the release.** Kris shoots the Sampler, who watched but did not drug her. In FringeIsland nothing is permanently destroyed, and Mara loses its power when its warning does not come true, never by force (FP-4).
 
 **My suggestion:** Take two things. First, the unseen bond that shows itself as shared feeling before either person understands it: a good model for how a line might first be felt between two FIMs, or between two Whisps in a story. The bible fixes what a line is (the bond between FIMs, drawn between their drips and seen only by those who share it); I found no Open box on how a bond is first felt, so this is an offer to story craft, not a fit to canon. Second, the structure of effect before cause, which suits the link between a wound in Nalome and its cause in Marath. The ending's best idea, that the hurt take over the place that hurt them and tend it, is already FringeIsland's own and needs no borrowing. Leave out the parasite, the pigs, the orchids and Walden, which are the film's signature and its property, and leave out the forced drugging and the killing. Keep the bond from becoming a merging of selves. The idea is Carruth's own; no older source needs crediting.
 

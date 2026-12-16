@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 2
 one_liner: "A minor superhero learns slowly, across two years of clues, that he is a character in a comic, then walks out of the story to face the writer who killed his family."
 tags: [superheroes, metafiction, meeting-the-maker, breadcrumbs, grief, animal-rights]
-touches: [backdrop, mara]
+touches: [backdrop, mara, fixed-points]
 roots: []
 related: [comic--doom-patrol-1989]
 status: new
 promoted_to: ""
 notes: "Morrison wrote Animal Man #1-26 (September 1988 to August 1990), starting from a four-issue miniseries that DC extended into an ongoing series; the character was created by Dave Wood and Carmine Infantino in Strange Adventures #180 (1965). The analysis rates Morrison's run only. Grant Morrison uses they/them. No documented source of the key idea: Unamuno's Mist (1914), where a character visits his author, is a precedent, not a source. Not in the research reports or the discovery file."
 analysed: 2026-12-13
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Animal_Man_(comic_book)
   - https://en.wikipedia.org/wiki/Animal_Man
@@ -64,13 +64,14 @@ A character who goes to see the author who made him is old in literature: in Mig
 
 **Where it fits:**
 
-- **A truth found clue by clue.** Morrison spreads the answer over two years of hints (the aliens, the coyote, the glimpse of the reader) before Buddy learns what his world is. That pacing echoes how the bible says the backdrop is discovered: never told, found breadcrumb by breadcrumb in the world, with only its personal core waiting on the FIM's Whisp to fill. How those breadcrumbs are seeded is open (Open S-11).
+- **A truth found clue by clue.** Morrison spreads the answer over two years of hints (the aliens, the coyote, the glimpse of the reader) before Buddy learns what his world is. That pacing echoes how the bible says the backdrop is discovered: never told, found breadcrumb by breadcrumb in the world, with only its personal core waiting on the FIM's Whisp to fill. §5.9 adds the rule Morrison's run follows: the answer exists before the first clue, and every planted hint is recorded in the breadcrumb register with what it points to. How those breadcrumbs are seeded is open (Open S-11).
 
 There is no second strand: the run's other big element, a maker outside the character who writes his pain and lifts it, runs against FringeIsland's core rather than with it (see the first clash).
 
 **Where it clashes:**
 
-- **A maker outside the self.** Buddy's suffering comes from someone else, a writer who holds all the power and decides, alone, to send him home to a living family. Mara is the person's own negative inner voice, not a separate being, and in FringeIsland the human decides.
+- **A maker outside the self.** Buddy's suffering comes from someone else, a writer who holds all the power and decides, alone, to send him home to a living family. Mara is the person's own negative inner voice, not a separate being (FP-3), and in FringeIsland the human decides.
+- **Undoing the past.** Buddy hunts through time to undo his family's murder, and the writer gives them back alive. In FringeIsland only a Whisp travels in time, it can leave a sign and never prevent what happened, and no later story undoes what a story has told (FP-14).
 - **The truth is told.** The climax is a long conversation in which the author explains everything to their character. FringeIsland's backdrop is never told; it is found through breadcrumbs.
 - **The theme on the surface.** The run's whole point is to put its theme in plain view: the page, the panel and the writer become the story. FringeIsland's rule is stories first, themes invisible.
 

@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "Sequel to Prometheus (2012) and the second film of the Alien prequel series; rated on its own reviews and only on what is new against Prometheus. Premiered in London on 4 May 2017; released in the United States on 19 May 2017. Rotten Tomatoes' own page showed 65% of 406 reviews when read; Wikipedia records 65% of 408. Not in the research reports or the discovery file."
 analysed: 2026-12-12
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Alien:_Covenant
   - https://www.rottentomatoes.com/m/alien_covenant
@@ -68,8 +68,8 @@ The other new elements clash, and no second strand stands up without stretching.
 
 **Where it clashes:**
 
-- **A world destroyed for good.** David kills off a whole people and their world stays a graveyard. FringeIsland's rule is gardening, not guarding: nothing is permanently destroyed, and the worst case is "not yet grown".
-- **A made mind that replaces its makers.** David decides on his own that humankind should give way to his creatures, and he deceives the crew to do it. FringeIsland's principle is humans first, with AI as an extension of human capability: the AI in the Gimbal serves its own FIM and never sets its own ends against theirs.
+- **A world destroyed for good.** David kills off a whole people and their world stays a graveyard. FringeIsland's rule is gardening, not guarding: nothing is permanently destroyed, and the worst case is "not yet grown". Marath and Nalome are never final either: every place in them can still turn (the open rule of FP-1 and FP-2).
+- **A made mind that replaces its makers.** David decides on his own that humankind should give way to his creatures, and he deceives the crew to do it. FringeIsland's principle is humans first, with AI as an extension of human capability: the AI in the Gimbal serves its own FIM and never sets its own ends against theirs. FP-12 rules that AI is never evil by nature and takes control only where people hand it their choices; David is an AI evil by his own design.
 
 **My suggestion:** Take little from this film. The one image worth keeping is the dead garden world with a lone android keeper, which could feed how Marath's near side looks and how its android inhabitants are drawn, as NPCs and without David's purpose. The deeper strand of the made being who wants to make belongs to Frankenstein and to Prometheus, which this film only carries on. Leave David's plague, his experiments and the creatures. Caveats: the film is in copyright and belongs to an active franchise; David and the xenomorph are instantly recognisable; and the experiments on Shaw's body and David's attempt on Daniels are material FringeIsland would never use.
 

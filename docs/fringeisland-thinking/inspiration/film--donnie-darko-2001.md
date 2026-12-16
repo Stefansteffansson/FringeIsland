@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 2
 one_liner: "A teenager's last month turns out to be a short-lived copy of the world, in which a visitor from its future steers him towards the one act that lets the real world go on without him."
 tags: [parallel-worlds, time-travel, coming-of-age, guide, sacrifice, mental-distress, puzzle-box, cult-following]
-touches: [fringe, near-side, whisp, lines, backdrop, dark-future]
+touches: [fringe, near-side, whisp, lines, backdrop, dark-future, contact-across-time]
 roots: []
 related: [idea--hearing-voices-movement, tv--stranger-things-2016, tv--dark-2017]
 status: new
 promoted_to: ""
 notes: "First release confirmed: Sundance Film Festival, 19 January 2001; cinemas from 26 October 2001. A longer Director's Cut followed in 2004. No root named: the script is Kelly's own; he drew its time-travel ideas from reading Stephen Hawking's A Brief History of Time, according to Wikipedia. Scores read on 2026-12-03; Rotten Tomatoes' own page shows 89% where Wikipedia gives 88%."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Donnie_Darko
   - https://www.rottentomatoes.com/m/donnie_darko
@@ -65,8 +65,8 @@ Reviewers treated the film as something new: the Rotten Tomatoes consensus calls
 
 **Where it clashes:**
 
-- **A guide who steers.** Frank tells Donnie what to do and arranges matters so that he has no real choice at the end. The Whisp never steers, has no preferred answer, and everything it offers is voluntary.
-- **The hero is saved by dying.** Donnie's answer is to let himself be killed, and Wikipedia notes that distributors feared the film would be read as promoting teenage suicide. In FringeIsland the human is never the thing at risk, and the worst case is "not yet grown".
+- **A guide from the future who steers.** Frank, a visitor from the month's future, tells Donnie what to do and arranges matters so that he has no real choice at the end. The Whisp also reaches back from the future, but it never chooses for the FIM and never claims authority (the open rule of FP-9).
+- **A month undone, and a hero saved by dying.** The whole month is erased so that the real world can go on, which breaks the blueprint's rule that what has happened stays happened and that the past can be reached but never rewritten (FP-14). Donnie's answer is to let himself be killed, and Wikipedia notes that distributors feared the film would be read as promoting teenage suicide. In FringeIsland the human is never the thing at risk, and the worst case is "not yet grown".
 - **Visions as illness, and sleepwalking as the door.** The story leans on a diagnosis of schizophrenia and on things done in a sleepwalking state. FringeIsland is never a therapy service, and nothing in it asks a FIM to induce an altered state.
 - **A countdown to the end.** The whole plot runs under a clock to the end of the world. The dark future is a stake, never a whip.
 

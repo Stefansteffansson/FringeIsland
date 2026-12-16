@@ -9,14 +9,14 @@ uniqueness: 5
 relevance: 2
 one_liner: "A mathematician who can forecast the behaviour of whole populations, though never of one person, foresees his civilisation's fall and plants a small colony at its edge to cut the dark age from thirty thousand years to one thousand."
 tags: [prediction, fate, deep-time, empire, seeding, hidden-plan, future-reaching-back]
-touches: [seeds, dark-future, backdrop, whisp]
+touches: [seeds, dark-future, backdrop, whisp, ways-of-choosing, fixed-points]
 roots: []
 related: [tv--foundation-2021, event--british-premonitions-bureau-1967, film--i-robot-2004, novel--dune-1965, novel--i-robot-1950]
 status: new
 promoted_to: ""
 notes: "A cycle of five linked stories; four appeared in Astounding Science Fiction between May 1942 and October 1944 and the book was published by Gnome Press in 1951, the first of the Foundation Trilogy (1951-1953). The slug takes the book's year. Root of tv--foundation-2021 (I0097). Asimov said the premise was based on Edward Gibbon's History of the Decline and Fall of the Roman Empire; that is recorded here as the historical model for the backdrop, a source of parts and not a root, because the idea the book is known for, a science of prediction and a seed planted against the dark, is not Gibbon's. The figures of thirty thousand and one thousand years are the book's own and are given from Wikipedia's account of the series. Not in the research reports."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Foundation_(Asimov_novel)
   - https://en.wikipedia.org/wiki/Foundation_(novel_series)
@@ -64,18 +64,19 @@ The backdrop is borrowed and Asimov said so: the model he took to his editor Joh
 
 **Where it fits:**
 
-- **A seed against the dark.** Seldon cannot stop the fall, so he plants one small thing in the right place to shorten what follows. In FringeIsland seeds are budded from a FIM's ball, and placing one both protects and grows the world; a dark future is at stake, and it is a stake, never a whip.
-- **A voice across time.** The founder speaks to his people after his death, from a moment they cannot reach. FringeIsland's deep backdrop has a voice across time as well, running the other way: the Whisp is the person's own future, whole self reaching back.
+- **A seed against the dark.** Seldon cannot stop the fall, so he plants one small thing in the right place to shorten what follows. In FringeIsland seeds are budded from a FIM's ball, and placing one both anchors the cord and reclaims a patch of Nalome's life from dead ground; a dark future is at stake, and it is a stake, never a whip. Row 1.6 adds the larger shape: a small change can pass a threshold and spread like a snowball.
+- **The many decide.** Psychohistory reads whole populations. Row 1.5 makes the same turn for FringeIsland: those who do not choose are the most, and together they affect the future more than any one person.
+- **A voice across time.** The founder speaks to his people after his death, from a moment they cannot reach. FringeIsland's deep backdrop has a voice across time as well, running the other way: the Whisp is the person's own possible future self reaching back (FP-9).
 - **Told late.** The colonists learn what they are for only when the vault opens, long after they have begun. FringeIsland's backdrop is discovered breadcrumb by breadcrumb, never told.
 
 **Where it clashes:**
 
 - **The single person does not count.** Psychohistory works only on masses, and an individual's choice is noise. FringeIsland is built on one person's three questions, and the human decides.
-- **The future is calculated.** Seldon's plan lays out a thousand years in advance. In FringeIsland a future is possible, never fixed.
+- **The future is calculated.** Seldon's plan lays out a thousand years in advance. In FringeIsland a future is possible, never fixed (FP-2), and it is decided by how people choose (row 1.2); this is the frame, which keeps the rating at 2.
 - **It works only if people do not know.** By the Encyclopedia of Science Fiction's account, the science assumes that the population is unaware of it. The Whisp tells the truth, even when the truth hurts, and voluntariness sets the ceiling.
-- **A plan with a preferred answer.** The founder has decided where his people should end up and arranges things so that they get there. The Whisp never steers: it has no preferred answer.
+- **A plan with a preferred answer.** The founder has decided where his people should end up and arranges things so that they get there. The Whisp never chooses for the FIM: it has no preferred answer (the open rule of FP-9).
 
-**My suggestion:** Take one strand and leave the frame. The strand is the seed: a small, deliberate planting made by someone who accepts that they cannot prevent a dark time and can still shorten it. That is close to what FringeIsland already means by seeds, and the book gives it scale and patience, a planting whose fruit the planter will not see. Take it from this book, which is where the idea starts. The voice from the vault is worth a look by whoever designs the personal reveal, as the opposite case: a guide from the past who knows the answer and withholds it, where the Whisp is the person's own future and has no answer to give; how the reveal is designed is open (Open S-11). Leave psychohistory and the plan. A universe in which the future is computed and people are steered without knowing is the reverse of FringeIsland's ground. Caveats: the books are in copyright and the names Seldon, Terminus and psychohistory are known everywhere; the science is imaginary, which the Encyclopedia of Science Fiction states plainly, and should not be presented as a real method; and the stories reflect the 1940s in whom they let act and speak.
+**My suggestion:** Take one strand and leave the frame. The strand is the seed: a small, deliberate planting made by someone who accepts that they cannot prevent a dark time and can still shorten it. That is close to what FringeIsland already means by seeds, and to row 1.6, the change that spreads once enough people join; the book gives it scale and patience, a planting whose fruit the planter will not see. Take it from this book, which is where the idea starts. The voice from the vault is worth a look by whoever designs the personal reveal, as the opposite case: a guide from the past who knows the answer and withholds it, where the Whisp is the person's own future and has no answer to give; how the reveal is designed is open (Open S-11). Leave psychohistory and the plan. A universe in which the future is computed and people are steered without knowing is the reverse of FringeIsland's ground. Caveats: the books are in copyright and the names Seldon, Terminus and psychohistory are known everywhere; the science is imaginary, which the Encyclopedia of Science Fiction states plainly, and should not be presented as a real method; and the stories reflect the 1940s in whom they let act and speak.
 
 ## Experience
 

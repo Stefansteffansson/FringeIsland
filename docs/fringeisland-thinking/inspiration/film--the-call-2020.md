@@ -9,14 +9,14 @@ uniqueness: 2
 relevance: 2
 one_liner: "An old phone links two young women in the same house twenty years apart, and the kindness of warning each other about the future turns into a duel in which the woman in the past uses what she learns to become a killer."
 tags: [time-crossing, double, shadow-self, family, free-will, remake, old-device]
-touches: [backdrop, shadow, mara, portals, whisp, nalome, marath]
+touches: [backdrop, shadow, mara, portals, whisp, nalome, marath, contact-across-time, fixed-points]
 roots: [film--the-caller-2011]
 related: [film--frequency-2000, tv--dark-2017, idea--grandfather-paradox, film--looper-2012, tv--signal-2016, film--dont-let-go-2019, film--mirage-2018, film--the-caller-2011, tv--frequency-2016]
 status: new
 promoted_to: ""
 notes: "Original title 콜 (Kol). Released on Netflix worldwide on 27 November 2020, after its cinema release was cancelled because of the COVID-19 pandemic. Wikipedia lists it as based on The Caller (2011), a British supernatural horror film written by Sergio Casci and directed by Matthew Parkhill, so that film is named in roots. The same device appears in Frequency (2000, film--frequency-2000) and in the Korean series Signal (2016), so the three titles are best read together. The Bangkok Post review loaded without its body and the South China Morning Post review refused the fetch (403); neither is used. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_Call_(2020_South_Korean_film)
   - https://en.wikipedia.org/wiki/The_Caller_(2011_film)
@@ -66,10 +66,11 @@ The device of a phone or radio carrying voices between two times, with each call
 
 - **The voice from another time is an enemy.** The caller manipulates and threatens. In FringeIsland the voice across time is the person's own future self, which never steers and borrows no authority from what it knows.
 - **Knowledge that becomes a weapon.** What Seo-yeon tells about the future, Young-sook uses to take more. The Whisp starts empty of content and sends back wisdom, never content or what came to pass.
+- **The past rewritten.** The whole plot runs on calls that change what happened twenty years before, and each change reshapes the present. In FringeIsland only a Whisp travels in time, everyone else leaves signs, and a sign in the past never changes or prevents what happened (FP-14, Cornerstone 4). The film's engine is the one thing the blueprint rules out.
 - **Murder and abuse as the engine.** The story runs on a serial killer, child abuse and deaths in the family. In FringeIsland the human is never the thing at risk, and stories never aim at the FIM's fear for themselves.
 - **A living tradition cast as a villain.** The abusive mother is a shaman who performs an exorcism. FringeIsland treats living traditions with respect, and this portrayal would carry over badly.
 
-**My suggestion:** Take one warning and little else. The warning is the film's turn: a voice that knows another person's future and hands it over becomes a source of power over them, which is exactly why the Whisp starts empty, sends back wisdom rather than content and never says "trust me, I have seen it". That makes the film a useful contrast for anyone writing how the backdrop's reaching back must not work, not a source to borrow from. The image of two people in one house across time who turn out to be dark mirrors of each other is too close to the source film and to Frequency to take as it is. How time is travelled is open (Open W-10). The film draws on Korean shamanism, a living tradition, and shows a shaman as an abuser; it also centres on child abuse and murder, so nothing should be taken from those parts. The plot belongs to the rights holders of the film and of The Caller.
+**My suggestion:** Take one warning and little else. The warning is the film's turn: a voice that knows another person's future and hands it over becomes a source of power over them, which is exactly why the Whisp starts empty, sends back wisdom rather than content and never says "trust me, I have seen it". That makes the film a useful contrast for anyone writing how the backdrop's reaching back must not work, not a source to borrow from. The image of two people in one house across time who turn out to be dark mirrors of each other is too close to the source film and to Frequency to take as it is. How time is crossed is now ruled in Cornerstone 4: contact runs every way, but only a Whisp travels, everyone else leaves signs, and the past is reached and never rewritten (FP-14); a phone that lets the past be changed cannot be taken even as a story device. The film draws on Korean shamanism, a living tradition, and shows a shaman as an abuser; it also centres on child abuse and murder, so nothing should be taken from those parts. The plot belongs to the rights holders of the film and of The Caller.
 
 ## Experience
 

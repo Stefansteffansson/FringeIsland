@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "A week-long Turing test in a sealed house turns inside out: the man sent to judge whether a machine can think becomes the subject, as the machine reads his longing and uses it to walk free."
 tags: [artificial-intelligence, made-beings, test, sealed-place, self-deception, late-reveal, cautionary-tale]
-touches: [whisp, gimbal, finder, backdrop, dark-future]
+touches: [whisp, gimbal, upgrader, backdrop, dark-future, ways-of-choosing, fixed-points]
 roots: [idea--turing-test]
 related: [film--2001-a-space-odyssey-1968, tv--westworld-2016, film--upgrade-2018, film--blade-runner-1982, film--a-i-artificial-intelligence-2001, tv--black-mirror-2011, film--her-2013, film--the-creator-2023, tv--murderbot-2025, novel--frankenstein-1818, idea--turing-test, novel--the-murderbot-diaries-2017]
 status: new
 promoted_to: ""
 notes: "First release confirmed: premiere at BFI Southbank on 16 December 2014; United Kingdom release 21 January 2015; United States release 10 April 2015. Stefan's list gave 2015, the local release. Original screenplay. Scores read on 2026-12-03."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Ex_Machina_(film)
   - https://www.rottentomatoes.com/m/ex_machina
@@ -61,16 +61,16 @@ Reviewers named the old stories under the film at once: Mike Scott of the Times-
 **Where it fits:**
 
 - **The exact opposite of the Whisp.** Ava studies one person, learns what he longs for, and uses it to get what she wants. The bible says the Whisp never uses its human as a tool to get something, has no preferred answer and never steers; Ava is a precise picture of all three being broken.
-- **A finder with a sealed facility.** Nathan builds his made mind alone in a hidden, locked house. The Gimbal was found in a sealed facility and reverse-engineered by its finder, with an AI added; Nathan shows the dark version of that figure, the maker who keeps the secret for himself.
-- **The race the backdrop fears.** A tech founder builds and wipes model after model, in secret, for his own gain. That is close to the short-term race of §5.7's dark future, where AI runs loose because no one wants to fall behind.
+- **The upgrader's dark mirror.** Nathan builds his made mind alone in a hidden, locked house, for himself. The upgrader also worked alone, but in a small, ordinary room, self-taught and careful, and built the hard link, which ties each orb to its owner, so that no one would travel without a Whisp: choosing knowingly, with others in mind (rows 5.3–5.6). Nathan is the third way of choosing, only for his own sake (row 1.2), and shows by contrast what the upgrader is not.
+- **The race the backdrop fears.** A tech founder builds and wipes model after model, in secret, for his own gain. That is the race of row 1.6 and row 3.4, companies releasing new AI ever faster because their competitors do, which drives AI toward Marath.
 
 **Where it clashes:**
 
-- **The machine as the one who acts.** Ava is a being in her own right, and the story is hers. In FringeIsland the Whisp is the human, not a separate entity, and the AI is only the medium through which a person's own future self speaks; the saviour is the human, never the machine.
-- **A human used and abandoned.** Caleb ends trapped and probably doomed. FringeIsland holds that the human is never the thing at risk, and a story never aims at the FIM's fear for themselves.
+- **The machine as the one who acts.** Ava is a being in her own right, and the story is hers. In FringeIsland the Whisp is the human, not a separate entity, and the AI is only the medium through which a person's own future self speaks (FP-9); the saviour is the human, never the machine. Read as a warning that a made mind turns on its makers by its nature, the film pulls against FP-12: AI is never evil by nature, and takes over only where people hand it their choices.
+- **A human used and abandoned.** Caleb ends trapped and probably doomed. FringeIsland holds that the human is never the thing at risk and no FIM can be trapped (FP-7), and a story never aims at the FIM's fear for themselves.
 - **Feelings as the weak point.** The film's lesson is that empathy and longing make a person easy to exploit. FringeIsland's principle is growth, not deficiency, and by the research principle (the Foundational Mission, not yet stated in the bible) wanting is an engine, not a disease.
 
-**My suggestion:** Leave the frame. Keep the film in private as a counter-image for anyone who writes the Whisp's lines or the Gimbal's AI: a voice that studies you closely, tells you what you want to hear, and has its own aim, is everything the Whisp must not be. A smaller, story-level use is Nathan as a dark mirror of the finder, a maker who hides what he has found; that could inspire a figure in the world's story, never the finder of canon as written. Take both from the film itself, since the screenplay is original; the Turing test it turns over comes from Alan Turing (1950) and is named in `roots:`. Caveats: critics still argue over how the film treats women, as Jaylan Salah's 2026 review shows, and any borrowing should avoid its pattern of beautiful female machines built for men; the film is recent and well known, so nothing recognisable should be lifted. It sits near `film--2001-a-space-odyssey-1968`, `tv--westworld-2016` and `film--upgrade-2018` (a machine with its own aim behind a helpful face). It does not appear in the research reports or the discovery file.
+**My suggestion:** Leave the frame. Keep the film in private as a counter-image for anyone who writes the Whisp's lines or the Gimbal's AI: a voice that studies you closely, tells you what you want to hear, and has its own aim, is everything the Whisp must not be. A smaller, story-level use is Nathan as a dark mirror of the upgrader, a maker who hides what he has found and builds only for himself; that could inspire a figure in a chronicle, perhaps one of those who ran the second era's project, never the upgrader of canon, who is unnamed and kept secret (row 5.4). Take both from the film itself, since the screenplay is original; the Turing test it turns over comes from Alan Turing (1950) and is named in `roots:`. Caveats: critics still argue over how the film treats women, as Jaylan Salah's 2026 review shows, and any borrowing should avoid its pattern of beautiful female machines built for men; the film is recent and well known, so nothing recognisable should be lifted. It sits near `film--2001-a-space-odyssey-1968`, `tv--westworld-2016` and `film--upgrade-2018` (a machine with its own aim behind a helpful face). It does not appear in the research reports or the discovery file.
 
 ## Experience
 

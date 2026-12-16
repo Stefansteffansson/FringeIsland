@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 3
 one_liner: "The hidden land is no realm of gods or immortals but a village of ordinary farmers who slipped out of history, and it can be stumbled into once but never found by looking."
 tags: [hidden-land, thresholds, unmapped, way-home, lost-travellers, utopia, refuge]
-touches: [nalome, far-side, portals, beyond, village-tree-drips, privacy, ordinary-world, ball]
+touches: [nalome, far-side, portals, beyond, village-tree-drips, privacy, ordinary-world, ball, hard-link]
 roots: []
 related: [film--stalker-1979, tv--over-the-garden-wall-2014, myth--king-lavanas-dream-indian, myth--saiva-sami, novel--the-magicians-nephew-1955, novel--men-like-gods-1923, novel--the-chronicles-of-narnia-1950]
 status: new
 promoted_to: ""
 notes: "Chinese title: 桃花源記 (Táohuā Yuán Jì, 'Record of the Peach Blossom Spring'). A short prose tale followed by a poem. Paraphrased only; no lines are quoted."
 analysed: 2026-12-02
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_Peach_Blossom_Spring
   - https://en.wikipedia.org/wiki/Tao_Yuanming
@@ -63,7 +63,7 @@ A blessed land hidden from the world is a motif told in many places. In Tao's ow
 **Where it fits:**
 
 - **A village on the other side of a narrow way.** The fisherman passes through a tight opening and comes out in a settled, welcoming place with no position on any map. Nalome's far side holds the village, has no earthly coordinates, and is reached through a portal.
-- **The way cannot be handed on.** He marks the route and others follow his marks, yet none arrives. In FringeIsland anyone can build the instrument, but no one gets through without their own ball.
+- **The way cannot be handed on.** He marks the route and others follow his marks, yet none arrives. In FringeIsland anyone can build or get a Gimbal from the upgrader's drawings, but no one gets through without their own orb, born of their own drip (row 5.6); the hard link, which ties each orb to its owner, means a Gimbal works only with its owner's orb (FP-13).
 - **A confidence broken.** The villagers ask to be left unspoken of, and the place closes once he tells. FringeIsland holds that what is intimate is seen only along the bond that can help it, and is private by default.
 - **Left unmapped.** The tale ends with the land unfound and unexplained. Nalome's beyond is kept unmapped on purpose, and "leave something unmapped" is a principle.
 

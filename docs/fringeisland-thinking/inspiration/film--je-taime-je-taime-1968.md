@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 2
 one_liner: "Time travel is not a journey to another age but a fall back into one's own life, relived in shuffled fragments that the traveller can feel again and cannot change."
 tags: [memory, loops, guilt, lost-travellers, time-travel, experiment]
-touches: [older-mythology, cord, respawn, mara, backdrop, portals]
+touches: [older-mythology, cord, respawn, mara, backdrop, portals, second-era, sleepers, contact-across-time, fixed-points]
 roots: []
 related: [novel--solaris-1961, myth--king-lavanas-dream-indian, film--after-life-1998, tv--dark-2017, tv--dark-matter-2024, film--back-to-the-future-1985, film--12-monkeys-1995, film--la-jetee-1962]
 status: new
 promoted_to: ""
 notes: "English title: I Love You, I Love You. Selected for the 1968 Cannes festival, which was cancelled."
 analysed: 2026-12-02
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Je_t%27aime,_je_t%27aime
   - https://fr.wikipedia.org/wiki/Je_t%27aime,_je_t%27aime
@@ -64,18 +64,18 @@ Resnais had already made memory his subject in *Hiroshima mon amour* (1959) and 
 
 **Where it fits:**
 
-- **A traveller with no lifeline.** A research body at a secret site sends a person where it cannot follow, the test fails, and nobody can pull him back. That is a ready picture for the older mythology, whose travellers had no Whisp and no cord, and it shows by contrast what the cord is for.
+- **A traveller with no lifeline.** A research body at a secret site sends a person where it cannot follow, the test fails, and nobody can pull him back. That is a ready picture for the second era (rows 2.1, 2.3), whose travellers went out with no Whisp, no seed and no cord, and whose sleepers lie in dreaming sleep that no one can wake; it shows by contrast what the cord is for.
 - **Told in fragments.** The viewer has to piece Claude's life together from scattered moments, some of them repeated with a new meaning. FringeIsland's backdrop is discovered breadcrumb by breadcrumb, never told.
 - **A voice of self-blame.** Claude says he killed Catrine, then says he lied, and the film never settles it. His verdict on himself rules him all the same, which is close to Mara: a voice full of what experience wrote in, obeyed without noticing.
 
 **Where it clashes:**
 
-- **Nothing can be changed.** Claude only relives; a critic at *Film Comment* calls the trip "a kind of eternal return". In FringeIsland the loop is the medium for trying again, a future is possible and never fixed, and the human decides.
-- **The human is the thing at risk.** The subject is chosen because he no longer values his life, and the experiment leaves him mortally wounded; the film does not say whether he dies. In FringeIsland the body always stays safe, the FIM can always reel in, and becoming a FIM is real consent.
+- **One's own past, relived.** Claude falls back into his own life, and a critic at *Film Comment* calls the trip "a kind of eternal return". That the past is felt and not changed agrees with FP-14, but in FringeIsland a FIM's own life is never reached by travel, only through her Whisp's questions (row 4.4), and no one relives their own hard past in a story (how Cornerstone 4 is told). The clash sits at the core of the frame.
+- **The human is the thing at risk.** The subject is chosen because he no longer values his life, and the experiment leaves him mortally wounded; the film does not say whether he dies. For a FIM, FP-7 holds that no FIM can be trapped, lost or taken, and becoming a FIM is real consent; the risk belongs only to the second era's travellers, and the blueprint tells their harm with care.
 - **Suicide as the way out.** The loop ends only when he relives his own shot. FringeIsland is never a therapy service, never aims at a FIM's fear for themselves, and tells harm in story terms.
 - **Backward, and without growth.** The film looks only at the past and ends in loss. The Whisp is the person's own future, whole self reaching back, and the saga ends in rest and arrival (a principle from the research).
 
-**My suggestion:** Take one image for the older mythology and leave the rest. The image is the failed test seen from outside: the traveller lying still, the technicians waiting, the minutes passing, and nobody able to reach in. It would suit a breadcrumb about why the old project was shut down, told as fiction and without naming any real agency or country; what caused the shutdown is unknown in canon, so this can only be colour, not an answer. The shuffled-fragment structure is also worth studying as a way to tell a backdrop out of order. Take both from the film itself; nothing here depends on an older source. Do not take the injection: FringeIsland never asks a FIM to induce an altered state. On time itself, canon holds that portals to another time exist among those a FIM may cross, and that the Whisp goes through while the body stays; how time is travelled, and whether the past is a place, are open (Open W-10). The film offers one answer to set against that open point, a past that can be felt again and not changed, and it shows the cost of crossing with no cord. Caveats: the story begins and ends with suicide and must be handled with care; it must never be a hook. Sternberg drew on his own autobiographical fiction for Claude, so the character is close to a real person's life. The film is in copyright. One reviewer's question, quoted from the film, is worth keeping in mind as a test for any FringeIsland mechanic: "Then how do you know it really happened?" Resnais and this film do not appear in the research reports or the discovery file.
+**My suggestion:** Take one image for the second era and leave the rest. The image is the failed test seen from outside: the traveller lying still, the technicians waiting, the minutes passing, and nobody able to reach in. The blueprint already holds that scene in row 2.1 (a young researcher tests the device on herself in 1974 and never wakes up), so the film is a reference for how to film it, told as fiction, with an invented facility and without naming any real agency or country. Why the project ended is now partly set (the sleepers' warning and the emergency brake, row 2.2), so this is colour, never an answer. The shuffled-fragment structure is also worth studying as a way to tell a chronicle out of order, since past, present and both futures exist in it at once. Take both from the film itself; nothing here depends on an older source. Do not take the injection: FringeIsland never asks a FIM to induce an altered state. On time itself, Cornerstone 4 now rules what the film only hints at: the past can be reached but not rewritten, only a Whisp travels, and a FIM's own life is never the place travelled to. Caveats: the story begins and ends with suicide and must be handled with care; it must never be a hook. Sternberg drew on his own autobiographical fiction for Claude, so the character is close to a real person's life. The film is in copyright. One reviewer's question, quoted from the film, is worth keeping in mind as a test for any FringeIsland mechanic: "Then how do you know it really happened?" Resnais and this film do not appear in the research reports or the discovery file.
 
 ## Experience
 

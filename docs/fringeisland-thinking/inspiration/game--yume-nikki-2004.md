@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "Japanese title ゆめにっき ('dream diary'). The 2004 freeware original, not the 2018 reboot Yume Nikki: Dream Diary. The scout's hook said waking is always safe; that holds inside the dreams, but the game's one ending shows the girl's implied suicide."
 analysed: 2026-12-02
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Yume_Nikki
   - https://store.steampowered.com/app/650700/Yume_Nikki/

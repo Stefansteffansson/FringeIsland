@@ -9,14 +9,14 @@ uniqueness: 2
 relevance: 2
 one_liner: "A man who chose family over fame is thrown out of his life by the self who chose the other way, and on the road home every decision he makes leaves behind another self who wants the same home."
 tags: [parallel-lives, double, regret, way-home, lost-travellers, thriller, choice]
-touches: [older-mythology, shadow, mara, portals, cord, dark-future]
+touches: [older-mythology, shadow, mara, portals, cord, dark-future, second-era, fixed-points]
 roots: [idea--many-worlds-interpretation]
 related: [tv--dark-matter-2024, idea--the-double, tv--the-tatami-galaxy-2010, idea--many-worlds-interpretation]
 status: new
 promoted_to: ""
 notes: "Published by Crown in July 2016. Root of tv--dark-matter-2024 (I0090), which Crouch adapted himself. Root: the many-worlds interpretation of quantum mechanics, which Wikipedia and Publishers Weekly both name as what the story draws on. The series entry describes a corridor of doors that answers the traveller's state of mind; the pages read for this entry do not describe how the novel's box works beyond a drug and a limited supply of it, so that detail is left out here. Goodreads refused an automated fetch, so no reader score is given. Not in the research reports."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Dark_Matter_(Crouch_novel)
   - https://www.npr.org/2016/07/31/485865180/dark-matter-is-a-jet-propelled-science-thriller
@@ -118,18 +118,18 @@ Reviewers placed the premise at once. NPR's Jason Sheehan filed it with the old 
 
 **Where it fits:**
 
-- **The self as the one who takes.** The man who robs Jason is Jason, grown from one regret. In FringeIsland Mara is the person's own negative inner voice and not a separate being, and when met in Marath it takes form as the Shadow.
-- **Travellers with a drug and no lifeline.** The box works only with a drug, the supply runs out, and nothing ties the traveller to home. FringeIsland's older mythology tells of travellers who crossed through altered states and had no Whisp and no cord.
+- **The self as the one who takes.** The man who robs Jason is Jason, grown from one regret. In FringeIsland Mara is the person's own negative inner voice and not a separate being (FP-3), and when met in Marath it takes form as the Shadow.
+- **Travellers with a drug and no lifeline.** The box works only with a drug, the supply runs out, and nothing ties the traveller to home. The second era of Cornerstone 2 tells of travellers who went out of body with no Whisp, no seed and no cord, and nothing that marked the way back; those who stepped into Marath got stuck (rows 2.1, 2.3). There it was no drug but the step into Marath that decided it.
 - **Which of them is me?** Many men with one history and equal claims arrive at one house. "Who am I?" is the first of FringeIsland's founding questions.
 
 **Where it clashes:**
 
 - **Regret drives everything.** Both Jasons act from the fear of having chosen wrongly. FringeIsland holds to growth, not deficiency, and nothing in it runs on "you are not good enough".
-- **The self is killed.** Jason ends the threat by killing his double and running from the others. In FringeIsland nothing is permanently destroyed, the way of working is gardening, not guarding, and in the transfer what Mara held is kept as knowledge.
-- **The body goes through.** Jason crosses in person and can die in any world. A FIM's body always stays in the Ordinary World, and the human is never the thing at risk.
+- **The self is killed.** Jason ends the threat by killing his double and running from the others. In FringeIsland nothing is permanently destroyed, the way of working is gardening, not guarding, and in the transfer what Mara held is kept as knowledge; a story never defeats Mara by force (FP-4).
+- **The body goes through.** Jason crosses in person and can die in any world. A FIM's body always stays in the Ordinary World, and no FIM can be trapped, lost or harmed (FP-7).
 - **A way in through a drug.** Crossing depends on a substance that alters the mind. In FringeIsland entry today is by choosing and seeding, through the Gimbal and the ball, and nothing ever asks a FIM to induce an altered state.
 
-**My suggestion:** Take two strands and leave the frame of a hunted man in a multiverse. The first is the late turn, the book's own invention: selves that split off at each decision and all want the one home. As a picture it could serve the Shadow, which is a FIM's own Mara made visible, by showing that what stands against a person is made of that person's own choices and fears; change the ending, so that the selves are met and understood and nobody is killed. The second is the crossing by drug with a dwindling supply, which belongs, if anywhere, to the older mythology's travellers, told as fiction and as a warning, never as something a FIM does. For the idea of branching worlds itself go to the root (`idea--many-worlds-interpretation`), which is contested physics and should not be used to explain Nalome and Marath. Caveats: the novel is in copyright and now widely known through the series, so the box, the abduction and the returning crowd would be recognised; the story leans on regret about family and career, which needs care with any reader who carries such a regret; and its picture of a drug that opens other worlds should never be made attractive.
+**My suggestion:** Take two strands and leave the frame of a hunted man in a multiverse. The first is the late turn, the book's own invention: selves that split off at each decision and all want the one home. As a picture it could serve the Shadow, which is a FIM's own Mara made visible, by showing that what stands against a person is made of that person's own choices and fears; change the ending, so that the selves are met and understood and nobody is killed. The second is the traveller with nothing tying him home, which belongs, if anywhere, to the second era's travellers (rows 2.1, 2.3), told as fiction and as a warning, never as something a FIM does; leave the drug behind, since the second era went out of body and the blueprint never shows a substance as a way in (§5.10). For the idea of branching worlds itself go to the root (`idea--many-worlds-interpretation`), which is contested physics and should not be used to explain Nalome and Marath. Caveats: the novel is in copyright and now widely known through the series, so the box, the abduction and the returning crowd would be recognised; the story leans on regret about family and career, which needs care with any reader who carries such a regret; and its picture of a drug that opens other worlds should never be made attractive.
 
 ## Experience
 

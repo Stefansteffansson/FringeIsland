@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 3
 one_liner: "A heist film turned inside out: the thieves break into a sleeping mind, three dreams deep, not to steal a secret but to leave behind an idea the dreamer will take for his own."
 tags: [dreams, dream-or-waking, levels, guilt, grief, consent, shadow-self, puzzle-box, sleep]
-touches: [shadow, mara, older-mythology, cord, far-side, beyond, privacy, ordinary-world]
+touches: [shadow, mara, older-mythology, cord, far-side, beyond, privacy, ordinary-world, second-era, sleepers, fixed-points]
 roots: [idea--lucid-dreaming]
 related: [myth--king-lavanas-dream-indian, film--the-saragossa-manuscript-1965, tv--farscape-1999, novel--hard-boiled-wonderland-1985, film--the-prestige-2006, idea--lucid-dreaming, comic--the-sandman-1989]
 status: new
 promoted_to: ""
 notes: "rogerebert.com refused an automated fetch (403), so Roger Ebert's phrase is taken from the search result for his review page. npr.org did not load, so David Edelstein's and David Denby's dissent is taken from Wikipedia's reception section. First release confirmed: world premiere in London on 8 July 2010."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Inception
   - https://www.rottentomatoes.com/m/inception
@@ -60,19 +60,19 @@ Getting into another person's dream by machine was an old idea by 2010: Dreamsca
 
 **Where it fits:**
 
-- **Guilt given a face.** Mal in the dreams is not a ghost: she is Cobb's own guilt in her shape, hostile and outside his control, and she loses her hold when he makes peace with his part in her death. That echoes the Shadow, which is a FIM's own Mara made visible and met in another world.
+- **Guilt given a face.** Mal in the dreams is not a ghost: she is Cobb's own guilt in her shape, hostile and outside his control, and she loses her hold when he makes peace with his part in her death. That echoes the Shadow, which is a FIM's own Mara made visible and met in another world: a figure whose words are the person's own fear speaking (FP-3), and which loses its power when faced, not when shot (FP-4).
 - **The body stays behind.** The crew's bodies sleep in their seats on a plane while they act in the dream, and a timed jolt brings them back. That echoes the FIM's body, which always stays in the Ordinary World while the Whisp walks on the cord.
-- **The older mythology.** A technology for shared dreaming, a skilled crew, and travellers who can be lost in Limbo sit close to the older mythology's classified project, which reached the worlds through lucid dreaming and whose travellers had no Whisp and no cord. Nolan says he treated the handling of a conscious dream as a skill his characters have.
+- **The second era and the sleepers.** A technology for sending people out of their sleeping bodies, a crew working for a client's own gain, and travellers who can be lost in Limbo while their bodies sleep on sit close to Cornerstone 2: the 1900s project that sent travellers out of body with no Whisp, no seed and no cord, and the sleepers who went too far into Marath and lie today in a dreaming sleep no one can wake them from (rows 2.1 to 2.4, FP-6). Nolan says he treated the handling of a conscious dream as a skill his characters have.
 - **Reaches by depth.** The dreams lie one under another, each stranger than the last, and Limbo below them is unbuilt and barely known. That echoes the three reaches, the near side, the far side and the beyond.
 
 **Where it clashes:**
 
-- **An idea planted without consent.** The whole job is to make a man take someone else's idea for his own. That pulls against "the human decides", against the Whisp that never steers, and against voluntariness as the ceiling.
-- **Minds are broken into.** The crew enters a stranger's subconscious to steal from it. In FringeIsland what is intimate is seen only along the bond that can help it, and a ball opens only to its own FIM.
+- **An idea planted without consent.** The whole job is to make a man take someone else's idea for his own. That pulls against "the human decides", against the Whisp that never chooses for the FIM and has no preferred answer (the open rule of FP-9), and against voluntariness as the ceiling.
+- **Minds are broken into.** The crew enters a stranger's subconscious to steal from it. In FringeIsland what is intimate is seen only along the bond that can help it, and an orb opens only to its own FIM: in anyone else's hands the Whisp does not answer (FP-13).
 - **Entry by sedation and dream.** The dreamers are drugged into a shared dream. Entry today is not through altered states: a FIM enters by choosing and seeding, and nothing ever asks a FIM to induce an altered state.
-- **The person is at risk.** A dreamer can be lost in Limbo, Mal dies because she can no longer tell waking from dream, and the last shot leaves the question open for Cobb. In FringeIsland the human is never the thing at risk, and the Shimmer keeps the Ordinary World and the Fringe apart.
+- **The person is at risk.** A dreamer can be lost in Limbo, Mal dies because she can no longer tell waking from dream, and the last shot leaves the question open for Cobb. In FringeIsland the human is never the thing at risk: no FIM can ever be trapped, lost or taken (FP-7), and the Shimmer keeps the Ordinary World and the Fringe apart. Only the second era's travellers could be lost, never a FIM.
 
-**My suggestion:** Drop the frame, the heist and the act of inception, and keep two strands. The first is Mal as a pattern for how a Shadow can look and behave: a person's own guilt wearing a loved face, turning up uninvited, spoiling the work, and losing its authority once it is faced. Take the moment Cobb makes peace with her, not the moment she is shot; the transfer empties Mara's authority and keeps the knowledge, and nothing is destroyed. The second is the dream crew as colour for the older mythology: skilled travellers, a device, depths where time runs differently, and someone who went too deep and did not come back could be one shape for the wound that project left. Which of the older mythology's facts are fixed is open (Open S-13), so this is a suggestion for that discussion and no more. Mal's death is a suicide; that subject needs care and should not be borrowed. Leave out the spinning top, the folding city, the word "inception" and the name Limbo, which are too recognisably this film's. Shared dreaming by machine is fiction. Lucid dreaming is real and has been verified in the laboratory, and FringeIsland has already studied it: see the Keith Hearne section of `research--worlds--parallel-worlds.md`. `idea--lucid-dreaming` is named as the root. The film itself is not in the research reports or the discovery file.
+**My suggestion:** Drop the frame, the heist and the act of inception, and keep two strands. The first is Mal as a pattern for how a Shadow can look and behave: a person's own guilt wearing a loved face, turning up uninvited, spoiling the work, and losing its authority once it is faced. Take the moment Cobb makes peace with her, not the moment she is shot; the transfer empties Mara's authority and keeps the knowledge, and nothing is destroyed. The second is the dream crew as colour for the second era (Cornerstone 2): skilled travellers, a device, people sent deeper than they wanted for someone else's gain, and someone who went too deep and did not come back, a sleeper whose body still lies asleep (rows 2.1, 2.3, 2.4). That the sleepers exist is a hidden fixed point (FP-6), so any story that uses this shape is a mythology arc and passes through the canon keepers. Keep the sleepers' bodies in invented hospitals and care homes, and point at no real programme (How Cornerstone 2 is told). Mal's death is a suicide; that subject needs care and should not be borrowed. Leave out the spinning top, the folding city, the word "inception" and the name Limbo, which are too recognisably this film's. Shared dreaming by machine is fiction. Lucid dreaming is real and has been verified in the laboratory, and FringeIsland has already studied it: see the Keith Hearne section of `research--worlds--parallel-worlds.md`. `idea--lucid-dreaming` is named as the root. The film itself is not in the research reports or the discovery file.
 
 ## Experience
 

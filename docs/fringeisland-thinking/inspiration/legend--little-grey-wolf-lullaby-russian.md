@@ -9,14 +9,14 @@ uniqueness: 2
 relevance: 3
 one_liner: "A cradle song keeps a child safe by naming a small, almost friendly danger that waits at the edge of the bed."
 tags: [lullaby, childhood, thresholds, tender-monster, warning, guardian, living-tradition]
-touches: [mara, transfer, zones, shadow]
+touches: [mara, transfer, zones, shadow, fixed-points]
 roots: []
 related: [film--tale-of-tales-1979, legend--the-old-hag-newfoundland]
 status: new
 promoted_to: ""
 notes: "A traditional Russian cradle song with no known author. It is known by its opening lulling syllables. Root of film--tale-of-tales-1979. No words of the song are reproduced here; everything is paraphrase. Two of the pages cited (the Dartmouth archive and the ITMO article) print the verse in full. The queue row calls it a cradle song and the root of Tale of Tales; both hold. Not in the research reports or the discovery file. No year can be sourced: searches in English and Russian found no first collection of the lullaby (2026-12-08)."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://journeys.dartmouth.edu/folklorearchive/2020/05/31/%D0%B1%D0%B0%D1%8E-%D0%B1%D0%B0%D1%8E%D1%88%D0%BA%D0%B8-%D0%B1%D0%B0%D1%8E-hush-a-bye-hush-a-bye
   - https://education.nationalgeographic.org/resource/what-lullabies-we-sing-our-children-reveal-about-us/
@@ -61,7 +61,7 @@ A lullaby that carries a threat is common the world over: National Geographic's 
 
 **Where it fits:**
 
-- **A limit written in with love.** Someone who loves the child sings a rule into it at the edge of sleep: keep away from the edge. That is a clear picture of how Mara is filled, with what experience wrote in as limits, obeyed without noticing long after the singer has gone.
+- **A limit written in with love.** Someone who loves the child sings a rule into it at the edge of sleep: keep away from the edge. That is a clear picture of how Mara is filled, with what experience wrote in as limits, obeyed without noticing long after the singer has gone. Row 1.3 says the same: Mara tries to protect, which is why it is hard to see, and it does not tell a danger that exists now from one that existed long ago.
 - **The edge and the middle.** The whole song is about one place, the edge, and what waits there, and it tells the child to keep to the middle. That is the voice of the comfort zone among the zones, with the fear zone drawn as a wolf just past it.
 - **A threat that never acts.** Golovin says that the bogies of Russian lullabies only ever threaten; read the same way, which is this entry's own step, the wolf never bites. This matches the principle that the world contains threat and the experience does not, and that the human is never the thing at risk.
 - **Naming as protection.** The song guards the child by saying the danger aloud. That is a folk cousin of the transfer, in which what has had a person unseen becomes something they can see, hold and test.
@@ -70,10 +70,10 @@ A lullaby that carries a threat is common the world over: National Geographic's 
 
 - **Fear used to make a child lie still.** The song works by a small fright. FringeIsland rules out every mechanic that motivates by threat, and a story never uses fear to push a FIM on.
 - **Its lesson is to stay put.** The child is told never to go near the edge. FringeIsland holds that growth lies past the comfort zone, and the Whisp never avoids what holds its human back.
-- **The danger comes from outside.** The wolf comes in from the woods. Mara is the person's own voice and not a separate being, and the Shadow is one FIM's Mara made visible.
+- **The danger comes from outside.** The wolf comes in from the woods. Mara is the person's own voice and not a separate being (FP-3), and the Shadow is one FIM's Mara made visible.
 - **The door is sleep.** The song belongs to the moment of falling asleep, which the tradition treats as a dangerous crossing. In FringeIsland a FIM enters by choosing and seeding, and altered states belong to the older mythology only.
 
-**My suggestion:** Take the song as an image and leave its use; the frame, a fright to keep a child still, is dropped, which is why the relevance is 3 and not 4. The image is this: the first limit a person ever receives is sung to them with love, about an edge, by someone who wants them safe. That is a gentle and true way to show where Mara's material comes from, and it lets the transfer be told without blame: the rule once kept a child from falling out of bed, its knowledge can be kept, and its authority can be let go. A story could give a FIM's Whisp a remembered rule of this kind and let it be seen for what it was. Take the tender wolf, if it is wanted, from *Tale of Tales* (`film--tale-of-tales-1979`), which made that turn, and do not credit it to the song. Caveats: this is a living tradition, still sung by parents to their children, and it should be treated with respect and never mocked. Do not use the song's words, its tune or any translation of them: the folk text is old, but recordings, arrangements and translations have owners, and Norstein's wolf is a copyrighted design. The idea should be rebuilt with FringeIsland's own rule and FringeIsland's own creature. The related Russian lullabies that speak of a child's death touch real infant loss and should be left alone. Golovin's findings are known here from the English summary of his book, not from the book itself.
+**My suggestion:** Take the song as an image and leave its use; the frame, a fright to keep a child still, is dropped, which is why the relevance is 3 and not 4. The image is this: the first limit a person ever receives is sung to them with love, about an edge, by someone who wants them safe. That is a gentle and true way to show where Mara's material comes from, and it lets the transfer be told without blame: the rule once kept a child from falling out of bed, its knowledge can be kept, and its authority can be let go, which is FP-4: where the danger was real, Mara was right, and the person keeps that knowledge. A story could give a FIM's Whisp a remembered rule of this kind and let it be seen for what it was. Take the tender wolf, if it is wanted, from *Tale of Tales* (`film--tale-of-tales-1979`), which made that turn, and do not credit it to the song. Caveats: this is a living tradition, still sung by parents to their children, and it should be treated with respect and never mocked. Do not use the song's words, its tune or any translation of them: the folk text is old, but recordings, arrangements and translations have owners, and Norstein's wolf is a copyrighted design. The idea should be rebuilt with FringeIsland's own rule and FringeIsland's own creature. The related Russian lullabies that speak of a child's death touch real infant loss and should be left alone. Golovin's findings are known here from the English summary of his book, not from the book itself.
 
 ## Experience
 

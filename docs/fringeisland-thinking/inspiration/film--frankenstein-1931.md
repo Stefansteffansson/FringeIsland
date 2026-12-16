@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "Adapted, per Wikipedia, from Peggy Webling's 1927 stage play Frankenstein: An Adventure in the Macabre, itself from Mary Shelley's 1818 novel (I0244). The key idea, a made being abandoned by its maker, is the novel's, so only the novel goes in roots; the play is the film's direct source, but no page read credits it with the film's own additions, so it is named in the text, not in roots. The Golem: How He Came into the World (1920) is named by Wikipedia as an influence: a precedent, not a root. Root of I0220 Splice (2009); I0046 The Spirit of the Beehive (1973) is built around a screening of this film. Not named in the research reports or the discovery file."
 analysed: 2026-12-08
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Frankenstein_(1931_film)
   - https://www.tcm.com/articles/18617/frankenstein-1931

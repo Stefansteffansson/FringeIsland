@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "Humans and uplifted spiders follow a signal to a system where uplifted octopuses, whose arms think for themselves, are at war with an alien organism that swallows every mind it meets in the belief that it is saving them, and the war ends when the organism is shown that a universe made all alike would leave it nothing to learn."
 tags: [uplift, made-beings, first-contact, hive-mind, translation, alien-minds]
-touches: [mara, marath]
+touches: [mara, marath, fixed-points]
 roots: [novel--children-of-time-2015]
 related: [novel--children-of-time-2015, novel--children-of-memory-2022, tv--pluribus-2025]
 status: new
 promoted_to: ""
 notes: "Second novel of the Children of Time series, after Children of Time (2015, I0325) and before Children of Memory (2022, I0314), whose roots name it. Rated on its own reviews, as the prompt asks for a sequel. Won the BSFA Award for Best Novel for 2019. Tchaikovsky names Peter Godfrey-Smith's Other Minds (2016) as his research on how octopuses think; like the spider research behind the first book, that is a scientific source for the setting, not an earlier idea, so it is not a root. Not in the research reports or the discovery file."
 analysed: 2026-12-12
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Children_of_Ruin
   - https://locusmag.com/2019/05/paul-di-filippo-reviews-adrian-tchaikovskys-children-of-ruin/
@@ -64,7 +64,7 @@ The book is the second in a series, and its root is Children of Time (2015), who
 **Where it clashes:**
 
 - **Made minds.** The series turns on creatures raised to intelligence by humans, here as a workforce. FringeIsland's beings are not made: the Whisp is the human's own inner voice and future self, and Mara is the person's own negative inner voice, not a separate being.
-- **The AI resolves it.** The truce is won by the uploaded Kern, an AI, reasoning with the organism through a human's implant. In FringeIsland the saviour is the human, never the machine, and the human decides.
+- **The AI resolves it.** The truce is won by the uploaded Kern, an AI, reasoning with the organism through a human's implant. In FringeIsland the saviour is the human, never the machine, AI is never the hero that saves people (FP-12), and the human decides. Mara, too, is never defeated by someone else's word (FP-4).
 
 **My suggestion:** Take only the Nodan thread, and take it from the novel: an enemy that harms because it believes it is saving, whose cure is to see that making everything the same leaves nothing to grow into. That is a useful outside image for how Mara works and for how Marath can turn from enemy into something understood, and it could seed a story in Marath whose creature is answered by insight rather than by a weapon; who or what lives in Marath beyond the Shadow is still open (Open W-04). The truce must be reached by the FIM through their Whisp, not argued out by a machine, and the creature should be FringeIsland's own, since the octopuses, the spiders and Nod are Tchaikovsky's and the book is in copyright. Caveat: the series' parts are now well known and the third book already lives in the library, so the image should be used as a shape, never a borrowing.
 

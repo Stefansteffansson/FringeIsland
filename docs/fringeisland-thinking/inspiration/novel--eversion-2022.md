@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "A stand-alone novel, outside Reynolds's Revelation Space future. The entry keeps the late twist unspoiled on purpose; reviewers do the same. Critics read it against Philip K. Dick's Ubik (1969) and Eye in the Sky (1957) and Reynolds's own Century Rain (2004); none is a documented source, so roots is empty. Not in the research reports or the discovery file."
 analysed: 2026-12-12
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://locusmag.com/2022/11/russell-letson-reviews-eversion-by-alastair-reynolds
   - https://locusmag.com/2022/12/paul-di-filippo-reviews-eversion-by-alastair-reynolds

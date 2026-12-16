@@ -6,17 +6,17 @@ year: "2019"
 creator: "Stephen King (Scribner)"
 origin: "United States"
 uniqueness: 2
-relevance: 2
+relevance: 3
 one_liner: "Children with faint telepathy or telekinesis are stolen from their beds, drilled in a hidden facility and then joined into one killing mind, all to stop disasters that precogs claim to have foreseen."
 tags: [secret-project, psychic-child, sealed-place, precognition, captivity, children-in-danger]
-touches: [backdrop, dark-future]
+touches: [backdrop, dark-future, second-era, ways-of-choosing, fixed-points]
 roots: [event--project-mkultra-1953]
 related: [novel--firestarter-1980, novel--carrie-1974, tv--stranger-things-2016, tv--the-institute-2025, event--project-mkultra-1953]
 status: new
 promoted_to: ""
 notes: "Stephen King's novel, published 10 September 2019; adapted as an MGM+ series in 2025 (tv--the-institute-2025). Reviewers set it beside King's own Firestarter (1980), John Farris's The Fury (1976) and Ursula K. Le Guin's The Ones Who Walk Away from Omelas (1973), but no source shows King naming any of them, so they are precedents only. King himself named real history as his starting point (HuffPost, 2019): the CIA's experiments of the early 1950s, here taken as the programme later known as MKUltra (hence the root slug), and the experiments on prisoners in the Second World War camps, which is a real atrocity and is not given a slug; whether either belongs in the library is the lead's call. Not in the research reports; the discovery file does not name it."
 analysed: 2026-12-13
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_Institute_(King_novel)
   - https://locusmag.com/2020/01/stefan-dziemianowicz-reviews-the-institute-by-stephen-king
@@ -57,20 +57,21 @@ Luke Ellis is a twelve-year-old prodigy in Minneapolis with a faint knack for mo
 
 The core of the book had been told before, by King and by others, and King himself has said he began from real secret experiments of the early 1950s. A covert agency that seizes psychic young people to use as weapons was the premise of John Farris's The Fury (novel 1976, film 1978), and King's own Firestarter (1980) put a gifted girl in the hands of a government outfit; Randall Colburn, reviewing for The A.V. Club, finds the new book closer to Firestarter than to It, the novel its marketing invoked. In Locus, Amy Goldschlager lists Firestarter, King's story "Everything's Eventual", the film Logan and Ursula K. Le Guin's The Ones Who Walk Away from Omelas (1973) as its ingredients and calls the result "considerably less than fresh", though great fun, while Stefan Dziemianowicz, in the same issue, sees King returning to his old subjects (gifted children, adults who exploit them, children who band together) and finding new ways in. Most praise went to the machinery and its timeliness, as Wikipedia's reception section shows: Publishers Weekly ranked it with It, Booklist liked the secret organisation at its centre, and Laura Miller in the New York Times was most chilled by how ordinary the staff's cruelty is, while John Dugdale in the Sunday Times enjoyed it but doubted it had a clear point. Readers took to it warmly: it holds 4.19 on Goodreads from more than 368,000 ratings and won the site's 2019 Choice Award for horror. A known premise, well received and timely, whose fresh parts are the Front Half and Back Half and the precog doctrine that justifies them.
 
-## Relevance to FringeIsland: 2/5
+## Relevance to FringeIsland: 3/5
 
 **Where it fits:**
 
-- **No one can see that far ahead.** Luke's last argument is that precogs see only the near future, because over long spans there are too many variables. That matches a fixed point of FringeIsland's backdrop: the future that reaches back through the Whisp is possible, never fixed, and "overlay never reads as fate". The Institute is a picture of what goes wrong when people treat a glimpsed future as settled.
-
-There is no second strand: the novel's network of hidden facilities echoes the smaller sealed facilities of the older mythology, but the bible already holds that, and the novel adds nothing to it.
+- **A hidden programme that uses people's gifts.** Children are taken to a hidden facility, tested and sent on missions far beyond their own horizon by people who run it for their own ends. That is close to the second era (rows 2.1, 2.2): a project with a clear purpose that sent travellers out of body as spies and agents, run by people who chose only for their own sake, and later shut down and hidden away. The novel's people taken without being told what is done to them echo the blueprint's travellers who were deceived or could not choose at all.
+- **A future glimpsed and chased.** The Institute acts on what its precogs have seen of the future. The second era also sensed a future behind the portals and changed its aim to reach it, until a warning showed that the future it chased was the dark one, and that its own project was building it (row 2.2).
+- **No one can see that far ahead.** Luke's last argument is that precogs see only the near future, because over long spans there are too many variables. That matches the blueprint: both futures are possible, neither is fixed (FP-2), and the future is a continuum, never a switch. The Institute is a picture of what goes wrong when people treat a glimpsed future as settled.
 
 **Where it clashes:**
 
-- **The enemy is outside.** The threat is an institution that kidnaps and kills. In FringeIsland, Marath is Mara made into a place, and Mara is the person's own negative inner voice, so the hard world is met within, not fled from.
+- **The enemy is outside.** The threat is an institution that kidnaps and kills. In FringeIsland, Marath resonates with Mara, and Mara is the person's own inner voice (FP-3), so the hard world is met within, not fled from; and those who ran the second era are not labelled, and can turn (row 1.2, FP-5).
 - **The future used as a warrant.** The Institute runs on forecasts of who will do harm, and kills children on their strength. FringeIsland's backdrop holds that the dark future is a stake, never a whip, and that no story turns on a single switch between doom and paradise; a programme that sacrifices the few against one foreseen doom is the reverse of that.
+- **Children harmed in a real-looking agency.** The novel turns on the torture and killing of children by a secret service modelled on real ones. The blueprint's second era is told only in story terms, with no real agency, programme or facility named or pointed at ("How Cornerstone 2 is told"), and its harm is told with care, never as spectacle.
 
-**My suggestion:** Take one strand from the novel itself: Luke's argument that no one can foresee the far future, because too much can change, as a voice in a story for the canon's own view that the future is possible and never fate. It belongs to the backdrop's way of thinking, never to anything a FIM is told. Leave the frame behind: the kidnapping, the torture, the agency and the deaths belong to the novel. Caveats: the book turns on the abuse and killing of children, and any echo must be handled with great care and never as spectacle. King said on television that he started from real history, the CIA's experiments of the early 1950s and the experiments on prisoners in the Second World War camps, and that the detention of migrant children at the US border later made him see parallels with his story, as HuffPost reported; those are real crimes with real victims, which FringeIsland may treat only as distant precedent and never borrow from. FringeIsland's fiction never names a real agency, country or war.
+**My suggestion:** Take the frame's outline, not its content: a hidden programme that used people for missions beyond our world, run by people choosing only for their own sake, chasing a future it could not see whole. It can give texture to the second era as a mythology arc, held to every rule of "How Cornerstone 2 is told". Take also Luke's argument that no one can foresee the far future, because too much can change, as a voice in a story for the canon's own view that the future is possible and never fate. It belongs to the backdrop's way of thinking, never to anything a FIM is told. Leave behind the kidnapped children, the telepathy, the torture, the agency and the deaths, which belong to the novel; the blueprint's travellers were adults, and the frame needs real adaptation to fit. Caveats: the book turns on the abuse and killing of children, and any echo must be handled with great care and never as spectacle. King said on television that he started from real history, the CIA's experiments of the early 1950s and the experiments on prisoners in the Second World War camps, and that the detention of migrant children at the US border later made him see parallels with his story, as HuffPost reported; those are real crimes with real victims, which FringeIsland may treat only as distant precedent and never borrow from. FringeIsland's fiction never names a real agency, country or war.
 
 ## Experience
 

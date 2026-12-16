@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "A hardboiled murder case hired out by the victim himself, alive again in a new body with no memory of dying, in a world where minds pass between bodies and only the rich escape ageing."
 tags: [body-left-behind, identity, immortality, mind-upload, copies, detective, cyberpunk, class, dystopia]
-touches: [respawn, whisp, cord, ball, stories-seasons-episodes]
+touches: [respawn, whisp, cord, ball, stories-seasons-episodes, ways-of-choosing, hard-link, fixed-points]
 roots: []
 related: [tv--altered-carbon-2018, novel--neuromancer-1984, film--avatar-the-way-of-water-2022, novel--a-memory-called-empire-2019, tv--alien-earth-2025]
 status: new
 promoted_to: ""
 notes: "First of the Takeshi Kovacs trilogy, followed by Broken Angels (2003) and Woken Furies (2005). Adapted by Netflix as a series (2018-2020) and as graphic novels (from 2019)."
 analysed: 2026-12-08
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Altered_Carbon
   - https://kirkusreviews.com/book-reviews/richard-k-morgan/altered-carbon
@@ -113,11 +113,11 @@ Living on through a series of bodies is an old idea in science fiction: the SF E
 
 **Where it clashes:**
 
-- **Immortality for those who can pay.** The Meths live for centuries because they can afford bodies others cannot. In canon every ball glows equal, the ball works only in its true owner's hands, and FringeIsland never ranks or counts FIMs against each other.
-- **The person as a file.** A stack can be stored, copied, run in two bodies at once or destroyed for good. The Whisp is the human, not a copy, and walks on the cord, the lifeline that is never severed; canon names no final death for a Whisp, only respawn.
+- **Immortality for those who can pay.** The Meths live for centuries because they can afford bodies others cannot. In canon every person has a drip and a drip ranks no one (row 2.8), a Gimbal works only with its owner's orb (FP-13), and FringeIsland never ranks or counts FIMs against each other. A world built for the few who choose only for their own sake, at others' cost, is a picture of Marath, not of a FIM's way (row 1.2).
+- **The person as a file.** A stack can be stored, copied, run in two bodies at once or destroyed for good. The Whisp is the human, not a copy; an orb's signature is a key that says whose it is, never a record of who she is (FP-11), and the hard link ties each orb to one owner only; the Whisp walks on the cord, the lifeline that is never severed; canon names no final death for a Whisp, only respawn.
 - **Violence as texture.** The SF Encyclopedia compares the books' bloodshed to what readers expect from horror. In FringeIsland harm is told in story terms.
 
-**My suggestion:** Don't take the frame: bodies bought and sold, minds as files and a real death waiting at the end pull against the equal ball, the cord and respawn. None of the novel's strands would make a backdrop truth; respawn is already canon, and the stack, the sleeve and the signal between planets belong only to the work. One story-level image is worth keeping: a victim who comes back without the memory of his own death and sets out to learn what happened. It could shape an episode about a Whisp returning from a death, but what a Whisp remembers across respawn is not settled in canon, so any use is a proposal. Caveats: the stack, the sleeve and the Meths are well known, the more so since the Netflix series; and the Catholic subplot draws on a living faith, so any echo should not borrow it.
+**My suggestion:** Don't take the frame: bodies bought and sold, minds as files and a real death waiting at the end pull against the drip that ranks no one (row 2.8), the orb that works only for its owner (FP-13), the cord and respawn. None of the novel's strands would make a backdrop truth; respawn is already canon, and the stack, the sleeve and the signal between planets belong only to the work. One story-level image is worth keeping: a victim who comes back without the memory of his own death and sets out to learn what happened. It could shape an episode about a Whisp returning from a death, but what a Whisp remembers across respawn is not settled in canon, so any use is a proposal. Caveats: the stack, the sleeve and the Meths are well known, the more so since the Netflix series; and the Catholic subplot draws on a living faith, so any echo should not borrow it.
 
 ## Experience
 

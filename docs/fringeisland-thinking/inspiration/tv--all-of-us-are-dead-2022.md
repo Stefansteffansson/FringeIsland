@@ -9,14 +9,14 @@ uniqueness: 2
 relevance: 2
 one_liner: "A school zombie siege whose virus was made by a father to toughen his bullied son, so the plague grows out of a defence against harm, and a few of the infected stay half-human."
 tags: [monsters, coming-of-age, survivors, adaptation, sealed-place, enemy-within, transformation]
-touches: [mara, shadow, transfer, marath]
+touches: [mara, shadow, transfer, marath, fixed-points]
 roots: [comic--all-of-us-are-dead-2009]
 related: [film--train-to-busan-2016, comic--all-of-us-are-dead-2009, tv--daybreak-2019]
 status: new
 promoted_to: ""
 notes: "Korean title 지금 우리 학교는 (Jigeum uri hakgyoneun), literally Now at Our School."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/All_of_Us_Are_Dead
   - https://www.nme.com/reviews/all-of-us-are-dead-review-netflix-k-drama-3147993
@@ -57,7 +57,7 @@ The premise is the familiar zombie siege, and the show knows it: early on a trap
 
 **Where it fits:**
 
-- **A defence that turns on its owner.** The virus is built to shield a hurt boy and becomes the thing that devours everyone around him. That is close in shape to the bible's Shadow, which it describes as a person's immune system seen from outside (§3.3): a protection written in by painful experience that ends up holding a person back. Only the shape carries over; the show's version is a weapon, Mara is a voice.
+- **A defence that turns on its owner.** The virus is built to shield a hurt boy and becomes the thing that devours everyone around him. That is close in shape to the bible's Shadow, which it describes as a person's immune system seen from outside (§3.3): a protection written in by painful experience that ends up holding a person back; row 1.3 adds that Mara's harm "too often comes from trying to protect, which is why Mara is hard to see". Only the shape carries over; the show's version is a weapon, Mara is a voice.
 - **Half-turned, still oneself.** Nam-ra, a student who becomes a hambie, keeps her mind but has to fight a hunger she did not choose, and leaves her friends for a time when she fears it will win. A pull she can see and resist, rather than one that runs her unnoticed, brushes the transfer, where what had a person unseen becomes something they can see, hold and test; in the show the hunger never empties, so the echo is loose.
 - **Cut off from the adults.** Students face the crisis alone because the adult world cannot reach or protect them. A FringeIsland story might borrow the felt isolation for a Whisp's ordeal in Marath, since the bible lets a story put the Whisp in a hard place.
 
@@ -65,7 +65,7 @@ The premise is the familiar zombie siege, and the show knows it: early on a trap
 
 - **Teenagers as victims.** The engine is young people being bitten, beaten and killed; FringeIsland never aims at a FIM's fear for themselves, and the human is never the thing at risk (§5.3).
 - **Bullying as spectacle.** The show depicts physical, verbal and sexual abuse among students, and NME found the gore swamping those themes; FringeIsland runs on Growth, not deficiency, and never uses fear or guilt to push a person on.
-- **The father as villain.** The plague comes from one man's crime and is fought with weapons and escape; Marath in the bible is evil at first sight but not at last sight, and gardening, not guarding holds that nothing is permanently destroyed.
+- **The father as villain.** The plague comes from one man's crime and is fought with weapons and escape; FP-5 rules that no character is simply evil, Marath in the bible is evil at first sight but not at last sight, and gardening, not guarding holds that nothing is permanently destroyed.
 
 **My suggestion:** Take one thought only, and take it as shape: the harm that grows from a defence built against harm. It could inform how a story shows the Shadow, as a protection that once made sense and now costs more than it saves, without any virus, school or child in danger. The hambie's half-state might seed a breadcrumb about holding what is in you without obeying it, though in the show the hunger is fought, never outgrown. The series adapts Joo Dong-geun's webtoon of the same name (in Korean, Now at Our School), published from 2009 to 2011 and named in `roots`. Caveats: the series dramatises bullying, sexual abuse and violence against teenagers, all real harms with real victims, so nothing should be borrowed that turns them into setting or spectacle; its gore is heavy and its school siege is too recognisable to reuse.
 

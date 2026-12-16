@@ -9,14 +9,14 @@ uniqueness: 5
 relevance: 2
 one_liner: "Niven took Stapledon's and Dyson's idea of building around a star and gave it a ground to walk on, a ring with the land of thousands of worlds, and filled it with people who live in its ruins and revere its forgotten builders as gods."
 tags: [megastructure, left-behind-things, misread-relic, exploration, luck, hard-science, coined-term]
-touches: [backdrop, older-mythology, finder, village-tree-drips, zones, stories-seasons-episodes]
+touches: [backdrop, older-mythology, upgrader, village-tree-drips, zones, stories-seasons-episodes, second-era, counterforce]
 roots: [idea--dyson-sphere]
 related: [game--halo-2001, story--the-sentinel-1951, novel--gateway-1977, idea--dyson-sphere]
 status: new
 promoted_to: ""
 notes: ""
 analysed: 2026-12-08
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Ringworld
   - https://en.wikipedia.org/wiki/The_Ringworld_Engineers
@@ -60,8 +60,8 @@ The structure has named ancestors: Olaf Stapledon pictured shells around stars i
 
 **Where it fits:**
 
-- **A made place that outlasts its makers.** The ring keeps turning long after its civilization fell, and the people in its ruins revere the engineers as gods and mistake Louis for one. As a backdrop truth this echoes the older mythology: a centuries-old project whose gimbal the finder found in a sealed facility, and the old travellers' drips that still hang in the Tree, never told. The misremembering of those who came before is the part worth keeping.
-- **Something carried back from outside.** The ring's civilization fell to a mold its own ships brought home. In the older mythology something came through when the door was first opened fully, and the project was shut down for a cause no one knows. Ringworld offers a shape for a breadcrumb, a fall caused by what travellers brought back, but the bible keeps both what came through and the cause of the shutdown unknown, so the shape may serve at most as one story's guess and never as a settled truth (the older mythology's open parts sit in Open S-13).
+- **A made place that outlasts its makers.** The ring keeps turning long after its civilization fell, and the people in its ruins revere the engineers as gods and mistake Louis for one. This echoes the blueprint's eras: the second era's project, hidden away, whose old gimbal and research the upgrader took from a closed facility (row 5.3), the upgrader's own workshop still standing with its notes (row 5.6), and the travellers' drips that still hang in the Tree (row 2.8), never told. The misremembering of those who came before is the part worth keeping.
+- **Something carried back from outside.** The ring's civilization fell to a mold its own ships brought home. The blueprint has overtaken this reading: when those who ran the second era went into Marath, something in Marath tried to come out into our time, and the portals were closed before it could (row 2.2); nothing comes out of Marath (row 4.5), and what wants out is a secret of the blueprint (row 5.4, FP-8). A fall caused by what travellers carried home would contradict that, so the shape serves at most as a guess characters make, never as a truth.
 - **Luck that kept her from growing.** Teela has never been hurt, and Louis comes to suspect her luck led her to the hurts she needed. This belongs to a story, not the backdrop: it echoes the Whisp's tough love, which never wants its human well at the cost of avoiding what holds them back, and the principle that growth sometimes hurts.
 - **Wonder lost by explaining.** Readers felt the sequels spent the mystery by answering who built the ring and how. That is a lesson for the backdrop lab rather than a truth: FringeIsland's backdrop is discovered breadcrumb by breadcrumb, never told, and something must stay unmapped.
 
@@ -71,7 +71,7 @@ The structure has named ancestors: Olaf Stapledon pictured shells around stars i
 - **Breeding, conditioning and inborn luck.** The puppeteers breed humans for luck and tame the Kzinti through lost wars, and Nessus conditions Prill with a remote pleasure device. This pulls against the human decides and voluntariness, and luck as an inherited gift sits badly with every ball glowing equal.
 - **A frame of conquest by engineering.** The novel's pleasure is solving a vast machine, and the sequels go on to fix it. FringeIsland's worlds are tended, not engineered: gardening, not guarding.
 
-**My suggestion:** For the backdrop lab, take two patterns from Niven's novel itself, not from Halo: a made place that outlasts its makers, whose later people misremember them as gods, and a fall caused by something carried home from outside, kept only as a guess. The ring is Stapledon's and Dyson's idea made walkable; what is Niven's own is the inhabited ring as a land, with rim walls and shadow squares, the fallen civilization living in its ruins and worshipping its builders, and Teela's luck. Halo's addition, the ring revealed as a weapon (game--halo-2001, I0228), is not Niven's. The ring image itself should not be taken: FringeIsland's worlds are overlaid, not built in space, and a ring would read at once as Niven or Halo. Teela's strand could inform an NPC in a story, someone spared every hurt and therefore unable to grow, but without luck as a bred trait. Keep the makers unexplained, which is the lesson of the sequels. Caveats: Ringworld is famous and recognisable; reviewers have found its treatment of Teela condescending, and Brown felt that the hair, make-up and clothes Louis picks for his birthday lean on a demeaning caricature of Asian people, so none of that should be carried over. No research report covers Niven or the novel, and the discovery file does not mention it.
+**My suggestion:** For the backdrop lab, take two patterns from Niven's novel itself, not from Halo: a made place that outlasts its makers, whose later people misremember them as gods, and, at most as a guess characters may make (row 5.4), a fall caused by something carried home from outside; the blueprint itself says nothing came out of Marath (rows 2.2, 4.5). The ring is Stapledon's and Dyson's idea made walkable; what is Niven's own is the inhabited ring as a land, with rim walls and shadow squares, the fallen civilization living in its ruins and worshipping its builders, and Teela's luck. Halo's addition, the ring revealed as a weapon (game--halo-2001, I0228), is not Niven's. The ring image itself should not be taken: FringeIsland's worlds are overlaid, not built in space, and a ring would read at once as Niven or Halo. Teela's strand could inform an NPC in a story, someone spared every hurt and therefore unable to grow, but without luck as a bred trait. Keep the makers unexplained, which is the lesson of the sequels. Caveats: Ringworld is famous and recognisable; reviewers have found its treatment of Teela condescending, and Brown felt that the hair, make-up and clothes Louis picks for his birthday lean on a demeaning caricature of Asian people, so none of that should be carried over. No research report covers Niven or the novel, and the discovery file does not mention it.
 
 ## Experience
 

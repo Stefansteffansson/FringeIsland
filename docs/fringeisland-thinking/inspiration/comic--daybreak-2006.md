@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "First published in three volumes by Bodega Distribution (2006, 2007, 2008); collected in one hardcover by Drawn & Quarterly in 2011 and reissued in 2019. The Hollywood Reporter's 2013 date for the book matches neither."
 analysed: 2026-12-13
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Brian_Ralph
   - https://bigother.com/2012/01/17/daybreak-brian-ralph-drawn-quarterly-2011/

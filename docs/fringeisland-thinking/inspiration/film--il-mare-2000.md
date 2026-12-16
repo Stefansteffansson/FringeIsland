@@ -6,17 +6,17 @@ year: "2000"
 creator: "Lee Hyun-seung (director); written by Yeo Ji-na, Kim Eun-jung, Kim Mi-yeong and Won Tae-yeon (Sidus Pictures and others)"
 origin: "South Korea"
 uniqueness: 3
-relevance: 3
+relevance: 2
 one_liner: "Two strangers who live in the same seaside house two years apart write to each other through its mailbox, which also carries objects, and a wish sent back to bend the past for one of them is what puts the other in harm's way."
 tags: [time-crossing, letters, love, loneliness, free-will, home, future-reaching-back]
-touches: [portals, home, backdrop, whisp]
+touches: [portals, home, backdrop, whisp, contact-across-time, chronicles, fixed-points]
 roots: []
 related: [film--the-lake-house-2006, film--frequency-2000, tv--signal-2016]
 status: new
 promoted_to: ""
 notes: "Korean title 시월애 (Siworae), literally 'time-transcending love'; Il Mare is Italian for 'the sea' and is the house's name (Wikipedia). Released in South Korea on 9 September 2000. The root of I0202 The Lake House (2006); also remade in Kannada as Minchagi Nee Baralu (2015), which inspired the Telugu Adbhutham (2021), and loosely in Hindi as Tu Hai Meri Kiran (2026), per Wikipedia. Rotten Tomatoes lists only 3 reviews, so no score is used. Moria's review page returned 404. Not in the research reports or the discovery file."
 analysed: 2026-12-08
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Il_Mare
   - https://www.lovehkfilm.com/panasia/il_mare.htm
@@ -53,20 +53,22 @@ Eun-joo moves out of a seaside house called Il Mare in 1999 and leaves a card in
 
 Talk across the years was in the air in 2000: Frequency (April), in which a son reaches his dead father over an old radio, and the Korean Ditto (May), in which two students at one university speak by radio from 1979 and 2000, both came out before Il Mare in September. Calvin McMillin at LoveHKFilm calls the plot "innovative" and treats the film as the leading example of romance across time, and he likes its seaside images and its leads, but finds the tone dour, the pace slow and the characters sketchy; he rates it below Frequency but well above Ditto, and he finds the turn more interesting because a character's own wish, not chance, sets the disaster going. Wikipedia puts its first run in Seoul at under 250,000 tickets and describes a later change of fortune, with devoted fans and a modest classic standing among followers of Korean film. Its mailbox has travelled well: Warner Bros. remade it as The Lake House (2006), and it was remade in Kannada (2015) and loosely in Hindi (2026), with a Telugu film (2021) drawn from the Kannada one. What holds it below a 4 is that the core, two people speaking across years from one place, had close neighbours released months earlier, and what later works took was this one film through remakes rather than a new idea borrowed widely, so borrowed parts in a combination of its own make this a 3.
 
-## Relevance to FringeIsland: 3/5
+## Relevance to FringeIsland: 2/5
 
 **Where it fits:**
 
-- **One home, two times.** The same house holds both tenants two years apart, and only its mailbox joins them. That is a picture of a passage tied to a place, worth a thought for a portal to another time set in a FIM's home; but how time is travelled and whether the past is a place are open (Open W-10).
-- **A gift from ahead that changes how he sees.** The book Eun-joo sends lets Sung-hyun see his father anew, and the choice to take up his work again stays his. That leans toward the Whisp's way of sending back wisdom, never content, though a book from the future is still content.
+- **Letters across time, not travellers.** The two never cross; they only leave words and small things in a mailbox that two times share. That is close to Cornerstone 4's rule that only a Whisp travels in time and everyone else leaves signs (row 4.2, FP-14): a log in an archive, a name said in an empty corridor (row 4.4). A chronicle could use a place where two times touch only through signs.
+
+There is no honest second strand: the father's book, once a lean toward the Whisp's wisdom, is content sent back, and the film's other turns rewrite the past, which the blueprint rules out (see the clashes).
 
 **Where it clashes:**
 
-- **The other is a lover, not oneself.** The voice across time belongs to another person, and the pull is romance. In FringeIsland the voice reaching back is the person's own future self.
-- **The past bent to a wish.** Eun-joo uses the channel to rewrite her own past for her own wish, and it costs a life. The Whisp has no preferred answer and never steers; the film shows the danger of the opposite, not a model to copy.
-- **A warning that rewrites the day.** The ending turns on a letter that tells Sung-hyun exactly what will happen and so changes his past. The Whisp sends back wisdom, never content: how to see and how to meet what has you, never what is going to happen.
+- **The past bent to a wish.** Eun-joo uses the channel to rewrite her own past for her own wish, and it costs a life; the ending turns on a letter that changes Sung-hyun's past. In FringeIsland a contact with the past can leave a sign and never prevent what happened, and no later story undoes what a story has told (FP-14). This is the film's core, which caps the rating.
+- **The other is a lover, not oneself.** The voice across time belongs to another person, and the pull is romance. In FringeIsland the voice reaching back is the person's own possible future self (FP-9).
+- **A warning that tells what will happen.** The letter tells Sung-hyun exactly what is coming. The Whisp sends back wisdom, never content: how to see and how to meet what has you, never what is going to happen, and it never chooses for the FIM (the open rule of FP-9).
+- **A passage in one's own home.** The mailbox joins two times in the tenant's own house. In the blueprint a chronicle's past is reached through portals on the near side of today's places, and a FIM's own life is never reached by travel (row 4.4).
 
-**My suggestion:** Drop the frame, a love story between two strangers across two years, and keep three strands. Take the device here, from the original rather than from The Lake House: a mailbox at one house that two times share, as a possible picture of a passage inside a home, with the caveat that time travel is open (Open W-10). Keep the father's book as a small example of something sent back that changes how a person sees without deciding for him. Keep, as a warning only, the wish that bends another person's past and does harm. None of these is a backdrop truth; at most the first is a proposal for how a time passage might sit in a home, while the romance, the accident and the seaside house belong only to the work. The house, its mailbox and the two-year gap are recognisably this film's, so any use should change them.
+**My suggestion:** Drop the frame, a love story between two strangers across two years that bends the past, and keep one strand: a place where two times touch only through signs, words and small objects left behind, as a picture of how contact across time works in a chronicle (Cornerstone 4). Set it in a chronicle's place, not a FIM's home, and let the signs change how someone sees, never what happened. Take it from the original rather than from The Lake House; the romance, the accident and the seaside house belong only to the work. The house, its mailbox and the two-year gap are recognisably this film's, so any use should change them.
 
 ## Experience
 

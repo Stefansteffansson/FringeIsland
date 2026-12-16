@@ -9,14 +9,14 @@ uniqueness: 2
 relevance: 2
 one_liner: "Explorers follow a sign left in many unrelated ancient cultures to meet the beings who made humanity, find makers who meant to wipe their creation out, and travel with an android quietly testing his own makers in turn."
 tags: [forerunner, gods, left-behind-things, made-beings, first-contact, unanswered-questions, body-horror]
-touches: [older-mythology, backdrop, whisp]
+touches: [older-mythology, backdrop, whisp, second-era]
 roots: [film--alien-1979, idea--ancient-astronauts, myth--prometheus-greek]
 related: [film--alien-1979, idea--ancient-astronauts, film--2001-a-space-odyssey-1968, novel--frankenstein-1818, film--alien-covenant-2017, myth--prometheus-greek]
 status: new
 promoted_to: ""
 notes: "A prequel set in the world of Alien (1979). Roots: Ridley Scott said the story partly draws on Erich von Däniken's ancient-astronaut ideas, and by Wikipedia's account of the cast and makers the Greek myth of the Titan Prometheus is the film's central theme; Scott's likening of the Engineers to Milton's fallen angels is a comparison, so Paradise Lost stays out of `roots`. Rotten Tomatoes' own page showed 74% of 310 reviews when read; Wikipedia records 73% of 312. Roger Ebert's review site refused an automated fetch, so it was not used. Not in the research reports or the discovery file."
 analysed: 2026-12-12
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Prometheus_(2012_film)
   - https://www.rottentomatoes.com/m/prometheus_2012
@@ -62,7 +62,7 @@ The premise of alien makers behind humankind is old: Scott said he drew on Erich
 
 **Where it fits:**
 
-- **One sign in many old places.** The same star map turns up in cultures that never met, and it points to one sealed site that nobody living remembers. The older mythology has smaller sealed facilities found around the globe and the old travellers' drips still hanging in the Tree for FIMs to find, and the backdrop is discovered breadcrumb by breadcrumb, never told.
+- **One sign in many old places.** The same star map turns up in cultures that never met, and it points to one sealed site that nobody living remembers. The second era left hidden facilities that now look like ordinary closures, one behind a door marked as a closed archive (rows 2.2, 2.4, 5.8), and the backdrop is discovered breadcrumb by breadcrumb, never told; every breadcrumb is recorded in the breadcrumb register with what it points to (§5.9).
 - **The makers give no answers.** Shaw crosses space to demand answers from her makers, gets none, and leaves still asking. In FringeIsland the self that reaches back sends wisdom, never content, and the founding questions (Who am I? What do I want? How do I get there?) stay the person's own to answer.
 
 **Where it clashes:**
@@ -71,7 +71,7 @@ The premise of alien makers behind humankind is old: Scott said he drew on Erich
 - **Help from outside.** Meaning, life and the threat all come from a separate, superior race. In FringeIsland the guiding voice is the person's own: the Whisp is the human, not a companion, and Mara is not a separate being.
 - **An android that experiments on the crew.** David poisons a scientist to see what happens and serves a hidden owner against the people he travels with. FringeIsland's principle is humans first, with AI as an extension of human capability: the AI in the Gimbal serves its own FIM, and never works on a person for someone else's ends.
 
-**My suggestion:** Take two strands from the film and leave its frame. The first is the approach: one sign scattered across many old places, all pointing to a sealed site, which could suggest how the older mythology's facilities are found in the backdrop, with no makers behind them and no monster inside. The second is Shaw's ending: someone who goes looking for final answers, gets none, and keeps asking, which sits close to the Whisp sending wisdom, never content. Leave the Engineers, the black fluid, David and the horror. Caveats: the film is in copyright and part of an active franchise, and its giants and ships are well known; the ancient-astronaut idea it rests on is pseudo-history that scientists and historians reject, and the library's entry on it (idea--ancient-astronauts) records the charge that it denies ancient peoples credit for their own work, so the shared sign must never be tied to real cultures or real sites; and the film's Scottish cave would have to go, as FringeIsland's fiction never names a real country.
+**My suggestion:** Take two strands from the film and leave its frame. The first is the approach: one sign scattered across many old places, all pointing to a sealed site, which could suggest how the second era's hidden facilities are found in a mythology arc, with no makers behind them and no monster inside, and only once the canon keepers have written the clue in the breadcrumb register. The second is Shaw's ending: someone who goes looking for final answers, gets none, and keeps asking, which sits close to the Whisp sending wisdom, never content. Leave the Engineers, the black fluid, David and the horror. Caveats: the film is in copyright and part of an active franchise, and its giants and ships are well known; the ancient-astronaut idea it rests on is pseudo-history that scientists and historians reject, and the library's entry on it (idea--ancient-astronauts) records the charge that it denies ancient peoples credit for their own work, so the shared sign must never be tied to real cultures or real sites; and the film's Scottish cave would have to go, as FringeIsland's fiction never names a real country.
 
 ## Experience
 

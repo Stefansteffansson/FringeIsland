@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "An adult animated anthology of science-fiction and fantasy tales, made by several studios at once and strung together by one glowing orb that calls itself the sum of all evils, until a lone warrior's sacrifice ends it and her spirit passes to the child who watched."
 tags: [anthology, adult-animation, absolute-evil, sacrifice, reincarnation, adaptation]
-touches: [authoring, stories-seasons-episodes, mara, marath, backdrop]
+touches: [authoring, stories-seasons-episodes, mara, marath, backdrop, counterforce]
 roots: [comic--heavy-metal-1977]
 related: [tv--love-death-and-robots-2019, comic--heavy-metal-1977, comic--metal-hurlant-1974]
 status: new
 promoted_to: ""
 notes: "Released by Columbia Pictures on 7 August 1981. Kept from home video until 1996 by unsecured music rights; the 1996 video release sold over two million copies (Wikipedia). Its sequel is Heavy Metal 2000 (2000). The root slug names Heavy Metal magazine (launched 1977), itself built on the French Métal hurlant."
 analysed: 2026-12-08
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Heavy_Metal_(film)
   - https://empireonline.com/movies/heavy-metal/review
@@ -66,7 +66,7 @@ Its two main parts were known before it: the horror anthology held together by a
 
 **Where it clashes:**
 
-- **Evil in one object.** The Loc-Nar is an outside thing that is all evil and corrupts whoever holds it. In FringeIsland, Mara is the person's own negative inner voice, not a separate being, and Marath is evil at first sight but not at last sight.
+- **Evil in one object.** The Loc-Nar is an outside thing that is all evil and corrupts whoever holds it. In FringeIsland, Mara is always the person's own voice, never an outside being (FP-3), and Marath is hostile at first sight but not at last sight. Even the counterforce, what in Marath wants out into our time, is never shown whole or named (the open rule of FP-8), while the Loc-Nar names itself and shows its whole history. The film's orb is also the reverse of FringeIsland's, which is born of its owner's own drip.
 - **Evil destroyed in fire.** The tale ends when a sacrifice blows the evil apart; FringeIsland holds gardening, not guarding, so nothing in the world is permanently destroyed.
 - **Spectacle over growth.** Critics found its appeal in sex and gore aimed at adolescent fantasy, a pull that sits far from a universe built to help people live, grow and matter.
 - **Real war and a real agency.** One segment follows a Second World War bomber crew and another shows the Pentagon; FringeIsland's own fiction never names a real agency, country or war.

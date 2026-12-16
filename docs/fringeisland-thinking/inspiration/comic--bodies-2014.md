@@ -6,17 +6,17 @@ year: "2014-2015"
 creator: "Si Spencer (writer); Dean Ormston, Phil Winslade, Meghan Hetrick and Tula Lotay (artists); Vertigo, an imprint of DC Comics"
 origin: "United Kingdom"
 uniqueness: 4
-relevance: 2
+relevance: 3
 one_liner: "The same murdered body lies on the same London street in four eras, each drawn by its own artist, and the four outsider detectives who find it turn out to be working one case."
 tags: [time-crossing, detective, layered-time, place-memory, outsiders, apocalypse]
-touches: [near-side, dark-future, backdrop]
+touches: [near-side, dark-future, backdrop, chronicles, contact-across-time, portals]
 roots: []
 related: [tv--bodies-2023, novel--hawksmoor-1985]
 status: new
 promoted_to: ""
 notes: "Eight-issue limited series, July 2014 to February 2015; collected by Vertigo in 2015 and by DC Comics in 2023. The comic's eras are 1890, 1940, 2014 and 2050; the Netflix series (2023) moved them to 1890, 1941, 2023 and 2053 and built a different ending. Not in the research reports or the discovery file."
 analysed: 2026-12-08
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Bodies_(comics)
   - https://www.bustle.com/entertainment/bodies-plot-summary-book-ending-explained-netflix
@@ -55,20 +55,21 @@ Bodies is an eight-issue comic written by Si Spencer and published by Vertigo fr
 
 London fiction had already joined crimes across the centuries through one place: Peter Ackroyd's novel Hawksmoor (1985) sets an eighteenth-century architect's killings beside a modern detective's case in the same East End churches, and Alan Moore and Eddie Campbell's From Hell (serialized 1989 to 1998) builds a fiction about who committed the Whitechapel murders and why. John R. Parker of ComicsAlliance names Hawksmoor as an apparent influence on Bodies and From Hell as another work built on the same notion, that a place keeps the mark of what happened there. What he credits as new is the device itself, one body found in four eras and four genres at once, and he called the series "the most thought-provoking and unconventional mystery comic in years". Broken Frontier named it the best limited series of 2014, as Wikipedia reports, and Comic Book Roundup averages 9.0 across 38 critic reviews. Readers were cooler: users on that site average 6.6 from 30 ratings, Goodreads gives the collection 2.90 from 1,667 ratings, and reader reviews there call the 2050 strand hard to follow and the ending obscure. The device was carried into Netflix's Bodies (2023), but that is an adaptation of this comic rather than other works taking the idea up, and the readers' doubts about its ending also hold it below a 5. The verdict is a fresh device with clear forerunners for its mood, praised by critics more than by readers.
 
-## Relevance to FringeIsland: 2/5
+## Relevance to FringeIsland: 3/5
 
 **Where it fits:**
 
-- **Many times stacked in one place.** Longharvest Lane holds four eras at once, each marked by its own crisis. That brushes the bible's time, where past, present and future may lie overlaid the way the near sides overlay the Ordinary World; how time is travelled, and whether the past is a place, are open (Open W-10).
-- **A place that keeps what happened there.** The notion Parker reads into the comic, that a spot carries the mark of past events, could suggest how a near-side place shows its history. What appears on the near side at a given spot is open (Open W-06), so this is a proposal.
+- **One case across four times.** Longharvest Lane holds four eras of one case at once, the last of them a ruined future. That is close to a chronicle (§5.13 intro, row 1.1): the story of one problem across time, in which past, present and both futures exist at once and a story can begin anywhere.
+- **A place that keeps what happened there.** The notion Parker reads into the comic, that a spot carries the mark of past events, fits Cornerstone 4: a chronicle's past is reached through portals on the near side of today's places (row 4.4). What appears on the near side at a given spot is otherwise open (Open W-06), so this is a proposal.
+- **A phrase that turns up in every era.** "Know you are loved" recurs across the four times without anyone carrying it. That is the shape of contact across time in Cornerstone 4: signs that reach other times and change nothing that happened (rows 4.2, 4.5, FP-14).
 
 **Where it clashes:**
 
-- **One switch between doom and rescue.** Frank's apocalypse is turned aside, each time, by one person who finds him. The bible holds that the future is a continuum and that no story turns on a single switch between doom and paradise.
+- **One switch between doom and rescue.** Frank's apocalypse is turned aside, each time, by one person who finds him. The bible holds that the future is a continuum and that no story turns on a single switch between doom and paradise; Marath and Nalome are never final (the open rule of FP-1 and FP-2), and the world always lies between them (row 1.4).
 - **The answer told by a god.** The mystery ends with a godlike figure explaining himself; FringeIsland's backdrop is discovered breadcrumb by breadcrumb, never told.
 - **Real history and real hatred.** The eras are built on Jack the Ripper's murders, the Blitz, Nazi persecution and anti-Muslim riots; FringeIsland's own fiction never names a real war, and harm is told in story terms.
 
-**My suggestion:** Drop the frame, a four-era murder mystery solved by a resurrected god, and keep one strand: a single place where several times lie overlaid, each layer marked by what happened in it. As a backdrop truth it would be a proposal for the open questions of how time is travelled (Open W-10) and what a near-side spot shows (Open W-06): that some places on the near side hold more than one time. Everything else belongs to the work alone: the branded corpse, the four detectives, Frank, the recurring phrase, the secret societies and the national allegory. The Netflix series, already in the library, takes the same premise towards a time loop and a future self, so read that entry for the time-crossing strand. The idea that a place carries its past is older than this comic and is better taken from Hawksmoor or the wider tradition Parker describes. Caveats: the comic draws on the real Whitechapel murders and their victims, the Blitz, Nazi persecution, anti-Muslim rioting and the persecution of gay men, all of which need respect and cannot become setting; its look and its corpse-in-four-eras device are too recognisable to copy.
+**My suggestion:** Drop the frame, a four-era murder mystery solved by a resurrected god, and keep three strands: one problem followed through several times of one place, which is how a chronicle is built; a single place where several times lie overlaid, each layer marked by what happened in it, as a picture of the near-side portals into a chronicle's past (row 4.4); and a sign that recurs across eras without changing what happened (Cornerstone 4, FP-14). What a near-side spot shows beyond that stays open (Open W-06). Everything else belongs to the work alone: the branded corpse, the four detectives, Frank, the recurring phrase, the secret societies and the national allegory. The Netflix series, already in the library, takes the same premise towards a time loop and a future self, so read that entry for the time-crossing strand. The idea that a place carries its past is older than this comic and is better taken from Hawksmoor or the wider tradition Parker describes. Caveats: the comic draws on the real Whitechapel murders and their victims, the Blitz, Nazi persecution, anti-Muslim rioting and the persecution of gay men, all of which need respect and cannot become setting; its look and its corpse-in-four-eras device are too recognisable to copy.
 
 ## Experience
 

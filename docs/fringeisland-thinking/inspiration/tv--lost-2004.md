@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 3
 one_liner: "Strangers stranded on an island full of buried secrets are each told through their own past, and the ending shows a place they made together after death so that they could find each other, remember and move on."
 tags: [puzzle-box, island, lost-travellers, breadcrumbs, left-behind-things, memory, afterlife, community, cult-following]
-touches: [older-mythology, finder, backdrop, far-side, village-tree-drips, lines, seeds, rest, community, stories-seasons-episodes, authoring]
+touches: [older-mythology, upgrader, backdrop, far-side, village-tree-drips, lines, seeds, rest, community, stories-seasons-episodes, authoring, second-era]
 roots: []
 related: [film--after-life-1998, tv--haibane-renmei-2002, tv--dark-2017, tv--alice-in-borderland-2020]
 status: new
 promoted_to: ""
 notes: "Six seasons and 121 episodes on ABC, 22 September 2004 to 23 May 2010. No root is listed: Wikipedia says the head of ABC conceived the series as a television version of the film Cast Away (2000) crossed with the reality show Survivor, and pitched it with touches of Gilligan's Island and Lord of the Flies, but those gave the commission and the castaway setting, not the key idea (the island's buried history, the pasts told in flashback, the ending). The lead may judge otherwise. Wikipedia's page on The X-Files lists Lost among the series that one inspired. Already in the discovery file: item 75 names Lost twice, as a series that seeded its mystery before the answer existed and as one that withheld twists from its own crew. Not in the research reports."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Lost_(TV_series)
   - https://en.wikipedia.org/wiki/The_End_(Lost)
@@ -59,7 +59,7 @@ The series was assembled from known parts: by Wikipedia's account the head of AB
 
 **Where it fits:**
 
-- **An older project's remains.** The survivors find a hatch in the jungle and the stations of a scientific group that was on the island before them. The older mythology has the same shape: a classified project that reached the worlds long ago and was shut down, and a finder who came on its device in a sealed facility.
+- **An older project's remains.** The survivors find a hatch in the jungle and the stations of a scientific group that was on the island before them. The second era has the same shape: a hidden project of the 1900s that sent travellers to the worlds and was shut down and hidden away, and the upgrader who later took its research and an old gimbal from the hidden facilities (rows 2.1, 2.2, 5.3).
 - **Breadcrumbs.** Viewers pieced the island's history together from hidden details, and the makers planted more outside the series, for instance on a website for the invented airline. FringeIsland's backdrop is discovered breadcrumb by breadcrumb, never told.
 - **A place made together.** The second world of the last season was made by the survivors themselves so that they could find each other. That echoes the far side of Nalome, which holds the village and which FIMs grow by placing seeds, and the lines between FIMs.
 - **An ending in rest.** The series closes not on a victory but on people who recognise each other, let go and move on together. One of the three research principles says the saga ends in rest and arrival, not triumph.
@@ -71,7 +71,7 @@ The series was assembled from known parts: by Wikipedia's account the head of AB
 - **Chosen, not choosing.** The survivors learn they are candidates in someone else's ancient quarrel. A FIM enters by choosing and seeding, and the human decides.
 - **Good against evil.** The story ends in a war between two sides, by Wikipedia's summary one good and one evil. Marath is evil at first sight but not at last sight, and the way of working is gardening, not guarding.
 
-**My suggestion:** Take three things, all the series' own, and leave the island. First, the abandoned stations: an earlier project shown only by what it left behind, never explained in full, is a working model for how the older mythology could surface as breadcrumbs. Second, the ending's idea of a shared place that exists because the people bonded in it made it, and where recognising one another is what brings memory back; this suits the village and the lines, as long as it stays a place of the living, since making it an afterlife would be new lore and Stefan's call. Third, the warning the discovery file already notes: the critics read here agree that the mystery outgrew its answers, so the backdrop should be settled before breadcrumbs are laid. Leave the crash, the survival story, the monster and the war of two brothers. The series is among the most recognisable in television and belongs to its rights holders, and its final scenes borrow the symbols of several living religions, which calls for respect and is one more reason not to copy them.
+**My suggestion:** Take three things, all the series' own, and leave the island. First, the abandoned stations: an earlier project shown only by what it left behind, never explained in full, is a working model for how the second era could surface as breadcrumbs. Second, the ending's idea of a shared place that exists because the people bonded in it made it, and where recognising one another is what brings memory back; this suits the village and the lines, as long as it stays a place of the living, since making it an afterlife would be new lore and Stefan's call. Third, the warning the discovery file already notes: the critics read here agree that the mystery outgrew its answers, so the backdrop should be settled before breadcrumbs are laid. The blueprint now makes that a rule: the answer exists before the first clue, every hint is recorded in the breadcrumb register, and no breadcrumb points toward a secret before its answer is written there (§5.9, row 5.4). Leave the crash, the survival story, the monster and the war of two brothers. The series is among the most recognisable in television and belongs to its rights holders, and its final scenes borrow the symbols of several living religions, which calls for respect and is one more reason not to copy them.
 
 ## Experience
 

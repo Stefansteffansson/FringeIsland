@@ -9,14 +9,14 @@ uniqueness: 2
 relevance: 2
 one_liner: "A cartoon comedy about a delivery boy frozen for a thousand years treats the far future as today's faults grown larger, and hides real science and mathematics under its silliest jokes."
 tags: [satire, comedy, sleeper-wakes, outsiders, hidden-knowledge, time-travel, cult-following]
-touches: [dark-future, backdrop, community]
+touches: [dark-future, backdrop, community, chronicles, contact-across-time, fixed-points]
 roots: []
 related: [story--rip-van-winkle-1819]
 status: new
 promoted_to: ""
 notes: "Three runs: Fox, 28 March 1999 to 10 August 2003; Comedy Central, 23 March 2008 to 4 September 2013 (four DVD films first, then new seasons); Hulu from 24 July 2023, still running when this was written, so `year` gives the first year only. No root is listed: the sleeper who wakes in the future is an old device with many users (see the uniqueness paragraph), not one source, and Wikipedia says only that Groening and Cohen spent time reading and watching science fiction in general before the pitch. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Futurama
   - https://sf-encyclopedia.com/entry/futurama
@@ -65,7 +65,7 @@ The premise was old in 1999: H. G. Wells's novel When the Sleeper Wakes (1899) h
 
 **Where it fits:**
 
-- **A future grown from the present.** The series' thirty-first century is our own habits carried forward and enlarged. In FringeIsland's deep backdrop Nalome is the good future and Marath the dark future, two poles of a continuum, and a future is possible, never fixed.
+- **A future grown from the present.** The series' thirty-first century is our own habits carried forward and enlarged. That is row 1.1's own shape: Marath is the future where today's problems have broken through in full, Nalome the one where they were turned, and each chronicle shows a problem across time with both futures beside the present. Neither is fixed (the open rule of FP-1 and FP-2).
 - **Knowledge hidden under play.** The makers put real mathematics and physics into background jokes that only some viewers find. FringeIsland works the same way round: entertainment is the surface, the scaffolding stays invisible, and the backdrop is discovered breadcrumb by breadcrumb, never told.
 - **People who fit nowhere else.** By Wikipedia's account the crew are misfits in their own century, and Phipps found real warmth in them. That echoes a community of FIMs and the lines between them.
 
@@ -73,9 +73,9 @@ The premise was old in 1999: H. G. Wells's novel When the Sleeper Wakes (1899) h
 
 - **Laughing at faults.** The comedy runs on mockery: of its own characters, of the present, and of real, named people. The Whisp never judges the person, and the comedy pulls against the principle of growth, not deficiency.
 - **Nobody is meant to change.** A sitcom needs its people to be the same next week, and this one has kept them so across three runs. FringeIsland is built on three questions a person asks about their own life, and is built to graduate, not to retain.
-- **The body makes the journey.** Fry is frozen by accident and carried bodily into the future, with no way back. A FIM enters by choosing and seeding, the body always stays in the Ordinary World, and the Whisp walks on the cord, which is never severed.
+- **The body makes the journey.** Fry is frozen by accident and carried bodily into the future, with no way back. A FIM enters by choosing and seeding, the body always stays in the Ordinary World, and only a Whisp travels in time (FP-14), on its cord, falling back to the last seed or the orb if the cord is damaged.
 
-**My suggestion:** Take the method, not the world. The one thing worth keeping is the series' own: a light surface with serious knowledge tucked beneath it for those who look, which is a good working model for stories first, themes invisible. The picture of a future as the present grown larger is a second, smaller reminder for how Marath and Nalome might be drawn, and it is not the series' invention; it is as old as the sleeper stories it follows. Leave the tone: its cynicism and its jokes at the expense of real people do not belong beside a Whisp that never judges the person. The characters and the look are well known and owned by their rights holders, so nothing should be recognisable.
+**My suggestion:** Take the method, not the world. The one thing worth keeping is the series' own: a light surface with serious knowledge tucked beneath it for those who look, which is a good working model for stories first, themes invisible. The picture of a future as the present grown larger is a second reminder for how Marath and Nalome are drawn, now a rule of the blueprint, where each chronicle shows today's problem broken through or turned (row 1.1); it is not the series' invention; it is as old as the sleeper stories it follows. Leave the tone: its cynicism and its jokes at the expense of real people do not belong beside a Whisp that never judges the person. The characters and the look are well known and owned by their rights holders, so nothing should be recognisable.
 
 ## Experience
 

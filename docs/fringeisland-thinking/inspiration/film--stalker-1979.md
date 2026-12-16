@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 3
 one_liner: "The Room is said to grant not the wish a visitor speaks but the one they hold deepest, and the travellers who reach its door dare not go in."
 tags: [true-desire, forbidden-zone, guide, thresholds, unmapped]
-touches: [ordinary-world, near-side, beyond, marath, whisp, older-mythology]
+touches: [ordinary-world, near-side, beyond, marath, whisp, older-mythology, second-era, taken, fixed-points]
 roots: [novel--roadside-picnic-1972]
 related: [novel--roadside-picnic-1972, legend--peach-blossom-spring-chinese, event--wipp-nuclear-waste-markers-1991, film--the-navigator-1988, film--tale-of-tales-1979, film--annihilation-2018, novel--annihilation-2014]
 status: new
 promoted_to: ""
 notes: ""
 analysed: 2026-12-02
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Stalker_(1979_film)
   - https://reactormag.com/andrei-tarkovskys-stalker-understands-the-capricious-nature-of-human-desire/
@@ -66,16 +66,16 @@ The Zone, the stalkers and a goal said to grant a person's most heartfelt desire
 - **What do I want?** The Room is said to answer the wish a person holds deepest, not the one they state, so the whole journey becomes a test of whether the travellers know their own wanting. That is the second founding question, "What do I want?", staged as a place.
 - **A world laid over the ordinary one.** The Zone looks like plain fields and ruins, yet it follows other rules, and only someone who knows how to look can cross it. That echoes the near side, laid over the Ordinary World's coordinates.
 - **Leave something unmapped.** The film never shows the inside of the Room or settles whether it works. That echoes the beyond, which is not yet known, and Nalome's beyond in particular, kept unmapped on purpose.
-- **A sealed place with a wound.** The Zone is closed off and unexplained, and earlier travellers such as Porcupine were harmed there. That echoes the older mythology: a project shut down for a cause no one knows, travellers with no Whisp and no cord, and a wound left behind.
+- **A sealed place with a wound.** The Zone is closed off and unexplained, and earlier travellers such as Porcupine were harmed there. That echoes the second era: travellers who went themselves, with no Whisp, no seed and no cord, who turned back again and again at portals that frightened them, and some of whom went too far and were taken by their own Mara (rows 2.1–2.3). The portals into Marath have been closed ever since to all without a Whisp and an orb (row 2.2).
 
 **Where it clashes:**
 
 - **Wanting as a thing to fear.** Porcupine's true wish shames him to death, and the travellers back away from their own. The Room works as a verdict on the person, and the fear it raises is fear for oneself. That pulls against "Growth, not deficiency", where nothing tells a person they are lacking, and against "wanting is an engine, not a disease", a principle that comes from the research (the Foundational Mission) and is not yet stated in the bible.
 - **The guide is another person.** The Stalker leads strangers and sets the rules of the road. The Whisp is the human, not a companion, and it never steers: the choice stays with the human.
-- **The body is in danger.** The travellers walk into the Zone in person and can die there. In FringeIsland a FIM's body always stays in the Ordinary World, the Whisp walks on the cord, and the human is never the thing at risk.
+- **The body is in danger.** The travellers walk into the Zone in person and can die there. In FringeIsland a FIM's body always stays in the Ordinary World, the Whisp walks on the cord, and no FIM can ever be trapped, lost or taken (FP-7); only the second era's travellers went in person.
 - **An ending in despair.** The journey ends with the Stalker in tears at the threshold and the Room unentered; no one has grown. By the research principle the saga ends in rest and arrival, and by "gardening, not guarding" the worst case is "not yet grown".
 
-**My suggestion:** Take the Room's rule: a place that answers what a person truly wants, so that reaching it asks for self-knowledge before courage. It could inform how the second founding question is met as lived experience, with the verdict taken out: in FringeIsland a hidden wish that comes to light is something to hold and test, as in the transfer, never a verdict. The Porcupine story is the cautionary version and would suit Marath, or the older mythology's travellers who went without a Whisp, more than Nalome; whether the older mythology has such tales is open (Open S-13, the older mythology's open parts). Porcupine's death is a suicide; that subject needs care and should not be borrowed, so any such tale should end another way. Take the "never shown" Room as support for keeping the beyond unmapped. For the Zone itself, go to the source, Roadside Picnic, which has its own entry (`novel--roadside-picnic-1972`). Leave out the names Zone, Room and stalker and the trio of Writer, Professor and guide, which are too recognisably this film's and the Strugatskys'. The idea sits near `idea--bicameral-mind` and `tv--westworld-2016` only loosely: all three turn on something inside a person that they do not yet know as their own. The film and the novel are not in the research reports or the discovery file.
+**My suggestion:** Take the Room's rule: a place that answers what a person truly wants, so that reaching it asks for self-knowledge before courage. It could inform how the second founding question is met as lived experience, with the verdict taken out: in FringeIsland a hidden wish that comes to light is something to hold and test, as in the transfer, never a verdict. The Porcupine story is the cautionary version and would suit Marath, or the second era's travellers who went without a Whisp and were pushed through portals they feared (rows 2.1–2.3), more than Nalome; a chronicle may tell such a tale of one who became one of the taken, while Cornerstone 2's open parts stay open (Open S-16). Porcupine's death is a suicide; that subject needs care and should not be borrowed, so any such tale should end another way. Take the "never shown" Room as support for keeping the beyond unmapped. For the Zone itself, go to the source, Roadside Picnic, which has its own entry (`novel--roadside-picnic-1972`). Leave out the names Zone, Room and stalker and the trio of Writer, Professor and guide, which are too recognisably this film's and the Strugatskys'. The idea sits near `idea--bicameral-mind` and `tv--westworld-2016` only loosely: all three turn on something inside a person that they do not yet know as their own. The film and the novel are not in the research reports or the discovery file.
 
 ## Experience
 

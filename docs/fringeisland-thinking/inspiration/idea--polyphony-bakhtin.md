@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 3
 one_liner: "A novel can hold many voices that are each fully a person and never merge into the author's view, so the author stops being the judge and becomes one more voice in the talk, and nobody gets the last word."
 tags: [many-voices, inner-dialogue, authorship, no-last-word, literary-theory, contested-scholarship]
-touches: [whisp, mara, transfer, authoring, stories-seasons-episodes, npcs, graduation]
+touches: [whisp, mara, transfer, authoring, stories-seasons-episodes, npcs, graduation, fixed-points]
 roots: []
 related: [idea--dialogical-self, game--disco-elysium-2019]
 status: new
 promoted_to: ""
 notes: "Root of idea--dialogical-self. Set out in Problemy tvorchestva Dostoevskogo (Problems of Dostoevsky's Creative Art, Leningrad, 1929), revised and enlarged in 1963 as Problemy poetiki Dostoevskogo (Problems of Dostoevsky's Poetics); the 1963 version is the one best known in the West. English translations: R. William Rotsel, 1973; Caryl Emerson, 1984. The queue hook is right. One point to add: Bakhtin's voices belong to different people in a novel, and it was Hermans who later moved them inside one self. No root: the word is a metaphor from music, and Dostoevsky's novels are the subject, not a source of the theory. Not in the research reports."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Polyphony_(literature)
   - https://en.wikipedia.org/wiki/Problems_of_Dostoevsky%27s_Poetics
@@ -63,9 +63,9 @@ The claim met its main objection at once: reviewing the book in 1929, Anatoly Lu
 
 **Where it fits:**
 
-- **An author who does not steer.** The polyphonic author gives up the last word and does not know how the talk will end. The Whisp never steers: it has no preferred answer, and the choice stays with the human. Bakhtin's account is a worked description of how a voice can be fully present in a story without deciding it.
-- **A person is never summed up.** Bakhtin holds that no one can be finished off by a description from outside. The Whisp never judges the person, though it names what it sees, and where naming becomes a label on who the person is has not been settled (Open B-20). Bakhtin's line between answering a person and defining them is a useful tool for that open question, not an answer to it.
-- **Nothing is final yet.** In Bakhtin's reading of Dostoevsky the world is open and the decisive word has not been spoken. FringeIsland holds that a future is possible, never fixed, that the worst case is "not yet grown", and that graduation has no gate.
+- **An author who does not steer.** The polyphonic author gives up the last word and does not know how the talk will end. The Whisp never chooses for the FIM: it has no preferred answer and never claims authority (the open rule of FP-9). Bakhtin's account is a worked description of how a voice can be fully present in a story without deciding it.
+- **A person is never summed up.** Bakhtin holds that no one can be finished off by a description from outside. The blueprint says the same of every character: no one is one kind of person all through, and a story never labels anyone as simply selfish, weak or good (FP-5). The Whisp never judges the person, though it names what it sees, and where naming becomes a label on who the person is has not been settled (Open B-20). Bakhtin's line between answering a person and defining them is a useful tool for that open question, not an answer to it.
+- **Nothing is final yet.** In Bakhtin's reading of Dostoevsky the world is open and the decisive word has not been spoken. FringeIsland holds that Marath and Nalome are never final (the open rule of FP-1 and FP-2), that the worst case is "not yet grown", and that graduation has no gate.
 - **Voices that are people.** A character in a polyphonic novel is a subject, not a mouthpiece for the author's lesson. That is a standard for FringeIsland's own stories and the figures in them, in line with "Stories first, themes invisible".
 
 **Where it clashes:**

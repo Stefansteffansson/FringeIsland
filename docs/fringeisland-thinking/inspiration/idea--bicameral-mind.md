@@ -9,14 +9,14 @@ uniqueness: 5
 relevance: 3
 one_liner: "Consciousness is a learned invention only about 3,000 years old, and before it people obeyed their own thoughts, heard as the voices of gods."
 tags: [inner-voice, consciousness, gods, obedience, voice-hearing, contested-science]
-touches: [whisp, mara, shadow, transfer, older-mythology]
+touches: [whisp, mara, shadow, transfer, older-mythology, ways-of-choosing, second-era, fixed-points]
 roots: [idea--homeric-psychology, idea--split-brain]
 related: [tv--westworld-2016, game--disco-elysium-2019, novel--a-wizard-of-earthsea-1968, idea--homeric-psychology, idea--split-brain, myth--dispute-of-a-man-with-his-ba-egyptian, event--philip-experiment-1972, idea--dialogical-self, idea--hidden-observer, idea--hearing-voices-movement, film--upgrade-2018, idea--ghost-in-the-machine, idea--triune-brain, novel--children-of-memory-2022]
 status: new
 promoted_to: ""
 notes: ""
 analysed: 2026-12-02
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Bicameral_mentality
   - https://en.wikipedia.org/wiki/The_Origin_of_Consciousness_in_the_Breakdown_of_the_Bicameral_Mind
@@ -72,14 +72,14 @@ Jaynes built on older work: the classicists Bruno Snell (*The Discovery of the M
 
 **Where it fits:**
 
-- **A voice obeyed without noticing.** Jaynes's bicameral person follows an inner voice as an authority and never sees it as their own. That is very close to Mara: the person's own negative inner voice, obeyed without noticing, and not a separate being.
+- **A voice obeyed without noticing.** Jaynes's bicameral person follows an inner voice as an authority and never sees it as their own. That is very close to Mara: the person's own inner voice, never an outside being (FP-3), and the one who decides when a person chooses without knowing why (row 1.2). Jaynes's voices also spoke for whole peoples, which fits the blueprint's rule that the ways of choosing hold for one person, a pair and a society alike.
 - **Authority moves inward.** In Jaynes's story the voices fall silent, and people build an inner space in which they deliberate and decide for themselves. This echoes the transfer: what has had a person unseen becomes something they can see, hold and test, and its authority empties while the knowledge is kept. The sharper version, where the voice is recognised as one's own, is *Westworld*'s reading, not Jaynes's.
 - **An inner voice given outer form.** Bicameral people met their own thought as a figure outside them, a god who spoke. In Marath, Mara takes form as the Shadow, one FIM's Mara made visible. Jaynes offers a ready picture of how a private voice can be given an outer form.
-- **An older way that broke.** Jaynes describes an earlier mode of mind that failed suddenly and left traces, much as the older mythology's classified project was shut down fast and left a wound. The bible fixes that its travellers had no Whisp and no cord, only their own inner voice and Mara, which is close to Jaynes's picture of people alone with a voice they obey. Parts of it are open (Open S-13), so any further use of Jaynes there waits on that.
+- **An older way that broke.** Jaynes describes an earlier mode of mind that failed suddenly and left traces, much as the second era's project was shut down suddenly and hidden away (row 2.2). The blueprint fixes that its travellers had no Whisp, no seed and no cord, and that those who got stuck were held by their own Mara (rows 2.1, 2.3), which is close to Jaynes's picture of people alone with a voice they obey. Its remaining open parts are in Open S-13 and S-16.
 
 **Where it clashes:**
 
-- **The voice commands.** A bicameral voice gives orders and is obeyed. The Whisp never steers, everything it offers is voluntary, and the human decides. The idea can describe Mara's hold, never the Whisp's manner.
+- **The voice commands.** A bicameral voice gives orders and is obeyed. The Whisp never chooses for the FIM and has no preferred answer (the open rule of FP-9), everything it offers is voluntary, and the human decides. The idea can describe Mara's hold, never the Whisp's manner.
 - **Hallucination as the medium.** Jaynes's voices are hallucinations. Nothing in FringeIsland asks a FIM to induce an altered state, and entry today is by choosing and seeding, through the Gimbal and the ball. Altered states belong to the older mythology only.
 - **Growth as a missing faculty.** Jaynes says earlier people lacked consciousness. Read carelessly, that turns growth into repairing a lack, which pulls against "Growth, not deficiency".
 - **Science on the surface.** The theory is a claim about real history and real brains, tied to schizophrenia. FringeIsland is informed by, never equal to, and is never a therapy service. A contested theory about illness cannot sit on the surface of the experience.

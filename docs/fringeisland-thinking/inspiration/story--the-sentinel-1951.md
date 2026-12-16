@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "A device left on the Moon by an unknown people has waited for ages behind a barrier only a spacefaring species could break, so that breaking in is itself the signal that someone has arrived."
 tags: [left-behind-things, the-unknowable, signal, sealed-place, forerunner, threshold]
-touches: [older-mythology, finder, gimbal, backdrop]
+touches: [older-mythology, upgrader, gimbal, backdrop, counterforce, second-era, hard-link, fixed-points]
 roots: []
 related: [film--2001-a-space-odyssey-1968, story--encounter-in-the-dawn-1953, game--halo-2001, novel--ringworld-1970]
 status: new
 promoted_to: ""
 notes: "The root of film--2001-a-space-odyssey-1968 (I0129). Dates confirmed: Wikipedia says it was written in 1948 for a BBC competition, in which it failed to place, and first published in the Spring 1951 issue of 10 Story Fantasy as 'Sentinel of Eternity'; the Encyclopedia of Science Fiction gives the same first appearance. The sources differ on the artefact's age: Wikipedia's plot summary says several billion years, the Encyclopedia says millions. The review record for a short story is thin: one notable critical response (Algis Budrys, hostile) and the Encyclopedia's judgement are all that the sources read carry; the story is mostly discussed through the film. Its sister root, story--encounter-in-the-dawn-1953, is being drafted in the same batch. Not in the research reports, the discovery file or the bible."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_Sentinel_(short_story)
   - https://sf-encyclopedia.com/entry/clarke_arthur_c
@@ -57,17 +57,17 @@ Elder races who lived before humanity and left their traces were already part of
 
 **Where it fits:**
 
-- **A found device that answers being found.** The sentinel waits sealed until someone able to reach it breaks in. The finder came on an old gimbal device in a sealed facility and reverse-engineered it; Clarke's object is a mood and a shape for how such a discovery can feel, with the difference that canon's device was human-made.
-- **A way that was opened and then closed.** Breaking the shield is what tells the makers that someone has come. The older mythology has a classified project that reached the worlds and was shut down for a cause no one knows; whether anything on the other side noticed that opening is left open by the bible (Open S-13).
+- **A found device that answers being found.** The sentinel waits sealed until someone able to reach it breaks in. The upgrader took an old hand-held gimbal, with a cold metal sphere in its cradle, from the second era's hidden facilities and rebuilt it (row 5.3); Clarke's object is a mood and a shape for how such a discovery can feel, with the difference that canon's device was human-made.
+- **A way that was opened and then closed.** Breaking the shield is what tells the makers that someone has come. The blueprint now answers part of this: when those who ran the second era went into Marath, something inside Marath decided to come out the other way, into our time, and the portals were closed (row 2.2). What it is stays secret, and it is never shown whole or named outside a mythology arc (FP-8). The fit is in the shape, a way opened that is noticed from the other side, not in Clarke's watchers.
 - **Purpose left unexplained.** The story never says what the makers want. FringeIsland's backdrop is found breadcrumb by breadcrumb, never told, and its rule to leave something unmapped fits a found thing that keeps its secret.
 
 **Where it clashes:**
 
 - **The watchers are outside.** The sentinel's makers are aliens who will now judge or visit humanity. In FringeIsland the saviour is the human, never the machine, and the voices that matter, the Whisp and Mara, are the person's own.
 - **Humans made small.** Its force comes from humanity dwarfed by older minds, the very point Budrys attacked. FringeIsland runs on growth, not deficiency, and never tells a FIM they are lacking.
-- **Broken open by force.** The way in is atomic power that destroys the device. In FringeIsland a FIM enters by choosing and seeding, and the ball opens only to its own FIM.
+- **Broken open by force.** The way in is atomic power that destroys the device. In FringeIsland a FIM enters by choosing and seeding, and the ball opens only to its own FIM: by the hard link, which ties each orb to its owner, anyone else sees only noise (FP-13).
 
-**My suggestion:** Take two strands, from the story itself, which states them more plainly than the film. The first is the found object whose discovery is itself the event, a useful pattern for how the finder's story in the older mythology could be told as a breadcrumb: something sealed, waiting, and changed by being reached. The second is the idea that opening a way can be noticed from the other side; whether that has any place in the older mythology is open (Open S-13, the older mythology's open parts), and nothing here should settle it. Leave the aliens, the Moon and the pyramid. Caveats: the story is in copyright and, through 2001, its image of a mysterious alien marker on the Moon is among the most recognisable in science fiction, so any likeness to a monolith or a lunar beacon would read as borrowing; and canon's gimbal device was made by people, which nothing here should change.
+**My suggestion:** Take two strands, from the story itself, which states them more plainly than the film. The first is the found object whose discovery is itself the event, a useful pattern for how the upgrader's story could be told as a breadcrumb: something sealed, waiting, and changed by being reached, planted only once its answer is in the breadcrumb register (row 5.4). The second is the idea that opening a way can be noticed from the other side, which the blueprint now holds for the second era (row 2.2); what noticed it is a secret of the blueprint, so the story can lend the feeling and never an answer. Leave the aliens, the Moon and the pyramid. Caveats: the story is in copyright and, through 2001, its image of a mysterious alien marker on the Moon is among the most recognisable in science fiction, so any likeness to a monolith or a lunar beacon would read as borrowing; and canon's gimbal device was made by people, which nothing here should change.
 
 ## Experience
 

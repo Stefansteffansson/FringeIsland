@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 3
 one_liner: "One guarded door under an office joins our world to a copy that split off thirty years ago, so everyone old enough has a living other self over there who has become someone else."
 tags: [overlaid-worlds, double, parallel-lives, borders, thresholds, spies, experiment, identity]
-touches: [shimmer, ordinary-world, near-side, portals, whisp, mara, shadow, older-mythology, dark-future, backdrop, mist]
+touches: [shimmer, ordinary-world, near-side, portals, whisp, mara, shadow, older-mythology, dark-future, backdrop, mist, second-era, counterforce, fixed-points]
 roots: []
 related: [novel--the-city-and-the-city-2009, idea--the-double, film--looper-2012]
 status: new
 promoted_to: ""
 notes: "Two seasons, 20 episodes, first shown in December 2017. No root: the series is an original script, and the works critics compare it with (le Carré's spy fiction, Fringe, His Dark Materials) are comparisons, not sources its makers name in the pages read. The series calls a secret agent 'Shadow' and names a real international body and a former real state; none of that is canon, and the canon's Shadow is kept apart here."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Counterpart_(TV_series)
   - https://www.theringer.com/2018/01/22/tv/counterpart-review-starz
@@ -62,18 +62,18 @@ Both halves of the idea are old, and the reviewers say so. Alison Herman of The 
 **Where it fits:**
 
 - **One crossing between a world and its double.** The other world lies on the same streets and is reached through a single guarded place. That is close to the Shimmer, the one membrane, and to a near side laid over the Ordinary World's coordinates.
-- **The other self, grown differently.** Each Howard sees in the other what he might have been, the gentler man and the harder one. FringeIsland also has two voices in one person, the Whisp and Mara, and its deep backdrop sets a good and a dark future as two poles of one continuum.
-- **A wound here with a cause there.** One world's plague is traced to the other world. The canon has the same link in a kinder form: every wound in Nalome has a cause in Marath.
-- **A sealed experiment and a clerk kept in the dark.** The door comes from a secret experiment decades back, and Howard serves it for years seeing only its surface. That echoes the older mythology, and the Mist, who sees only the near side.
+- **The other self, grown differently.** Each Howard sees in the other what he might have been, the gentler man and the harder one. FringeIsland also has two voices in one person, the Whisp and Mara, and its deep backdrop sets a good and a dark future as two poles of one continuum. Closest of all, the Whisp is the FIM's own possible future self (FP-9): meeting who one might become is the universe's hidden core, though there it is a voice, never a second body.
+- **A wound here with a cause there.** One world's plague is traced to the other world. The canon has the same link in a kinder form: every wound in Nalome has a cause in Marath; and in the blueprint something in Marath wants out into our time (row 2.2, FP-8).
+- **A sealed experiment and a clerk kept in the dark.** The door comes from a secret experiment decades back, and Howard serves it for years seeing only its surface. That echoes the second era: a hidden project of the 1900s, its portals into Marath closed when something tried to get out, and a few of the last researchers who keep a responsibility they never speak of (rows 2.2, 5.7); and the Mist, who sees only the near side.
 
 **Where it clashes:**
 
-- **The other world is an enemy.** The two sides spy on, infiltrate and kill each other. Marath is hostile but not evil at last sight, the way of working is gardening, not guarding, and nothing is permanently destroyed.
+- **The other world is an enemy.** The two sides spy on, infiltrate and kill each other. Marath is hostile but not evil at last sight, the way of working is gardening, not guarding, and nothing is permanently destroyed. The door is guarded; in the blueprint nothing is guarded and no one keeps watch (row 2.2), and what in Marath works against a better world is never shown whole (the open rule of FP-8).
 - **One self must destroy the other.** One of the series' characters argues that nobody can live beside a second version of himself, and that one of the pair will end by wiping out its rival. FringeIsland ends the opposite way: both voices are internalised and the FIM is whole.
 - **The counterpart is another person.** The double has his own body, wife and history. Mara is the person's own voice, not a separate being, and the Shadow is met through the Whisp.
 - **Bodies cross and die.** People walk through the door and are shot or replaced. In FringeIsland the body stays in the Ordinary World and the human is never the thing at risk.
 
-**My suggestion:** Part of the frame can be taken, with real changes. Keep the shape: two worlds that began as one and drifted apart, a single crossing between them, a harm on one side whose cause lies on the other, and the shock of meeting oneself as one might have become. The canon already has three of these parts: worlds laid over daily life, one membrane between them, and the rule that every wound in Nalome has a cause in Marath. It does not say that Nalome and Marath began as one world or split from the Ordinary World, so a shared origin would be an addition and not canon. The series is therefore most useful as a worked example of how such a world feels from inside, above all the slow, clue-by-clue way the audience learns the rules. Turn the central idea round: the series says one self must destroy the other, and FringeIsland's answer is the transfer, where what Mara held is seen, kept as knowledge and emptied of authority. Drop the spying, the killing and the war between the worlds, which pull against the core. The series is an original work owned by its makers and is not widely known, so the shape is safe to learn from, but its names and offices are not to be copied; it also names a real international body and a former real state, and FringeIsland's fiction never names a real agency, country or war.
+**My suggestion:** Part of the frame can be taken, with real changes. Keep the shape: two worlds on the same ground, a single crossing between them made by a secret experiment, a harm on one side whose cause lies on the other, and the shock of meeting oneself as one might have become. The canon already has three of these parts: worlds laid over daily life, one membrane between them, and the rule that every wound in Nalome has a cause in Marath. It does not say that Nalome and Marath began as one world or split from the Ordinary World; the blueprint makes them the two possible futures of this one (row 1.1, FP-1), so a split-off origin would clash, and the secret experiment belongs instead to the second era (Cornerstone 2). The series is therefore most useful as a worked example of how such a world feels from inside, above all the slow, clue-by-clue way the audience learns the rules. Turn the central idea round: the series says one self must destroy the other, and FringeIsland's answer is the transfer, where what Mara held is seen, kept as knowledge and emptied of authority. Drop the spying, the killing and the war between the worlds, which pull against the core. The series is an original work owned by its makers and is not widely known, so the shape is safe to learn from, but its names and offices are not to be copied; it also names a real international body and a former real state, and FringeIsland's fiction never names a real agency, country or war.
 
 ## Experience
 

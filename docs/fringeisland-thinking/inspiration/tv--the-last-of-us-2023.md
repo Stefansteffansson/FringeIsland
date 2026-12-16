@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "A fungus that steers insects learns to steer people, and the zombie story becomes a slow road drama about a scarred man and a girl who may carry the cure, which ends with him choosing her over the world and lying to her about it."
 tags: [zombies, contagion, fungus, journey, found-family, lies, adaptation]
-touches: [lines, whisp, mara, dark-future]
+touches: [lines, whisp, mara, dark-future, ways-of-choosing, fixed-points]
 roots: [game--the-last-of-us-2013]
 related: [game--the-last-of-us-2013, tv--planet-earth-2006, tv--sweet-tooth-2021]
 status: new
 promoted_to: ""
 notes: "Premiered on HBO on 15 January 2023; two seasons so far (2023 and 2025), with a third expected in 2027. Adapts Naughty Dog's game The Last of Us (2013), named as the root, and in its second season the first half of The Last of Us Part II (2020). Rated on reviews of the series itself. The game's own idea of the infected came from a segment on Cordyceps fungi in the BBC documentary Planet Earth (2006). Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_Last_of_Us_(TV_series)
   - https://www.rottentomatoes.com/tv/the_last_of_us
@@ -61,12 +61,12 @@ The series adapts Naughty Dog's game (2013), named as the root, and the game dre
 **Where it fits:**
 
 - **A bond made on the road.** Joel and Ellie start as a job and end as a family, through what they cross together. It echoes the lines: bonds between two people, drawn by what they share and seen only by them.
-- **The loving lie.** Joel saves Ellie and then deceives her about the world she was meant to save. It is a sharp picture of what the Whisp must never be: the Whisp tells the truth, even when the truth hurts, and the choice stays with the human.
-- **A force that moves the body.** In nature the fungus takes over an insect's movements, and the story imagines it doing the same to people. It is a vivid image of something running a person from inside, close to Mara obeyed without noticing; but Mara is the person's own voice, never an invader.
+- **The loving lie.** Joel saves Ellie and then deceives her about the world she was meant to save. It is a sharp picture of what the Whisp must never be: the Whisp tells the truth, even when the truth hurts, and the choice stays with the human; it never chooses for the FIM (the open rule of FP-9). It is also Joel choosing only for his own sake, at the world's cost, and knowing it (row 1.2), which makes him a character no story labels simply bad (FP-5).
+- **A force that moves the body.** In nature the fungus takes over an insect's movements, and the story imagines it doing the same to people. It is a vivid image of something running a person from inside, close to Mara obeyed without noticing; but Mara is the person's own voice, never an invader (FP-3).
 
 **Where it clashes:**
 
-- **The human is the thing at risk.** One bite ends a person, and the infected are lost for good. In FringeIsland the human is never the thing at risk; only the Whisp walks the world and can be hurt, and nothing is permanently destroyed.
+- **The human is the thing at risk.** One bite ends a person, and the infected are lost for good. In FringeIsland the human is never the thing at risk and no FIM can be trapped, lost or taken (FP-7); only the Whisp walks the world and can be hurt, and nothing is permanently destroyed.
 - **The saviour is a cure in a body.** The world's hope lies in Ellie's blood, to be taken from her. In FringeIsland the saviour is the human, through their own growth, never a cure extracted from someone.
 - **Fear and grief as engines.** Dread, loss and revenge drive the story. A FringeIsland story never aims at the FIM's fear for themselves (§5.3), and the dark future drives the plot, never the person.
 

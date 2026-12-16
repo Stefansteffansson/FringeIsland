@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 4
 one_liner: "The players are not characters but a whole community, and they tell its one year of peace by drawing on a shared map, a few sentences at a time, with no one in charge."
 tags: [community, map-making, shared-authoring, seasons, no-game-master]
-touches: [community, village-tree-drips, seeds, lines, authoring, stories-seasons-episodes, rest, dark-future]
+touches: [community, village-tree-drips, seeds, lines, authoring, stories-seasons-episodes, rest, dark-future, ways-of-choosing]
 roots: []
 related: [tv--firefly-2002, game--eve-frontier-2024, game--eve-online-2003]
 status: new
 promoted_to: ""
 notes: "A tabletop role-playing game; second edition 2019. The scout's hook said the ending cannot be changed: the arrival of the Frost Shepherds is fixed and its week is unknown, but sources differ on whether the players then decide the community's fate. BoardGameGeek refused the fetch, so no score from that site is given."
 analysed: 2026-12-02
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_Quiet_Year
   - https://buriedwithoutceremony.com/the-quiet-year
@@ -68,13 +68,13 @@ It did not start from nothing: a 2019 review at Cannibal Halfling Gaming sets it
 **Where it fits:**
 
 - **A place that grows by being tended.** Every act of play adds a mark to a shared map, and the map is the community's memory. That is close to Nalome's far side, with the village, the Tree and the FIMs' homes, and to seeds: placing one both protects and grows the world. It is gardening, not guarding, as a game mechanic.
-- **Nobody in charge and nobody ahead.** There is no game master, no score and no winner. Kotaku's Gita Jackson wrote that the game "made a small community out of us". That matches a FringeIsland that never ranks or counts FIMs against each other, where the human decides.
+- **Nobody in charge and nobody ahead.** There is no game master, no score and no winner. Kotaku's Gita Jackson wrote that the game "made a small community out of us". That matches a FringeIsland that never ranks or counts FIMs against each other, where the human decides. A community deciding its own year together is also row 1.2 at the size of a society: the neighbours who ask why the street lamps burn and switch them off together are choosing knowingly, with others in mind, and row 1.6 shows how such a change spreads once enough join.
 - **A year in seasons.** The deck gives a ready shape: four seasons, one small event a week, an end that is known to be coming. It is a usable pattern for stories told in seasons and episodes.
 - **Leave something unmapped.** The Frost Shepherds are never explained and the map is never finished. Both are deliberate, and both echo the principle "Leave something unmapped".
 
 **Where it clashes:**
 
-- **The end is a doom.** The year closes with an arrival that nothing can stop, and Dixon reports that the community usually does not survive. In FringeIsland nothing is permanently destroyed, the dark future is a stake and never a whip, and by the research principle (from the Foundational Mission, not yet in the bible) the saga ends in rest and arrival.
+- **The end is a doom.** The year closes with an arrival that nothing can stop, and Dixon reports that the community usually does not survive. In FringeIsland nothing is permanently destroyed, no place in Marath or Nalome is ever final (the open rule of FP-1 and FP-2), the dark future is a stake and never a whip, and by the research principle (from the Foundational Mission, not yet in the bible) the saga ends in rest and arrival.
 - **No one is a person.** The players speak only for the community, and Short notes that no character changes or discovers anything. FringeIsland begins from three personal questions, Who am I? What do I want? How do I get there?, and from each person's own Whisp.
 - **Contempt as the only voice.** A player who disagrees may not say so; the feeling is turned into a token. In FringeIsland the Whisp tells the truth and names what it sees, and the bonds between FIMs are lines that people share, not silences.
 - **Scarcity as the engine.** The cards push the community with shortages and bad news. FringeIsland rules out mechanics that motivate by threat, and growth there does not run on lack.

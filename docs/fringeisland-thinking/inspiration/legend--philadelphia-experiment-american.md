@@ -6,17 +6,17 @@ year: 1955
 creator: "American conspiracy lore; begun by Carl M. Allen (writing as Carlos Allende) in 1955–1956, spread by Charles Berlitz and William L. Moore in a 1979 book, and retold by many later hands"
 origin: "United States (Philadelphia, Pennsylvania)"
 uniqueness: 3
-relevance: 3
+relevance: 4
 one_liner: "A wartime experiment is said to have wrapped a warship in a field that made it vanish and reappear far away, and to have returned some of its crew fused into the steel, lost or driven mad."
 tags: [secret-project, conspiracy, urban-legends, experiment, invisibility, crowd-authorship, contested-source]
-touches: [older-mythology, portals, backdrop]
+touches: [older-mythology, portals, backdrop, second-era, sleepers, fixed-points]
 roots: []
 related: [legend--montauk-project-american]
 status: new
 promoted_to: ""
 notes: "The root of legend--montauk-project-american (I0120), which presents itself as this experiment carried on. A hoax legend, treated here as a story and never as fact: the sources read find nothing that documents it. The year is that of the first mailings; the sources differ on the order (Wikipedia puts the annotated book in late 1955 and the letters a little later; the Encyclopedia of Occultism and Parapsychology puts the letters first, in 1956). The legend names a real navy, a real ship and real people, now dead; the entry names only the originator, the UFO author he wrote to and the 1979 authors, and no real agency or country may enter FringeIsland's own fiction. The originator's health is discussed in some sources; the entry leaves it out. The Naval History and Heritage Command's own page could not be fetched (a certificate error), so the Navy's statements are taken from Wikipedia and the encyclopedia. Not in the research reports, the discovery file or the bible."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Philadelphia_Experiment
   - https://skeptoid.com/episodes/4016
@@ -58,22 +58,23 @@ The legend says that in the autumn of 1943, at a naval shipyard in Philadelphia,
 
 The story grew out of 1950s UFO writing: the margin notes in Jessup's 1955 book argue about saucer propulsion and alien races, and later tellers hung it on Einstein's search for a unified field theory, so its machinery came from ideas already in circulation. What sets it apart is its single, traceable author and its one grotesque image, men caught inside the hull of their own ship; the researcher Robert Goerman identified Allen as a family friend from his own home town, and the skeptic Brian Dunning finds that every fact Allen offered has turned out to be invented. The evidence against it is plain: Wikipedia reports a 1996 statement from the navy's research office calling the accounts science fiction and noting the office did not exist until 1946, and a 1999 reunion of the ship's veterans saying it had never put in at Philadelphia. Allen told an interviewer in 1969 that the notes and letters were a hoax, then later took the confession back, as the Encyclopedia of Occultism and Parapsychology records. Its afterlife is long: a 1965 book of sea mysteries, a 1978 novel, the 1979 bestseller, the 1984 film, and the Montauk legend, which claims to be its sequel. Dunning still admits a fondness for "that little loose end", the question of why the research office took the annotated book seriously enough to call Jessup in. In short, borrowed science-fiction machinery joined into a legend of its own, with one memorable image and a line of later tales built on it.
 
-## Relevance to FringeIsland: 3/5
+## Relevance to FringeIsland: 4/5
 
 **Where it fits:**
 
-- **A secret project that sent people out.** The legend's navy tries to hide a ship from the enemy and moves it across space instead. The older mythology has a classified project that sought a way to go behind enemy lines, travelled through lucid dreaming and out-of-body experience, and found the far sides by a side effect.
-- **Travellers who came back wrong.** The crew is said to have vanished, gone mad or come back fused into the ship. The older mythology's shutdown leaves rumours that some travellers disappeared and others fell into a coma, lost their minds or stopped speaking.
-- **A loose end that will not close.** Even the debunkers keep one question open, why the research office took the book seriously. Canon's older mythology runs on fragments that record what was found and never how it ended, discovered breadcrumb by breadcrumb.
+- **A secret project that sent people out.** The legend's navy tries to hide a ship from the enemy and moves it across space instead. That is close to the second era: a project of the 1900s with a clear purpose, wanting travellers as spies and agents in our own world, that sent them out of body and found what it had not looked for, the far sides and the portals to Marath (rows 2.1 and 5.1, FP-6).
+- **Travellers who did not come back whole.** The crew is said to have vanished, gone mad or come back fused into the ship. In the second era some travellers got stuck in Marath, and their bodies still lie in dreaming sleep that no one can wake them from: the sleepers (rows 2.1 to 2.4).
+- **Shut down and hidden.** The legend's experiment is said to have been stopped and covered up. The second era ended suddenly, after something terrible no one explains, and was made to look like an ordinary closure (row 2.2); in the Ordinary World of the stories the old work is unknown (row 5.8).
+- **A loose end that will not close.** Even the debunkers keep one question open, why the research office took the book seriously. The mythology runs on clues planted toward a fixed point, discovered breadcrumb by breadcrumb, and characters may wonder, guess and disagree (§5.9, row 5.4).
 
 **Where it clashes:**
 
-- **The body is what travels.** The legend moves the whole ship and its men, and harms their bodies. In FringeIsland a FIM's body always stays in the Ordinary World and only the Whisp travels, on the cord.
-- **Told as fact.** The legend names a real navy, a real ship and a real war, and its force is the claim that it happened. FringeIsland's fiction never names a real agency, country or war, and the older mythology is always framed as fiction.
-- **A machine as the way.** The legend's door is opened by generators and a field. In the older mythology the worlds were reached through lucid dreaming and out-of-body experience, and entry today is chosen and seeded, through the Gimbal and the ball.
-- **Horror as the payload.** The legend is remembered for its mutilated sailors. FringeIsland tells harm in story terms, and the human is never the thing at risk.
+- **The body is what travels.** The legend moves the whole ship and its men, and harms their bodies. The second era's travellers went out of body while their bodies lay still (FP-6), and today a FIM's body always stays in the Ordinary World and only the Whisp travels, on the cord (FP-7).
+- **Told as fact.** The legend names a real navy, a real ship and a real war, and its force is the claim that it happened. FringeIsland's fiction never names or points at a real agency, country, war or programme, and the older mythology is always framed as fiction ("How Cornerstone 2 is told").
+- **A machine as the way.** The legend's door is opened by generators and a field. The second era travelled out of body; its machines were the metal spheres it tried and always failed to load with an orb (row 2.1), and entry today is chosen and seeded, through the Gimbal and the orb.
+- **Horror as the payload.** The legend is remembered for its mutilated sailors. FringeIsland tells harm in story terms, with care and never as a spectacle, and no FIM can ever be taken or get stuck.
 
-**My suggestion:** Take nothing by name, and treat this as the source of a shape canon already holds. The older mythology has its own secret wartime-style project, its own travellers who vanished or came back changed, and its own records that stop before the end; the legend shows how much such a story gains from one strange, concrete image and from a question even skeptics cannot quite close. If anything is borrowed, let it be that method: a single fixed point and a loose end, left for FIMs to find. Do not borrow the fused sailors, the field around a ship or the moving body, which clash with the cord and the body that stays. Caveats: this is a hoax about a real navy, a real ship and real people now dead, and it still has believers, so FringeIsland must keep the older mythology plainly inside the fiction; and the legend is widely known through the 1984 film and the Montauk tales, so a close likeness would read as borrowing.
+**My suggestion:** Take nothing by name, and take the frame: a secret project with a clear purpose that sent people somewhere it did not understand, lost some of them, and was shut down and hidden, leaving a rumour that will not die. That is the shape of the second era (Cornerstone 2), and the legend shows how much such a story gains from one strange, concrete image and from a question even skeptics cannot quite close. If anything more is borrowed, let it be that method: a single strange image and a loose end, left for FIMs to find, planted only by a mythology arc through the canon keepers. Adapt the rest: the travellers go out of body, the lost lie as sleepers in dreaming sleep, and the project, its place and its people are invented. Do not borrow the fused sailors, the field around a ship or the moving body. Caveats: this is a hoax about a real navy, a real ship and real people now dead, and it still has believers, so FringeIsland must keep the older mythology plainly inside the fiction; and the legend is widely known through the 1984 film and the Montauk tales, so a close likeness would read as borrowing.
 
 ## Experience
 

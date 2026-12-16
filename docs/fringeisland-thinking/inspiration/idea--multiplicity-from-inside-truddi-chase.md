@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "The entry is about the book When Rabbit Howls (1987), a memoir, filed as the idea it sets out, following the precedent of idea--hawksmoor-churches-occult-pattern; Stefan approved it on 2026-12-13 on strict care terms: the abuse is named once and never described, the entry covers the book's form and its documented influence on fiction, and relevance is judged on the form only. Truddi Chase died in 2010. The diagnosis behind the book, and the therapy it reports, are contested (see Uniqueness). Root of Grant Morrison's Crazy Jane in comic--doom-patrol-1989, whose roots field holds the placeholder slug novel--when-rabbit-howls-1987; that slug should become idea--multiplicity-from-inside-truddi-chase. Goodreads figures read on 2026-12-13. Not in the research reports or the discovery file."
 analysed: 2026-12-13
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Truddi_Chase
   - http://www.astraeasweb.net/plural/chase-pt.html

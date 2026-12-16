@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 4
 one_liner: "The hero's skills are voices in his head that advise, argue and mislead, so the role-playing game is played as an inner dialogue."
 tags: [inner-voice, many-voices, identity, amnesia, thought-work]
-touches: [whisp, mara, transfer]
+touches: [whisp, mara, transfer, fixed-points]
 roots: [game--planescape-torment-1999]
 related: [idea--bicameral-mind, tv--westworld-2016, game--planescape-torment-1999, myth--dispute-of-a-man-with-his-ba-egyptian, idea--dialogical-self, idea--hidden-observer, game--oneshot-2016, idea--hearing-voices-movement, idea--polyphony-bakhtin, tv--farscape-1999, novel--project-hail-mary-2021]
 status: new
 promoted_to: ""
 notes: ""
 analysed: 2026-12-02
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Disco_Elysium
   - https://www.gamepressure.com/disco-elysium/skills/zee3e1
@@ -83,14 +83,14 @@ The form has a clear ancestor: the studio drew on the text-heavy role-playing ga
 **Where it fits:**
 
 - **Inner dialogue as the medium.** The game is played as a conversation between the detective and the voices in his own head. That is close to the Whisp, which is each person's own inner dialogue and not a companion, and to "lived experience, not instruction".
-- **Voices that help and voices that mislead.** Some of the detective's voices serve him and some lead him astray, and the player must learn which to heed. That echoes the canon's two voices: the Whisp, oriented toward growth and compassion, and Mara, obeyed without noticing. The helpful ones often say hard things plainly, which is near the Whisp's tough love: it tells the truth, even when the truth hurts.
+- **Voices that help and voices that mislead.** Some of the detective's voices serve him and some lead him astray, and the player must learn which to heed. That echoes the canon's two voices: the Whisp, oriented toward growth and compassion, and Mara, obeyed without noticing. The misleading ones sound much like Mara in row 1.3, with alarms, absolute words and mean lines a man would never say to a friend, and they stay his own voices, as FP-3 requires. The helpful ones often say hard things plainly, which is near the Whisp's tough love: it tells the truth, even when the truth hurts.
 - **Who am I?** The detective starts with no name and no past and has to find out who he is. That is the first founding question, played from an empty start, much as the Whisp starts empty of content and fills as the person grows.
 - **A thought held until it is yours.** In the Thought Cabinet an idea is taken up, worked on over time and then internalised. That echoes the transfer, where what has had a person becomes something they can see, hold and test, and the end state in which both voices are internalised.
 
 **Where it clashes:**
 
 - **Mechanics on show.** The voices are skills with points, levels and dice checks. The numbers are one man's own and compare him with nobody, so they do not break the rule that FringeIsland never ranks or counts FIMs against each other. But the checks and levels are on show all the time, and that pulls against the rule that the scaffolding stays invisible.
-- **Voices with an agenda.** Each skill wants something and pushes for it, some of them lie, and some pass verdicts on the man; the pushing and the lying are nearer to Mara. The Whisp has no preferred answer, tells the truth, and never judges the person, though it names what it sees. Where blunt naming becomes a label on the person is open (Open B-20).
+- **Voices with an agenda.** Each skill wants something and pushes for it, some of them lie, and some pass verdicts on the man; the pushing and the lying are nearer to Mara. The Whisp has no preferred answer and never chooses for the FIM (the open rule of FP-9), tells the truth, and never judges the person, though it names what it sees. Where blunt naming becomes a label on the person is open (Open B-20).
 - **A ruin of his own making.** The story begins from collapse: a detective who has erased himself with drugs. A hard start is not a clash in itself, since a story may put the FIM's Whisp in a hard place (bible §5.3). But here the ruin is the man's own doing and the game keeps telling him so, which comes close to telling the FIM they are lacking; where that line falls for a self-made ruin is not spelled out in the bible.
 - **A written mind.** Every voice was scripted by the game's writers for one invented man. The Whisp's content comes from the FIM's own life, and the human decides.
 

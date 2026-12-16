@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "Clones woken without memory rebuild a dead civilisation's ruins as a shared sandbox, and the developers make every player creation canon by treating it as a trace of memories the clones carry from an unknown source."
 tags: [left-behind-things, deep-time, amnesia, death-as-loop, post-apocalypse, shared-authoring]
-touches: [older-mythology, finder, backdrop, respawn, transfer, seeds, whisp, authoring]
+touches: [older-mythology, upgrader, backdrop, respawn, transfer, seeds, whisp, authoring, second-era]
 roots: [game--eve-online-2003]
 related: [game--eve-online-2003, game--halo-2001, game--planescape-torment-1999, game--the-quiet-year-2013, novel--gateway-1977]
 status: new
 promoted_to: ""
 notes: ""
 analysed: 2026-12-04
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://www.ccpgames.com/news/2024/awake-eternally-as-ccp-games-reveals-eve-frontier
   - https://www.ccpgames.com/news/2025/eve-frontier-awakens-as-ccp-games-announces-founder-access-new-era
@@ -71,7 +71,7 @@ PC Gamer's own preview frames the game as a blend of the player economy of *EVE 
 
 **Where it fits:**
 
-- **A world read from what came before.** The Frontier is the way it is because earlier civilisations rose and fell there, and their ruins and still-working machines are what the present is read from. This echoes the older mythology, where a project of centuries ago left sealed facilities and an old device that the finder reverse-engineered; in both, the past is known only through what it left behind.
+- **A world read from what came before.** The Frontier is the way it is because earlier civilisations rose and fell there, and their ruins and still-working machines are what the present is read from. This echoes the older mythology, where the second era's project of the 1900s left hidden facilities and an old hand-held gimbal, built on a first-era design, that the upgrader took and rebuilt (rows 2.2, 5.1, 5.3); in both, the past is known only through what it left behind.
 - **Waking empty, carrying memories.** Riders wake with no memory of the world, yet a developer suggests their minds hold a stock of human culture that nobody can trace. That rhymes with the Whisp, which starts empty of content and full of wisdom, and with a backdrop discovered breadcrumb by breadcrumb, never told.
 - **Death and rebirth as the medium.** CCP's 2025 trailer "The Ancient Dark" shows Riders dying and coming back again and again, and the active shell gains Memory that can be made permanent at the base. This echoes respawn, where the loop is the medium, and loosely the transfer, where what was lived through is kept as knowledge.
 - **Rebuilding by placing.** Riders re-civilise the Frontier by placing structures, gates included, that both shelter them and extend the reachable world. Seeds do something similar in FringeIsland: placing one both anchors and grows the world.
@@ -82,7 +82,7 @@ PC Gamer's own preview frames the game as a blend of the player economy of *EVE 
 - **Ranking players.** Cycles put Riders and their Tribes on leaderboards, while FringeIsland never ranks or counts FIMs against each other.
 - **Bodies as gear, money on a chain.** A Rider's body counts as gear, handled like any other part of the ship's kit, and purchases run through a crypto wallet. In FringeIsland the body always stays safe in the Ordinary World, only the Whisp travels, on a cord that is never severed, and the human is never the thing at risk.
 
-**My suggestion:** Take two strands as candidates for the backdrop lab and leave the game behind. The first is the aftermath pattern: a world whose present shape is explained by an earlier rise and fall, known only from leftovers. It could inform how the older mythology's sealed facilities and the old device carry breadcrumbs, but whether anyone or anything came before the old project is not in the bible, and the older mythology's open parts sit in Open S-13. The second is travellers who carry memories they cannot place, with the source kept as a deliberate mystery; it sits close to the deep backdrop, where the Whisp is the person's own future self reaching back, held back until the personal reveal (Open S-11). Everything else belongs only to the game's play and story: fuel and Crude Matter, Tribes, combat, Cycles and wipes, leaderboards, Smart Assemblies and the token economy. "Everything's canon" is a craft idea for authoring, not a backdrop truth. Caveats: the game is still in development and its lore shifts from Cycle to Cycle, so check any detail again before using it; the blockchain and token claims are the developer's, and sources disagree on their worth; Riders in shells under a trinity of black holes would read as borrowed from a trademarked universe. The file is dated 2024, the year paid Founder Access opened a closed alpha (10 December); the public phase began on 11 June 2025, and no full launch date has been announced. The root, *EVE Online* (2003), is not in the library.
+**My suggestion:** Take two strands as candidates for the backdrop lab and leave the game behind. The first is the aftermath pattern: a world whose present shape is explained by an earlier rise and fall, known only from leftovers. It could inform how the second era's hidden facilities and the old gimbal carry breadcrumbs in a mythology arc. The blueprint now sets what came before in four eras (row 5.1), and the first era's dream scientist is all it holds before the second; the open parts sit in Open S-13 and S-16, and no breadcrumb may be planted before its answer is in the breadcrumb register (§5.9). The second is travellers who carry memories they cannot place, with the source kept as a deliberate mystery; it sits close to the deep backdrop, where the Whisp is the person's own future self reaching back, held back until the personal reveal (Open S-11). Everything else belongs only to the game's play and story: fuel and Crude Matter, Tribes, combat, Cycles and wipes, leaderboards, Smart Assemblies and the token economy. "Everything's canon" is a craft idea for authoring, not a backdrop truth. Caveats: the game is still in development and its lore shifts from Cycle to Cycle, so check any detail again before using it; the blockchain and token claims are the developer's, and sources disagree on their worth; Riders in shells under a trinity of black holes would read as borrowed from a trademarked universe. The file is dated 2024, the year paid Founder Access opened a closed alpha (10 December); the public phase began on 11 June 2025, and no full launch date has been announced. The root, *EVE Online* (2003), is not in the library.
 
 ## Experience
 

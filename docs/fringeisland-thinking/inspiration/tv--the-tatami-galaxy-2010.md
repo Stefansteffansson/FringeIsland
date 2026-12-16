@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 3
 one_liner: "Each episode lets a student live his first two university years over with a different club, and every version ends in the same regret until he sees that the choice of club was never the problem."
 tags: [loops, parallel-lives, regret, ideal-life, self-deception, friendship]
-touches: [respawn, mara, marath, zones]
+touches: [respawn, mara, marath, zones, ways-of-choosing, fixed-points]
 roots: [novel--the-tatami-galaxy-2004]
 related: [game--planescape-torment-1999, film--the-saragossa-manuscript-1965, novel--the-tatami-galaxy-2004, tv--dark-2017, tv--dark-matter-2024, tv--for-all-mankind-2019, tv--doctor-who-1963, novel--dark-matter-2016, idea--many-worlds-interpretation, film--back-to-the-future-1985, film--edge-of-tomorrow-2014, novel--all-you-need-is-kill-2004, film--groundhog-day-1993]
 status: new
 promoted_to: ""
 notes: "Original title: Yojōhan Shinwa Taikei (四畳半神話大系). Wikipedia dates the novel to December 2004; the Encyclopedia of Science Fiction gives 2008, the year of the paperback. The queue hook says he 'relives' the years: until the end he does not know it, and each episode is told as a parallel life. Uniqueness re-checked on 2026-12-03 under the rule that an adaptation is rated as a work in its own right: it stays at 3, because reviewers of the series itself place it in the time-loop family and credit its freshness to form and style."
 analysed: 2026-12-02
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_Tatami_Galaxy
   - https://sf-encyclopedia.com/entry/tatami_galaxy_the
@@ -60,7 +60,7 @@ Reviewers place the series in a known family and then mark how it leaves it. The
 **Where it fits:**
 
 - **The loop is the medium.** Nothing is solved by any single run; the story is the trying again. That is close to respawn, where the Whisp can be hurt, die and try again, and the loop is the medium.
-- **A voice obeyed without noticing.** The student narrates every life at high speed, and in every life his own voice tells him the fault lies with the club or with Ozu. That is a clear picture of Mara, the person's own negative inner voice, obeyed without noticing.
+- **A voice obeyed without noticing.** The student narrates every life at high speed, and in every life his own voice tells him the fault lies with the club or with Ozu. That is a clear picture of Mara, the person's own inner voice (FP-3), obeyed without noticing, and of the blueprint's second way of choosing: he chooses a new club every time, but never knows why he chooses as he does, so the same fear decides each life (row 1.2). The series' turn, that the choice of club was never the problem, is the Whisp's work in row 1.3: helping a person see why she chooses, never choosing for her.
 - **Evil at first sight, not at last sight.** Ozu is drawn like a demon and blamed for everything, and turns out to be the one constant friend. Marath is evil at first sight but not at last sight; the series shows how such a turn can be earned over many episodes.
 - **The room that closes in.** The small room is where he hides when he gives up, and it becomes a maze with no way out. That echoes the comfort zone among the zones, and the canon's care that even Nalome is not a comfort zone.
 

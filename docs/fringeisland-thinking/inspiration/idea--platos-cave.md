@@ -9,14 +9,14 @@ uniqueness: 5
 relevance: 3
 one_liner: "People chained from birth take shadows on a wall for the whole of reality; one is freed, climbs painfully into daylight, and must then go back down to the others, who would rather kill him than follow."
 tags: [appearance, awakening, education, ascent, hidden-layer, thresholds, return, philosophy]
-touches: [ordinary-world, shimmer, near-side, whisp, zones, transfer, mist, lines, graduation]
+touches: [ordinary-world, shimmer, near-side, whisp, zones, transfer, mist, lines, graduation, ways-of-choosing]
 roots: []
 related: [myth--myth-of-er, film--the-matrix-1999, novel--piranesi-2020, idea--simulacra-and-simulation]
 status: new
 promoted_to: ""
 notes: "Republic, Book VII, 514a-520a, told by Socrates to Plato's brother Glaucon; the passage on education as turning the soul follows at 518b-d. Year is the date Wikipedia gives for the Republic, as in myth--myth-of-er, the tale that closes the same book. Root of film--the-matrix-1999 (I0139). No root named: a 2023 study announced by the University of Würzburg's classics institute argues that Plato reworked an older cosmic image of a cave found in Empedocles; that is one scholar's argument and is recorded in the text. Not in the research reports: research--growth--what-fills-a-life.md mentions Plato only for Socrates' inner voice and the Myth of Er. Not in the discovery file. The Würzburg page names no author. Relation to myth--myth-of-er: both come from the Republic and both end in a return (Er comes back from death to report, the freed prisoner goes back down); the cave is about seeing in this life, Er about choosing before the next."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Allegory_of_the_cave
   - https://en.wikipedia.org/wiki/Republic_(Plato)
@@ -63,7 +63,7 @@ Plato did not work from nothing: a study announced in 2023 by the University of 
 - **Turning what is already there.** Plato says education does not put knowledge into a soul but turns a power of sight it already has. That is very close to the Whisp, which starts empty of content and full of wisdom and fills as the person grows.
 - **An ascent by stages, with the wish to turn back.** The freed prisoner is dazzled, wants to run back to the shadows, and sees reflections before things. That maps onto the zones of growth (comfort, fear, learning, growth), and onto the transfer, where what had a person unseen becomes something they can see and hold.
 - **More than the eye first sees.** The shadows and the things that cast them lie in one cave. It echoes the near side, laid over the Ordinary World's coordinates and seen through the Shimmer, and the Mist, who sees only the near side.
-- **Going back down.** The freed man must return and live among the others. A FIM's body always stays in the Ordinary World, and lines join FIMs who can help each other.
+- **Going back down.** The freed man must return and live among the others, who would rather stay. A FIM's body always stays in the Ordinary World, and lines join FIMs who can help each other; those who know show those who come next, with no rank (row 2.7). The prisoners who never ask what casts the shadows are row 1.2's not choosing, and their refusal to be first to turn is row 1.6's race, which only a threshold of others can flip.
 
 **Where it clashes:**
 
@@ -72,7 +72,7 @@ Plato did not work from nothing: a study announced in 2023 by the University of 
 - **Those who have seen should rule.** The allegory feeds Plato's case for philosopher-rulers; FringeIsland never ranks FIMs against each other, and every ball glows equal.
 - **One truth to be seen.** The climb ends at a single highest good; the Whisp has no preferred answer, and the choice stays with the human.
 
-**My suggestion:** The frame, a false world below and a true one above, does not fit as it stands; keep the shape of a turn, a climb and a return, and change who moves the climber. In Plato someone else unchains the prisoner and drags him; in FringeIsland the FIM would turn by their own choice, with the Whisp naming what it sees, and the dazzle and the wish to go back would be honoured as part of the zones rather than overridden. The line on education as turning a sight already present (Republic 518b-d) is the strongest single gift and could inform how the Whisp is described. Drop the chains, the force, the rule of those who have climbed, and the claim that daily life is a shadow, which sits badly with worlds laid over daily life while the body stays there. Take it from Plato's text, not from its film descendants: The Matrix (`film--the-matrix-1999`) uses the frame in its harshest form. Two caveats. The image is so well known that any direct use will be recognised at once. And what the allegory means is disputed among scholars, as is whether Plato invented the cave, so present it as one reading, not as settled.
+**My suggestion:** The frame, a false world below and a true one above, does not fit as it stands; keep the shape of a turn, a climb and a return, and change who moves the climber. In Plato someone else unchains the prisoner and drags him; in FringeIsland the FIM would turn by their own choice, with the Whisp naming what it sees, and the dazzle and the wish to go back would be honoured as part of the zones rather than overridden. The line on education as turning a sight already present (Republic 518b-d) is the strongest single gift and could inform how the Whisp is described. The blueprint adds a second use: the cave of people who stay because the others stay is a ready picture of not choosing and of the race (rows 1.2, 1.6), told without calling anyone a prisoner by kind (FP-5). Drop the chains, the force, the rule of those who have climbed, and the claim that daily life is a shadow, which sits badly with worlds laid over daily life while the body stays there. Take it from Plato's text, not from its film descendants: The Matrix (`film--the-matrix-1999`) uses the frame in its harshest form. Two caveats. The image is so well known that any direct use will be recognised at once. And what the allegory means is disputed among scholars, as is whether Plato invented the cave, so present it as one reading, not as settled.
 
 ## Experience
 

@@ -9,14 +9,14 @@ uniqueness: 2
 relevance: 3
 one_liner: "Two strangers who live in the same lake house two years apart fall in love through letters left in its mailbox, and the one ahead in time must find a way to stop a death the other has not yet reached."
 tags: [time-crossing, future-reaching-back, love, loneliness, letters, free-will]
-touches: [backdrop, portals, lines, home, rest]
+touches: [backdrop, portals, lines, home, rest, contact-across-time, fixed-points]
 roots: [film--il-mare-2000]
 related: [film--frequency-2000, idea--bootstrap-paradox, film--la-jetee-1962, film--dont-let-go-2019, film--mirage-2018, film--il-mare-2000, tv--frequency-2016]
 status: new
 promoted_to: ""
 notes: "Released in Australia as The Magic Postbox (Wikipedia). US release 16 June 2006; year 2006 confirmed. A remake of the South Korean film Il Mare (2000), directed by Lee Hyun-seung; the remake names its restaurant Il Mare as a nod to the original (Wikipedia, Il Mare). Il Mare was also adapted in Kannada as Minchagi Nee Baralu (2015). Timeline type: mostly one self-consistent loop (the paw prints and the box of letters in the attic are both foretold and then made), broken at the end by a change that saves a life. Close in device to the drafts film--dont-let-go-2019 and film--mirage-2018, and to the published Frequency, though here the crossing carries a romance, not a crime. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_Lake_House_(film)
   - https://en.wikipedia.org/wiki/Il_Mare
@@ -60,7 +60,7 @@ The film is a remake of the South Korean Il Mare (2000), named in `roots`; judge
 
 **Where it fits:**
 
-- **One place, laid over itself at two times.** Kate and Alex live in the same house two years apart and can reach each other only through a box at its door. That echoes the way the Fringe is laid over the Ordinary World, and portals that cross into another time while the body stays.
+- **One place, laid over itself at two times.** Kate and Alex live in the same house two years apart and can reach each other only through a box at its door. That echoes the way the Fringe is laid over the Ordinary World, and Cornerstone 4's portals to a chronicle's past on the near side of today's places (4.4). Neither of them ever crosses; they only leave letters, which is FP-14's first half: only a Whisp travels in time, and everyone else leaves signs (4.2).
 - **A bond only the two can use.** No one else can read or send through the mailbox. That echoes the lines, drawn between two FIMs and seen only by those who share them.
 - **The one ahead tells the truth, the other chooses.** Kate's last letter tells Alex honestly what she has learned, and whether he waits is his decision. That fits the rule that the human decides, and the backdrop's claim that a future is possible, never fixed. But Kate begs him for one answer, and the Whisp has no preferred answer.
 - **Waiting as an act.** The happy ending depends on Alex holding back for two years. That faintly echoes rest as legitimate, and the research principle that the saga ends in rest and arrival, not triumph.
@@ -69,9 +69,9 @@ The film is a remake of the South Korean Il Mare (2000), named in `roots`; judge
 
 - **The other is another person, and a lover.** The voice across time belongs to someone else, and the pull is romance. In FringeIsland the voice reaching back is the person's own future self, not a partner.
 - **Loneliness is the engine.** Both leads are lonely and the letters fill the gap in their lives. FringeIsland runs on growth, not deficiency, and a story never tells the FIM they are lacking.
-- **A death to undo.** The climax is a race to stop a man being killed. In FringeIsland the human is never the thing at risk, and harm is told in story terms.
+- **A death to undo.** The climax is a race to stop a man being killed. In FringeIsland the human is never the thing at risk, and harm is told in story terms. Kate's letter also saves a man who had already died, so the past is changed, which FP-14 rules out: a contact with the past can leave a sign, never prevent what happened.
 
-**My suggestion:** Drop the frame, a love story between two strangers across two years, and keep three strands. The first is the mailbox at one house that two times share, a plain picture of a passage tied to a place, worth a thought for how a portal to another time might sit inside a FIM's home; but how time is travelled and whether the past is a place are open (Open W-10). The second is the shape of the last letter: the one ahead knows more, says so honestly, and the choice stays with the other, which is closer to the Whisp's way than the coaching voices of Frequency or Don't Let Go. Kate's pleading for one outcome should not carry over, since the Whisp has no preferred answer. The third is waiting as the deciding act, a quiet answer to the rescue plots of its genre. Take the device from Il Mare, the original, rather than from the remake. The mailbox with its red flag, the house on the lake and the Chicago setting are too recognisably these films'. The film is not in the research reports or the discovery file.
+**My suggestion:** Drop the frame, a love story between two strangers across two years, and keep three strands. The first is the mailbox at one house that two times share, a plain picture of a passage tied to a place, worth a thought for how a portal to a chronicle's past might sit at an ordinary place on a near side (4.4), and for how a sign is left across time without changing what happened (4.3); it cannot open on a FIM's own past, since a FIM's own life is never reached by travel. The second is the shape of the last letter: the one ahead knows more, says so honestly, and the choice stays with the other, which is closer to the Whisp's way than the coaching voices of Frequency or Don't Let Go. Kate's pleading for one outcome should not carry over, since the Whisp has no preferred answer. The third is waiting as the deciding act, a quiet answer to the rescue plots of its genre. Take the device from Il Mare, the original, rather than from the remake. The mailbox with its red flag, the house on the lake and the Chicago setting are too recognisably these films'. The film is not in the research reports or the discovery file.
 
 ## Experience
 

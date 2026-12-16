@@ -6,17 +6,17 @@ year: "1967-1968"
 creator: "John Barker (psychiatrist) and Peter Fairley (Evening Standard)"
 origin: "United Kingdom"
 uniqueness: 4
-relevance: 3
+relevance: 4
 one_liner: "A psychiatrist and a newspaper asked the public to post in their forebodings, logged them by date and checked them against the news, hoping to warn of the next disaster."
 tags: [premonitions, future-reaching-back, early-warning, real-event, crowd-of-voices, contested-science]
-touches: [backdrop, dark-future, older-mythology]
+touches: [backdrop, dark-future, older-mythology, contact-across-time, sleepers, second-era, taken, chronicles, fixed-points]
 roots: []
 related: [event--philip-experiment-1972, idea--hauntology, event--wipp-nuclear-waste-markers-1991, event--dunhuang-library-cave-1900, tv--foundation-2021, tv--person-of-interest-2011, novel--foundation-1951, film--minority-report-2002, story--the-minority-report-1956]
 status: new
 promoted_to: ""
 notes: ""
 analysed: 2026-12-02
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/British_Premonitions_Bureau
   - https://en.wikipedia.org/wiki/Aberfan_disaster
@@ -62,22 +62,23 @@ On 21 October 1966 a tip of coal waste slid onto the Welsh village of Aberfan an
 
 Belief in forewarning dreams is very old, and J. W. Dunne's *An Experiment with Time* (1927) had already described an experiment with dreams that seemed to show the future. What sets the bureau apart is its form: a public office, run by a doctor and a national newspaper, that tried to turn private forebodings into a working alarm. The sources show only one close parallel, the Central Premonitions Registry opened in New York in 1968, a year later and on the same lines; by one account it filed some 5,000 predictions and counted 50 as fulfilled. Both faded without ever giving a usable warning. The facts are well documented, above all in Sam Knight's book *The Premonitions Bureau* (2022), which NPR called deeply researched. The explanation is not a mystery to sceptics: as one academic review reports, they put the hits down to confirmation bias and to fear bringing about what it expects. Verdict: a rare and well-recorded occurrence with almost no parallels, though its results have an ordinary explanation.
 
-## Relevance to FringeIsland: 3/5
+## Relevance to FringeIsland: 4/5
 
 **Where it fits:**
 
-- **A future that reaches back.** The bureau treated a foreboding as a message from a time that had not happened yet. In the deep backdrop the Whisp is the person's own future, whole self reaching back, and a possible future is at stake.
-- **The human has to act.** The bureau only logged and sorted; a warning was worth nothing unless a person did something with it. That agrees with the backdrop's rule that the saviour is the human, never the machine.
-- **A short-lived project that left questions.** A small official-looking effort tried to use an unusual human faculty, ran briefly and ended abruptly. The older mythology has that shape: a project that reached the worlds, was shut down fast, and left a wound. What else is true of that project is open (Open S-13).
+- **Signs from the dark future, logged in the Ordinary World.** The bureau collected forebodings from strangers with no contact between them and dated them against events. In the blueprint Marath is the dark future as a place in time (row 1.1), and the taken reach the present only by signs, through characters in the chronicles, in waking life or in their dreams (row 4.5): a night nurse dreams the same three words three nights running. The sleepers' warning, the same words spoken on different wards with no contact between them (row 2.2), is the bureau's very pattern. An office in a chronicle that files such signs can be taken as a frame.
+- **Signs that change nothing by themselves.** The bureau warned no one in time and prevented nothing. That agrees with Cornerstone 4: everyone but a Whisp can only leave signs, and a sign never prevents what happened (FP-14). A warning is worth something only if a person acts on it, as the researchers of the second era did not (row 2.2).
+- **A future that reaches back.** The bureau treated a foreboding as a message from a time that had not happened yet. In the deep backdrop the Whisp is the person's own possible future self reaching back (FP-9), and a possible future is at stake.
+- **A short-lived project that closed and left its files.** A small official-looking effort tried to use an unusual human faculty, ran briefly and ended abruptly. The second era has that shape: a project shut down suddenly after a warning and hidden away, made to look like an ordinary closure (rows 2.1–2.2). Its open parts are Open S-16.
 
 **Where it clashes:**
 
 - **Fear as the engine.** Every message to the bureau was a dread, and the two best-known correspondents predicted Barker's own death. In FringeIsland the dark future is a stake, never a whip, and growth, not deficiency.
-- **A fixed future.** A premonition assumes the disaster is already set and can only be dodged. The backdrop says a future is possible, never fixed.
-- **Scores and star performers.** The bureau counted hits and ranked its correspondents. FringeIsland never ranks or counts FIMs against each other, and every ball glows equal.
-- **A real event with real dead.** FringeIsland's fiction names no real agency, country or war, and the older mythology is always framed as fiction, never as a real-world event.
+- **A fixed future.** A premonition assumes the disaster is already set and can only be dodged. The futures have happened but are not locked, and no story shows either world as settled for good (the open rule of FP-1 and FP-2).
+- **Asking the public for their dreams.** The bureau's method was to invite ordinary people to report their own forebodings. Nothing in FringeIsland invites a FIM to look for signs in her own life, her own dreams or her relatives (How Cornerstone 4 is told); the signs reach FIMs only through the Whisp and the chronicles' characters. The bureau also counted hits and ranked its correspondents, and FringeIsland never ranks or counts FIMs.
+- **A real event with real dead.** FringeIsland's fiction names no real agency, country, war or programme, and real programmes are history and inspiration only, never pointed at (How Cornerstone 2 is told).
 
-**My suggestion:** Take several strands, as a shape and never as a retelling. First, the idea of an office that files messages from a possible future, dated and waiting to be checked: it could inform how breadcrumbs of the backdrop are left and found, since the backdrop is discovered breadcrumb by breadcrumb, never told. Second, the bureau's honest failure: it warned no one in time, which suits a universe where the human, not the system, has to act. Third, the outline of a brief project that closed and left its files behind, as texture for the older mythology (its open parts are Open S-13). The frame needs real adaptation, because the bureau ran on dread of disaster and FringeIsland cannot. Caveats, and they are heavy. The bureau began with the Aberfan disaster, in which 116 children died; families and survivors are living, and the disaster must never be used, named or echoed for effect. Barker, Fairley and the correspondents were real people; none should be named or portrayed. Nothing here is evidence that anyone can foresee the future: sceptics explain the hits by confirmation bias, and the bureau's own count was 18 in 723. The best source to work from is Knight's book, not the legend. No fiction based on the bureau turned up in the research. A possible root idea, the dream experiment of J. W. Dunne, was not shown to have influenced Barker, so it is not listed as a root. The research reports and the discovery file do not mention the bureau, Barker or Aberfan.
+**My suggestion:** Take the frame, moved inside a chronicle and never as a retelling: a small office or a single keeper in the Ordinary World of a story who files dated signs from unconnected people, dreams and words that repeat, and slowly sees that they point the same way. It is a natural home for the taken's signs (row 4.5) and for an echo of the sleepers' warning (row 2.2), and the bureau's honest failure fits FP-14: the file can show what is coming, never undo what happened, and only people who choose can turn it. Keep the files as breadcrumbs, which must be recorded in the breadcrumb register with what they point to (§5.9). The adaptation is real: the signs come from the taken, not from precognition of disasters, the dread becomes curiosity, and nothing reaches into a FIM's own dreams. Caveats, and they are heavy. The bureau began with the Aberfan disaster, in which 116 children died; families and survivors are living, and the disaster must never be used, named or echoed for effect. Barker, Fairley and the correspondents were real people; none should be named or portrayed. Nothing here is evidence that anyone can foresee the future: sceptics explain the hits by confirmation bias, and the bureau's own count was 18 in 723. The best source to work from is Knight's book, not the legend. No fiction based on the bureau turned up in the research. A possible root idea, the dream experiment of J. W. Dunne, was not shown to have influenced Barker, so it is not listed as a root. The research reports and the discovery file do not mention the bureau, Barker or Aberfan.
 
 ## Experience
 

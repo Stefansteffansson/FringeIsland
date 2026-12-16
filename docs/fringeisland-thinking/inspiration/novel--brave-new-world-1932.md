@@ -6,17 +6,17 @@ year: 1932
 creator: "Aldous Huxley (Chatto & Windus)"
 origin: "United Kingdom"
 uniqueness: 5
-relevance: 2
+relevance: 3
 one_liner: "A world state keeps its people in line not by fear but by pleasure, growing them to order in bottles, conditioning them to love their place and handing out a drug for any bad mood, so that nobody wants to be free."
 tags: [dystopia, conformity, surveillance, genetic-engineering, satire, ideal-life, future-at-stake, loss-of-feeling]
-touches: [marath, dark-future, backdrop, mara, whisp, zones]
+touches: [marath, dark-future, backdrop, mara, whisp, zones, ways-of-choosing, chronicles]
 roots: [novel--men-like-gods-1923]
 related: [film--gattaca-1997, novel--men-like-gods-1923]
 status: new
 promoted_to: ""
 notes: "The root of I0217 Gattaca (1997), whose critics placed it in this novel's line. Root named: H. G. Wells's Men Like Gods (1923); Wikipedia reports that Huxley began the book as a parody of it and of Wells's other utopias, and the Encyclopedia of Science Fiction reads it as a rebuttal of that novel. Other forerunners are in the text, not in roots: Zamyatin's We (Huxley denied having read it), Rose Macaulay's What Not (1918), Wells's The First Men in the Moon and The Sleeper Awakes, and the passage in Huxley's own Crome Yellow (1921). Huxley's later utopia Island (1962) is its counterpart. The thinkers report already studies a different Huxley idea, the law of reversed effort (research--growth--thinkers-and-models-behind-the-whisp.md; discovery file Part 2, Candidates F to H); this novel is not named there or in the discovery file. No Goodreads figure checked."
 analysed: 2026-12-08
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Brave_New_World
   - https://sf-encyclopedia.com/entry/huxley_aldous
@@ -52,22 +52,22 @@ In the year 2540, counted in the novel as 632 After Ford, a single World State r
 
 Its parts had forerunners, and some were named at once: Huxley set out to mock H. G. Wells's hopeful Men Like Gods (1923), Wikipedia notes that Wells's The First Men in the Moon (1901) already bred a lunar society into castes in vessels, Rose Macaulay's What Not (1918) had a state that ranks people and controls breeding, and Orwell suspected a debt to Zamyatin's We, which Huxley said he had not read. Bertrand Russell, who praised the book in review, also complained privately that it expanded two chapters of his own The Scientific Outlook (1931). Rebecca West called it Huxley's most accomplished novel, though Wikipedia notes some hostile reviews before the book was more widely embraced. What critics single out as its own is the means of control: the Encyclopedia of Science Fiction credits it with giving thought "a definite model of pharmacological totalitarianism", and Neil Postman's well-known contrast sets Huxley's rule by pleasure against Orwell's rule by pain. The model spread far: soma and the feelies entered English, Kurt Vonnegut admitted lifting its plot for Player Piano (1952), the Modern Library ranked it fifth among the century's English novels, and later works from Gattaca in this library onward are measured against it. Built from borrowed parts, but its picture of a people conditioned to want their own subjection became the template later dystopias answer to, which is a 5.
 
-## Relevance to FringeIsland: 2/5
+## Relevance to FringeIsland: 3/5
 
 **Where it fits:**
 
-- **A dark future that feels good.** The World State is a future made by turning new science on people themselves, and its rulers call the result happiness. That loosely echoes the deep backdrop, where the arrival of AI puts more power in human hands, faster, than anything before, and a dark future is one pole of what is at stake.
-- **Comfort as the trap.** Soma and conditioning take away every unwelcome feeling and so every reason to change. That mirrors Mara scaled up: the race as a collective immunity to change, where what feels safe keeps people from growing.
+- **A future where people handed over their choices.** The World State decides for its people, by conditioning and by soma, "for their own good", and almost no one chooses any more. That is row 3.4's picture of the way toward Marath, a power that chooses for people first in small things and then in more, and FP-12's rule that control comes only where people hand over their choices. Here the tool is biology and a drug, not AI.
+- **A society of not choosing.** Most people do as they were conditioned to, and a few controllers choose for everyone. Row 1.2 puts not choosing on the way toward Marath, and row 1.5 says that a few can steer only because the many let them.
+- **Comfort as the trap.** Soma and conditioning take away every unwelcome feeling and so every reason to change. That mirrors Mara, which treats every change as a possible danger (row 1.3), scaled up to a whole society (§5.7: Mara scales).
 - **The right to be unhappy.** John refuses a life with all pain removed. That is close to the canon's view that growth is often a delight and sometimes it hurts, that both belong, and that Nalome is not a comfort zone.
-- **The opposite of a retention machine.** The feelies and soma hold people by pleasure. FringeIsland is built to graduate, not to retain, and its Whisp tells the truth even when the truth hurts.
 
 **Where it clashes:**
 
-- **Pleasant at first sight.** The World State looks kind and proves evil, which inverts Marath: "hostile, cold and dystopian, evil at first sight but not at last sight". Taken whole, the novel's dark future would have to be rebuilt to fit Marath's shape.
-- **Castes by design.** People are graded from birth and ranked for life. That is the reverse of the Tree, where every ball glows equal and FringeIsland never ranks FIMs against each other.
-- **No way out.** The only choices are drugged contentment or a savage's despair, and the book ends in suicide; Huxley himself wrote in 1946 that he would now offer a third way. In FringeIsland a future is possible, never fixed.
+- **Pleasant at first sight.** The World State looks kind and proves evil, which inverts Marath, hostile at first sight. Taken whole, the novel's dark future would have to be rebuilt to fit Marath's shape.
+- **Castes by design.** People are graded from birth and ranked for life, each made a kind of person. The ways of choosing are not kinds of people (FP-5), and FringeIsland never ranks FIMs against each other.
+- **No way out.** The only choices are drugged contentment or a savage's despair, and the book ends in suicide; Huxley himself wrote in 1946 that he would now offer a third way. Marath and Nalome are never final, and every place in them can still turn (the open rule of FP-1 and FP-2).
 
-**My suggestion:** Gattaca took from this novel its society of made classes; the novel's own idea, as distinct from that, is control by pleasure: a world people do not want to leave because every discomfort has been taken away. For the backdrop lab, that strand could be a backdrop truth if it is turned into the canon's own terms: one face of the dark future is not cruelty but comfort, a world that has stopped growing because growth was made unnecessary, which is Mara at the size of a civilisation. It should be framed as one face among others, never as the whole of Marath, which canon makes cold and hostile. Everything else belongs only to the work: the bottles and castes, soma, Ford as god, the reservation, John and his Shakespeare, and the ending. Take the idea from the novel and, for its hopeful counterpart, glance at Huxley's Island (1962) rather than copying either. Caveats: the reservation is modelled on the Pueblo peoples of New Mexico, a living culture shown through an outsider's satire, so nothing of it should be echoed; the book ends in suicide and self-harm; and the novel builds a religion on a real industrialist, Henry Ford, which FringeIsland should not copy, since its own fiction names no real agency, country or war.
+**My suggestion:** Take the novel's own idea as one possible future of a chronicle, never as Marath itself. Gattaca took from this novel its society of made classes; the novel's own idea is control by pleasure, a world people do not want to leave because every discomfort has been taken away and every choice handed over. Told the blueprint's way (row 1.1), that is a future where people stopped choosing: its signs show on a near side over today's places, it has come on a far side, and the way back toward Nalome stays open. It fits row 3.4 and FP-12 as long as the tool is never evil by nature, and FP-5 as long as no one in it is labelled by kind. It should be one face of the dark future among others, since canon makes Marath hostile at first sight. Everything else belongs only to the work: the bottles and castes, soma, Ford as god, the reservation, John and his Shakespeare, and the ending. Take the idea from the novel and, for its hopeful counterpart, glance at Huxley's Island (1962) rather than copying either. Caveats: the reservation is modelled on the Pueblo peoples of New Mexico, a living culture shown through an outsider's satire, so nothing of it should be echoed; the book ends in suicide and self-harm; and the novel builds a religion on a real industrialist, Henry Ford, which FringeIsland should not copy, since its own fiction names no real agency, country or war.
 
 ## Experience
 

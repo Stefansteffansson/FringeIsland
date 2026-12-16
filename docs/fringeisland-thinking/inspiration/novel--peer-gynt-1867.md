@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 3
 one_liner: "A man who has dodged every choice all his life is told at the end that he is not wicked enough for hell, only unfinished, and will be melted down like a spoiled button unless he can show one moment when he was himself."
 tags: [identity, wholeness, a-lie-obeyed, fairy-tale, way-home, self-deception, judgement]
-touches: [mara, whisp, lines, respawn, backdrop]
+touches: [mara, whisp, lines, respawn, backdrop, ways-of-choosing, fixed-points]
 roots: [legend--per-gynt-folk-tales]
 related: [novel--a-wizard-of-earthsea-1968, tv--over-the-garden-wall-2014, myth--myth-of-er, legend--per-gynt-folk-tales]
 status: new
 promoted_to: ""
 notes: "A five-act verse play ('a dramatic poem'), filed as novel for want of a kind. Published 1867, first staged 1876 with music by Edvard Grieg. Paraphrased only; no lines of the verse are quoted."
 analysed: 2026-12-02
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Peer_Gynt
   - https://en.wikipedia.org/wiki/Per_Gynt
@@ -63,19 +63,19 @@ Ibsen took his hero's name, the three dairymaids and the Bøyg from folk tales a
 
 **Where it fits:**
 
-- **Who am I?** The whole play turns on one question put to a man at the end of his life: when were you yourself? That is FringeIsland's first founding question, asked in a story and not in a lesson.
-- **A voice that says go around.** The Bøyg's advice becomes Peer's habit, and even at Solveig's door the Bøyg in him says it again. This is close to Mara: the person's own negative inner voice, obeyed without noticing, and not a separate being.
-- **The whole self held elsewhere.** Solveig has kept the Peer he should have been, whole, through all his absent years. In the deep backdrop the Whisp is the person's own future, whole self reaching back; and what Solveig holds is seen only along the bond between the two of them, as a line is.
+- **Who am I?** The whole play turns on one question put to a man at the end of his life: when were you yourself? That is FringeIsland's first founding question, asked in a story and not in a lesson. Peer is the blueprint's first way of choosing drawn at full length: not choosing, so that his life becomes whatever it happens to become (row 1.2).
+- **A voice that says go around.** The Bøyg's advice becomes Peer's habit, and even at Solveig's door the Bøyg in him says it again. This is close to Mara: the person's own inner voice, obeyed without noticing, and not a separate being (FP-3), holding back with routines and the long way round (row 1.3).
+- **The whole self held elsewhere.** Solveig has kept the Peer he should have been, whole, through all his absent years. In the deep backdrop the Whisp is the person's own possible future self reaching back (FP-9); and what Solveig holds is seen only along the bond between the two of them, as a line is.
 - **Not yet, and again.** The Button-moulder does not destroy; he would recast, and he defers the matter to the next crossroads. That sits near "the worst case is not yet grown" and the loop as the medium.
 
 **Where it clashes:**
 
 - **A threat as the engine.** Peer changes only when the ladle is held out. FringeIsland rules out every mechanic that motivates by threat, guilt or comparison, and the dark future is a stake, never a whip.
-- **A verdict on the person.** He is told he has never been anyone. The Whisp never judges the person, and nothing in FringeIsland runs on "you are not good enough".
+- **A verdict on the person.** He is told he has never been anyone. The Whisp never judges the person, nothing in FringeIsland runs on "you are not good enough", and the ways of choosing are not kinds of people: no one always chooses in the same way (FP-5).
 - **Someone else holds the answer.** Peer is saved by a woman who waited a lifetime for him. In FringeIsland the saviour is the human, the choice stays with the human, and Solveig's wasted years are a cost the play barely counts.
 - **A gate at the end.** The reckoning comes once, at death's door, with witnesses demanded. Graduation has no gate.
 
-**My suggestion:** Take the question and two images, and leave the court. The question is the Button-moulder's, turned from a threat into an invitation: where, so far, have you been yourself? The first image is the onion, a self made of roles with nothing inside, as a picture of what Mara's "go around" builds over a lifetime. The second is the Bøyg: an obstacle with no shape that never fights, only advises the long way round; it could suggest one look for the Shadow, which canon defines only as one FIM's Mara made visible; the look is this file's idea, not canon. Take the question and the onion from Ibsen. The Bøyg comes from the folk tales Asbjørnsen collected, where it is a serpent-like troll that Per Gynt shoots; Ibsen made it shapeless and inward, so the useful version is his. Caveats: the play is in the public domain, but its images are famous, and Grieg's music more famous still, so borrow the shape and rename everything. Its African and Arab scenes use the stereotypes of 1867 and should be left alone. The ending is Christian in its terms and is read both as redemption and as one last evasion; the text leaves open whether Peer dies. No verse is quoted here. Ibsen and Peer Gynt do not appear in the research reports or the discovery file.
+**My suggestion:** Take the question and two images, and leave the court. The question is the Button-moulder's, turned from a threat into an invitation: where, so far, have you been yourself? The first image is the onion, a self made of roles with nothing inside, as a picture of what Mara's "go around" builds over a lifetime, and of not choosing (row 1.2), never as a label on a person (FP-5). The second is the Bøyg: an obstacle with no shape that never fights, only advises the long way round; it could suggest one look for the Shadow, which canon defines only as one FIM's Mara made visible; the look is this file's idea, not canon. Take the question and the onion from Ibsen. The Bøyg comes from the folk tales Asbjørnsen collected, where it is a serpent-like troll that Per Gynt shoots; Ibsen made it shapeless and inward, so the useful version is his. Caveats: the play is in the public domain, but its images are famous, and Grieg's music more famous still, so borrow the shape and rename everything. Its African and Arab scenes use the stereotypes of 1867 and should be left alone. The ending is Christian in its terms and is read both as redemption and as one last evasion; the text leaves open whether Peer dies. No verse is quoted here. Ibsen and Peer Gynt do not appear in the research reports or the discovery file.
 
 ## Experience
 

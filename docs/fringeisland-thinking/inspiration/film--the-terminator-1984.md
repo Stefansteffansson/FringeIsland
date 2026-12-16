@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "A war in the future is fought in the past by sending one killer back to stop the enemy's leader from being born, and the soldier sent to protect the mother turns out to be the leader's father."
 tags: [time-travel, loops, future-at-stake, future-reaching-back, artificial-intelligence, fate, hunter, monster]
-touches: [backdrop, dark-future, portals]
+touches: [backdrop, dark-future, portals, contact-across-time, fixed-points]
 roots: [idea--bootstrap-paradox]
 related: [tv--dark-2017, tv--battlestar-galactica-2004, tv--person-of-interest-2011, film--terminator-2-judgment-day-1991, game--wasteland-1988, idea--grandfather-paradox, film--la-jetee-1962, film--the-creator-2023, story--soldier-from-tomorrow-1957]
 status: new
 promoted_to: ""
 notes: "Harlan Ellison believed the film drew on his story Soldier from Tomorrow (1957) and the Outer Limits episode Soldier (1964); the distributor settled in 1986 and added a credit, and James Cameron objected. The story is not listed in roots because the sources support a credit after a settlement, not descent. First release confirmed as 1984 (Wikipedia's lead). Named reviews are taken from Wikipedia's reception sections. Rotten Tomatoes' own page shows 90% from 135 reviews; Wikipedia gives 129."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_Terminator
   - https://www.rottentomatoes.com/m/terminator
@@ -58,18 +58,18 @@ Where the film came from is disputed: Harlan Ellison believed it drew on his 195
 
 **Where it fits:**
 
-- **A dark future at stake, reaching back.** The whole story is a future sending someone back to a person who does not yet know she matters. That echoes the deep backdrop, where a possible future is at stake and the future reaches back.
+- **A dark future at stake, reaching back.** The whole story is a future sending someone back to a person who does not yet know she matters. That echoes the deep backdrop, where the two futures are at stake (row 1.1) and the FIM's own possible future self reaches back (FP-9).
 - **The saviour is the human.** Against a thinking machine, the hope is a person, and before him an ordinary young woman who finds out what she can do. FringeIsland says the same: the saviour is the human, never the machine.
 - **An ordinary person told she matters.** Sarah begins as a waitress with no idea that she matters and ends preparing for what is coming. That touches the mission, Live, Grow, Matter, though here it is forced on her.
 
 **Where it clashes:**
 
 - **Fear is the engine.** The film works by relentless threat to one person's life, and its dark future is a doom to be survived. In FringeIsland the dark future is a stake, never a whip, and the human is never the thing at risk.
-- **A closed loop.** The son exists because the father was sent, and the father was sent because the son exists; nobody could have chosen otherwise. In FringeIsland a future is possible, never fixed, and the human decides.
-- **The machine is the enemy.** Skynet is a made mind that turns on its makers. FringeIsland puts humans first with AI as an extension of human capability.
+- **A closed loop, and a past to be prevented.** The son exists because the father was sent, and the father was sent because the son exists; nobody could have chosen otherwise. And the killer is sent back to stop a birth. In FringeIsland neither future is fixed (the open rule of FP-1 and FP-2), and FP-14 holds that only a Whisp travels in time and never prevents what happened; the clash sits at the core of the frame.
+- **The machine is the enemy.** Skynet is a made mind that turns on its makers. FP-12 holds that AI is never evil by nature and never the saviour: it takes control only where people hand it their choices (row 3.4).
 - **It ends by destroying.** The threat is crushed in a press. By "gardening, not guarding" nothing is permanently destroyed, and the worst case is "not yet grown".
 
-**My suggestion:** The frame does not fit: a hunted woman, a killing machine and a fated war are the opposite of an experience where the world contains threat and the person does not. One strand is worth keeping, and the film shows it in a harsh form: a future that needs a person to become who they can be, and reaches back to tell them so. FringeIsland's backdrop has that shape with the fear taken out, since the one reaching back is the FIM's own future, whole self and the future stays open. For the loop itself go to `idea--bootstrap-paradox`, which the library holds, and note that the backdrop needs the reaching back without the closed circle; how time is travelled is open (Open W-10). Ellison's story is not named as a root: the sources support a credit added after a settlement, not descent, and the `notes` field records the dispute. Leave out the machine, its name and its lines, which are among the most recognisable in film. The film is not in the research reports or the discovery file.
+**My suggestion:** The frame does not fit: a hunted woman, a killing machine and a fated war are the opposite of an experience where the world contains threat and the person does not. One strand is worth keeping, and the film shows it in a harsh form: a future that needs a person to become who they can be, and reaches back to tell them so. FringeIsland's backdrop has that shape with the fear taken out, since the one reaching back is the FIM's own future, whole self and the future stays open. For the loop itself go to `idea--bootstrap-paradox`, which the library holds, and note that the backdrop needs the reaching back without the closed circle; Cornerstone 4 now rules that only a Whisp travels in time and the past is never rewritten, which leaves the film's mission, killing to change history, nowhere to stand. If the AI-driven dark future is ever drawn on, it must show people handing their choices away (FP-12), not a machine turning evil. Ellison's story is not named as a root: the sources support a credit added after a settlement, not descent, and the `notes` field records the dispute. Leave out the machine, its name and its lines, which are among the most recognisable in film. The film is not in the research reports or the discovery file.
 
 ## Experience
 

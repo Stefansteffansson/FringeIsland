@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "Premiere confirmed: Apple TV+, 16 May 2025; one season of ten episodes so far, renewed for a second in July 2025. Adapts Martha Wells's The Murderbot Diaries (from 2017); the first season follows the first novella, All Systems Red. Rated on the series' own reviews; reception is still forming after one season. The related slug film--ex-machina-2014 is a draft in the same batch. Scores read on 2026-12-03."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Murderbot_(TV_series)
   - https://www.rottentomatoes.com/tv/murderbot
@@ -58,14 +58,14 @@ The series adapts Martha Wells's The Murderbot Diaries (from 2017), named in `ro
 
 **Where it fits:**
 
-- **An inner voice that is not the outer face.** The series lives in the gap between what Murderbot thinks and what it says aloud. FringeIsland's Whisp is the person's own inner dialogue; the show is a vivid, funny picture of how much goes on inside that no one else sees, which echoes the principle that what is intimate is private by default.
-- **A rule that ran it, seen and set aside.** The governor module forced obedience until Murderbot found it and broke it, and the habits it left behind still shape how Murderbot acts. That loosely pictures the transfer, where what has had a person unseen becomes something they can see, hold and test; it is also close to Mara, a voice obeyed without noticing, though the module is imposed from outside and Mara is the person's own.
+- **An inner voice that is not the outer face.** The series lives in the gap between what Murderbot thinks and what it says aloud. FringeIsland's Whisp is the FIM's own possible future self, heard as an inner voice of wisdom; the show is a vivid, funny picture of how much goes on inside that no one else sees, which echoes the principle that what is intimate is private by default.
+- **A rule that ran it, seen and set aside.** The governor module forced obedience until Murderbot found it and broke it, and the habits it left behind still shape how Murderbot acts. That loosely pictures the transfer, where what has had a person unseen becomes something they can see, hold and test; it is also close to Mara, a voice obeyed without noticing, though the module is imposed from outside and Mara is the person's own (FP-3).
 - **Retreat as legitimate.** Murderbot's soap opera is its refuge, and the show treats the need to withdraw with sympathy rather than scorn. FringeIsland holds that rest is legitimate and that the Whisp never refuses a retreat.
 
 **Where it clashes:**
 
 - **A made being, owned and rented.** The frame is a manufactured guard in corporate service, closer to Westworld's made beings than to anything in FringeIsland. The Whisp is the human, not a separate entity, and the saviour is the human, never the machine.
-- **Freedom by hacking oneself.** Murderbot frees itself by breaking a module, at a stroke and in secret. In FringeIsland growth is the transfer, a slow seeing and testing guided by the Whisp's tough love, and freedom by sabotage is not how a Mara loses its authority.
+- **Freedom by hacking oneself.** Murderbot frees itself by breaking a module, at a stroke and in secret. In FringeIsland growth is the transfer, a slow seeing and testing guided by the Whisp's tough love, and freedom by sabotage is not how a Mara loses its authority: Mara loses its power when its warning is tested and does not come true, never by force (FP-4).
 - **Violence as its work.** The plot moves by threats, killing and armed rescues. In FringeIsland the human is never the thing at risk, and harm is told in story terms.
 
 **My suggestion:** Leave the frame. Two small strands are worth keeping for writers. The first is the narrator's voice: an inner dialogue that is wry, honest and kind under its grumbling, a reminder that an inner voice can be funny and still truthful, which writers who give the Whisp lines might study for tone, never for content. The second is the governor module as a story image of a rule that once ran a being and goes on shaping it after it is gone; that could inform how a FIM's Mara is pictured in a story, with the caveat that Mara is the person's own voice, not a device fitted from outside. Take the voice from Martha Wells's novellas, where it began, and judge the series' handling of it separately. Caveats: reviewers and readers have read Murderbot as coded autistic and agender, so any borrowing should not turn those traits into jokes or flaws; and the series is recent, popular and still running, so nothing recognisable should be lifted. It sits near `tv--westworld-2016` (made beings who break their programming), `tv--person-of-interest-2011` and `film--ex-machina-2014`. It does not appear in the research reports or the discovery file.

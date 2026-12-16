@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 2
 one_liner: "The invasion has no monsters and no battle: people are replaced in their sleep by perfect copies who remember everything and feel nothing, and the copies offer it as a relief."
 tags: [replacement, paranoia, conformity, loss-of-feeling, small-town, invasion, sleep]
-touches: [dark-future, marath, mara, shadow, rest, lines, community]
+touches: [dark-future, marath, mara, shadow, rest, lines, community, ways-of-choosing, fixed-points]
 roots: [novel--the-body-snatchers-1955]
 related: [tv--pluribus-2025, film--invasion-of-the-body-snatchers-1978, novel--the-body-snatchers-1955, film--the-night-stalker-1972]
 status: new
 promoted_to: ""
 notes: "Root of tv--pluribus-2025 (I0083). Adapted from Jack Finney's novel The Body Snatchers (serialised in Collier's in 1954, in book form 1955), recorded in `roots` and not analysed here; the film is rated as a work in its own right. The prologue and epilogue in the hospital were added at the studio's insistence against the director's wishes; the film as shot ended on the highway. Remade in 1978, 1993 and 2007. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Invasion_of_the_Body_Snatchers
   - https://sf-encyclopedia.com/entry/invasion_of_the_body_snatchers
@@ -63,18 +63,18 @@ The film belongs to a family: the Encyclopedia of Science Fiction's entry on par
 
 **Where it fits:**
 
-- **A life with the feeling taken out.** The copies keep every memory and skill and lose joy, grief and love, and they recommend the trade. The director, Don Siegel, said he believed "the world is populated by pods", people who feel nothing. That is a clear picture of what a dark future could look like, and FringeIsland's Marath is the dark future, a stake and never a whip.
+- **A life with the feeling taken out.** The copies keep every memory and skill and lose joy, grief and love, and they recommend the trade. The director, Don Siegel, said he believed "the world is populated by pods", people who feel nothing. That is a clear picture of what a dark future could look like, and FringeIsland's Marath is the dark future, a stake and never a whip. The way the change spreads, each giving in because the others have, is close to row 1.6, where a race grows like a snowball once enough join, and to not choosing in row 1.2: the copies have handed over every choice.
 - **Something is wrong with someone I love.** The first sign is a patient who knows, without proof, that a relative has changed. In FringeIsland another FIM's Shadow manifests only along a shared line, and then only as form and force: that they struggle, not what their Mara says.
 - **Calm is not the same as well.** The film's most seductive voice is a psychiatrist who promises an untroubled life. Nalome is warm and welcoming and is not a comfort zone, and the film shows why the difference matters.
 
 **Where it clashes:**
 
-- **The threat comes from outside.** The pods are an alien species that takes people over. Mara is the person's own negative inner voice and not a separate being, and the saviour is the human.
+- **The threat comes from outside.** The pods are an alien species that takes people over. Mara is the person's own negative inner voice and not a separate being (FP-3), and the saviour is the human.
 - **Sleep is the danger.** A person is lost the moment they rest. In FringeIsland rest is legitimate, the Whisp never refuses a retreat, and nothing ever makes a FIM afraid to stop.
-- **Fear aimed at the person.** The whole film works by making the viewer afraid of being replaced. A FringeIsland story never aims at the FIM's fear for themselves, and the human is never the thing at risk.
-- **No way back, and neighbours as enemies.** The replaced are gone for good and everyone becomes a suspect. In FringeIsland nothing is permanently destroyed, the worst case is "not yet grown", and bonds between FIMs are lines, not grounds for suspicion.
+- **Fear aimed at the person.** The whole film works by making the viewer afraid of being replaced. A FringeIsland story never aims at the FIM's fear for themselves, and the human is never the thing at risk; no FIM can be trapped, lost or taken (FP-7).
+- **No way back, and neighbours as enemies.** The replaced are gone for good and everyone becomes a suspect. In FringeIsland nothing is permanently destroyed, the worst case is "not yet grown", and bonds between FIMs are lines, not grounds for suspicion. No place in Marath is settled for good (the open rule of FP-1 and FP-2), and no one is one kind all through (FP-5).
 
-**My suggestion:** Take one strand and leave the frame. The strand is the picture of a life that works perfectly and feels nothing, offered as a relief: it could inform how the dark future is pictured in Marath, as a place that is orderly and painless and empty, a loss of feeling and not fire and ruin. A numbness that many share would need Marath to have a collective layer, which is open (Open W-03), so offer it there and build nothing on it. Take the strand from the film, where the calm copies and their spokesman are its own strongest invention on screen, and look at Finney's novel (`novel--the-body-snatchers-1955`, not in the library) for a detail the film dropped: there, by Wikipedia's account, the invaders give up and leave because the humans will not stop resisting, which is closer to FringeIsland's rule that the saviour is the human. Leave the invasion, the replacement of people and the dread of sleep. Caveats: the pods, the phrase "pod people" and the man shouting on the highway are among the best-known images in film and would be recognised at once; the film and the novel are in copyright; and the film is bound up with a period of real political persecution in which real people were harmed, whatever its makers intended, so its politics should not be borrowed, and FringeIsland's own fiction never names a real agency, country or war.
+**My suggestion:** Take one strand and leave the frame. The strand is the picture of a life that works perfectly and feels nothing, offered as a relief: it could inform how the dark future is pictured in Marath, as a place that is orderly and painless and empty, a loss of feeling and not fire and ruin. A numbness that many share now has ground in the blueprint: Marath resonates with Mara at every size, the collective included (§5.7), and a change that many join spreads by itself (row 1.6); how Marath's collective layer is shown stays open (Open W-03), so offer it there and keep it turnable, never final. Take the strand from the film, where the calm copies and their spokesman are its own strongest invention on screen, and look at Finney's novel (`novel--the-body-snatchers-1955`, not in the library) for a detail the film dropped: there, by Wikipedia's account, the invaders give up and leave because the humans will not stop resisting, which is closer to FringeIsland's rule that the saviour is the human. Leave the invasion, the replacement of people and the dread of sleep. Caveats: the pods, the phrase "pod people" and the man shouting on the highway are among the best-known images in film and would be recognised at once; the film and the novel are in copyright; and the film is bound up with a period of real political persecution in which real people were harmed, whatever its makers intended, so its politics should not be borrowed, and FringeIsland's own fiction never names a real agency, country or war.
 
 ## Experience
 

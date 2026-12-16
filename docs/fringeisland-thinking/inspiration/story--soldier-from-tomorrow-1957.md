@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "A soldier bred from birth for a war thousands of years ahead is thrown back into the present, taught to talk, and sent out to warn the world, until the man who taught him sees that the soldier's very presence proves the war will come."
 tags: [time-crossing, dark-future, future-reaching-back, war, warning, fate, made-for-war]
-touches: [backdrop, dark-future, whisp, mara]
+touches: [backdrop, dark-future, whisp, mara, contact-across-time, fixed-points]
 roots: []
 related: [film--the-terminator-1984]
 status: new
 promoted_to: ""
 notes: "First published in Fantastic Universe, October 1957. The sources differ on the first title: Wikipedia and the MPorcius Fiction Log give Soldier from Tomorrow, while John Scoleri writes that the magazine's editor ran it as Soldier of the Future; the entry uses the title the Library queued. Later reprinted as Soldier, in Ellison's collection From the Land of Fear (1967) and in Asimov and Greenberg's The Great SF Stories 19. Ellison loosely adapted it as the Outer Limits episode Soldier (1964). Not a root of The Terminator (lead and checker-3, 2026-12-03): Ellison's suit ended in a settlement and a credit, not a documented source. Few reviews of the story itself exist; the reception below rests on two named reviewers. Not in the research reports or the discovery file."
 analysed: 2026-12-08
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Soldier_from_Tomorrow
   - https://en.wikipedia.org/wiki/Soldier_(The_Outer_Limits)
@@ -59,13 +59,13 @@ A visitor carrying news of a lost future war was already in print: in Philip K. 
 **Where it fits:**
 
 - **A self shaped by what was written in.** Qarlo knows only what his upbringing put into him, and patient people slowly bring him to talk. That is a picture, from outside, of Mara, full of what experience wrote in as limits; but the difference is large, since Qarlo's limits were imposed by a state and loosened by strangers, while Mara is the person's own voice and the transfer happens within the person, met through their own Whisp.
-- **The ending as a foil.** The philologist concludes that a visitor from the future proves that future is fixed. FringeIsland's backdrop says the opposite: the Whisp is the person's own future self reaching back, the loop does not close by itself, and the FIM closes it by growing and stays free not to. The story is a clear picture of the view canon rejects.
+- **The ending as a foil.** The philologist concludes that a visitor from the future proves that future is fixed. FringeIsland's backdrop says the opposite: the Whisp is the FIM's own possible future self reaching back (FP-9), the loop does not close by itself, and the FIM closes it by growing and stays free not to; the futures have happened but are not locked (row 4.3, FP-2). The story is a clear picture of the view canon rejects. The blueprint does hold one warning from the dark future, the words the sleepers spoke in one night (row 2.2), and it too was ignored by those who chose only for their own sake.
 
 **Where it clashes:**
 
 - **Content, not wisdom.** Qarlo's gift is a report of what the future holds; the Whisp sends back wisdom, never content, and never says "trust me, I have seen it".
 - **Fear as the lever.** The plan is to frighten the world out of war with horror stories, which is the dark future used as a whip. In FringeIsland the dark future is a stake, never a whip, and nothing motivates the FIM by threat.
-- **A fixed future.** The closing thought makes the future inevitable; canon holds that a future is possible, never fixed.
+- **A fixed future, and a man who travels in time.** The closing thought makes the future inevitable; canon holds that neither future is fixed (FP-2). Qarlo also crosses time in his own body, where only a Whisp travels in time and everyone else leaves signs (FP-14).
 
 **My suggestion:** Take one strand at most, and take it as a contrast: a messenger from a dark future whose warning cannot save anyone, because he brings news instead of a way of seeing. It could help sharpen, for the backdrop, why the Whisp reaches back with wisdom and not content, but it adds no new backdrop truth; the fixed future, the lecture tour and the far-future war belong only to the work. The Terminator link is a matter between real people, Ellison, James Cameron and the film's companies, and was settled with a credit, not ruled on; don't present the story as that film's source. The story's name for the enemy alliance is an ethnic slur, so nothing of its war should be carried over.
 

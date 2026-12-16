@@ -9,14 +9,14 @@ uniqueness: 5
 relevance: 2
 one_liner: "The thought that a civilisation might enclose its own star to catch its light, and that the heat it could not use would give it away, turned a novelist's vision into a way of searching the sky for builders."
 tags: [megastructure, thought-experiment, energy-hunger, technosignature, hard-science, coined-term, future-at-stake]
-touches: [backdrop, dark-future, older-mythology, seeds]
+touches: [backdrop, dark-future, older-mythology, seeds, second-era, ways-of-choosing]
 roots: [novel--star-maker-1937]
 related: [novel--ringworld-1970, novel--star-maker-1937]
 status: new
 promoted_to: ""
 notes: ""
 analysed: 2026-12-08
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Dyson_sphere
   - https://sf-encyclopedia.com/entry/dyson_sphere
@@ -70,18 +70,18 @@ Stapledon's Star Maker (1937) is named as the earliest modern picture of the ide
 
 **Where it fits:**
 
-- **Power that outgrows its users.** Dyson's premise is a civilisation whose hunger for energy rises until it must take its whole sun. As texture for the dark future this echoes the backdrop's cause: the arrival of AI places more power in human hands, faster, than anything before, and the race is a collective immunity to change. Goodwin's objection, that efficiency may make the hunger needless, gives the image a second pole, in keeping with a future that is possible, never fixed.
-- **Found by what it cannot hide.** Dyson's method finds builders not through a message but through the heat they are forced to shed. That is a pattern a story could use for a backdrop discovered breadcrumb by breadcrumb, never told: the old project traced by the traces it could not conceal, such as the smaller sealed facilities later found around the globe, rather than by its own records.
+- **Power that outgrows its users.** Dyson's premise is a civilisation whose hunger for energy rises until it must take its whole sun. As texture for the dark future this echoes the backdrop's cause: the arrival of AI places more power in human hands, faster, than anything before, and the race is a collective immunity to change that grows like a snowball as more join it (row 1.6). Goodwin's objection, that efficiency may make the hunger needless, gives the image a second pole, in keeping with a future that is possible, never fixed.
+- **Found by what it cannot hide.** Dyson's method finds builders not through a message but through the heat they are forced to shed. That is a pattern a story could use for a backdrop discovered breadcrumb by breadcrumb, never told: the second era's project traced by the traces it could not conceal, such as the sleepers still lying in hospitals and research facilities as patients no one connects with the old work (row 2.4), rather than by its own records.
 - **A swarm, not a shell.** Dyson's own picture is many separate bodies, each on its own path, that together catch the light. As an image it sits closer to seeds, each placed one at a time to anchor and grow the world, and to every ball glowing equal, than the solid shell does; it is an image only, not a mechanism.
-- **Stapledon's traveller out of the body.** In Star Maker the light-traps are seen by a narrator who has left his body and travels as a mind. That echoes the older mythology, in which a classified project reached the worlds through lucid dreaming and out-of-body experience, but the strand belongs to the novel, not to the Dyson sphere.
+- **Stapledon's traveller out of the body.** In Star Maker the light-traps are seen by a narrator who has left his body and travels as a mind. That echoes the second era, in which a hidden project sent travellers out of body to the worlds (row 2.1), but the strand belongs to the novel, not to the Dyson sphere.
 
 **Where it clashes:**
 
 - **Mastery of a star.** The sphere is hardware in space, made by engineering a sun. Nalome and Marath lie behind the Shimmer, laid over daily life, and the body always stays in the Ordinary World; the Fringe is entered by choosing and seeding, not reached by building machines around a sun.
 - **Progress measured as power.** Read through Kardashev, the idea ranks civilisations by the energy they command. That pulls against growth, not deficiency, and sits badly with a universe that never ranks or counts FIMs against each other; as a picture of progress it is the race's logic, not FringeIsland's.
-- **Alien builders to be found.** The idea's frame is a search for an extraterrestrial civilisation. FringeIsland's backstory turns on a human project and its finder, and the saviour is the human, never the machine.
+- **Alien builders to be found.** The idea's frame is a search for an extraterrestrial civilisation. FringeIsland's backstory turns on a human project and the upgrader, and the saviour is the human, never the machine.
 
-**My suggestion:** For the backdrop lab, no strand of the Dyson sphere works as a truth about the universe: nothing in FringeIsland encloses a star, and nothing should be added that does. Two strands could serve as texture. The first is the image of a civilisation whose appetite for power grows until it must swallow its own sun, as a picture of where the race leads, always as a stake, never a whip; take it from Dyson's paper and Goodwin's critique together, so the image keeps both poles, endless hunger or an efficiency that makes the hunger needless. The second is Dyson's method of finding builders by the heat they cannot hide, as a pattern for how a story might trace the older mythology through what the project left behind. If a visual image is wanted, take the swarm rather than the shell: the shell is the fiction Dyson rejected, and it reads at once as Ringworld (I0231) or Orbitsville. That also marks the line between this entry and I0231: the idea itself is only the enclosure of a star and its heat signature, while the ring as a land to walk on, with people living in its ruins and revering its makers, is Niven's own. Stapledon's disembodied narrator fits the older mythology better than the sphere does, and Star Maker would repay its own entry. Caveats: the science is speculative and the searches have confirmed nothing, so it must never be presented as a real discovery; Tabby's Star shows how fast press claims can outrun the evidence. No research report covers Dyson, Stapledon or Kardashev, and the discovery file does not mention them.
+**My suggestion:** For the backdrop lab, no strand of the Dyson sphere works as a truth about the universe: nothing in FringeIsland encloses a star, and nothing should be added that does. Two strands could serve as texture. The first is the image of a civilisation whose appetite for power grows until it must swallow its own sun, as a picture of where the race leads, always as a stake, never a whip; take it from Dyson's paper and Goodwin's critique together, so the image keeps both poles, endless hunger or an efficiency that makes the hunger needless. The second is Dyson's method of finding builders by the heat they cannot hide, as a pattern for how a story might trace the second era through what the project left behind. If a visual image is wanted, take the swarm rather than the shell: the shell is the fiction Dyson rejected, and it reads at once as Ringworld (I0231) or Orbitsville. That also marks the line between this entry and I0231: the idea itself is only the enclosure of a star and its heat signature, while the ring as a land to walk on, with people living in its ruins and revering its makers, is Niven's own. Stapledon's disembodied narrator fits the second era better than the sphere does, and Star Maker would repay its own entry. Caveats: the science is speculative and the searches have confirmed nothing, so it must never be presented as a real discovery; Tabby's Star shows how fast press claims can outrun the evidence. No research report covers Dyson, Stapledon or Kardashev, and the discovery file does not mention them.
 
 ## Experience
 

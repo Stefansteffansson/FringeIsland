@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 3
 one_liner: "The first, ready-made self that upbringing gives a person has to come apart in inner conflict before a chosen self can form, so some crises are steps of growth and not illness."
 tags: [growth, inner-conflict, crisis, wholeness, levels, contested-science, mental-distress]
-touches: [transfer, zones, mara, whisp]
+touches: [transfer, zones, mara, whisp, ways-of-choosing, fixed-points]
 roots: []
 related: [idea--dialogical-self]
 status: new
 promoted_to: ""
 notes: "Year is that of the book Positive Disintegration (1964), his main early statement in English; Wikipedia traces the theory's beginnings to his 1929 doctoral thesis. The queue hook is right in outline; one point to add: Dąbrowski held that only some crises are developmental and that most people never go through the process."
 analysed: 2026-12-02
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Positive_disintegration
   - https://en.wikipedia.org/wiki/Kazimierz_D%C4%85browski
@@ -59,13 +59,13 @@ The theory has a close neighbour: Wikipedia's article sets it beside Abraham Mas
 **Where it fits:**
 
 - **Growth can hurt.** For Dąbrowski inner conflict belongs to development. The canon says growth is often a delight and sometimes it hurts, and both belong; growth is felt as zones, with fear lying between comfort and learning.
-- **The self that others wrote.** His first integration is built by upbringing and the group, and is followed without question. That is close to Mara, full of what experience wrote in as limits and obeyed without noticing.
-- **The person takes over.** At his fourth level development stops happening to the person and becomes their own conscious choice. In FringeIsland the human decides, and the choice stays with the human.
+- **The self that others wrote.** His first integration is built by upbringing and the group, and is followed without question. That is close to Mara, full of what experience wrote in as limits and obeyed without noticing, and to the second way of choosing in row 1.2: choosing without knowing why, by an old rule one follows without knowing it.
+- **The person takes over.** At his fourth level development stops happening to the person and becomes their own conscious choice. In FringeIsland the human decides, and the choice stays with the human; the blueprint's fourth way of choosing, knowingly and with others in mind (row 1.2), is the nearest likeness.
 - **A second wholeness.** The road ends in a new integration, different from the first. The canon ends with both voices internalised and the FIM whole.
 
 **Where it clashes:**
 
-- **Growth, not deficiency.** The theory calls the ordinary first integration a state contrary to mental health and speaks of average people and of those with too little potential to develop. FringeIsland's principle "Growth, not deficiency" rules out anything that runs on "you are not good enough", and FringeIsland never ranks FIMs against each other.
+- **Growth, not deficiency.** The theory calls the ordinary first integration a state contrary to mental health and speaks of average people and of those with too little potential to develop. FringeIsland's principle "Growth, not deficiency" rules out anything that runs on "you are not good enough", and FringeIsland never ranks FIMs against each other. The ways of choosing are not kinds of people, and no one chooses in the same way all through (FP-5, row 1.4), so a ladder of levels that sorts people pulls against a fixed point.
 - **Breakdown as the way.** Here the old structure must disintegrate, and crisis is the engine. In the canon panic is a fence the Whisp never opens, rest is legitimate, the human is never the thing at risk, and in genuine distress the game stops.
 - **Rejecting the lower self.** Dąbrowski has a person inhibit and reject what is lower in them. In the transfer Mara's authority empties while the knowledge is kept, and both voices are internalised.
 - **A clinician's theory.** It is a psychiatrist's account of symptoms and their meaning. FringeIsland is never a therapy service, and the transfer's substrate is Kegan's Immunity to Change, informed by, never equal to.

@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "The scout's hook holds. Sources differ on the origin (the BBC puts it more than 500 years ago, as a defence against the Inca; no source read gives firm evidence of a date) and on how many people live on the islands today (about 1,300 in the BBC's account, a few hundred in Wikipedia's). No year can be sourced: nothing written dates the first reed islands; claims run from before the Inca to recent centuries (2026-12-08)."
 analysed: 2026-12-02
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Uru_people
   - https://www.bbc.com/travel/article/20220814-the-floating-homes-of-lake-titicaca

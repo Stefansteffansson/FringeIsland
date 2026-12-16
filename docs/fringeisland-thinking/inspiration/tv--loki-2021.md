@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "A trickster god is arrested by a bureaucracy outside time that prunes every branch of history straying from one sacred timeline, learns that its masters are hollow machines and its staff are people stripped of their memories, and ends by holding all the freed branches together as a living tree."
 tags: [time, parallel-worlds, many-selves, a-lie-obeyed, free-will, fate, bureaucracy, sacrifice]
-touches: [transfer, mara, whisp, dark-future, backdrop]
+touches: [transfer, mara, whisp, dark-future, backdrop, contact-across-time, fixed-points]
 roots: []
 related: [idea--many-worlds-interpretation, idea--counterfactual-history]
 status: new
 promoted_to: ""
 notes: "Two seasons of six episodes, 9 June to 14 July 2021 and 5 October to 9 November 2023. Part of the Marvel Cinematic Universe. The Time Variance Authority comes from Marvel's comics (created by Walt Simonson and Sal Buscema, Thor #372, October 1986); the show adapts the organisation, but the pruned branches of a sacred timeline are the series' own premise, so roots stays empty and the comic is named as a precedent. Isaac Asimov's The End of Eternity (1955) is an earlier time-editing organisation, a precedent. Reviewers read the final tree of timelines as Yggdrasil, the world tree of Norse cosmology; that is critics' reading, not a stated source. Not in the research reports or the discovery file."
 analysed: 2026-12-13
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Loki_(TV_series)
   - https://en.wikipedia.org/wiki/Loki_season_1
@@ -63,14 +63,15 @@ The time police are old: Asimov's The End of Eternity (1955) imagined an organis
 **Where it fits:**
 
 - **An authority that empties when seen.** The Authority's staff obey the Time-Keepers without question until Sylvie reaches them and finds androids, and the agents learn they were ordinary people with their memories removed. That is the transfer told at the size of an institution: a rule that had people unseen becomes something they can see, and its authority drains away. The bible holds that Mara scales, so that the race is a collective immunity to change, which gives this a backdrop echo.
-- **Many possible futures, not one ordained line.** The series turns against a single sacred timeline and ends by letting many branches grow. FringeIsland's future is a continuum between the good and the dark future, possible and never fixed, and no story turns on one switch.
+- **Many possible futures, not one ordained line.** The series turns against a single sacred timeline and ends by letting many branches grow. FringeIsland's future is a continuum between Nalome and Marath, both possible and neither fixed (FP-2), the world always somewhere between them (row 1.4), and no story turns on one switch.
 
 **Where it clashes:**
 
-- **Selves as rivals and strangers.** Loki comes to know himself through other versions of himself, but they are separate people who hunt, fight, kill and even fall in love with each other. In FringeIsland the self that reaches across time is the Whisp, the person's own future whole self, not a separate being or a rival: it is the human, their own inner dialogue.
-- **One keeper holds all of time.** Reality is saved because a single god binds himself to hold every branch alone. In FringeIsland's backdrop, personal growth and the world's future are one mechanism at different sizes, so the future is carried by many people growing, not by one keeper at the end of time.
+- **Selves as rivals and strangers.** Loki comes to know himself through other versions of himself, but they are separate people who hunt, fight, kill and even fall in love with each other. In FringeIsland the self that reaches across time is the Whisp, the person's own possible future self (FP-9), not a separate being or a rival: it is the human, their own inner dialogue.
+- **One keeper holds all of time.** Reality is saved because a single god binds himself to hold every branch alone. In FringeIsland's backdrop, personal growth and the world's future are one mechanism at different sizes, so the future is carried by many people growing, not by one keeper at the end of time; change spreads when enough people join (row 1.6).
+- **Time that is edited.** The Authority's agents travel bodily through time and prune whole branches of what happened. In FringeIsland only a Whisp travels in time, a Whisp in the past can leave a sign but never prevent what happened, and no later story undoes what a story has told (FP-14).
 
-**My suggestion:** Take two things as illustrations, not as content. The hollow Time-Keepers, and the agents who learn they were people all along, are a strong image of a hidden rule losing its hold once it is seen, at the scale of a whole institution, which is how the bible says Mara scales. The turn against one sacred timeline supports the bible's line that a future is possible, never fixed. For the ideas beneath, go to the library's entries on the many-worlds interpretation (I0122) and counterfactual history (I0255), and to Asimov's The End of Eternity for the time-editing office. Everything else belongs only to the series: the Marvel characters, the Tesseract, the Authority's offices and gadgets, Kang and the multiverse war. Caveats: Loki, the TVA and their look are Marvel and Disney property and very recognisable; the world tree of timelines borrows from Norse cosmology, part of a mythology that some people practise today as a living faith, so any echo should treat it with respect.
+**My suggestion:** Take two things as illustrations, not as content. The hollow Time-Keepers, and the agents who learn they were people all along, are a strong image of a hidden rule losing its hold once it is seen, at the scale of a whole institution, which is how the bible says Mara scales. The turn against one sacred timeline supports the bible's line that the futures are possible, never fixed; the pruning and editing of the past does not, since in FringeIsland the past stays happened (FP-14). For the ideas beneath, go to the library's entries on the many-worlds interpretation (I0122) and counterfactual history (I0255), and to Asimov's The End of Eternity for the time-editing office. Everything else belongs only to the series: the Marvel characters, the Tesseract, the Authority's offices and gadgets, Kang and the multiverse war. Caveats: Loki, the TVA and their look are Marvel and Disney property and very recognisable; the world tree of timelines borrows from Norse cosmology, part of a mythology that some people practise today as a living faith, so any echo should treat it with respect.
 
 ## Experience
 

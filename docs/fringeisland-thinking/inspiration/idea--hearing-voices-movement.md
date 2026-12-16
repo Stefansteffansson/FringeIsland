@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 3
 one_liner: "People who hear voices are helped not by silencing the voices but by changing their relationship with them, because the voices mean something in the story of the person's life."
 tags: [inner-voice, voices, relationship-not-removal, peer-support, mental-health, contested-science]
-touches: [mara, whisp, transfer, shadow, lines, community, zones]
+touches: [mara, whisp, transfer, shadow, lines, community, zones, fixed-points]
 roots: []
 related: [idea--bicameral-mind, idea--dialogical-self, game--disco-elysium-2019, idea--dissociation-pierre-janet, tv--farscape-1999, film--donnie-darko-2001]
 status: new
 promoted_to: ""
 notes: "The scout's hook named Romme and Escher; the sources give a third founder, the voice-hearer Patsy Hage, whose question to Romme started it. A mental-health movement about real people in distress: FringeIsland is not a therapy and makes no health claim. Not in the research reports."
 analysed: 2026-12-02
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Hearing_Voices_Movement
   - https://www.bps.org.uk/psychologist/these-ideas-have-enabled-people-be-more-accepting-and-open-about-voice-hearing
@@ -60,7 +60,7 @@ The experience is ancient, and so is respect for it: Wikipedia cites a history o
 
 **Where it fits:**
 
-- **Not silenced, met.** The movement's rule is that the voice is not to be removed; the relationship with it is what changes. FringeIsland says the same of Mara: in the transfer its authority empties while the knowledge is kept, and in the end both voices are internalised and the FIM is whole.
+- **Not silenced, met.** The movement's rule is that the voice is not to be removed; the relationship with it is what changes. FringeIsland says the same of Mara: in the transfer its authority empties while the knowledge is kept, and in the end both voices are internalised and the FIM is whole. FP-4 adds how: Mara loses its power when its warning does not come true, never by force or by someone else's word.
 - **A voice with a history.** The movement holds that voices often begin in something that happened to the person and make sense in that light. Mara is full of what experience wrote in as limits.
 - **The person decides what it means.** Each person works out for themselves what their voices are about, and no expert rules on it. The Whisp never judges the person and never steers, and the human decides.
 - **Told along a bond that can help.** The groups work because people speak to others who share the experience. In FringeIsland what is intimate is seen only along the bond that can help it, and those bonds are lines.
@@ -68,7 +68,7 @@ The experience is ancient, and so is respect for it: Wikipedia cites a history o
 **Where it clashes:**
 
 - **It is mental-health care.** The movement exists for people in distress and works beside or against psychiatry. FringeIsland is a philosophical companion and a place to grow, never a therapy service.
-- **The voices are heard as others.** A voice-hearer hears a voice as coming from outside. The Whisp and Mara are a person's own inner dialogue, and neither is a separate being.
+- **The voices are heard as others.** A voice-hearer hears a voice as coming from outside. FP-3 holds that Mara is always the person's own voice, never an outside being, and the Whisp is the FIM's own possible future self (FP-9); neither is a separate being.
 - **Suffering is the starting point.** People come to the groups because the voices hurt. FringeIsland runs on growth, not deficiency, and panic is a fence the Whisp never opens.
 
 **My suggestion:** Take the stance and nothing clinical: an inner voice that troubles a person is not an enemy to be shut up, it means something, and the work is on the relationship. That is already FringeIsland's stance toward Mara, and the movement is the best real-world evidence in the library that people can live by it. Its peer groups are also a model for how a pair or a community might face a shared Shadow together; who may face one is open (Open B-15). Go to Romme and Escher's own writing for the stance. The caveats are heavy. FringeIsland is not a therapy and must make no health claim; nothing in it should suggest that it helps with hearing voices, and a FIM in real distress belongs with real help. The clinical criticism is serious and should be stated wherever the idea is used: critics say that calling voices meaningful can make light of real suffering, that it may lead people to avoid treatment or medication they need, and that the groups have not been tested in the way treatments are. Supporters answer that they do not oppose medication and ask only for informed choice, and one psychiatrist cited by Wikipedia cautions that neither camp's tidy account is enough. The founders and many members are living people, and the members' accounts are their own: use none of them. FringeIsland has not studied the movement; it is not in the research reports.

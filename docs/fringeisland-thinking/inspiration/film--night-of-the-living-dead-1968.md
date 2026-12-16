@@ -9,14 +9,14 @@ uniqueness: 5
 relevance: 2
 one_liner: "The recently dead rise to eat the living, ordinary people barricaded in a farmhouse destroy each other with fear and quarrels, and the one man who keeps his head survives the night only to be shot by the men who come to save the day."
 tags: [zombies, siege, fear, community, misrecognition, independent-film]
-touches: [shadow, mara, marath, whisp, zones, cord, community]
+touches: [shadow, mara, marath, whisp, zones, cord, community, fixed-points]
 roots: [novel--i-am-legend-1954]
 related: [film--28-days-later-2002, tv--the-walking-dead-2010, film--shaun-of-the-dead-2004, game--the-last-of-us-2013, myth--the-zombi-haitian, novel--i-am-legend-1954, film--dawn-of-the-dead-1978, comic--the-walking-dead-2003, story--the-mist-1980]
 status: new
 promoted_to: ""
 notes: "Premiered in Pittsburgh on 1 October 1968; Romero's first feature, shot in black and white on a very small budget. The first of Romero's Dead films; its sequels include Dawn of the Dead (1978) and Day of the Dead (1985). Romero called his creatures ghouls and never used the word zombie in the film; the word, from Haitian folklore (`myth--the-zombi-haitian`), was applied to them later, so the zombi is the background of the word rather than a root of this film's idea. The film lost its copyright notice when it was retitled and is in the public domain in the United States. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Night_of_the_Living_Dead
   - https://www.rottentomatoes.com/m/night_of_the_living_dead
@@ -58,15 +58,15 @@ The film had sources: Wikipedia names Richard Matheson's novel I Am Legend (1954
 
 **Where it fits:**
 
-- **The danger inside the house.** The dead outside are slow, and what dooms the group is its own fear and its quarrel over the cellar. That is close to the bible's shared Mara, a hidden rule that a group shares and that holds them all back, which takes form in Marath as their shared Shadow; who may face a shared Shadow and what its members see of it is open (Open B-15).
+- **The danger inside the house.** The dead outside are slow, and what dooms the group is its own fear and its quarrel over the cellar. That is close to the bible's shared Mara, a hidden rule that a group shares and that holds them all back (row 1.3: "That's not how we do things here"), which takes form in Marath as their shared Shadow; who may face a shared Shadow and what its members see of it is open (Open B-15).
 - **Keeping a frightened person safe.** When shock leaves Barbra unable to act, Ben takes on her care as well as the house's defence. It echoes the floor of the Whisp's care: panic is a fence it never opens, and the FIM can always reel in.
 - **Being taken for what one is not.** The rescuers see a figure in a doorway and shoot. It is a stark warning about naming what one sees as a label on who a person is, which the bible leaves open for the Whisp (Open B-20).
 
 **Where it clashes:**
 
-- **The human is the thing at risk.** Everyone in the house dies, and the last survivor is killed by his rescuers. In FringeIsland the human is never the thing at risk; the Whisp walks the world, and harm never travels the cord back to the FIM.
+- **The human is the thing at risk.** Everyone in the house dies, and the last survivor is killed by his rescuers. In FringeIsland the human is never the thing at risk; the Whisp walks the world, harm never travels the cord back to the FIM, and no FIM can ever be trapped, lost or taken (FP-7).
 - **Fear aimed at the viewer.** The film's power is dread and shock, and its ending offers no way back. A FringeIsland story never aims at the FIM's fear for themselves (§5.3), and nothing is permanently destroyed.
-- **The monster is other people.** The dead are former people turned into a threat from outside. Mara is the person's own voice, met as their Shadow through the Whisp, never a crowd of others.
+- **The monster is other people.** The dead are former people turned into a threat from outside. Mara is the person's own voice, met as their Shadow through the Whisp, never a crowd of others or an outside enemy (FP-3).
 
 **My suggestion:** Leave the frame and take one strand: the group that fails not because of the monsters but because of what its members' fear makes them do to each other. It could inform how a shared Shadow is shown in Marath, once Open B-15 is settled, as long as what is met is the group's own hidden rule and never other people as enemies. Take it from this film, which originated the siege, rather than from its many successors. Leave the dead, the bites and the ending. Caveats, under rule 7: critics have long read Ben's death, coming months after the assassination of Martin Luther King Jr., as an image of the violence done to Black Americans in the civil rights years, while Romero said he cast Duane Jones because he was the best actor for the part, and said in 2013 that the assassination had not inspired the film, since he heard of it only after the film was finished; that reading concerns real victims and must never be borrowed as a device or a twist. The film is graphic, and though it is in the public domain in the United States its imagery is very recognisable. FringeIsland's own fiction never names a real agency, country or war.
 

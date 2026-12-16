@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 2
 one_liner: "A warship's mind that once saw and acted through many human bodies is left in just one, and finds that the ruler it served is herself a many-bodied mind secretly at war with itself."
 tags: [artificial-intelligence, made-beings, divided-self, many-selves, free-will, obedience, revenge, empire, space-opera]
-touches: [mara, whisp]
+touches: [mara, whisp, fixed-points]
 roots: []
 related: [novel--the-murderbot-diaries-2017, novel--a-desolation-called-peace-2021, novel--a-memory-called-empire-2019]
 status: new
 promoted_to: ""
 notes: ""
 analysed: 2026-12-08
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Ancillary_Justice
   - https://reactormag.com/book-review-ann-leckie-ancillary-justice/
@@ -64,8 +64,8 @@ Minds shared across many bodies are old in science fiction: Wikipedia's survey o
 
 **Where it clashes:**
 
-- **The machine at the centre.** The hero is an artificial mind, and its reasoning carries the story. That pulls against the backdrop's rule that the saviour is the human, never the machine, and against humans first, with AI as an extension of human capability.
-- **Bodies worked by another mind.** Ancillaries are human bodies the ships control as soldiers. That pulls against FringeIsland's two inner voices: the Whisp is the human, not a companion, and Mara is not a separate being, so no outside mind ever works a person.
+- **The machine at the centre.** The hero is an artificial mind, and its reasoning carries the story. That pulls against the backdrop's rule that the saviour is the human, never the machine, and against FP-12: AI in a story is never evil by nature and never the hero that saves people.
+- **Bodies worked by another mind.** Ancillaries are human bodies the ships control as soldiers. That pulls against FringeIsland's two inner voices: the Whisp is the human, not a companion, and Mara is the person's own inner voice (FP-3), so no outside mind ever works a person.
 - **Revenge and conquest as the engine.** A vow to kill a ruler drives the plot, inside an empire built on annexation. That pulls against the research's design principle that the saga ends in rest and arrival, not triumph.
 
 **My suggestion:** Take one image and leave the frame. The picture of a single mind divided against itself in secret, each part sure it is the true one, can help storytellers show how Mara and the Whisp pull in opposite directions inside one person, as long as both stay the person's own and the story points toward the transfer rather than a war of factions. The ship's helplessness before an order it cannot refuse is a smaller, usable contrast to the human decides. Leave the many bodies, the artificial mind as hero, the empire and the revenge plot. Caveats: the Radch, its ancillaries and its pronoun choice are recognisable and under copyright, and the machine-mind strand it passed on is better read in its follower, The Murderbot Diaries, whose author says she was probably influenced by Leckie's trilogy.

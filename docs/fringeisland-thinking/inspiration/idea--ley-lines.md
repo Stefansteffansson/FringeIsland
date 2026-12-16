@@ -9,14 +9,14 @@ uniqueness: 5
 relevance: 3
 one_liner: "Watkins read the ordinary countryside as a hidden map, with mounds, stones, wells and churches set on purpose along straight sight lines, and the idea that the land carries an invisible network for those who know how to sight it became the template the earth-energy movement later charged with power."
 tags: [hidden-layer, ley-lines, sacred-geometry, landscape, map, contested-science, living-tradition]
-touches: [ordinary-world, near-side, shimmer, gimbal, seeds, older-mythology]
+touches: [ordinary-world, near-side, shimmer, gimbal, seeds, older-mythology, upgrader, hard-link]
 roots: []
 related: [idea--hawksmoor-churches-occult-pattern]
 status: new
 promoted_to: ""
 notes: "Year 1921: Watkins had the idea at Blackwardine on 30 June 1921 and set it out in a lecture to the Woolhope Naturalists' Field Club in September 1921; the lecture was printed with added matter as Early British Trackways (1922), and the full statement is The Old Straight Track (1925). The entry covers both readings: Watkins's straight sighted tracks (the key idea) and the later earth-energy reading begun by Tony Wedd (1961) and spread by John Michell (1967, 1969). No root in roots: Watkins cited earlier alignment work (G. H. Piper's 1882 paper, Norman Lockyer's solstice alignments), but those are precedents for single alignments, not the source of his network of tracks; Edward Duke (1846) and Wilhelm Teudt's German holy lines are named in the text. Related to I0301 (Hawksmoor's churches) only: Sinclair did not borrow from Watkins directly. Ley lines are rejected by archaeologists as chance alignments, and are held by living earth-mystery and modern Pagan traditions. No research report covers Watkins, Michell or ley lines, and the discovery file does not mention them."
 analysed: 2026-12-08
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Alfred_Watkins
   - https://gutenberg.org/cache/epub/69934/pg69934-images.html
@@ -64,13 +64,13 @@ Watkins had forerunners: Edward Duke saw monuments and churches in line in 1846,
 
 - **A hidden layer over the map.** Leys lie over the everyday landscape and show only to someone who has learned to sight them. The near side is likewise laid over the Ordinary World's coordinates and seen only through the Shimmer with a loaded Gimbal: the Gimbal sees.
 - **Placed markers that hold a route.** Watkins's mark stones, mounds and wells are points people set down to keep a line. Seeds are anchor objects a FIM places on purpose, and they split the cord into segments; a chain of seeds across the near side could read as a FIM's own track.
-- **The amateur who reads the land.** Watkins worked with an Ordnance Survey map and a camera, ignored by the experts, and the ley hunters after him pieced lines together from fragments. That suits the way the backdrop is found breadcrumb by breadcrumb, never told, and the older mythology's record-keepers, whose notes say what they found but not how it ended.
+- **The amateur who reads the land.** Watkins worked with an Ordnance Survey map and a camera, ignored by the experts, and the ley hunters after him pieced lines together from fragments. That suits the way the backdrop is found breadcrumb by breadcrumb, never told, and the upgrader, self-taught and working alone with ordinary means, whose notes say what was built and never why the work stopped (row 5.6).
 
 **Where it clashes:**
 
 - **The word "line" is taken.** The bible's glossary reserves "line" for the bond between FIMs, drawn between their drips and seen only by those who share it. Lines between places would blur the line rule (what is intimate is visible only along a shared line), so any ley-like device needs another name.
 - **Rejected as chance.** Archaeologists and statisticians treat ley lines as pseudoarchaeology. That pulls against "informed by, never equal to", where real science sits beneath the universe, and against the rule that the older mythology is always framed as fiction, never as a real-world event.
-- **Power in places, not in the person.** The energy reading puts the force in the land, waiting at the right spot for whoever finds it. In FringeIsland a FIM enters by choosing and seeding, the ball opens only to its own FIM, and the saviour is the human: no one gets through without their own ball.
+- **Power in places, not in the person.** The energy reading puts the force in the land, waiting at the right spot for whoever finds it. In FringeIsland a FIM enters by choosing and seeding, the orb works only for its owner through the hard link, which ties each orb to its owner (FP-13), and the saviour is the human: no one gets through without their own orb.
 
 **My suggestion:** Take Watkins's version, not the energy reading: the craft of sighting a deliberate, hidden alignment across an ordinary landscape, and the figure of the patient amateur with a map who sees what experts dismiss. It could inform a texture of near-side play (a FIM's seeds read as their own sighted track) or a breadcrumb in the older mythology (a traveller's map of sight lines, framed as fiction), but neither exists in canon; what the near side shows beyond the near sides, the portals and the map is not settled, so this would be a new proposal. Never call these "lines", and never present the alignments as real. Caveats: the theory is rejected by archaeology as chance alignment, and the energy claims are unverified. Ley lines are held as true by living earth-mystery and modern Pagan traditions, often at sites they treat as sacred; treat that belief with respect, neither mocking it nor borrowing its sacred places as props. Michell's energy reading also leans on the Chinese idea of dragon veins in feng shui, a living tradition that should not be borrowed loosely through him. Watkins's 1922 book is freely available on Project Gutenberg, which is the place to read the idea at its source.
 

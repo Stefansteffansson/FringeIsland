@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "A woman learns she is one of many genetically identical sisters raised apart, each a different person, all secretly marked in their DNA as a company's property."
 tags: [clones, copies, double, identity, nature-and-nurture, sisterhood, experiment, conspiracy, surveillance]
-touches: [mara, transfer, lines, whisp, privacy]
+touches: [mara, transfer, lines, whisp, privacy, fixed-points]
 roots: []
 related: [idea--the-double, tv--battlestar-galactica-2004]
 status: new
 promoted_to: ""
 notes: "Five seasons, 50 episodes (March 2013 to August 2017). Spin-off Orphan Black: Echoes (AMC, 2024). No root: stories of clone sisters are older (Le Guin 1969, Wilhelm 1976, Weldon 1989), but none is named as the series' source, so they are precedents, not roots."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Orphan_Black
   - https://sf-encyclopedia.com/entry/clones
@@ -69,10 +69,11 @@ The premise is old: the SF Encyclopedia lists earlier stories that look closely 
 **Where it clashes:**
 
 - **Made, owned and watched.** The clones are products of a corporate experiment, with watchers placed in their homes. In canon the human decides, everything intimate is private by default and seen only along the bond that can help it, and the human is never the thing at risk.
-- **Copies are other people.** Each clone is a whole separate person. The Whisp is the human, not a copy, and Mara is not a separate being, so the series' doubling does not map onto one person's two voices.
+- **Copies are other people.** Each clone is a whole separate person. The Whisp is the FIM's own possible future self (FP-9), not a copy, and Mara is always the person's own voice (FP-3), so the series' doubling does not map onto one person's two voices.
+- **A code that says what you are.** The mark in the sisters' DNA says who owns them and what they were made for. FP-11 holds that an orb's signature says whose it is and never what kind of person, and no story uses it to rank, sort or profile anyone.
 - **Hunted bodies.** The story runs on murder, kidnapping, an illness that kills several clones and a eugenics programme. FringeIsland's stories may put the Whisp in a hard place, but never aim at the FIM's fear for themselves, and nothing runs on "you are not good enough".
 
-**My suggestion:** Don't take the frame: a clone conspiracy owned by a company pulls against privacy, the human's choice and the rule that the human is never at risk. Take one strand from the series itself, since it is its own image: a hidden rule that holds a person without their knowing and loses its hold once it is found and read. It could serve a story about the transfer, told without bodies, genes or ownership, and with the rule written by experience rather than by a maker before birth, since that is what Mara is. Caveats: Neolution's programme echoes real eugenics, which had real victims, so any use needs the care of rule 7 and should leave the eugenic framing behind. The clone image also pulls against canon on its own terms: an early note in the discovery file described the filling Whisp as a growing clone of its human, while the bible now says the Whisp is the human (§3.1). The series' look, its "Clone Club" fandom and its 2024 spin-off make its specific imagery instantly recognisable.
+**My suggestion:** Don't take the frame: a clone conspiracy owned by a company pulls against privacy, the human's choice and the rule that the human is never at risk. Take one strand from the series itself, since it is its own image: a hidden rule that holds a person without their knowing and loses its hold once it is found and read. It could serve a story about the transfer, told without bodies, genes or ownership, and with the rule written by experience rather than by a maker before birth, since that is what Mara is. Caveats: Neolution's programme echoes real eugenics, which had real victims, so any use needs the care of rule 7 and should leave the eugenic framing behind. The clone image also pulls against canon on its own terms: an early note in the discovery file described the filling Whisp as a growing clone of its human, while the bible now says the Whisp is the FIM's own possible future self (FP-9, row 3.3). The series' look, its "Clone Club" fandom and its 2024 spin-off make its specific imagery instantly recognisable.
 
 ## Experience
 

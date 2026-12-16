@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "Northern Sámi sáiva; spellings and meanings differ across the Sámi languages. Year: the period of the missionary and court records on which most accounts rest, not the age of the tradition. A living and sacred tradition, recorded largely by those who were suppressing it; see the caveat."
 analysed: 2026-12-02
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://fi.wikipedia.org/wiki/Saivo
   - https://www.laits.utexas.edu/sami/dieda/anthro/worldview.htm

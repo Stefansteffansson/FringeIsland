@@ -6,17 +6,17 @@ year: "1980"
 creator: "Stephen King (Viking)"
 origin: "United States"
 uniqueness: 3
-relevance: 2
+relevance: 3
 one_liner: "A secret drug trial leaves two volunteers with small gifts and their daughter with a terrible one, and the girl taught to call her fire the Bad Thing grows, under hunt and captivity, into the one who holds it."
 tags: [secret-project, psychic-child, father-and-daughter, hunted, drug-trial, false-friend, inheritance]
-touches: [mara, transfer, older-mythology]
+touches: [mara, transfer, older-mythology, second-era]
 roots: [novel--carrie-1974]
 related: [tv--stranger-things-2016, novel--carrie-1974, novel--the-institute-2019, tv--the-institute-2025, event--project-mkultra-1953]
 status: new
 promoted_to: ""
 notes: "Stephen King's novel, published September 1980; filmed in 1984 and 2022, with a television sequel in 2002. Named as a root of Stranger Things (I0106). Its germ, by Grady Hendrix's account, was the thought of Carrie White passing her gift to a daughter, so Carrie (1974) is in roots. John Farris's The Fury (1976 novel, 1978 film) is an earlier work with the same agency and is named in the text only, as no source shows King drew on it."
 analysed: 2026-12-08
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Firestarter_(novel)
   - https://time.com/archive/6858351/books-hot-moppet
@@ -56,20 +56,22 @@ Years before the story opens, two college students, Andy McGee and Vicky Tomlins
 
 The girl with a destructive mind-power was King's own already: Carrie (1974) gave one to a bullied schoolgirl, and Grady Hendrix, in his reread for Reactor, records that King set Firestarter aside in 1976 as too close to Carrie and returned to it through the thought of Carrie's gift passing down to a daughter. A covert agency that seizes psychic young people to use as weapons was also on the page and the screen first, in John Farris's The Fury (novel 1976, Brian De Palma's film 1978). What Firestarter brings is the cause and the family: the parents were volunteers in a government drug trial, which Time's Michael Demarest reads as a barely disguised LSD, and the child carries a gift far beyond theirs. Demarest, for all his doubts about the pseudoscience, called it "the most realistic, even credible novel he has written"; it was a bestseller before its publication date and in 1981 was nominated as best novel for the British Fantasy, Locus and Balrog awards. Writing in 2012, Hendrix judges that its standing had faded since, and notes that the 1984 film flopped, while still finding it unlike King's other books in how openly it treats sexuality. Later work drew on it: in Strange Horizons Richard Cooper names it, with It, as one of the two King novels that Stranger Things calls up, for its gifted girl in government hands. Borrowed parts in a combination that later works took up, held below 4 because The Fury had the same captive gifted children and the same agency four years earlier.
 
-## Relevance to FringeIsland: 2/5
+## Relevance to FringeIsland: 3/5
 
 **Where it fits:**
 
-- **The Bad Thing.** Charlie is taught by her frightened parents that her fire is the Bad Thing, which she must never use or she will hurt them, and she lives by that rule; by the end, as Hendrix reads it, the gift is hers to command. That echoes Mara, the person's own voice, full of what experience wrote in as limits. The echo is partial: Charlie's rule is spoken aloud, not obeyed without noticing, and her fire truly kills, so her turn is from a ban into mastery, which is near the transfer but not the same.
-- **A trial that cost its subjects.** Lot Six ruined nearly everyone who took it, in body or in mind. The older mythology has the same shadow over its own project: some travellers disappeared, and rumour has it that others fell into a coma, lost their minds or stopped speaking. Firestarter adds that the trial marked the next generation; canon says nothing of the old travellers' children, so that part would be a new proposal.
+- **A secret trial on people who were not told.** Two students sign up for a paid experiment and are given a drug no one explains. That is close to the second era's deceived travellers (row 2.1), such as the man who answers an advertisement for a new sleep treatment and is never told what it is; and those who run the Shop, like those who ran the project, choose only for their own sake (row 1.2).
+- **A trial that cost its subjects, and was hidden.** Lot Six ruined nearly everyone who took it, in body or in mind, and the Shop hid it. The second era also cost its travellers, left the sleepers in dreaming sleep, and was hidden away as an ordinary closure (rows 2.2, 2.4). Firestarter adds that the trial marked the next generation; the blueprint says nothing of the sleepers' children beyond families who were never told, so that part would be a new proposal.
+- **The Bad Thing.** Charlie is taught by her frightened parents that her fire is the Bad Thing, which she must never use or she will hurt them, and she lives by that rule; by the end, as Hendrix reads it, the gift is hers to command. That echoes Mara and its rules about who one is (row 1.3). The echo is partial: Charlie's rule is spoken aloud, not obeyed without noticing, and her fire truly kills, so her turn is from a ban into mastery, which is near the transfer but not the same.
 
 **Where it clashes:**
 
-- **The enemy is an agency.** The Shop is an outside power that kills, kidnaps and imprisons. Marath is Mara made into a place, and Mara is the person's own voice, so the struggle in FringeIsland is not a flight from a government.
-- **Powers from a drug.** Every gift in the novel comes from a hallucinogen given to people. In FringeIsland altered states belong to the older mythology only; a FIM enters by choosing and seeding, and nothing in the world ever asks a FIM to induce an altered state.
+- **The enemy is an agency.** The Shop is an outside power that kills, kidnaps and imprisons, and the book is a long hunt. In the blueprint the second era is over and hidden, nothing in the world is guarded and no one keeps watch (row 2.2), and no FIM can ever be trapped, lost or taken (FP-7).
+- **Powers from a drug.** Every gift in the novel comes from a hallucinogen. Altered states belong to the past eras only; a FIM enters by choosing and seeding, and nothing in the world ever asks a FIM to induce an altered state.
 - **Fire that ends things.** Charlie burns a farm, a compound and the people in them. FringeIsland's world runs on gardening, not guarding: nothing is permanently destroyed, and the worst case is "not yet grown".
+- **A real programme behind it.** The trial is plainly modelled on real government drug experiments. The rules for telling Cornerstone 2 allow real programmes as history and inspiration only, never pointed at or named.
 
-**My suggestion:** Take one strand from the novel itself: a gift locked away by a rule that frightened people wrote in, which the child obeys until she can see it and hold the gift herself. It is a picture of Mara and its limits, best used as story material for an episode, not as a backdrop truth. The backdrop could take a smaller strand, a secret trial that cost many of its subjects their lives or minds, but the bible already holds that rumour for the old project, so Firestarter only confirms it; whether the old crossings marked the travellers' descendants would be a new proposal for Stefan, and the bible does not cover it. Everything else belongs to the novel: the agency, the hunt, the weapon and the fire. Two cautions: the drug trial is plainly modelled on LSD, and FringeIsland must never suggest a drug or an altered state as a way in; and Hendrix notes the novel's sexual undertone around an adult's fixation on a child, which no borrowing should carry. FringeIsland's fiction never names a real agency, country or war.
+**My suggestion:** Take the secret trial as a picture of the second era, and leave the hunt. The novel's opening is a close, human-sized model for row 2.1: volunteers paid and not told, those who run it choosing for their own sake, and a cost that marks lives for good behind an ordinary front. The writers of a mythology arc could study how it makes the deceived feel real; the travel, the portals and the sleepers are FringeIsland's own. The Bad Thing stays a strand for episode stories about Mara: a gift locked away by a rule that frightened people wrote in, obeyed until she can see it. Whether the second era marked the travellers' descendants would be a new proposal for Stefan; the blueprint does not cover it. Everything else belongs to the novel: the agency, the hunt, the weapon and the fire. Cautions: the drug trial is plainly modelled on LSD and on real experiments, which FringeIsland must never point at or name, and it must never suggest a drug or an altered state as a way in; and Hendrix notes the novel's sexual undertone around an adult's fixation on a child, which no borrowing should carry. FringeIsland's fiction never names a real agency, country or war.
 
 ## Experience
 

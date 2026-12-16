@@ -9,14 +9,14 @@ uniqueness: 5
 relevance: 2
 one_liner: "A desert planet is built as a working ecology, and the young duke who becomes its people's messiah is riding a prophecy a secret sisterhood seeded there centuries before, so his triumph is a warning against heroes."
 tags: [engineered-myth, a-lie-obeyed, fate, future-at-stake, empire, ecology, seeding, living-tradition]
-touches: [mara, shadow, seeds, dark-future, backdrop, community]
+touches: [mara, shadow, seeds, dark-future, backdrop, community, ways-of-choosing, fixed-points]
 roots: []
 related: [film--dune-2021, novel--foundation-1951, idea--heros-journey, film--star-wars-1977]
 status: new
 promoted_to: ""
 notes: "First published as two serials in Analog: Dune World (December 1963 to February 1964) and The Prophet of Dune (January to May 1965); the reworked book came out from Chilton Books in August 1965, so the slug keeps 1965. Root of film--dune-2021 (I0126); the facts shared with that entry agree. No root named: Herbert's models are recorded in the text as sources of parts, not of the key idea. They are T. E. Lawrence and the Arab Revolt (a model for the hero in an early draft), Lesley Blanch's history The Sabres of Paradise (1960), the Arthurian legend (for the messiah figure) and Asimov's Foundation stories, to which Tim O'Reilly reads the book as a reply. Wikipedia says more than twenty publishers turned the book down, JSTOR Daily says twenty, and Lev Grossman in Time says twenty-three. The Goodreads score is taken from a search-result snippet of Goodreads' own page. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Dune_(novel)
   - https://en.wikipedia.org/wiki/List_of_Dune_characters
@@ -67,16 +67,16 @@ Herbert worked from known models: Wikipedia's account of the book's origins name
 
 **Where it fits:**
 
-- **A story planted by others, lived as one's own.** The Fremen wait for a saviour whose legend the Bene Gesserit seeded among them to use later, and they live it as their own faith. That echoes Mara, a voice obeyed without noticing, full of what experience wrote in; for a whole people it is closer to a shared Shadow, whose terms are open (Open B-15).
+- **A story planted by others, lived as one's own.** The Fremen wait for a saviour whose legend the Bene Gesserit seeded among them to use later, and they live it as their own faith. That echoes Mara, a voice obeyed without noticing, full of what experience wrote in, and the blueprint's second way of choosing: choosing without knowing why, following an old rule one does not know one follows (row 1.2), which holds for a society as well as a person. For a whole people it is closer to a shared Shadow, whose terms are open (Open B-15).
 - **Greening a world by patient seeding.** The ecologist's secret plan to make Arrakis green over generations echoes seeds, which both anchor and grow the world, and "gardening, not guarding", where the worst case is "not yet grown".
 - **Distrust of heroes.** Herbert's stated lesson, to rely on one's own judgment rather than a leader's, sits close to the principle that the human decides and to "the saviour is the human, never the machine", read here as never a single chosen saviour either.
 
 **Where it clashes:**
 
 - **Messiah and holy war.** The frame is a chosen one, an empire and a war across the universe; FringeIsland never ranks one FIM above others, and every ball glows equal.
-- **A future seen and then fixed.** Paul's sight shows him a war he cannot stop. In FringeIsland a future is possible, never fixed, and the dark future is a stake, never a whip.
+- **A future seen and then fixed.** Paul's sight shows him a war he cannot stop. In FringeIsland a future is possible, never fixed: Marath and Nalome are never final (the open rule of FP-1 and FP-2), and the dark future is a stake, never a whip.
 - **The spice and the poison.** Paul's sight opens through a mind-altering substance; entry today is not through altered states, and nothing ever asks a FIM to induce one.
-- **No thinking machines.** The book's history wipes out computers so that people stand alone; FringeIsland puts humans first with AI as an extension of human capability, and the Gimbal carries an AI.
+- **No thinking machines.** The book's history wipes out computers so that people stand alone; FringeIsland puts humans first with AI as an extension of human capability, and the Gimbal carries an AI. In the blueprint AI is not evil by nature and takes control only where people hand it their choices (FP-12), so the answer is to choose well, not to ban the machines.
 
 **My suggestion:** The frame does not fit; take two strands and leave the rest. First, the seeded legend: a story planted from outside and then lived as one's own is a clear picture of how Mara gets its authority, and of how a community can share a Shadow, though what members see of a shared Shadow is open (Open B-15). Second, the slow greening of a planet by people who will not live to see it finished, which could feed how seeds and gardening are told in Nalome. Take both from the novel, which lays them out more fully than the films (`film--dune-2021`). Leave the chosen one, the holy war, the spice and the names. Three caveats. The Fremen draw on Arabic words and on Islamic ideas such as the awaited saviour and holy war, as Wikipedia sets out; Islam is a living religion, so none of that dress should be borrowed. The sandworms, the spice and the names are among the best known in the genre, and the franchise is active. And the book's lesson about leaders reads most strongly in its sequels, which this entry does not cover.
 

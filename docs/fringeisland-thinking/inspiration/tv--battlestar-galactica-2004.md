@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "The machines that wiped out humanity were made by humans and now look exactly like them, and some do not know what they are, so the last survivors cannot tell the enemy from themselves."
 tags: [made-beings, enemy-within, survivors, way-home, cycles, war, paranoia, remake]
-touches: [mara, shadow, marath, dark-future, home, rest, respawn, community]
+touches: [mara, shadow, marath, dark-future, home, rest, respawn, community, fixed-points]
 roots: [tv--battlestar-galactica-1978]
 related: [tv--westworld-2016, tv--battlestar-galactica-1978, film--blade-runner-1982, film--the-terminator-1984, tv--orphan-black-2013]
 status: new
 promoted_to: ""
 notes: "The 2004 series, a re-imagining of Glen A. Larson's 1978 series, which is its root: the fleet, the Cylons and the search for Earth come from there. It opened with a three-hour miniseries in 2003; the weekly series ran from 2004 to 2009 (four seasons, 76 episodes). Uniqueness re-checked on 2026-12-03 under the rule that an adaptation is rated as a work in its own right: it stays at 3, because its praise is for seriousness and its parts have forerunners other than its source. Space.com's anniversary article is cited without a byline because the fetched page did not show one."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Battlestar_Galactica_(2004_TV_series)
   - https://www.space.com/entertainment/space-movies-shows/battlestar-galactica-at-20-the-show-that-reinvented-space-opera
@@ -60,15 +60,15 @@ The destroyed colonies, the fugitive fleet, the Cylons and the search for Earth 
 
 **Where it fits:**
 
-- **The enemy is of our own making.** The Cylons are not strangers; people built them, and they come back looking like people. That is close to Marath as Mara made into a place, and to a Shadow that is the person's own.
+- **The enemy is of our own making.** The Cylons are not strangers; people built them, and they come back looking like people. That is close to Marath as Mara made into a place, and to a Shadow that is the person's own; the blueprint adds that Marath is the future where problems people made themselves have broken through (row 1.1).
 - **Not evil at last sight.** By the end some of the Cylons have changed sides and settle beside the humans. Marath, too, is evil at first sight but not at last sight.
 - **A saga that ends in arrival.** The story does not end with the enemy crushed but with weapons given up and a home begun. The research behind FringeIsland holds that the saga ends in rest and arrival, not triumph.
 
 **Where it clashes:**
 
 - **It runs on fear.** Extinction, pursuit and suspicion of one's neighbour drive every episode. FringeIsland rules out every mechanic that motivates by threat, and the human is never the thing at risk.
-- **The enemy is still another people.** However human the Cylons look, they are a separate race at war with humankind. Mara is not a separate being, and the way of working is gardening, not guarding.
-- **Technology is the fault.** The ending throws the machines away to stop the round from starting again. FringeIsland puts humans first, with AI as an extension of human capability, and its Gimbal has an AI added.
+- **The enemy is still another people.** However human the Cylons look, they are a separate race at war with humankind. Mara is not a separate being (FP-3), no people is labelled by kind (FP-5), and the way of working is gardening, not guarding.
+- **Technology is the fault.** The ending throws the machines away to stop the round from starting again. FringeIsland puts humans first, with AI as an extension of human capability, and its Gimbal has an AI added. In the blueprint AI is never evil by nature and takes control only where people hand it their choices (FP-12); the fault lies in how people use it, not in the machine.
 - **It speaks of real wars.** The series is widely read as a comment on a real attack and a real war. FringeIsland's fiction never names a real agency, country or war, and harm is told in story terms.
 
 **My suggestion:** Take two strands and leave the frame. The first is the series' own addition, the enemy who turns out to be of one's own making and to wear one's own face: it is a strong way to stage the discovery that what the Whisp meets in Marath is the FIM's own Mara, and the sleeper who does not know what she is could inform how a Shadow is first recognised. The second is the shape of the ending, where the long flight closes in settling down and not in victory; take that as encouragement for an ending in rest, and leave its rejection of technology behind. Leave the war, the hunted fleet and the politics: they are a story of survival under threat, which is the opposite of FringeIsland's ground. The names and designs belong to the franchise's owners and are well known, and the series leans on real attacks with real victims, so borrow the two shapes and nothing recognisable.

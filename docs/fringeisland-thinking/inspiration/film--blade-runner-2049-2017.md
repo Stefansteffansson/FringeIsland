@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "A made man finds proof that he is the born child everyone is hunting, learns the memory behind it was lived by someone else, and does one selfless thing anyway."
 tags: [made-beings, memory, identity, ordinary-hero, sacrifice, loneliness, detective]
-touches: [mara, transfer, whisp, dark-future, backdrop]
+touches: [mara, transfer, whisp, dark-future, backdrop, fixed-points]
 roots: [film--blade-runner-1982]
 related: [tv--westworld-2016, film--westworld-1973, film--blade-runner-1982, novel--do-androids-dream-of-electric-sheep-1968, film--her-2013, tv--murderbot-2025]
 status: new
 promoted_to: ""
 notes: "First release confirmed: premiere 3 October 2017 (Los Angeles), cinemas from 4 October 2017. Scores read on 2026-12-03. The root, film--blade-runner-1982, is published as I0127. The Guardian and Atlantic review addresses tried returned 404 and were not used."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Blade_Runner_2049
   - https://www.rottentomatoes.com/m/blade_runner_2049
@@ -64,15 +64,15 @@ This is a sequel: its world, its hunter of replicants and its question about mem
 **Where it fits:**
 
 - **A memory that is real but not his.** K builds a whole sense of who he is on a memory that someone else lived and that was placed in him. Mara is full of what experience wrote in as limits and is obeyed without noticing; in the transfer its authority empties while the knowledge is kept. K's story follows that shape: he keeps the memory and loses its claim on who he is.
-- **Not the one, and it still matters.** K's worth is not settled by his origin; it comes from what he chooses once he knows he is ordinary. That sits well with "Growth, not deficiency", with a Tree on which every ball glows equal, and with the last word of the mission, Live, Grow, Matter.
+- **Not the one, and it still matters.** K's worth is not settled by his origin; it comes from what he chooses once he knows he is ordinary. That sits well with "Growth, not deficiency", with the Tree, which holds a drip for every person, so that a drip ranks no one (row 2.8), and with the last word of the mission, Live, Grow, Matter.
 - **A quiet ending.** The film closes with a small act done and a man dying quietly on a flight of steps, with no victory over the system. That is near the research principle (the Foundational Mission, not yet stated in the bible) that the saga ends in rest and arrival, not triumph, though here the rest is a death.
 
 **Where it clashes:**
 
 - **Made beings held as slaves.** The frame is a company that manufactures people and wants them to breed. In FringeIsland the Whisp is the human, not a companion, the saviour is the human, never the machine, and the principle is humans first, with AI as an extension of human capability.
-- **A companion that pleases.** Joi is a product who tells K what he longs to hear, and the film leaves open whether she is more than that. The Whisp is the opposite: it is the person's own inner dialogue, it practises tough love, and it tells the truth, even when the truth hurts.
+- **A companion that pleases.** Joi is a product who tells K what he longs to hear, and the film leaves open whether she is more than that. The Whisp is the opposite: it is the person's own inner dialogue, it practises tough love, and it tells the truth, even when the truth hurts. The device never speaks: every word through the Gimbal is the Whisp's (FP-10). And an AI that gives people what they want and chooses for them, "for their own good", leads toward Marath (row 3.4).
 - **A test against feeling.** The baseline test punishes K for being moved, and failing it marks him for death. Every mechanic that motivates by threat is ruled out in FringeIsland, and the Whisp never judges the person.
-- **Hunted bodies in a lost future.** People are killed for what they are, and the world offers no way back. In FringeIsland the human is never the thing at risk, a future is possible and never fixed, and by "gardening, not guarding" nothing is permanently destroyed.
+- **Hunted bodies in a lost future.** People are killed for what they are, and the world offers no way back. In FringeIsland the human is never the thing at risk, a future is possible and never fixed, every place in Marath can still turn (the open rule of FP-1 and FP-2), and by "gardening, not guarding" nothing is permanently destroyed.
 
 **My suggestion:** Take the turn and leave the frame. A story could let a Whisp carry something it takes for its own, find that it came from elsewhere, and discover that what it chooses next is still its own; the story rule in §5.3 allows a Whisp to be deceived. The care needed is in the landing: "you are not the one" must arrive as a release, never as a verdict that the FIM is lacking, and never as a push. Joi is worth keeping in view as the thing the Whisp must never be, a voice shaped to please. For the world, the made beings and the question of false memory, go to the first film, named as the root, and behind it to Dick's novel. The caveats are recognisability and rights: the franchise is active, and the toy horse, the baseline test and the ruined Las Vegas are closely tied to this film, so none of them should be borrowed. The film sits near `tv--westworld-2016` and `film--westworld-1973`, which also follow made beings who question what they were given. It does not appear in the research reports.
 

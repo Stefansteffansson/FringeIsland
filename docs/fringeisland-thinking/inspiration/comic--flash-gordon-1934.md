@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 2
 one_liner: "A rogue planet on course for Earth becomes a whole world of rival kingdoms under one tyrant, drawn as a lush romance in which the space age and the prehistoric meet."
 tags: [space-opera, empire, tyranny, alliance, world-approaching, pulp, forerunner]
-touches: [marath, dark-future, backdrop, community]
+touches: [marath, dark-future, backdrop, community, ways-of-choosing, chronicles]
 roots: []
 related: [film--flash-gordon-1936, film--star-wars-1977]
 status: new
 promoted_to: ""
 notes: "The Sunday strip began on 7 January 1934; a daily strip ran in 1940-1944 and 1951-1992. Raymond drew it until 1944. Root of film--flash-gordon-1936 (I0289), which adapts it. No root in roots: the opening storyline adapts Philip Wylie's When Worlds Collide (1933) and the strip was commissioned to rival Buck Rogers (1929), after King Features failed to license Burroughs's John Carter stories; each is the source of a part, a form or the commission, named in the text, not of the strip's key idea (an Earthman leading a planet's peoples against its tyrant). Not named in the research reports or the discovery file."
 analysed: 2026-12-08
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Flash_Gordon
   - https://sf-encyclopedia.com/entry/flash_gordon
@@ -63,15 +63,16 @@ King Features wanted a science-fiction strip of its own to compete with the succ
 
 **Where it fits:**
 
-- **The threat turned aside by going there.** Mongo is on course to strike Earth, and the collision is averted only because three people cross over to the threatening world. As a proposal, that is a picture of the dark future as a stake that can be turned by those who go into it, never a fixed doom; canon does not say that Marath moves or approaches.
+- **The threat turned aside by going there.** Mongo is on course to strike Earth, and the collision is averted only because three people cross over to the threatening world. It echoes row 1.1 and FP-2, a dark future that is possible and never fixed, but only loosely: in the blueprint the future turns through how people choose (row 1.2), not by a few crossing into it, and those who ran the second era went into Marath to change their part and got stuck there (row 2.2).
 - **Many realms, one hold.** Mongo is a patchwork of kingdoms, each with its own people and land, kept apart under Ming, and the travellers win them over one by one. That suits a community that grows by making allies more than a lone hero.
-- **Ages laid side by side.** Space-age machines beside prehistoric beasts make Mongo a place where past and future seem to share one ground. Canon treats time as an axis on which past, present and future may lie overlaid, and whether the past is a place is still open (Open W-10), so the image could serve a story, though nothing in canon says Marath or Nalome look like this.
+- **Ages laid side by side.** Space-age machines beside prehistoric beasts make Mongo a place where past and future seem to share one ground. In a chronicle the past, the present and both futures exist at once, and a Whisp can reach a chronicle's past through portals (rows 4.1, 4.4), so the image could serve a chronicle, though nothing in canon says Marath or Nalome look like this.
 
 **Where it clashes:**
 
 - **The body goes.** The three fly to Mongo in a rocket and fight in person. In FringeIsland a FIM's body always stays in the Ordinary World and only the Whisp crosses, on the cord, so the strip is a contrast, not a model.
-- **A villain with no other side.** Ming is a tyrant from first to last, to be outwitted and beaten. Marath is evil at first sight but not at last sight, and Mara is the person's own voice, not an emperor to be overthrown.
-**My suggestion:** Leave the frame (the rocket, the emperor, the hero's conquests); it belongs to the strip and to the pulp of its time. One strand might be weighed for the backdrop, as a proposal since canon doesn't state it: a threatening world drawing near that is turned aside only when someone crosses into it, a picture of the dark future as a stake that crossing can change. The patchwork of kingdoms and the mix of ages could serve stories, not the backdrop. Take the strand from the strip's opening, but credit its source: Raymond took that opening from Wylie's When Worlds Collide. Caveats: King Features still syndicates the strip and relaunched it in 2023, so nothing recognisable can be used; Ming is a racial caricature, tied to the Yellow Peril villains of the era by his looks, his name and his planet's name, and Peter Feng calls him a "futuristic Yellow Peril", so nothing borrowed from the strip may carry that; and Flash, Dale, Zarkov and Mongo are among the best-known figures in science fiction.
+- **A villain with no other side.** Ming is a tyrant from first to last, to be outwitted and beaten. FP-5 rules that no character is simply evil, and even those who ran the second era can turn (row 1.2); Mara is the person's own voice (FP-3), not an emperor to be overthrown.
+
+**My suggestion:** Leave the frame (the rocket, the emperor, the hero's conquests); it belongs to the strip and to the pulp of its time. The backdrop strand once weighed here, a threatening world turned aside when someone crosses into it, is overtaken by the blueprint: the future turns through how people choose (row 1.2), and what in Marath wants out into our time is never shown whole (FP-8's open rule), so the approaching world is at most an image for a chronicle. The patchwork of kingdoms and the mix of ages could serve stories, not the backdrop. Take the strand from the strip's opening, but credit its source: Raymond took that opening from Wylie's When Worlds Collide. Caveats: King Features still syndicates the strip and relaunched it in 2023, so nothing recognisable can be used; Ming is a racial caricature, tied to the Yellow Peril villains of the era by his looks, his name and his planet's name, and Peter Feng calls him a "futuristic Yellow Peril", so nothing borrowed from the strip may carry that; and Flash, Dale, Zarkov and Mongo are among the best-known figures in science fiction.
 
 ## Experience
 

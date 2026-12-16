@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "A grieving woman's power turns a real town into a sitcom that moves through the decades of American television, with its people cast as her supporting players, until she sees what her comfort costs them and lets it go."
 tags: [grief, ideal-life, inner-material-made-visible, sealed-place, unseen-layer, identity, made-beings, adaptation]
-touches: [marath, mara, shadow, transfer, privacy, backdrop]
+touches: [marath, mara, shadow, transfer, privacy, backdrop, taken, fixed-points]
 roots: [comic--vision-2015, comic--house-of-m-2005]
 related: [tv--visionquest-2026, comic--vision-2015, comic--house-of-m-2005, comic--avengers-disassembled-2004]
 status: new
 promoted_to: ""
 notes: "The root of I0192 VisionQuest (2026), whose makers named WandaVision's Ship of Theseus talk as a starting point; that talk was conceived by series writer Megan McDonnell, and the writers learned only afterwards that the Avengers comics held a similar one. Roots: Wikipedia reports that Kevin Feige pitched the series to its leads as a blend of Tom King and Gabriel Hernandez Walta's Vision comic (2015-2016, slug as in the VisionQuest entry) and the House of M storyline (2005) by Brian Michael Bendis; neither is in the library. Shakman named Pleasantville and The Truman Show (both 1998) as kindred films; they are precedents, not roots. Nine episodes; the finale aired on 5 March 2021. Part of the Marvel Cinematic Universe; rated on its own reviews. Not in the research reports or the discovery file."
 analysed: 2026-12-08
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/WandaVision
   - https://en.wikipedia.org/wiki/The_Series_Finale
@@ -58,7 +58,7 @@ The parts had sources, and the makers named them: Wikipedia reports that Kevin F
 
 **Where it fits:**
 
-- **An inner state made into a place.** Westview under the barrier is Wanda's grief given streets and houses. That is close to Marath, which is Mara made into a place, and to the Shadow, one person's Mara made visible.
+- **An inner state made into a place.** Westview under the barrier is Wanda's grief given streets and houses. That is close to the Shadow, one person's Mara made visible, and to row 2.6, where each of the taken is in a place in which her own Mara is made visible, in a form that fits the place. Marath itself is the dark future, resonating with Mara at every size (FP-1), not one person's inner state.
 - **Letting go while keeping the love.** In the eighth episode Vision describes grief as love that goes on, and in the end Wanda lets the made family go without denying what she felt. That mirrors the transfer, where what has had a person loses its authority while the knowledge is kept.
 
 **Where it clashes:**
@@ -67,7 +67,7 @@ The parts had sources, and the makers named them: Wikipedia reports that Kevin F
 - **Forced to face it.** Wanda reaches her truth because a witch drags her through her memories. The Whisp never steers and everything it offers is voluntary.
 - **A made family and super-powers.** The Vision she conjures is a made being who dies when the spell lifts, and the story ends in a battle of magic. The Whisp is the person's own voice, not a creation.
 
-**My suggestion:** VisionQuest took from this series the Ship of Theseus question of which Vision is real; the series' own idea, as distinct from that and from its comic sources, is a sealed town shaped by one person's grief into the comforting form of old television, where release comes only when she sees the cost to others. For the backdrop lab, one strand could be a backdrop truth: an inner state can become a place that other people stand in. Canon has the first half, since Marath is Mara made into a place; whether such a place can hold others is open, because whether Marath has a collective layer is Open W-03, and who may face a shared Shadow and what they see of it beyond form and force is Open B-15. The series adds that the place may look warm and still be a prison, which fits Marath only if comfort can be one of its faces, a point the bible does not settle. Everything else belongs only to the work: the sitcom decades, Vision and the twins, S.W.O.R.D., Agatha and chaos magic. Caveats: this is Marvel and Disney property and far too recognisable to borrow in any visible form; and its grief and mental-health themes have been read as close to real experience by a trauma therapist quoted on Wikipedia, so any echo should treat grief with the same care.
+**My suggestion:** VisionQuest took from this series the Ship of Theseus question of which Vision is real; the series' own idea, as distinct from that and from its comic sources, is a sealed town shaped by one person's grief into the comforting form of old television, where release comes only when she sees the cost to others. For the backdrop lab, one strand could be a backdrop truth: an inner state can become a place that other people stand in. Canon has a version of the first half, since in Marath one of the taken meets her own Mara made visible in a form that fits the place (row 2.6), and FIMs stand there with her; whether a place itself can be one person's inner state is open, because whether Marath has a collective layer is Open W-03, and who may face a shared Shadow and what they see of it beyond form and force is Open B-15. The series adds that the place may look warm and still be a prison, which fits Marath only if comfort can be one of its faces, a point the bible does not settle. Everything else belongs only to the work: the sitcom decades, Vision and the twins, S.W.O.R.D., Agatha and chaos magic. Caveats: this is Marvel and Disney property and far too recognisable to borrow in any visible form; and its grief and mental-health themes have been read as close to real experience by a trauma therapist quoted on Wikipedia, so any echo should treat grief with the same care.
 
 ## Experience
 

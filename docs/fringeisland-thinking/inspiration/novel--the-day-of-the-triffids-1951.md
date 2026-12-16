@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 2
 one_liner: "A man whose eyes were bandaged on the night the sky lit up wakes to find nearly everyone blind, while the walking, stinging plants that people farmed for oil are free to hunt them."
 tags: [collapse, waking, blindness, plants, survival, self-made-catastrophe]
-touches: [dark-future, backdrop, near-side, whisp]
+touches: [dark-future, backdrop, near-side, whisp, chronicles, ways-of-choosing, fixed-points]
 roots: [novel--the-war-of-the-worlds-1897]
 related: [film--28-days-later-2002, novel--i-am-legend-1954, novel--the-war-of-the-worlds-1897]
 status: new
 promoted_to: ""
 notes: "First published as a serial in the American magazine Collier's in January and February 1951 (as Revolt of the Triffids, heavily cut); the British book appeared in December 1951. Filmed in 1963, made into three radio series and two television series (1981 and 2009). Not in the research reports or the discovery file."
 analysed: 2026-12-08
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_Day_of_the_Triffids
   - https://sf-encyclopedia.com/entry/wyndham_john
@@ -58,16 +58,16 @@ Wyndham openly acknowledged a debt to H. G. Wells's The War of the Worlds (1897)
 
 **Where it fits:**
 
-- **A catastrophe of human making.** Bill comes to suspect that both blows were human work: plants bred and spread for profit, and weapons circling overhead set off by accident. In the backdrop the cause is the arrival of AI, which places more power in human hands, faster, than anything before, with a dark future as one possible pole; Wyndham's self-made collapse is a vivid image of that stake, though canon keeps the dark future a stake, never a whip.
+- **A catastrophe of human making.** Bill comes to suspect that both blows were human work: plants bred and spread for profit, and weapons circling overhead set off by accident. In the blueprint every chronicle is the story of one problem humanity made, with Marath the future where it broke through because people did not choose, chose without knowing why, or chose only for their own sake (row 1.1, FP-1); plants bred and spread for profit are the factory owner of row 1.2 at a larger size. Wyndham's self-made collapse is a vivid image of that stake, though canon keeps the dark future a stake, never a whip.
 - **The familiar city made strange.** Bill walks through a London he knows, street by street, now silent and changed, a scene Wyndham drew from his own letters about the city after the bombing of the Second World War. The near side, laid over the Ordinary World's coordinates and seen through the Shimmer, is also a known place seen anew.
 
 **Where it clashes:**
 
-- **A world destroyed for good.** Civilisation falls and most people die; the survivors can only fence off what is left. Gardening, not guarding: in FringeIsland nothing is permanently destroyed, and the worst case is "not yet grown".
+- **A world destroyed for good.** Civilisation falls and most people die; the survivors can only fence off what is left. Gardening, not guarding: in FringeIsland nothing is permanently destroyed, and the worst case is "not yet grown"; the open rule of FP-1 and FP-2 says no world is shown as settled for good.
 - **Guides in chains.** Sighted people are forced to lead the blind, chained to them. In FringeIsland the guiding voice is the person's own Whisp, which never steers; everything it offers is voluntary.
 - **Fear as the engine.** The book runs on the dread of collapse and of what hunts in the hedges. FringeIsland's stories never aim at the FIM's fear for themselves, and the dark future is never used to push anyone on.
 
-**My suggestion:** Don't take the frame: a world blinded and hunted, kept alive behind fences, pulls against gardening, not guarding, and against a dark future that is a stake rather than a threat. Two images could serve as telling, not as truths. The self-made catastrophe, two human inventions meeting by accident, fits the backdrop's existing stake and adds nothing new to it, so it is no new backdrop truth; it could only colour how a breadcrumb about the dark future is told. The familiar city seen silent and strange could help a story describe a first look at the near side. The blindness, the triffids and the fenced colony belong only to the work. Caveats: the triffid is one of the best-known monsters in British fiction and too recognisable to borrow; the book names a real country as the likely source of the plants and grew partly from Wyndham's experience of the wartime bombing of London, and FringeIsland's own fiction never names a real country or war.
+**My suggestion:** Don't take the frame: a world blinded and hunted, kept alive behind fences, pulls against gardening, not guarding, and against a dark future that is a stake rather than a threat. Two images could serve as telling, not as truths. The self-made catastrophe, two human inventions meeting by accident, fits the backdrop's existing stake and adds nothing new to it, so it is no new backdrop truth; it could colour how a chronicle shows its Marath, as long as the same chronicle keeps the turn toward Nalome possible (row 1.1). The familiar city seen silent and strange could help a story describe a first look at the near side. The blindness, the triffids and the fenced colony belong only to the work. Caveats: the triffid is one of the best-known monsters in British fiction and too recognisable to borrow; the book names a real country as the likely source of the plants and grew partly from Wyndham's experience of the wartime bombing of London, and FringeIsland's own fiction never names a real country or war.
 
 ## Experience
 

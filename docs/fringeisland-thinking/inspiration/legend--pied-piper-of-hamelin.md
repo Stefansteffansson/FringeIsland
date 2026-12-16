@@ -6,17 +6,17 @@ year: "1300"
 creator: "German folklore (Hamelin, Lower Saxony)"
 origin: "Germany"
 uniqueness: 4
-relevance: 2
+relevance: 3
 one_liner: "A legend pinned to a real date, a real town and an exact count of 130 children, whose loss has been recorded for seven centuries and never explained."
 tags: [lost-travellers, unexplained, unknown-cause, real-event, memorial, portals, contested-scholarship]
-touches: [older-mythology, beyond, portals, far-side, whisp]
+touches: [older-mythology, beyond, portals, far-side, whisp, sleepers, taken, second-era, fixed-points]
 roots: []
 related: [tv--the-society-2019]
 status: new
 promoted_to: ""
 notes: "German: der Rattenfänger von Hameln. Year is the earliest attestation, a church window of about 1300 that recorded the event dated 26 June 1284; the window was destroyed in 1660."
 analysed: 2026-12-13
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Pied_Piper_of_Hamelin
   - https://museumhameln.de/dauerausstellung_engl_rf12
@@ -52,19 +52,21 @@ In the town of Hamelin in Lower Saxony, a stranger in a coat of many colours is 
 
 Few legends are this exact: a date, a number and a town, first set down in a church window of about 1300, with later Hamelin records said to mark a century since "our children left", though that entry is known only from secondary accounts. Museum Hameln admits that no one can now say what really happened, since every text offered as evidence was written long after 1284 and says too little, and the search has run since 1654, when the rector Samuel Erich declared the tale true and the piper the devil and the Dutch scholar Martin Schoock answered with a book calling it a fable. None of the explanations on offer has gone unchallenged: emigration to settle lands in the east, which the town's own website calls the most plausible and which family names in Uckermark and Prignitz seem to support; an outbreak of dancing mania like the one in 1237 that carried children from Erfurt to Arnstadt; disease, disaster or a lost battle. The rats and the unpaid fee are later layers, first found in the Zimmern Chronicle of around 1559, so the best-known part of the story is the least old. Goethe (1803), the Brothers Grimm (1816) and Robert Browning (1842) retold it, and in everyday English a "pied piper" is now someone whose spell or whose promises lead others astray. The verdict is a distinctive motif with few close parallels, tied to a dated loss that has never been explained, though the dancing processions of the same century keep it short of a 5.
 
-## Relevance to FringeIsland: 2/5
+## Relevance to FringeIsland: 3/5
 
 **Where it fits:**
 
-- **A loss recorded, never explained.** Hamelin kept the date, the number and the place of the children's going, but never how it ended, and seven centuries of research have not closed the gap. That is close in shape to the older mythology, where some travellers disappeared, the researchers recorded what they found but never how it ended, and the disappearances are a breadcrumb toward the beyond.
-- **Through the hill to another land.** In several versions the children pass into a hill and come out far away, in Transylvania or in a fair country. That echoes the canon's portals into a far side with no earthly coordinates, though in the legend the children's bodies go too, while in FringeIsland the Whisp crosses and the body stays.
+- **A loss recorded, never explained.** Hamelin kept the date, the number and the place of the children's going, but never how it ended, and seven centuries of research have not closed the gap. That is close in shape to the sleepers of Cornerstone 2: people who vanished into Marath while their bodies lie in invented hospitals and care homes, with families no one ever told about the facility (rows 2.1, 2.4), and a project shut down so that the world knows nothing of it (rows 2.2, 5.8).
+- **Taken without being able to choose.** The children are led away without their parents' knowledge and too young to weigh what they follow. Row 2.1 has the second era's travellers go by their own choice, by deceit, or without being able to choose at all, and the ones who led them chose only for their own sake (row 1.2).
+- **Through the hill to another land.** In several versions the children pass into a hill and come out far away, in Transylvania or in a fair country. That echoes the portals into Nalome and Marath, though in the legend the children's bodies go too, while in FringeIsland the second era's travellers went out of body and a FIM's Whisp crosses while she stays home.
 
 **Where it clashes:**
 
-- **Music that compels.** The piper's tune takes the children without their parents' knowledge, and "pied piper" now names a leader who draws people away by charm. In FringeIsland everything the Whisp offers is voluntary, it never steers, and becoming a FIM is an act of consent.
-- **A loss with no way back.** The legend ends in a loss that is final: the children are gone and the town can only mourn. FringeIsland's worlds are built the other way round, so that what is harmed can be tended and the worst outcome is something not yet grown, never something lost for ever.
+- **Music that compels.** The piper's tune takes the children against their will, and "pied piper" now names a leader who draws people away by charm. The second era may carry that wrong in its past, but today all travel is wholly voluntary (§5.10), the Whisp never chooses for the FIM (the open rule of FP-9), and becoming a FIM is an act of consent.
+- **A loss with no way back.** The legend ends in a loss that is final: the children are gone and the town can only mourn. In FringeIsland what happened to the sleepers stays happened (the open rule of FP-6, FP-14), but the way home exists, the taken can still be helped home (row 2.6), and neither world is settled for good (the open rule of FP-1 and FP-2).
+- **A real town, real children.** The legend is the civic emblem of a real town and may rest on a real loss. "How Cornerstone 2 is told" rules that no real place or person is pointed at and that every hospital and care home is invented.
 
-**My suggestion:** Take the shape of the record, not the piper: a town that kept the date, the number and the place of a loss for centuries and never learned how it ended. That is close to how the older mythology's vanished travellers and missing records could feel when a FIM finds them, a memorial with a hole in it, and the idea of a street where no music is played could become a quiet breadcrumb. Take it from the historical record and the town's own museum rather than from Browning's comic poem. Caveats: behind the legend may lie a real loss of real children, so the event should be treated as a grief, not a horror device; the legend is a living tradition and a civic emblem of a real town, Hamelin, whose people still keep its memory, so any echo should stay a shape and not borrow the town; FringeIsland's fiction never names a real agency, country or war; and lurid modern readings, such as the unsupported claim of abuse in William Manchester's popular history, which a historian dismissed as full of errors, should be left alone.
+**My suggestion:** Take the shape of the record, not the piper: a town that kept the date, the number and the place of a loss for centuries and never learned how it ended. That is close to how a chronicle could let a FIM meet the sleepers' families or a closed facility: a memorial with a hole in it, kept by people who were never told (row 2.4), and the idea of a street where no music is played could become a quiet breadcrumb, once the canon keepers have set what it points to (§5.9). The children who never came back fit the taken, whose homecoming is possible but has not happened yet (row 2.6); the legend gives the grief, the blueprint keeps the door open. Take it from the historical record and the town's own museum rather than from Browning's comic poem. Caveats: behind the legend may lie a real loss of real children, so the event should be treated as a grief, not a horror device; the legend is a living tradition and a civic emblem of a real town, Hamelin, whose people still keep its memory, so any echo should stay a shape and not borrow the town; FringeIsland's fiction never names a real agency, country or war; and lurid modern readings, such as the unsupported claim of abuse in William Manchester's popular history, which a historian dismissed as full of errors, should be left alone.
 
 ## Experience
 

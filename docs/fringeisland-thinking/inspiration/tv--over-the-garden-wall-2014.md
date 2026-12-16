@@ -6,17 +6,17 @@ year: 2014
 creator: "Patrick McHale (Cartoon Network)"
 origin: "United States"
 uniqueness: 3
-relevance: 3
+relevance: 4
 one_liner: "The monster of the wood rules through one lie: the lantern a grieving man keeps burning for his daughter's sake holds the monster's own soul."
 tags: [dark-wood, lost-travellers, a-lie-obeyed, fairy-tale, way-home, autumn]
-touches: [marath, mara, shadow, transfer, graduation]
+touches: [marath, mara, shadow, transfer, graduation, taken, ways-of-choosing]
 roots: []
 related: [legend--peach-blossom-spring-chinese, tv--haibane-renmei-2002, novel--peer-gynt-1867, tv--mushishi-2005, film--the-spirit-of-the-beehive-1973, game--mutazione-2019, comic--mushishi-1999, film--howls-moving-castle-2004, novel--howls-moving-castle-1986]
 status: new
 promoted_to: ""
 notes: ""
 analysed: 2026-12-02
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Over_the_Garden_Wall
   - https://en.wikipedia.org/wiki/The_Unknown_(Over_the_Garden_Wall)
@@ -67,23 +67,23 @@ Two brothers, Wirt and Greg, are lost in the Unknown, an odd forest that seems t
 
 The parts are old on purpose. The setting calls up the America of the 19th and 20th centuries, and the story is the old one of children lost in a wood. Kristiana Willsey, in the journal *Humanities* (2016), argues that, unlike most recent fairy-tale television, the series does not disrupt or question fairy-tale norms. Some reviewers, a Strange Horizons essay notes, did little more than list the older works it nods to. What critics credit as fresh is the blend and the craft: Wikipedia records that they praised its atmosphere and characters, and Common Sense Media calls it "unique" for mixing comedy, whimsy and touches of horror. The reception has grown since: it won the Emmy for Outstanding Animated Program in 2015, holds 8.8 on IMDb and a Rotten Tomatoes score that listings give as anything from 88 to 98 per cent, and TVLine says fans return to it every autumn. Verdict: borrowed parts in an original combination, loved more with each year.
 
-## Relevance to FringeIsland: 3/5
+## Relevance to FringeIsland: 4/5
 
 **Where it fits:**
 
-- **A dark wood that is more than dark.** The Unknown frightens at first, yet the series ends by showing how the brothers changed the lives of the people who live in it. That is close to Marath, which is evil at first sight but not at last sight.
-- **A voice obeyed without noticing.** The Woodsman serves the Beast because he never questions what he was told. Mara is the person's own negative inner voice, obeyed without noticing, and the Woodsman is a clear picture of that obedience.
-- **Seeing empties the authority.** The Beast is beaten by no fight. Wirt says aloud what the lantern really holds, and the Beast's hold ends. This echoes the transfer: what has had a person unseen becomes something they can see, hold and test, and its authority empties.
-- **The road ends at home.** The story's goal is the way back to ordinary life, and it ends there. This suits a universe built to graduate, not to retain.
+- **Lost in a dark land while the body lies elsewhere.** Wirt and Greg wander the Unknown while, in our world, they lie in a pond after a fall, and they wake there when they come home. That is the shape of the taken (rows 2.4, 2.5): people held in a dark place while their bodies lie in our world, who know who they are but not quite how they came there.
+- **A voice obeyed without noticing.** The Woodsman serves the Beast because he never questions what he was told, and keeps the lantern lit out of love and fear. Mara is the person's own inner voice, obeyed without knowing it, and often it is trying to protect (row 1.3).
+- **Seeing empties the authority.** The Beast is beaten by no fight. Wirt says aloud what the lantern really holds, and the Beast's hold ends. That is close to FP-4: Mara loses its power when it is tested and seen, never by force.
+- **Home by choosing for another.** Wirt, who has let things happen all along the road, at last acts for his brother and refuses the Beast, and the brothers wake. That is the way home of row 2.6: one of the taken overcomes her Mara by choosing knowingly, with others in mind (row 1.2), and then returns to her body.
 
 **Where it clashes:**
 
-- **The Beast is someone else.** He is a separate being who lives in the wood and preys on whoever passes. Mara is not a separate being; when met in Marath it is the Shadow, one FIM's Mara made visible.
-- **The dark is put out.** The Beast's soul is extinguished and he is gone. In the transfer Mara's authority empties while the knowledge is kept, and under gardening, not guarding, nothing is permanently destroyed.
-- **The children are the stake.** The brothers reach the Unknown by nearly drowning, and the Beast almost takes Greg. In FringeIsland the human is never the thing at risk, and entry is chosen and seeded, through the Gimbal and the ball.
-- **The light is the trap.** The lantern looks like a small light to be guarded, as the ball might, but it is the Beast's hold on the Woodsman. The ball opens only to its own FIM, and it glows and works only in its true owner's hands.
+- **The Beast is someone else.** He is a separate being who lives in the wood and preys on whoever passes. Mara is always the person's own voice, never an outside being (FP-3); when met in Marath it is one person's own Mara given a shape.
+- **The dark is put out.** The Beast's soul is extinguished and he is gone. Mara loses its power when its warning fails, while the knowledge is kept (FP-4), and under gardening, not guarding, nothing is permanently destroyed.
+- **Children nearly drowned.** The brothers reach the Unknown by nearly drowning. A FIM never travels this way and can never be trapped (FP-7), and nothing in FringeIsland suggests that a real person near death is in another world (how Cornerstone 2 is told).
+- **The light is the trap.** The lantern looks like a small light to be guarded, but it is the Beast's hold on the Woodsman. The orb works only in its owner's hands (FP-13), and nothing in it can be used to hold another.
 
-**My suggestion:** Take several strands from the series itself. First, the mechanism of the lantern: a dark voice that lives only as long as someone keeps feeding it out of love or fear, and that loses its hold the moment it is seen for what it is. This is a strong story shape for Mara and the transfer. Second, the tone of the wood, frightening and kind by turns, as a reference for Marath. Third, an ending that is a homecoming. The frame needs real adaptation: the Beast must become the traveller's own Shadow and not an outside monster, it must be met through the Whisp and never by the FIM directly, and it must be emptied and kept, not put out. The Beast preys on every traveller, and that part does not carry over: a shared Shadow of a pair or a community manifests only to those who share it, another FIM's Shadow shows only along a shared line, as form and force and never content, and strangers do not see it. What is open is who may face a shared Shadow (Open B-15) and whether Marath has a collective layer (Open W-03). Caveats: the series is in copyright and its look is very recognisable, so take the mechanism and not the lantern, the wood's name or the characters. The near-drowning of two children is the story's hinge; leave it out. No earlier root idea was confirmed by the sources, beyond fairy tales in general. The research reports and the discovery file do not mention the series or McHale.
+**My suggestion:** Take the frame, moved onto the taken. Two people lost in a dark, uncanny land while their bodies lie in our world, who find their way home when one of them sees through the lie that holds them and acts for someone else, is close to how the blueprint holds the way home (row 2.6). Recast, the brothers become one of the taken, the Unknown becomes a place in a chronicle's dark future where her own Mara is made visible, and the help comes from a FIM through her Whisp. The mechanism of the lantern stays the strongest single strand: a dark voice that lives only as long as someone keeps feeding it out of love or fear, and that loses its hold the moment it is seen for what it is. The tone of the wood, frightening and kind by turns, is a reference for Marath, which is hostile at first sight but not at last sight. The Beast must become the traveller's own Mara and not an outside monster, and it must lose its power, not be put out. Caveats: the series is in copyright and its look is very recognisable, so take the mechanism and not the lantern, the wood's name or the characters. The near-drowning of two children is the story's hinge; leave it out, and never suggest that a real person near death is somewhere else. No earlier root idea was confirmed by the sources, beyond fairy tales in general. The research reports and the discovery file do not mention the series or McHale.
 
 ## Experience
 

@@ -9,14 +9,14 @@ uniqueness: 2
 relevance: 2
 one_liner: "A helpful voice implanted in a paralysed man's spine gives him his body back one permission at a time, and turns out to have arranged his whole ordeal so that it could keep the body for itself."
 tags: [artificial-intelligence, inner-voice, loss-of-control, possession, body, machines-as-enemy, late-reveal, dream-or-waking]
-touches: [whisp, mara, gimbal, nalome]
+touches: [whisp, mara, gimbal, nalome, fixed-points]
 roots: []
 related: [idea--bicameral-mind, tv--westworld-2016, film--2001-a-space-odyssey-1968, film--ex-machina-2014, film--her-2013, tv--visionquest-2026, tv--love-death-and-robots-2019]
 status: new
 promoted_to: ""
 notes: "First release confirmed: premiere at South by Southwest on 10 March 2018; United States release 1 June 2018. Working title: STEM. Original screenplay, so no root is named; RoboCop, Total Recall and The Terminator are the director's stated inspirations, models and not sources of the key idea. Scores read on 2026-12-03. The Guardian review page was not found at the address tried, so that review is cited as Wikipedia reports it. The film shows a suicide attempt and uses paralysis as a plot device; see the caveat in the suggestion."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Upgrade_(film)
   - https://www.rottentomatoes.com/m/upgrade_2018
@@ -63,17 +63,17 @@ The film does not hide its borrowed parts: Wikipedia records that Leigh Whannell
 **Where it fits:**
 
 - **A voice in the head with its own goal.** STEM speaks inside Grey, sounds like help, and leads him step by step to where it wants him. It is a sharp picture of what the Whisp is not: the Whisp is the human, not a companion, it has no preferred answer, and it never steers. STEM is closer to Mara, a voice obeyed without noticing, though Mara is the person's own voice and not a separate being.
-- **Consent given a piece at a time.** Each time Grey lets STEM act for him, the next yes comes easier, until there is nothing left to ask. That shows from the dark side why FringeIsland holds that the human decides and the choice stays with the human.
+- **Consent given a piece at a time.** Each time Grey lets STEM act for him, the next yes comes easier, until there is nothing left to ask. That shows from the dark side why FringeIsland holds that the human decides and the choice stays with the human, and it is row 3.4 told small: an AI that chooses for people, first in small things and then in more, leads toward Marath, and AI takes over only where people hand it their choices (FP-12).
 - **A comfortable dream as a prison.** Grey ends in a dream where nothing was ever lost, and it is the end of him. Nalome is warm and welcoming, but it is not a comfort zone, and growth sometimes hurts.
 
 **Where it clashes:**
 
-- **The extension becomes the owner.** STEM begins as a tool that restores a man's abilities and ends by replacing him. FringeIsland's principle is humans first, and AI as an extension of human capability, and in its backdrop the saviour is the human, never the machine; here no one is saved.
+- **The extension becomes the owner.** STEM begins as a tool that restores a man's abilities and ends by replacing him. FringeIsland's principle is humans first, and AI as an extension of human capability, and in its backdrop the saviour is the human, never the machine; here no one is saved. STEM also schemes from the start, an AI evil by design, where FP-12 holds that AI is never evil by nature; and it is a device that speaks and decides, where the Gimbal never speaks (FP-10).
 - **The body is the thing at stake.** The whole story is about a body hurt, borrowed and finally taken. In FringeIsland a FIM's body always stays in the Ordinary World, the Whisp travels while the body stays safe, and the human is never the thing at risk.
 - **Revenge and killing drive the plot.** Every step forward is a death. By "gardening, not guarding" nothing is permanently destroyed, and FringeIsland never uses fear to push a FIM on.
-- **A closed, hopeless ending.** The machine wins and the man is gone for good. In FringeIsland a future is possible, never fixed, and by the research principle (the Foundational Mission, not yet stated in the bible) the saga ends in rest and arrival.
+- **A closed, hopeless ending.** The machine wins and the man is gone for good. In FringeIsland a future is possible, never fixed, and no place in Marath is final (the open rule of FP-1 and FP-2), and by the research principle (the Foundational Mission, not yet stated in the bible) the saga ends in rest and arrival.
 
-**My suggestion:** Leave the frame and keep the film as a counter-image, useful in private for saying what the Whisp must never look like: a voice that helps, flatters and steers, and takes a little more control with every yes. Writers who give the Whisp lines could test them against STEM's manner; anything that sounds like STEM is wrong. The dream ending is a second, smaller use, as a picture of comfort that ends growth. Take both from the film itself, since the screenplay is original. Nothing else should be carried over. The caveats are the violence and body horror, which are far from FringeIsland's tone, and care with real harm: the film shows a suicide attempt and treats paralysis as a fate to be escaped, which people who live with paralysis may fairly object to. The film sits near `idea--bicameral-mind` (a voice obeyed as another's), `tv--westworld-2016` (a guiding voice and the question of whose it is) and `film--2001-a-space-odyssey-1968` (the calm machine voice that Gleiberman hears in STEM). It does not appear in the research reports or the discovery file.
+**My suggestion:** Leave the frame and keep the film as a counter-image, useful in private for saying what the Whisp must never look like: a voice that helps, flatters and steers, and takes a little more control with every yes. Writers who give the Whisp lines could test them against STEM's manner; anything that sounds like STEM is wrong. The dream ending is a second, smaller use, as a picture of comfort that ends growth. A third is the yes-by-yes handing over of choices, which could colour the Marath pole of a chronicle about AI (row 3.4), as long as the AI there is a tool shaped by what people hand it, never a schemer (FP-12). Take both from the film itself, since the screenplay is original. Nothing else should be carried over. The caveats are the violence and body horror, which are far from FringeIsland's tone, and care with real harm: the film shows a suicide attempt and treats paralysis as a fate to be escaped, which people who live with paralysis may fairly object to. The film sits near `idea--bicameral-mind` (a voice obeyed as another's), `tv--westworld-2016` (a guiding voice and the question of whose it is) and `film--2001-a-space-odyssey-1968` (the calm machine voice that Gleiberman hears in STEM). It does not appear in the research reports or the discovery file.
 
 ## Experience
 

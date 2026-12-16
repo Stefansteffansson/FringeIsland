@@ -9,14 +9,14 @@ uniqueness: 2
 relevance: 2
 one_liner: "Teenagers come home to an exact copy of their town with every adult gone, and the debt their parents left unpaid is the price of their exile."
 tags: [empty-town, stranded, self-government, coming-of-age, community]
-touches: [near-side, ordinary-world, community, dark-future, backdrop]
+touches: [near-side, ordinary-world, community, dark-future, backdrop, ways-of-choosing]
 roots: [novel--lord-of-the-flies-1954, legend--pied-piper-of-hamelin]
 related: [tv--alice-in-borderland-2020, tv--daybreak-2019, novel--lord-of-the-flies-1954, legend--pied-piper-of-hamelin]
 status: new
 promoted_to: ""
 notes: "One season of ten episodes. Renewed in 2019, cancelled in August 2020 when the pandemic raised costs; the mystery was never resolved."
 analysed: 2026-12-13
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_Society_(TV_series)
   - https://www.rottentomatoes.com/tv/the_society/s01
@@ -62,11 +62,11 @@ Stranded young people building their own order goes back to William Golding's Lo
 **Where it fits:**
 
 - **A copy of home beside the real one.** New Ham repeats West Ham house by house, and the finale shows the parents living on in the original, with the same dog in both. That echoes the near sides of Nalome and Marath, laid over the Ordinary World's coordinates, where a familiar place has a second face; the difference is that in FringeIsland only the Whisp crosses, while the body stays in the Ordinary World.
-- **A generation asked to do better.** Keyser said the show grew out of doubts about where present-day society has ended up, and he left room for the hope that a new generation, starting over, might get it right. That echoes the deep backdrop, where personal growth and the world's future are one mechanism and Nalome and Marath are two poles of a future that is possible, never fixed.
+- **A generation asked to do better.** Keyser said the show grew out of doubts about where present-day society has ended up, and he left room for the hope that a new generation, starting over, might get it right. That echoes the blueprint, where Marath and Nalome are the two futures, decided by how people choose, in one person and in a society (rows 1.1, 1.2), and both are possible and neither is fixed (FP-2).
 
 **Where it clashes:**
 
-- **A world nobody chose.** The series' other town is a prison: the teenagers are taken there without being asked and the forest keeps them in. FringeIsland's worlds are entered by consent (becoming a FIM), through the Gimbal and a FIM's own ball, and a way back is always open.
+- **A world nobody chose.** The series' other town is a prison: the teenagers are taken there without being asked and the forest keeps them in. FringeIsland's worlds are entered by consent (becoming a FIM), through the Gimbal and a FIM's own orb, and no FIM can be trapped, lost or taken (FP-7). Only the taken of the second era were sent somewhere they could not leave, some without being asked (row 2.1), and they are NPCs, never FIMs.
 - **Order kept by force.** The town's answer to fear is a guard, a jail, an execution and, near the end, a mob ready to stone its leaders. FringeIsland's worlds are built the other way: nothing in them is permanently destroyed, and the worst case is something not yet grown.
 - **A debt handed down.** The Pied Piper engine is a punishment, the young exiled for a bargain their elders broke. FringeIsland rules out stories and mechanics that run on guilt or blame (growth, not deficiency).
 

@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 3
 one_liner: "The hero does not die but is renewed: at the point of death the same person, with every memory kept, returns with a new face and a new temperament, so one life is told as a series of selves."
 tags: [death-as-loop, time-travel, identity, many-selves, guide, thresholds, long-running]
-touches: [respawn, transfer, whisp, portals, gimbal, shimmer, ordinary-world, stories-seasons-episodes]
+touches: [respawn, transfer, whisp, portals, gimbal, shimmer, ordinary-world, stories-seasons-episodes, contact-across-time, fixed-points]
 roots: []
 related: [game--planescape-torment-1999, film--the-navigator-1988, tv--the-tatami-galaxy-2010, tv--star-trek-1966, film--the-matrix-1999, film--edge-of-tomorrow-2014]
 status: new
 promoted_to: ""
 notes: "One entry for the whole series: the original run of 26 seasons (23 November 1963 to 6 December 1989), a 1996 television film, and the revival from 2005, which continues the same story. As of 2026 the BBC is putting future production out to tender. No root: the travelling time machine is older (H. G. Wells's The Time Machine, 1895, is the usual reference, named here as a precedent because no source read ties the series to it), and regeneration was invented inside the series in 1966. No aggregator scores are given for a series spanning six decades; the rating rests on its record and on commentary. In the series 'companion' means the humans who travel with the Doctor; the word is kept away from the Whisp here. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Doctor_Who
   - https://en.wikipedia.org/wiki/Time_Lord
@@ -76,11 +76,11 @@ A traveller with a time machine was not new in 1963; H. G. Wells's The Time Mach
 **Where it clashes:**
 
 - **The saviour is someone else.** The Doctor is an alien who knows more, decides and rescues, and the humans follow. In canon the saviour is the human, the Whisp is the human and not a companion, and it never steers.
-- **Bodies travel and are in danger.** The travellers go in person into danger. A FIM's body always stays in the Ordinary World, and the human is never the thing at risk.
+- **Bodies travel and are in danger.** The travellers go in person into danger, through time as well as space, and history is often changed. A FIM's body always stays in the Ordinary World, and the human is never the thing at risk (FP-7); only a Whisp travels in time, and what has happened stays happened (FP-14).
 - **Fear aimed at the viewer.** The series is famous for sending children "hiding behind the sofa". A FringeIsland story may make a FIM afraid for their Whisp, never for themselves.
 - **Made never to end.** Renewal exists so that the programme can go on without limit. FringeIsland is built to graduate, not to retain.
 
-**My suggestion:** Take four strands and leave the centre of the frame, which is why this is a 3 and not a 4. The first, from the series itself, is regeneration as a way of telling respawn: a return that is the same self and visibly not the same, staged each time as an event and not hidden as a setback. Canon already has respawn; what the series offers is sixty years of craft in making it carry feeling. The second is its partner, the same person changed on the same memories, as a picture of the transfer. The third is the street-corner door, a reference for how the Gimbal and the Shimmer can sit inside daily life without fuss. The fourth is the shape of the whole: learning carried inside adventure, in separate stories that one figure and one door hold together, which is close to how FringeIsland means its stories, seasons and episodes to work. Leave the Doctor: a wise outsider who leads and saves is the figure the Whisp must not become. How time is travelled in FringeIsland is open (Open W-10), so the series' time travel should not be read into canon. Caveats: the police box is a registered trade mark and the rest of the series' look and vocabulary is instantly recognisable, so none of it should be echoed.
+**My suggestion:** Take four strands and leave the centre of the frame, which is why this is a 3 and not a 4. The first, from the series itself, is regeneration as a way of telling respawn: a return that is the same self and visibly not the same, staged each time as an event and not hidden as a setback. Canon already has respawn; what the series offers is sixty years of craft in making it carry feeling. The second is its partner, the same person changed on the same memories, as a picture of the transfer. The third is the street-corner door, a reference for how the Gimbal and the Shimmer can sit inside daily life without fuss. The fourth is the shape of the whole: learning carried inside adventure, in separate stories that one figure and one door hold together, which is close to how FringeIsland means its stories, seasons and episodes to work. Leave the Doctor: a wise outsider who leads and saves is the figure the Whisp must not become. Cornerstone 4 now rules how time works in FringeIsland: only a Whisp travels, and a chronicle's past can be reached but never rewritten (FP-14), so the series' time travel should not be read into canon; its own later idea of fixed points in time that cannot be changed comes nearer, but the series breaks it as often as it keeps it. Caveats: the police box is a registered trade mark and the rest of the series' look and vocabulary is instantly recognisable, so none of it should be echoed.
 
 ## Experience
 

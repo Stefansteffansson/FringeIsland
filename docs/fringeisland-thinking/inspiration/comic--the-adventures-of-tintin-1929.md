@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 2
 one_liner: "A boy reporter's world adventures, built on heavy research and drawn in an uncluttered clear line that whole schools of later cartoonists took up."
 tags: [adventure, clear-line, visions, telepathy, aliens, forgotten-encounter, colonialism]
-touches: [lines, backdrop, older-mythology]
+touches: [lines, backdrop, older-mythology, second-era, upgrader]
 roots: []
 related: [comic--suske-en-wiske-1945, comic--spirou-et-fantasio-1938]
 status: new
 promoted_to: ""
 notes: "French title Les Aventures de Tintin. Rated as a whole series: 24 albums, from Tintin in the Land of the Soviets (serialised from 10 January 1929) to Tintin and the Picaros (1976); Tintin and Alph-Art was left unfinished at Hergé's death and published in 1986. Focus albums, per the queue: Destination Moon (1953) and Explorers on the Moon (1954), Tintin in Tibet (1960), Flight 714 to Sydney (1968). Not in the research reports or the discovery file. Hergé based the scientist Mik Kanrokitoff (Ezdanitoff in French) in Flight 714 on the paranormal writer Jacques Bergier; that is a character model, not a source of the key idea."
 analysed: 2026-12-13
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_Adventures_of_Tintin
   - https://www.tintin.com/en/essentials
@@ -70,14 +70,14 @@ The premise is old adventure fiction, a young hero sent round the globe, and Har
 **Where it fits:**
 
 - **A friend's distress felt from afar.** In Tibet, Tintin senses that Chang is alive and suffering, and trusts it against the doubt of everyone around him. The echo is partial: in FringeIsland another FIM's Shadow manifests along a shared line, met through the Whisp, as form and force only (that they struggle and how heavily), while Tintin's vision also carries content, such as where Chang is and what has happened to him.
-- **A forgotten crossing with one relic left.** In Flight 714 the party loses all memory of the encounter, and only an odd metal rod and a dog who cannot speak keep the truth. That is the shape of a breadcrumb: a clue that points at something no one can tell you, much as the older mythology's researchers recorded what they found but never how it ended.
+- **A forgotten crossing with one relic left.** In Flight 714 the party loses all memory of the encounter, and only an odd metal rod and a dog who cannot speak keep the truth. That is the shape of a breadcrumb: a clue that points at something no one can tell you, much as the second era ended when something happened that no one knows, and was made to look like an ordinary closure (rows 2.1, 2.2), or as the cold metal sphere and the broken battery casing are all that is left in a closed archive (row 5.3).
 
 There is no third strand: the Moon albums are realist space adventure with nothing that maps onto the worlds, and the rest of the series is plain adventure.
 
 **Where it clashes:**
 
 - **A real map, and a colonial gaze.** Tintin travels real countries and, in the early albums, draws their people as caricatures. FringeIsland's fiction never names a real country or war, and harm is told accurately and never stigmatising.
-- **The voice from outside.** In Flight 714 the guiding voice in Tintin's head comes from an alien transmitter, and the scientist decides for the humans that they will forget. The Whisp is the person's own inner dialogue, never an outside being, and in FringeIsland the human decides.
+- **The voice from outside.** In Flight 714 the guiding voice in Tintin's head comes from an alien transmitter, and the scientist decides for the humans that they will forget. The Whisp is the FIM's own possible future self, never an outside being, and it never chooses for her (FP-9's open rule); in FringeIsland the human decides.
 
 **My suggestion:** Take two small moments, not the series. Tintin in Tibet gives a model of a friend's pain felt at a distance and acted on, which could inform how a line carries form and force between two FIMs; Flight 714's lost memory and leftover rod is a neat model for a breadcrumb. Both are famous scenes in a famous series, so borrow the shape, not the scene. Hergé's early albums, Tintin in the Congo above all, carry well-documented racist and colonial depictions of Africans and other non-Europeans, which Hergé himself later called a fault of his youth; nothing should be drawn from them, and any echo of the series should keep clear of its exotic-travel frame. Tibet is a real and living Buddhist tradition, and its monks' visions should not be borrowed as a device.
 

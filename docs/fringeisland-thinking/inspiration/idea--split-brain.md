@@ -9,14 +9,14 @@ uniqueness: 5
 relevance: 2
 one_liner: "When the link between the brain's halves is cut, tests can show one half acting on what the other cannot report, and the speaking half invents a reason."
 tags: [inner-voice, consciousness, divided-self, confabulation, contested-science, real-patients]
-touches: [whisp, mara, transfer]
+touches: [whisp, mara, transfer, ways-of-choosing]
 roots: []
 related: [idea--bicameral-mind, idea--dissociation-pierre-janet, tv--severance-2022, idea--ghost-in-the-machine, idea--triune-brain]
 status: new
 promoted_to: ""
 notes: "Year is the first published human study (Gazzaniga, Bogen and Sperry, 1962). Root of idea--bicameral-mind. The hook's 'each half acts as its own mind' is the classic reading; research since 2017 has questioned it."
 analysed: 2026-12-02
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Split-brain
   - https://www.nobelprize.org/prizes/medicine/1981/press-release/
@@ -60,7 +60,7 @@ The operation was not new: it was first reported around 1940, and the Nobel comm
 
 **Where it fits:**
 
-- **A reason made up and believed.** The interpreter explains an act whose real cause it cannot see, and believes its own story. That is close to Mara, the person's own voice, obeyed without noticing, and to the transfer, in which what has had a person unseen becomes something they can see, hold and test.
+- **A reason made up and believed.** The interpreter explains an act whose real cause it cannot see, and believes its own story. That is close to Mara, the person's own voice, obeyed without noticing, and to the second way of choosing in row 1.2, choosing without knowing why; and to the transfer, in which what has had a person unseen becomes something they can see, hold and test.
 - **Two voices, one person.** Outside the laboratory the patients act as one person and say they feel unchanged; Bogen spoke of their "social ordinariness". That matches the canon's care that Mara is not a separate being and that the Whisp is the human, not a companion.
 - **Whole again.** The newer studies find more unity than the classic story allowed. The canon also ends in one person: both voices are internalised and the FIM is whole.
 

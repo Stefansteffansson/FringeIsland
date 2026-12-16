@@ -9,14 +9,14 @@ uniqueness: 2
 relevance: 2
 one_liner: "Bored teenagers are swept by fireworks into an overgrown, empty Tokyo where a playing card sets every deadly game, its number fixing both the difficulty and the days of life it buys."
 tags: [death-games, empty-city, in-between-world, thresholds, near-death]
-touches: [near-side, ordinary-world, cord, older-mythology]
+touches: [near-side, ordinary-world, cord, older-mythology, sleepers]
 roots: []
 related: [tv--alice-in-borderland-2020, tv--lost-2004, tv--the-society-2019]
 status: new
 promoted_to: ""
 notes: "Japanese title: Imawa no Kuni no Arisu. 18 volumes. English edition by Viz Media in nine two-in-one volumes (2022-2024). Spin-off Alice on Border Road (2015-2018, art by Takayoshi Kuroda) and sequel Alice in Borderland Retry (2020-2021). Source of the Netflix series."
 analysed: 2026-12-13
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Alice_in_Borderland
   - https://en.wikipedia.org/wiki/Gantz
@@ -64,7 +64,7 @@ The death game was well established before the first chapter appeared in 2010: D
 **Where it fits:**
 
 - **An overgrown double of the city.** The Borderland keeps Tokyo's streets in place, empties them and lets plants take them back, so the players walk a world laid over the one they knew. That echoes the near sides of Nalome and Marath, laid over the Ordinary World's coordinates; a near side of Marath could borrow the look of known streets gone silent and green.
-- **The body elsewhere.** In the ending the players have been living through weeks of games while their bodies lie in the real city, and going back costs only a minute. In FringeIsland the body always stays in the Ordinary World while the Whisp travels on the cord; the image of a still body and a self acting far away is the shared part, though in the manga the body is dying and in canon it stays safe.
+- **The body elsewhere.** In the ending the players have been living through weeks of games while their bodies lie in the real city, and going back costs only a minute. In FringeIsland the body always stays in the Ordinary World while the Whisp travels on the cord; the image of a still body and a self acting far away is the shared part, though in the manga the body is dying and in canon it stays safe. The blueprint gives the image a second home in the sleepers (rows 2.1 to 2.4): travellers of the second era whose bodies lie in dreaming sleep in hospitals while they are stuck in Marath. It never applies to a FIM (FP-7).
 
 **Where it clashes:**
 
@@ -72,7 +72,7 @@ The death game was well established before the first chapter appeared in 2010: D
 - **A drugged final test.** The last game is fought through a drugged tea that brings on hallucinations, which Mira uses to make Arisu doubt that his world is real. Today a FIM enters by choosing and seeding, through the Gimbal and the ball; altered states belong to the older mythology only, and nothing ever asks a FIM to induce one.
 - **Brought in, not choosing.** The players arrive without consent, swept in by a disaster. In FringeIsland becoming a FIM is a consent, and the FIM can always reel in.
 
-**My suggestion:** Take only the image of an emptied, overgrown city laid over the real one, as a mood reference for how a near side of Marath might look when a FIM first sees it through the Gimbal; the manga's art of plants taking back known streets suits that better than the Netflix series' cleaner empty Tokyo. Leave the death games, the visa clock and the drugged final game behind; they run on coercion and lethal stakes that FringeIsland rules out. The card-suit code is too recognisable to borrow as it is. The story rests on a mass-casualty disaster and a threshold between life and death; any echo in FringeIsland's fiction would need great care for people who have lived through a near-death experience or lost someone, and FringeIsland's fiction would not name a real city or country.
+**My suggestion:** Take only the image of an emptied, overgrown city laid over the real one, as a mood reference for how a near side of Marath might look when a FIM first sees it through the Gimbal; the manga's art of plants taking back known streets suits that better than the Netflix series' cleaner empty Tokyo. The ending's still body in a real city, while the person lives through trials elsewhere, is a small picture authors of a mythology arc about the sleepers (rows 2.1 to 2.4) could keep in mind, without the games. Leave the death games, the visa clock and the drugged final game behind; they run on coercion and lethal stakes that FringeIsland rules out. The card-suit code is too recognisable to borrow as it is. The story rests on a mass-casualty disaster and a threshold between life and death; any echo in FringeIsland's fiction would need great care for people who have lived through a near-death experience or lost someone, and FringeIsland's fiction would not name a real city or country.
 
 ## Experience
 

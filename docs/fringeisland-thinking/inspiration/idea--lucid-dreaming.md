@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 4
 one_liner: "A sleeper can know, inside a dream, that it is a dream, and from there can send signals out to the waking world and even answer questions put from it."
 tags: [dreams, dream-or-waking, altered-states, thresholds, signals, consciousness, sleep]
-touches: [older-mythology, shimmer, near-side, cord, gimbal, whisp]
+touches: [older-mythology, shimmer, near-side, cord, gimbal, whisp, second-era, sleepers, contact-across-time]
 roots: []
 related: [film--inception-2010, myth--king-lavanas-dream-indian, legend--the-old-hag-newfoundland, myth--the-mare-nordic, comic--the-sandman-1989]
 status: new
 promoted_to: ""
 notes: "The root of film--inception-2010 (I0130). Already studied: research--worlds--parallel-worlds.md holds an addendum of 2026-10-21 on Keith Hearne (the 1975 eye signal, the Dream Machine cue device, LaBerge's 1981 paper, the 2021 two-way dialogue) and a row tying the dream bardo and dream yoga to the first opening; the discovery file carries it as Part 2, Candidate U (three deep-bible candidates for the older mythology). This entry adds the longer history and the naming, how common the experience is, the finding that awareness and control come apart, and the published cautions about deliberate induction. The year is that of van Eeden's paper, which named the state; the experience itself is far older. The Tibetan Buddhist and Hindu practices named are living traditions. Hearne, Worsley, LaBerge and the 2021 dreamers are real people; the entry uses only their published work."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Lucid_dream
   - http://www.lucidity.com/vanEeden.html
@@ -59,18 +59,18 @@ As an experience, lucid dreaming is widespread rather than rare: a 2016 meta-ana
 
 **Where it fits:**
 
-- **The older mythology's way in.** In the bible, the classified project of centuries ago reached the worlds by harnessing lucid dreaming and out-of-body experience, and the travellers' own dreams laid over earthly coordinates became the Shimmer and the near sides. Lucid dreaming is already written into canon here; this entry supplies its real history beneath it.
-- **A signal across the boundary.** The 1975 eye signal and the 2021 answers are someone in another state sending word back while the body lies still. That is close to the Whisp walking in the Fringe on the cord while the body stays safe in the Ordinary World.
+- **The first opening.** In the older mythology, long ago a scientist who studied dreams worked with lucid dreaming and sleep paralysis and glimpsed the door to Marath; an early gimbal held a person at the threshold (§5.10; row 5.1, the first era). The second era's project of the 1900s found that hidden work and built on out-of-body experience (rows 2.1 and 2.3). Lucid dreaming is written into canon as the first era's way in; this entry supplies its real history beneath it.
+- **A signal across the boundary.** The 1975 eye signal and the 2021 answers are someone in another state sending word back while the body lies still. That is close to the sleepers, whose eyes move under the lids and who now and then speak or act out what happens to them in Marath, a sign those at the bedside could learn to read (row 2.4), and to the taken reaching out only by signs (Cornerstone 4, row 4.5).
 - **Aware, but free to watch.** LaBerge found lucid dreamers who could steer the dream and chose only to observe. That suits the principle that the human decides: awareness opens choices and does not dictate them.
 - **A device that helps one notice.** Hearne's later cue device, studied in the research report, is an instrument that helps a sleeper realise where they are, an ancestor in spirit of the Gimbal as an old device made workable by technology.
 
 **Where it clashes:**
 
-- **Entry today is not an altered state.** Canon says a FIM enters by choosing and seeding, through the Gimbal and the ball; altered states belong to the older mythology only, and nothing ever asks a FIM to induce one. Lucid dreaming can be lore, never a mechanic.
+- **Entry today is not an altered state.** Canon says a FIM enters by choosing and seeding, through the Gimbal and the orb; altered states belong to the older mythology only, and nothing ever asks a FIM to induce one. Lucid dreaming can be lore, never a mechanic, and sleep paralysis is told only as what the second era looked for, in the past ("How Cornerstone 2 is told").
 - **The cautions are real.** Soffer-Dudek warns that frequent induction may harm sleep and the sense of what is real. FringeIsland holds that the human is never the thing at risk, so no technique belongs among anything the Whisp offers.
 - **Living traditions.** Dream yoga and yoga nidra are practices of living religious traditions. FringeIsland's principle of "informed by, never equal to" asks that the universe speak its own language rather than borrow theirs.
 
-**My suggestion:** Take the history and the proof as the factual ground under the older mythology, from the original sources rather than from Inception: van Eeden's paper for the first modern account and its name, Hearne's eye signal and LaBerge's paper for the moment the state was shown to be real, and the 2021 dialogue as the nearest real-world picture of a voice answering across the boundary. The research report already holds Hearne, LaBerge and the 2021 study, and the discovery file's Candidate U already proposes the signal and the cue device as deep-bible breadcrumbs; what this entry adds is the long history, the finding that awareness and control come apart, and the published cautions, which support canon's rule that entry today is not an altered state. Which fragments of the older mythology say how the project used lucid dreaming is open (Open S-13, the older mythology's open parts). Caveats: the science is real but its benefits are contested, so nothing in FringeIsland should teach or encourage induction; Hearne, Worsley and LaBerge are real people and stay out of the fiction as characters; dream yoga and yoga nidra are living sacred practices and should not be borrowed by name; and the older mythology must always be framed as fiction, never as a real-world event.
+**My suggestion:** Take the history and the proof as the factual ground under the older mythology, from the original sources rather than from Inception: van Eeden's paper for the first modern account and its name, Hearne's eye signal and LaBerge's paper for the moment the state was shown to be real, and the 2021 dialogue as the nearest real-world picture of a voice answering across the boundary. The research report already holds Hearne, LaBerge and the 2021 study, and the discovery file's Candidate U already proposes the signal and the cue device as deep-bible breadcrumbs; what this entry adds is the long history, the finding that awareness and control come apart, and the published cautions, which support canon's rule that entry today is not an altered state. The blueprint now places lucid dreaming in the first era and out-of-body travel in the second (row 5.1), so the history fits the first opening, and the eye signal is a good real-world ground for how a sleeper's signs might be read at a bedside (row 2.4); the first era's device in technical detail stays open (Open S-13). Caveats: the science is real but its benefits are contested, so nothing in FringeIsland should teach or encourage induction; Hearne, Worsley and LaBerge are real people and stay out of the fiction as characters; dream yoga and yoga nidra are living sacred practices and should not be borrowed by name; and the older mythology must always be framed as fiction, never as a real-world event.
 
 ## Experience
 

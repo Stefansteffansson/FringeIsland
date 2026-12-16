@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 3
 one_liner: "A chart of sticks and shells that teaches how islands bend the ocean swells, so that a navigator who has learned it by heart can feel an unseen island through the hull."
 tags: [maps, navigation, wayfinding, embodied-knowledge, memory, living-tradition, unmapped]
-touches: [far-side, beyond, ball, nalome, marath]
+touches: [far-side, beyond, ball, nalome, marath, hard-link]
 roots: []
 related: []
 status: new
 promoted_to: ""
 notes: "A traditional practice with no single year; first reported in writing in 1862 and described in detail in 1898. Queue hook corrected: only the mattang type is abstract; the rebbelib and meddo types do show where islands are, with shells. 'Memorised, not carried' is confirmed. Year: a missionary's notice of 1862 is the first written record by outsiders, not the age of the practice (set 2026-12-08)."
 analysed: 2026-12-02
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Marshall_Islands_stick_chart
   - https://blogs.loc.gov/maps/2021/11/the-unique-seafaring-charts-of-the-marshall-islands/
@@ -62,7 +62,7 @@ Reading swells is not the Marshallese alone: Wikipedia's article says Polynesian
 
 - **A map of forces, not of places.** The mattang shows no real island, only how land changes the sea around it. The far side has no earthly coordinates, so an ordinary map cannot serve there; a chart of influences is one way such a place could be drawn.
 - **Knowing the cause by its effect.** The navigator never sees the island; they feel what it does to the swells. In the canon every wound in Nalome has a cause in Marath, which is the same kind of reading, from a disturbance back to its source.
-- **Readable only by its maker.** Each chart could be fully read only by the person who made it. That echoes the ball, which opens only to its own FIM and works only in its true owner's hands.
+- **Readable only by its maker.** Each chart could be fully read only by the person who made it. That echoes the orb, born of the FIM's own drip, which works only in its owner's hands through the hard link, which ties each orb to its owner (FP-13); in anyone else's hands the Gimbal shows only noise.
 - **Learned, then left behind.** The chart is a tool for learning and stays ashore; the knowing travels in the person. That suits "lived experience, not instruction", and a platform built to graduate, not to retain.
 
 **Where it clashes:**

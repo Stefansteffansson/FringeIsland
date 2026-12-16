@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "A zombie survival story planned as a film that never ends, carried month by month for sixteen years through what its survivors turn into, and then ended without warning with a leap to a world rebuilt."
 tags: [zombies, post-apocalypse, survivors, community, long-running, serial-story, enemy-within]
-touches: [mara, shadow, marath, respawn, community, stories-seasons-episodes]
+touches: [mara, shadow, marath, respawn, community, stories-seasons-episodes, taken]
 roots: [film--night-of-the-living-dead-1968]
 related: [tv--the-walking-dead-2010, film--night-of-the-living-dead-1968, film--28-days-later-2002, comic--daybreak-2006, comic--sweet-tooth-2009]
 status: new
 promoted_to: ""
 notes: "193 issues, October 2003 to July 2019, mostly in black and white; a full-colour reprint began in 2020. The source of I0208 (the AMC series, 2010-2022), which follows it loosely; facts agree with that entry, except that the comic makes Rick a Kentucky deputy. Not in the research reports or the discovery file."
 analysed: 2026-12-08
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_Walking_Dead_(comic_book)
   - https://www.hollywoodreporter.com/live-feed/walking-dead-comic-book-ending-one-year-1301742
@@ -63,7 +63,7 @@ The premise was not new, and its makers say so: Kirkman's first pitch with Moore
 
 **Where it fits:**
 
-- **The danger is us.** Rick's line in issue 24 turns the name from the monsters to the survivors: the thing to fear is in the group itself. That has the shape of Mara, the person's own voice and not an invader, and of a shared Shadow, a community's own Mara made visible; in canon a shared Shadow is met in Marath through the Whisp by those who share it, and who may face it is open (Open B-15).
+- **The danger is us.** Rick's line in issue 24 turns the name from the monsters to the survivors: the thing to fear is in the group itself. That has the shape of Mara, the person's own voice and not an invader (FP-3), and of a shared Shadow, a community's own Mara made visible; in canon a shared Shadow is met in Marath through the Whisp by those who share it, and who may face it is open (Open B-15).
 - **A long serial with a cast that changes.** Sixteen years of issues in which the community, not one fixed hero, carries the story is one model for how FringeIsland's stories, seasons and episodes might follow a community over time.
 - **An ending in a world rebuilt.** The last issue leaves the threat behind and shows people living in a world being put back together, years later. That echoes a design principle from the research (the Foundational Mission in the thinkers report), not yet stated in the bible: the saga ends in rest and arrival, not triumph.
 
@@ -71,7 +71,7 @@ The premise was not new, and its makers say so: Kirkman's first pitch with Moore
 
 - **Fear for one's own life.** The comic runs on the dread of being bitten and of losing anyone at any moment. FringeIsland never aims at a FIM's fear for themselves, and the human is never the thing at risk.
 - **The dead stay dead.** Many characters are killed for good, with no second try. In FringeIsland the Whisp can be hurt and die, but it respawns and tries again: the loop is the medium, and its death is never final.
-- **A hostile world, all the way down.** The dead are only a horde to survive, with nothing behind them. Marath is evil at first sight but not at last sight, and a horde of former people would also decide what Marath's other creatures are, which the bible leaves open (Open W-04).
+- **A hostile world, all the way down.** The dead are only a horde to survive, with nothing behind them. Marath is evil at first sight but not at last sight, and never final (the open rule of FP-1 and FP-2). The former people who do live in Marath are the taken, who are not part of its hostility and are helped home, not fought (rows 2.5 to 2.7); a horde of former people as the enemy would turn that round, and Marath's other creatures stay open (Open W-04).
 
 **My suggestion:** Drop the frame, a zombie survival story, and keep only the turn in Rick's line, matched to canon as it stands: the Shadow a FIM meets in Marath is their own Mara made visible, or a pair's or a community's shared Mara, never an invader from outside. That is already surface canon, so it is not a new backdrop truth; the comic only offers a way to dramatise it. It says nothing about Marath's other creatures, which stay open (Open W-04). The serial shape and the ending years later in a rebuilt world belong to the stories layer, as a model for how a long season might close in arrival rather than victory. The walkers, the gore, the killings and the communities at war belong only to the work. The walking dead as a figure come from Romero's films, named in `roots`; the AMC series is in the library as I0208 and follows the comic loosely, so this entry adds the comic's own sixteen-year serial form and its ending, which the series did not keep. Caveats: the comic is relentlessly violent, and its look and its walkers are too recognisable to borrow directly.
 

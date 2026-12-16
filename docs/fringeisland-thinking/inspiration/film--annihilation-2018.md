@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 3
 one_liner: "A shimmering zone spreading over a real coastline refracts everything inside it like light through a prism, plants, animals and the explorers' own DNA alike, until the last thing it makes is a wordless copy of the woman who reached its heart."
 tags: [zones, mutation, doubles, self-destruction, expedition, cosmic-horror]
-touches: [shimmer, near-side, nalome, marath, mara, shadow, whisp, transfer, cord, older-mythology]
+touches: [shimmer, near-side, nalome, marath, mara, shadow, whisp, transfer, cord, older-mythology, second-era, sleepers, counterforce, fixed-points]
 roots: [novel--annihilation-2014]
 related: [film--stalker-1979, novel--roadside-picnic-1972, idea--the-double, novel--annihilation-2014]
 status: new
 promoted_to: ""
 notes: "Released in the United States on 23 February 2018; streamed by Netflix in other countries from 12 March 2018. Loosely adapts Jeff VanderMeer's novel Annihilation (2014). Rated on its own reviews. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Annihilation_(film)
   - https://www.inverse.com/culture/annihilation-five-year-anniversary
@@ -57,16 +57,16 @@ The frame has clear forerunners, and Wikipedia gathers the critics who named the
 
 - **An altered place laid over a real one.** The film's zone is the same coast, the same lighthouse and the same village, but changed. That echoes the near side, laid over the Ordinary World's coordinates, so that one street corner is one place in the Ordinary World and two places behind the Shimmer, one in Nalome's near side and one in Marath's.
 - **A copy of oneself met at the heart.** The faceless figure that mirrors Lena forms from her own blood, and the film, by Empire's reading as Wikipedia quotes it, is about grief, depression and the human urge to self-destruct. That sits near the Shadow: one person's Mara made visible in Marath. In FringeIsland, though, the Shadow is always met through the Whisp, never destroyed, and its authority empties in the transfer.
-- **Travellers who come back wrong.** Teams go in with no lifeline, and the one man who returns is not himself. It is a vivid picture of what the older mythology's travellers risked, who had no Whisp and no cord, and of why the cord in FringeIsland is never severed.
+- **Travellers who come back wrong.** Teams go in with no lifeline, and the one man who returns is not himself. It is a vivid picture of the second era (rows 2.1 to 2.3): a project that sent travellers out with no Whisp, no seed and no cord, pushed them through the portals they feared, and lost some of them, the sleepers, while a few came back from Marath's near side with glimpses. In FringeIsland's version the travellers went out of body, not in the flesh, and a FIM today can never get stuck (FP-7).
 
 **Where it clashes:**
 
 - **The body is the thing changed.** The explorers' own flesh is rewritten and several die. In FringeIsland the body always stays safe in the Ordinary World and the human is never the thing at risk.
-- **A force from outside.** The Shimmer is alien and indifferent, the cosmic horror of a universe that does not care. Marath is Mara made into a place: the person's own voice, not an outside power, and evil at first sight but not at last sight.
+- **A force from outside.** The Shimmer is alien and indifferent, the cosmic horror of a universe that does not care. Marath is Mara made into a place: the person's own voice, not an outside power (FP-3), and evil at first sight but not at last sight. What in Marath wants out into our time is never shown whole or explained outside a mythology arc (FP-8), so an alien zone spreading over our world would tell it too plainly.
 - **The same word, a different thing.** The link with the bible's Shimmer is the word and the image of a glimmering boundary, little more. The bible's glossary defines the Shimmer as the one membrane between the Ordinary World and both worlds, an edge and not a band, opened by the Gimbal; the film's Shimmer is a band, a growing region of alien origin that changes whatever is inside it and opens onto no world behind it.
 - **The end is destruction.** Lena wins by burning her double and the zone collapses. FringeIsland gardens, never guards: nothing is permanently destroyed, and Mara is internalised, not killed.
 
-**My suggestion:** Take two images from the film, not its frame: the same landscape seen again but transformed, and the double that forms from one's own substance and must be faced at the centre. Both can be reworked into FringeIsland's own terms, the near side behind the Shimmer and the Shadow met through the Whisp, without the alien cause, the bodily mutation or the killing. Keep the bible's word "Shimmer" as it is, but know that many people now picture Garland's iridescent zone when they hear it, so FringeIsland's membrane should look and behave unlike it, an edge and not a spreading region. Caveats: the film and the novel are in copyright and their images are recognisable; the film has graphic body horror that should not be borrowed; its themes of depression and self-destruction call for care; and FringeIsland's own fiction never names a real agency, country or war.
+**My suggestion:** Take two images from the film, not its frame: the same landscape seen again but transformed, and the double that forms from one's own substance and must be faced at the centre. Both can be reworked into FringeIsland's own terms, the near side behind the Shimmer and the Shadow met through the Whisp, without the alien cause, the bodily mutation or the killing. The lost expeditions, and the one man who returns changed, could also give texture to the second era as a mythology arc, told out of body and with every rule of "How Cornerstone 2 is told". Keep the bible's word "Shimmer" as it is, but know that many people now picture Garland's iridescent zone when they hear it, so FringeIsland's membrane should look and behave unlike it, an edge and not a spreading region. Caveats: the film and the novel are in copyright and their images are recognisable; the film has graphic body horror that should not be borrowed; its themes of depression and self-destruction call for care; and FringeIsland's own fiction never names a real agency, country or war.
 
 ## Experience
 

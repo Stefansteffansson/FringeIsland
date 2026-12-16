@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "Original title: Der Himmel über Berlin."
 analysed: 2026-12-02
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Wings_of_Desire
   - https://www.rogerebert.com/reviews/great-movie-wings-of-desire-1988

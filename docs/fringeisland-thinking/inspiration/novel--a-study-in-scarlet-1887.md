@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "A private consulting detective reads a murder from the smallest physical traces, and the book then turns back decades and across an ocean to tell, in another voice, the wrong that made the murderer."
 tags: [detective, breadcrumbs, observation, revenge, hidden-knowledge, nested-stories]
-touches: [backdrop, finder, older-mythology]
+touches: [backdrop, upgrader, older-mythology, second-era]
 roots: [story--the-murders-in-the-rue-morgue-1841]
 related: [film--sherlock-holmes-2009, story--the-murders-in-the-rue-morgue-1841]
 status: new
 promoted_to: ""
 notes: "The root of I0148 Sherlock Holmes (2009); agrees with that entry (Holmes and Watson first appear here, 1887). First printed in Beeton's Christmas Annual for 1887; first book edition July 1888 (Ward, Lock). Rated as a novel on its own reception, not on Holmes's later fame. Root named: Edgar Allan Poe's 'The Murders in the Rue Morgue' (1841), whose detective Dupin Wikipedia calls the prototype for Holmes; Doyle praised Poe's detective tales as the root of the whole form, and the novel itself has Watson compare Holmes to Dupin. Not in the library. Joseph Bell, Doyle's Edinburgh teacher, is a model for Holmes's habits of observation (a source of parts, not a root); Henry Littlejohn and Henry Cauvain's Maximilien Heller (1871) are also proposed, the latter never acknowledged by Doyle. Goodreads refused an automated fetch (empty page) and is not used. Project MUSE asked for verification and was not used. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/A_Study_in_Scarlet
   - https://en.wikipedia.org/wiki/Sherlock_Holmes
@@ -62,7 +62,7 @@ The reasoning detective was not new: Wikipedia calls Poe's Dupin, from "The Murd
 **Where it fits:**
 
 - **Reading small traces.** Holmes builds the whole truth from small physical clues that the police overlook. That echoes the deep backdrop, which is discovered breadcrumb by breadcrumb and never told.
-- **A hidden story inside the visible one.** Behind the London crime lies an older story in another place and time, which explains everything once it is told. That faintly echoes the older mythology, an old project whose story lies behind the present one and surfaces only in pieces.
+- **A hidden story inside the visible one.** Behind the London crime lies an older story in another place and time, which explains everything once it is told. That faintly echoes the older mythology, the second era's project of the 1900s whose story lies behind the present one and surfaces only in pieces (row 2.1), and the back story, the mythology told as story and held by the canon keepers, whose passages pay off the clues (§5.9).
 
 **Where it clashes:**
 

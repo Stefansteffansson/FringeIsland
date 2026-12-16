@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 3
 one_liner: "A comedy-drama of damaged superheroes takes the comic's inner city of personalities and makes it a place a friend can walk into, where a child self slowly gains confidence against the parts built to protect her, and a fear can pass itself off as a healed self."
 tags: [many-selves, inner-material-made-visible, found-family, mental-distress, outsiders, adaptation, genre-mix]
-touches: [mara, shadow, lines, transfer]
+touches: [mara, shadow, lines, transfer, taken]
 roots: [comic--doom-patrol-1989]
 related: [comic--doom-patrol-1989]
 status: new
 promoted_to: ""
 notes: "Four seasons, 46 episodes: season 1 on DC Universe (from 15 February 2019), season 2 on DC Universe and HBO Max (2020), seasons 3 and 4 on HBO Max (2021; 8 December 2022 to 9 November 2023). Adapts the team created in 1963 and, above all, Grant Morrison's run (comic--doom-patrol-1989, drafted in the same batch), from which it takes Crazy Jane, the Underground, Danny the Street and Mr. Nobody. Only what is new against the comic is analysed here. Not in the research reports or the discovery file."
 analysed: 2026-12-13
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Doom_Patrol_(TV_series)
   - https://collider.com/doom-patrol-characters-setting-guide-jane-underground/
@@ -63,7 +63,7 @@ Much of the series is borrowed: Crazy Jane, her Underground, Danny the Street an
 
 **Where it fits:**
 
-- **A friend walks into the inner world.** Cliff goes into Jane's mind, but it is Jane, not Cliff, who brings down the image of her father; his part is to be there. That is a picture of what standing with a friend against their Shadow might look like, which the bible leaves open (Open B-14).
+- **A friend walks into the inner world.** Cliff goes into Jane's mind, but it is Jane, not Cliff, who brings down the image of her father; his part is to be there. That is a picture of what standing with a friend against their Shadow might look like, which the bible leaves open (Open B-14), and of how a FIM helps one of the taken: she overcomes her own Mara by choosing herself, and the FIM is there (rows 2.6 and 2.7); no one else's word defeats it (FP-4).
 - **Protectors who resist the child's growth.** The parts that exist to keep the girl safe are the ones most alarmed when she starts to grow. That echoes the transfer's substrate, Kegan's Immunity to Change, where a hidden protective commitment works against the change a person wants, and Mara, full of what experience wrote in as limits.
 - **A fear dressed as healing.** The most frightening figure in Kay's mind wins the others over by looking like recovery itself. That is an image of Mara, a negative voice obeyed without noticing because it does not look like one.
 

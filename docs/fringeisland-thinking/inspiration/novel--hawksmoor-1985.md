@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 3
 one_liner: "Two men named Nicholas, two centuries apart, are bound together through the real London churches one of them built, so that a city's own landmarks carry a buried past into a present-day murder case."
 tags: [detective, layered-time, place-memory, doubles, parallel-stories, history-repeats, sacred-places, ritual]
-touches: [near-side, marath, mara, shadow, portals, backdrop]
+touches: [near-side, marath, mara, shadow, portals, backdrop, chronicles, contact-across-time]
 roots: [idea--hawksmoor-churches-occult-pattern]
 related: [comic--bodies-2014, idea--hawksmoor-churches-occult-pattern]
 status: new
 promoted_to: ""
 notes: ""
 analysed: 2026-12-08
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Hawksmoor_(novel)
   - https://www.lrb.co.uk/the-paper/v07/n17/pat-rogers/street-wise
@@ -58,17 +58,17 @@ The occult reading of the churches is not Ackroyd's own: in his acknowledgements
 
 **Where it fits:**
 
-- **Real landmarks with a second reading.** The novel's churches are real buildings on real streets that hide another meaning under the one everyone sees. That echoes the near side, laid over the Ordinary World's coordinates, and the near-side coupling, where the same coordinates are seen two ways; the bible allows a real place as a story's setting.
-- **Times laid over one place.** At the same sites, 1715 and the 1980s repeat each other until they blur. The bible holds that past, present and future may lie overlaid, but what a time portal is, and whether the past is a place, is open (Open W-10).
+- **Real landmarks with a second reading.** The novel's churches are real buildings on real streets that hide another meaning under the one everyone sees. That echoes the near side, laid over the Ordinary World's coordinates, and the near-side coupling, where the same coordinates are seen two ways; the bible allows a real place as a story's setting (§5.6), but no real place of the past is pointed out when a Whisp reaches a chronicle's past (How Cornerstone 4 is told).
+- **Times laid over one place.** At the same sites, 1715 and the 1980s repeat each other until they blur. In the blueprint a chronicle's past, present and futures exist at once, and the past is reached through portals on the near side of today's places (row 4.4), so a site where two times touch is close to canon.
 - **A dark double, as an image.** Dyer reads as the detective's other self, a darkness that works on him without his noticing. As an image only, that echoes Mara, obeyed without noticing, and the Shadow as Mara made visible in Marath; in the novel the double is a separate man, which FringeIsland's Mara never is.
 
 **Where it clashes:**
 
 - **Broken for good.** The detective's failure ends him: the past breaks him, and the story offers no way back. That pulls against §5.3, where narrative consequence is real but existential consequence is reversible, and against respawn: a story never ejects its participant on failure.
-- **A wheel with no way out.** Scholars read the novel as a closed circle: its people and events recur across the centuries, and time makes no progress. That pulls against the backdrop's rule that a future is possible, never fixed; FringeIsland's loop is closed by growing, and the human decides.
+- **A wheel with no way out.** Scholars read the novel as a closed circle: its people and events recur across the centuries, and time makes no progress. That pulls against the backdrop's rule that a future is possible, never fixed (FP-2); FringeIsland's loop is closed by growing, and the human decides. Only the past is fixed: what has happened stays happened (FP-14).
 - **Evil that lasts.** Rogers names the permanence of evil among the book's concerns. That pulls against Marath as the bible defines it: at first sight evil, in truth a manifestation of Mara, so its darkness is never the last word.
 
-**My suggestion:** Take two things. First, the image of real landmarks that carry an older, hidden reading at the same coordinates, as a model for how a near side, or a site in Marath, might hold a past laid over the present; how far that can go depends on Open W-10. Second, the echo device, the same rhymes and phrases heard in two times, as a way to lay breadcrumbs for the backdrop without telling it. Leave the murder plot, the Satanism and the fatalism behind. If the occult geography itself is wanted, take it from its source, Sinclair's Lud Heat, and treat it as fiction: there is no real evidence that the architect was a Satanist. Caveats: Nicholas Hawksmoor was a real person and the churches the novel uses are real churches, so FringeIsland should not tie murder or devil worship to a named real church or architect, and should use invented sites; the novel's sexual and violent content was found repellent by some reviewers; and the London churches with a detective on their trail are too recognisable to borrow as they stand.
+**My suggestion:** Take two things. First, the image of real landmarks that carry an older, hidden reading at the same coordinates, as a model for how a near side, or a site in Marath, might hold a past laid over the present, and for the near-side portals into a chronicle's past (row 4.4), where a Whisp can leave a sign but never change what happened (FP-14). Second, the echo device, the same rhymes and phrases heard in two times, as a way to lay breadcrumbs for the backdrop without telling it. Leave the murder plot, the Satanism and the fatalism behind. If the occult geography itself is wanted, take it from its source, Sinclair's Lud Heat, and treat it as fiction: there is no real evidence that the architect was a Satanist. Caveats: Nicholas Hawksmoor was a real person and the churches the novel uses are real churches, so FringeIsland should not tie murder or devil worship to a named real church or architect, and should use invented sites; the novel's sexual and violent content was found repellent by some reviewers; and the London churches with a detective on their trail are too recognisable to borrow as they stand.
 
 ## Experience
 

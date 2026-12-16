@@ -6,17 +6,17 @@ year: 2015
 creator: "Mark Fergus and Hawk Ostby (developers), from the novels by James S. A. Corey (Daniel Abraham and Ty Franck, who also wrote for the series); Syfy, then Amazon Prime Video"
 origin: "United States"
 uniqueness: 3
-relevance: 2
+relevance: 3
 one_liner: "A settled Solar System run by real physics and class politics is upset by one thing nobody made: a tool left behind by long-gone builders, which rebuilds itself into a gate to a thousand other worlds."
 tags: [left-behind-things, first-contact, the-unknowable, space-politics, hard-science, adaptation]
-touches: [older-mythology, finder, portals, far-side, beyond, dark-future, backdrop]
+touches: [older-mythology, upgrader, portals, far-side, beyond, dark-future, backdrop, counterforce, fixed-points]
 roots: [novel--leviathan-wakes-2011]
 related: [novel--roadside-picnic-1972, novel--solaris-1961, novel--leviathan-wakes-2011]
 status: new
 promoted_to: ""
 notes: "Six seasons, 14 December 2015 to 14 January 2022; Syfy cancelled it after three and Amazon made three more. A close adaptation with the novelists in the writers' room; the source is the book series, whose first novel, Leviathan Wakes (2011), is named as the root. Re-rated on 2026-12-03 under the rule that an adaptation is rated as a work in its own right: uniqueness moved from 2 to 3, on the reception of the series itself. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_Expanse_(TV_series)
   - https://en.wikipedia.org/wiki/The_Expanse_(novel_series)
@@ -59,22 +59,22 @@ A few centuries from now people live across the Solar System, and three powers s
 
 Reviewers do not call the parts new. Big Think's reviewer, who ranks it the best science-fiction series ever made, grants that its elements are "not really that original" and credits the characters, the world-building and the science instead. Television Heaven hears Raymond Chandler in the detective story and sees Blade Runner (1982), Soylent Green (1973) and Alien (1979) in the staging, yet still finds "something truly original" in the whole; Dave Golder of GamesRadar+ called the first season the new Battlestar Galactica, because both carry the politics of their day into space. What reviewers agree is fresh is the physical honesty and the political ground: Space.com sets it against Star Trek and Star Wars for showing the messy side of space travel that those leave out, and Clint Worthington, writing on RogerEbert.com as the series ended, puts its distinction in a "raw, grounded political edge". The reception grew from a cool start, 78% on Rotten Tomatoes and 65 on Metacritic for the first season, to 95% or more for every later one, with three Hugo Awards, and fans' protests helped move it to a new home after its first network dropped it. The story comes from the novels, beginning with Leviathan Wakes (2011), whose two authors also wrote for the series; that novel is named as the root, `novel--leviathan-wakes-2011`. In short, borrowed parts in a combination that reviewers came to call original.
 
-## Relevance to FringeIsland: 2/5
+## Relevance to FringeIsland: 3/5
 
 **Where it fits:**
 
-- **A thing left by builders who are gone.** The protomolecule is old, found by accident, and understood by nobody who uses it. The older mythology has a way that was opened long ago and a finder who reverse-engineered an old gimbal device; the series shows how much dread and wonder such a find can carry.
+- **A thing left by builders who are gone.** The protomolecule is old, found by accident, and understood by nobody who uses it. The third era has the same shape: the upgrader took an old gimbal and the research from the second era's hidden facilities, built on a design from the first era, and did not know what answered when the channel opened; the Gimbal opened Marath as well as Nalome, which was never the intention (row 5.3, §5.10). The series shows how much dread and wonder such a find can carry.
 - **A gate to places with no map.** The Ring leads to a hub outside ordinary space and on to worlds that cannot be reached any other way. Canon's far sides have no earthly coordinates and are reached only through a portal, and what lies in the beyond is not yet known.
-- **Leave something unmapped.** When the series ends, the presence inside the gates is still unknown. That restraint matches the canon principle of the same name.
+- **A presence never shown whole.** When the series ends, the presence inside the gates, the thing that ended the builders, is still unknown. That restraint matches the canon principle "leave something unmapped", and the open rule of FP-8: what in Marath works against a better world is never named, shown whole or explained, except in a mythology arc.
 
 **Where it clashes:**
 
 - **War and politics as the story.** The series runs on fleets, factions and oppression, and one of its powers is the United Nations. FringeIsland's fiction never names a real agency, country or war, and harm is told in story terms.
 - **The human as the thing at risk.** People are experimented on, killed and remade by the alien tool. In FringeIsland the human is never the thing at risk; the world contains threat and the experience does not.
 - **Bodies travel.** Everything depends on real bodies in real ships under real forces. In canon the body always stays in the Ordinary World and the Whisp travels on the cord.
-- **A guide that steers.** The alien mechanism speaks to one man through the image of a dead friend, and uses him for its own purpose. The Whisp is the human, tells the truth, and never steers.
+- **A guide that steers.** The alien mechanism speaks to one man through the image of a dead friend, and uses him for its own purpose. The Whisp is the human, tells the truth, and never steers (the open rule of FP-9).
 
-**My suggestion:** Don't take the frame. Take one strand, and take it from the novels, not the series: an old tool, made by people who are gone, that goes on doing its work when it is found, and that opens a way its finders do not understand. That is close to what canon already says about the old gimbal device and its finder, and the story shows how such a find can stay mysterious while everything around it changes. The image of the dead friend used as a guide is worth keeping only as a warning of what the Whisp must not be. Caveats: the Ring and its hub are well known to science-fiction readers and viewers, so the shape should not be echoed; and the setting's wars and oppression are violent and central, far from FringeIsland's tone.
+**My suggestion:** Don't take the frame. Take two strands, and take them from the novels, not the series. The first is an old tool, made by people who are gone, that goes on doing its work when it is found, and that opens a way its finders do not understand. That is close to what the blueprint says of the upgrader and the old gimbal (rows 5.3 to 5.6), and the story shows how such a find can stay mysterious while everything around it changes. The second is the discipline of a threat behind the gates that is felt for many books and never shown whole, a worked example of how the counterforce in Marath can stay a presence (FP-8) while stories go on around it. The rating rises to 3 for these strands; the frame of wars and ships stays out. The image of the dead friend used as a guide is worth keeping only as a warning of what the Whisp must not be. Caveats: the Ring and its hub are well known to science-fiction readers and viewers, so the shape should not be echoed; and the setting's wars and oppression are violent and central, far from FringeIsland's tone.
 
 ## Experience
 

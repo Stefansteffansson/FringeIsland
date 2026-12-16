@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 4
 one_liner: "Folk tales are retold with a biologist's eye: the uncanny things of the countryside are not spirits or monsters but the oldest and simplest kind of life, with life cycles of its own and no interest in people at all."
 tags: [coexistence, wandering-healer, unseen-life, no-enemy, anthology, folk-tale, unseen-layer]
-touches: [marath, nalome, npcs, shimmer, near-side, stories-seasons-episodes, home]
+touches: [marath, nalome, npcs, shimmer, near-side, stories-seasons-episodes, home, taken]
 roots: []
 related: [tv--mushishi-2005, tv--over-the-garden-wall-2014]
 status: new
 promoted_to: ""
 notes: "Japanese: 蟲師. Root of tv--mushishi-2005, whose `roots` field names it as novel--mushishi-1999 from before the kind 'comic' existed. Fifty chapters in ten volumes: a one-shot in Monthly Afternoon in January 1999, then serialised in Afternoon Season Zōkan (October 1999 to October 2002) and Monthly Afternoon (December 2002 to August 2008). English edition by Del Rey, 2007-2010, translated by William Flanagan. The queue hook is right. No single root: Urushibara's notes, as Jason Thompson reports them, name old folk tales in general and her grandmother's stories. Anime News Network was offline for maintenance when this was written, so Thompson's column was read in the Internet Archive's copy, and the volume reviews on that site were not read."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Mushishi
   - https://web.archive.org/web/20210126014000/https://www.animenewsnetwork.com/house-of-1000-manga/2011-01-06
@@ -62,14 +62,14 @@ The form was not new: the manga critic Jason Thompson places Mushishi beside ear
 
 **Where it fits:**
 
-- **A trouble is a living thing with reasons.** Every case turns on working out how a mushi lives before anything is done about it. Marath is hostile and cold, evil at first sight but not at last sight, every wound in Nalome has a cause in Marath, and the way of working is gardening, not guarding. The manga is the fullest model the library holds for a hostile thing that is not an enemy.
+- **A trouble is a living thing with reasons.** Every case turns on working out how a mushi lives before anything is done about it. Marath is hostile and cold, evil at first sight but not at last sight, every wound in Nalome has a cause in Marath, and the way of working is gardening, not guarding. The manga is the fullest model the library holds for a hostile thing that is not an enemy. Rows 2.6 and 2.7 shape the help for the taken the same way: a FIM and one of the taken do things together, and the understanding of her Mara grows from doing and looking back, one case at a time.
 - **Unseen life laid over the everyday.** The mushi fill ordinary villages and fields, and only a few people can see them. The near sides are laid over the Ordinary World's coordinates and seen through the Shimmer.
 - **Telling the truth is the hard part of the job.** The reviewer Michelle Smith notes that Ginko is not infallible: in one story he keeps something back and the result is terrible, and he sometimes doubts whether he did right. In another, Thompson recounts, a girl is cured and then finds ordinary life hard to bear. The Whisp tells the truth, even when the truth hurts, and the choice stays with the human; these chapters show what that costs on both sides.
 - **Stories that stand alone and end quietly.** Fifty cases, one wanderer, no ladder to climb, and by Thompson's count only about a fifth of them frightening. That is a working pattern for stories told in seasons and episodes, where emotion is allowed and pressure is not.
 
 **Where it clashes:**
 
-- **The cause is another creature.** A mushi comes from outside the person. Mara is the person's own negative inner voice and not a separate being, and the Shadow is the FIM's own Mara made visible. The mushi sit nearer to Marath's other creatures, and what those are is open (Open W-04).
+- **The cause is another creature.** A mushi comes from outside the person. Mara is the person's own inner voice and never an outside being (FP-3), and the Shadow is the FIM's own Mara made visible. The mushi sit nearer to Marath's other creatures, and what those are is open (Open W-04). The mushi are also nature, indifferent to people, while in the blueprint Marath is the dark future, where today's problems broke through because of how people choose (row 1.1, FP-1); its troubles have human causes, so the mushi's indifference fits Marath's look but not its reason.
 - **The expert diagnoses and treats.** The villagers mostly wait for Ginko, and Smith notes that he sometimes does what he thinks best for a person against their wishes. In FringeIsland the human decides, the Whisp never steers, and the saviour is the human, never a visiting specialist.
 - **People are the ones harmed.** The cases are illnesses, losses and deaths that fall on ordinary people, and some are final. In FringeIsland the human is never the thing at risk, and nothing is permanently destroyed.
 - **A healer with no home.** Ginko must keep moving for ever because of what he draws to him. FringeIsland gives every FIM a home on Nalome's far side, and its saga ends in rest and arrival, a principle that comes from the research and is not yet in the bible.

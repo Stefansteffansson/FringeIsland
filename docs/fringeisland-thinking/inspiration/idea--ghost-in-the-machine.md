@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "The entry is Arthur Koestler's 1967 book (lead's ruling, 2026-12-08); the slug idea--ghost-in-the-machine stands for it. The phrase 'the ghost in the machine' is Gilbert Ryle's, coined in The Concept of Mind (1949) to mock Descartes's mind-body dualism; Koestler took it as his title and agreed with Ryle that there is no ghost, but turned against Ryle's behaviourist side. Root of comic--ghost-in-the-shell-1989 (I0248): Wikipedia reports that Shirow drew on the book and named his manga in homage to it. No root in roots: Ryle supplied the title, not the key idea; the layered brain comes from Paul MacLean's triune-brain model (1960s), a source of one part, named in the text (possible root slug for the lead: idea--triune-brain). Koestler first sketched the holon in The Act of Creation (1964). Not named in the research reports or the discovery file."
 analysed: 2026-12-08
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_Ghost_in_the_Machine
   - https://en.wikipedia.org/wiki/Ghost_in_the_machine

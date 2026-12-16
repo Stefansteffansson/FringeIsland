@@ -6,17 +6,17 @@ year: 2023
 creator: "Paul Tomalin (creator and writer), for Netflix; adapted from Si Spencer's graphic novel"
 origin: "United Kingdom"
 uniqueness: 3
-relevance: 3
+relevance: 2
 one_liner: "The same murdered man turns up on the same London street in four different years, and the four detectives who find him uncover a loop made by one unloved man who becomes his own ancestor and builds a dark future, a loop that breaks only when his older self persuades his younger self to choose otherwise."
 tags: [time-crossing, future-reaching-back, causal-loop, detective, dark-future, love, choice]
-touches: [backdrop, dark-future, marath, mara, portals, whisp]
+touches: [backdrop, dark-future, marath, mara, portals, whisp, contact-across-time, chronicles, fixed-points]
 roots: [comic--bodies-2014]
 related: [tv--dark-2017, idea--bootstrap-paradox, idea--grandfather-paradox, film--cloud-atlas-2012, comic--bodies-2014]
 status: new
 promoted_to: ""
 notes: "Eight-episode miniseries, premiered on Netflix on 19 October 2023 (Wikipedia); year 2023 confirmed. Adapts the Vertigo graphic novel Bodies (2014-2015) by Si Spencer, drawn by Dean Ormston, Tula Lotay, Meghan Hetrick and Phil Winslade; the comic's eras are 1890, 1940, 2014 and 2050 (Wikipedia, Bodies (comics)). Spencer died in 2021, before the series was made (Film Stories). Timeline type: a closed causal loop (the villain fathers his own line and so causes his own birth), broken at the end by a choice that erases him and the future he built. Reviewers compare it with Dark (Paste and others) and, for its recurring names and phrases, with Cloud Atlas (Irish Independent, as Wikipedia reports). Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Bodies_(2023_TV_series)
   - https://en.wikipedia.org/wiki/Bodies_(comics)
@@ -56,23 +56,23 @@ A naked dead man is found in Longharvest Lane, a street in the Whitechapel distr
 
 Reviewers measured its loop against the German time-travel series Dark (2017), and the Irish Independent heard echoes of Cloud Atlas (2012) in its recurring names and phrases, as Wikipedia reports. The harshest was Akos Peterbencze, a London entertainment writer, who in Paste blamed a flat, cliché-bound handling for wasting good source material and ranked it below Dark. Most critics were kinder: Wikipedia gives 82% positive of 28 reviews on Rotten Tomatoes and a Metacritic score of 65, and the site's summary gives much of the credit to the actor Stephen Graham, who plays Mannix. A. J. Black of Film Stories called it "refreshing" and liked its old-fashioned nerve, likening it to British genre television such as Torchwood. Empire's reviewer called the concept "tantalisingly original" and praised Graham, yet thought the staging clichéd and the cult villains too familiar, closer to network television than to prestige drama. What reviewers single out as fresh is the frame of one corpse and four eras of policing, each with its own prejudices, which comes from Si Spencer's graphic novel (2014-2015); the series is rated here on its own reception. Borrowed time-loop parts in an original combination, with a mixed-to-warm reception, which is a 3.
 
-## Relevance to FringeIsland: 3/5
+## Relevance to FringeIsland: 2/5
 
 **Where it fits:**
 
-- **A dark future grown from one person's wound.** The two-tier society of 2053 is built by a man trying to fill the lack of love he grew up with. That echoes Marath, Mara made into a place, and the backdrop's dark future as one pole of what could be.
-- **The older self reaches back, and the younger self decides.** The loop is broken not by force but by a message from Mannix's older self, which the teenager hears and acts on by his own choice. That echoes the deep backdrop, where the Whisp is the person's own future self reaching back, and the rule that the choice stays with the human.
-- **A future that is possible, never fixed.** One choice in 2023 undoes the whole of 2053. That matches the backdrop's claim that a future is possible, never fixed, and that the dark future is a stake, not a fate.
-- **One place across many times.** Longharvest Lane is the meeting point of four eras. That loosely echoes portals that cross into another time, though how time is travelled is open (Open W-10).
+- **The older self reaches back, and the younger self decides.** The loop is broken not by force but by a message from Mannix's older self, which the teenager hears and acts on by his own choice. That echoes the deep backdrop, where the Whisp is the person's own possible future self reaching back (FP-9), and the rule that the choice stays with the human.
+- **A dark future grown from one person's wound.** The two-tier society of 2053 is built by a man trying to fill the lack of love he grew up with, choosing without knowing why (row 1.2). That echoes Marath as the future where problems broke through, and a chronicle in which one street holds the past, the present and the futures at once (§5.13, row 4.1).
+
+The frame itself, a loop that rewrites what happened, breaks a fixed point at its core, so there is no third strand.
 
 **Where it clashes:**
 
+- **The past is rewritten.** The series is a closed causal loop in which Mannix becomes his own ancestor, and its ending undoes not only 2053 but the murders already told in 1890 and 1941. In FringeIsland only a Whisp travels in time, a Whisp in the past can leave a sign but never prevent what happened, and whatever a story has told as having happened stays happened (FP-14). The futures are open (FP-2); the past is not.
 - **The answer is to be erased.** Mannix ends the dark future by choosing never to exist. In FringeIsland nothing is permanently destroyed, the worst case is "not yet grown", and the transfer keeps the knowledge while the old voice's authority empties.
-- **The older self pleads for one answer.** The recorded message presses the boy towards a single choice. The Whisp has no preferred answer and never steers.
-- **Lives are the thing at risk.** Murders, a nuclear blast and a cult state carry the plot. In FringeIsland the human is never the thing at risk, and harm is told in story terms.
-- **Real places and real wars.** The series names the Metropolitan Police, the Blitz and real prejudice against Jewish, Muslim and gay people. FringeIsland's fiction names no real agency, country or war.
+- **The older self pleads for one answer.** The recorded message presses the boy towards a single choice. The Whisp has no preferred answer, never steers and never claims authority (the open rule of FP-9).
+- **Lives at risk, in real places and real wars.** Murders, a nuclear blast and a cult state carry the plot, and the series names the Metropolitan Police, the Blitz and real prejudice against Jewish, Muslim and gay people. In FringeIsland the human is never the thing at risk, harm is told in story terms, and the fiction names no real agency, country or war.
 
-**My suggestion:** Drop the frame, a four-era police mystery around a cult leader and a bomb, and keep two strands. The first is the dark future as one person's unhealed wound made into a world: a society that promises love because its maker never had it, which is close to how Marath is Mara made into a place, and a good example of a dark future that is "evil at first sight but not at last sight". The second is the shape of the ending: an older self reaching back to a younger self, who then chooses differently by himself. Change two things for FringeIsland. The future self should not plead for one answer, since the Whisp never steers, and the dark future should be grown out of, not erased with the self that made it, since the transfer keeps what was learned. How time is travelled is open (Open W-10), and the personal reveal is open too (Open S-11), so neither strand settles how a FIM meets their future self. The four eras, the street and the "Know You Are Loved" cult are too recognisably this work's to borrow. Caveats: the series shows real-world racism, antisemitism and homophobia, a far-right rally and the Blitz, and stages a nuclear attack on a real city; any echo needs care, and FringeIsland names no real agency, country or war. The series is not in the research reports or the discovery file.
+**My suggestion:** Drop the frame, a four-era police mystery around a cult leader and a bomb, built on a loop that rewrites the past, which FP-14 rules out. Keep two strands. The first is the dark future as one person's unhealed wound made into a world: a society that promises love because its maker never had it, which is close to how a chronicle's Marath grows out of choosing without knowing why (row 1.2), and which must stay a future that can still turn (the open rule of FP-1 and FP-2). The second is the shape of the ending: an older self reaching back to a younger self, who then chooses differently by himself (FP-9). Change three things for FringeIsland. The future self should not plead for one answer, since the Whisp never steers; the dark future should be grown out of, not erased with the self that made it, since the transfer keeps what was learned; and nothing already told may be undone (FP-14). The personal reveal is open (Open S-11), so neither strand settles how a FIM meets their future self. The four eras, the street and the "Know You Are Loved" cult are too recognisably this work's to borrow. Caveats: the series shows real-world racism, antisemitism and homophobia, a far-right rally and the Blitz, and stages a nuclear attack on a real city; any echo needs care, and FringeIsland names no real agency, country or war. The series is not in the research reports or the discovery file.
 
 ## Experience
 

@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 3
 one_liner: "A family adventure built on an old widower's grief, opened by a near-wordless montage of a whole marriage, in which the hero must empty and lose the house he flew away to keep his promise."
 tags: [grief, home, old-age, flight, promise, letting-go, found-family, adventure]
-touches: [home, ball, transfer, mara]
+touches: [home, ball, transfer, mara, fixed-points]
 roots: [film--the-station-agent-2003]
 related: [film--howls-moving-castle-2004, film--after-life-1998]
 status: new
 promoted_to: ""
 notes: "First shown at the Cannes Film Festival on 13 May 2009, released in the United States on 29 May 2009. Rotten Tomatoes' own page showed 98% from critics and 90% from audiences when read; the critic count (291) and the Metacritic score (88 from 37) are from Wikipedia. Letterboxd's own page showed 4.1 from about 3.45 million ratings. Not in the research reports. Spin-offs: Dug Days (2021, Disney+) and the short Carl's Date (2023)."
 analysed: 2026-12-13
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Up_(2009_film)
   - https://www.rottentomatoes.com/m/up
@@ -71,7 +71,7 @@ The parts have precedents, and critics named them: Time's Richard Corliss saw th
 **Where it clashes:**
 
 - **The guiding word comes from someone else, in one world.** What turns Carl is his dead wife's note, and Paradise Falls is a place on the same earth, reached by air. In FringeIsland the voice that helps is the person's own Whisp, and behind the Shimmer lie two other worlds, Nalome and Marath, laid over daily life.
-- **An outer villain who dies.** Muntz is a separate man, killed by a fall, and the plot treats him as the obstacle. In FringeIsland Mara is the person's own voice, not a separate being, and is met as the Shadow through the Whisp; by FringeIsland's rule nothing is destroyed for good.
+- **An outer villain who dies.** Muntz is a separate man, killed by a fall, and the plot treats him as the obstacle, a character simply villainous, which FP-5 rules out. In FringeIsland Mara is the person's own voice, not a separate being, and is met as the Shadow through the Whisp; by FringeIsland's rule nothing is destroyed for good.
 
 **My suggestion:** Take two images from the film itself, Docter's own work: a home that has become a weight the hero drags behind him, and the moment he empties it on purpose and keeps only a small token of what it held. Both could shape how a story shows the transfer without naming it. Leave the adventure half: the explorer, the dogs and the airship add nothing FringeIsland lacks. Caveats: the balloon-lifted house is one of the best-known images in animation and belongs to Disney and Pixar, so nothing should look like it. The montage includes a miscarriage, a real loss for many viewers, which needs care if anything near it is used. The film names a real country, and FringeIsland's own fiction never names one. Docter based Ellie partly on his late mentor Joe Grant; nothing of the real people should be borrowed.
 

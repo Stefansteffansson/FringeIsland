@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 3
 one_liner: "Four versions of one student's life, each starting from a different choice, are set side by side and told partly in the very same words, so the reader sees what he cannot: the choice changed almost nothing."
 tags: [parallel-lives, loops, regret, ideal-life, self-deception, friendship, choice]
-touches: [respawn, mara, marath, zones, stories-seasons-episodes, lines]
+touches: [respawn, mara, marath, zones, stories-seasons-episodes, lines, ways-of-choosing]
 roots: []
 related: [tv--the-tatami-galaxy-2010, game--planescape-torment-1999, film--the-saragossa-manuscript-1965]
 status: new
 promoted_to: ""
 notes: "Original title: 四畳半神話大系 (Yojōhan Shinwa Taikei, roughly 'Four-and-a-half-mat mythological chronicles'). First published December 2004 by Ohta Publishing; paperback 2008 by Kadokawa; English translation by Emily Balistrieri, HarperVia, December 2022. Root of tv--the-tatami-galaxy-2010. Queue hook corrected: the four lives do not end in the same small room. By Wikipedia's summary each ends at the same bridge, with the same swarm of moths; he lives in the same small room in all of them, and only the last life shuts him into endless copies of it. A sequel, The Tatami Time Machine Blues, followed in 2020. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_Tatami_Galaxy
   - https://www.publishersweekly.com/9780063158443
@@ -61,7 +61,7 @@ The what-if story of one life split by one choice was well known by 2004: the fi
 
 **Where it fits:**
 
-- **The same voice in every life.** In each world the student explains his disappointment the same way, sometimes in the same sentences: the club was wrong, Ozu is to blame. That is a sharp picture of Mara, the person's own negative inner voice, obeyed without noticing. The novel does this more plainly than the series, because the words on the page literally repeat.
+- **The same voice in every life.** In each world the student explains his disappointment the same way, sometimes in the same sentences: the club was wrong, Ozu is to blame. That is a sharp picture of Mara, the person's own negative inner voice, obeyed without noticing, and of row 1.2's second way of choosing: he chooses each time, but does not know why, so his own fear decides. The novel does this more plainly than the series, because the words on the page literally repeat.
 - **The reader finds the pattern.** Nobody in the first three parts tells the student what is going on, and no clock winds back; the reader sees it by comparing. This suits "Stories first, themes invisible" and "Lived experience, not instruction", and it answers a change the entry on the series asked for.
 - **Tries that differ in everything but one thing.** Four runs from four starting points come out alike. This is a model for stories built on respawn, where the Whisp can try again and the loop is the medium.
 - **The friend taken for the enemy.** Ozu is blamed in every life and is the one constant friend in all of them. That echoes Marath, evil at first sight but not at last sight, and the lines between FIMs.
@@ -69,7 +69,7 @@ The what-if story of one life split by one choice was well known by 2004: the fi
 **Where it clashes:**
 
 - **Lives that teach nothing.** The four lives do not build on each other; each starts blank. In the transfer the knowledge is kept, and the Whisp fills as the person grows.
-- **Choice made small.** The book's joke is that his choice hardly mattered and that some things are fated. FringeIsland holds that the human decides and that a future is possible, never fixed.
+- **Choice made small.** The book's joke is that his choice hardly mattered and that some things are fated. FringeIsland holds that the human decides and that a future is possible, never fixed (FP-2). In the blueprint's terms his choices change little because they are made without knowing why; choosing knowingly, with others in mind, is what turns a future (row 1.2).
 - **Wanting as a delusion.** He escapes by giving up the "rose-colored" campus life he wanted. The research principle (from the Foundational Mission, not yet in the bible) is that wanting is an engine, not a disease.
 - **The hero as the fault.** Reviewers describe a narrator who blames everyone but himself, and the comedy is at his expense. FringeIsland never tells a FIM they are lacking, and holds to "Growth, not deficiency".
 

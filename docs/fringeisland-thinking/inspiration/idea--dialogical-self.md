@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 4
 one_liner: "The self is not one voice but a small society of positions, each able to speak, and a person lives well when those positions talk with each other and no one of them rules alone."
 tags: [inner-voice, inner-dialogue, many-selves, wholeness, contested-science]
-touches: [whisp, mara, transfer]
+touches: [whisp, mara, transfer, ways-of-choosing, fixed-points]
 roots: [idea--polyphony-bakhtin]
 related: [idea--bicameral-mind, game--disco-elysium-2019, idea--hearing-voices-movement, idea--positive-disintegration, idea--dissociation-pierre-janet, idea--polyphony-bakhtin, comic--doom-patrol-1989, idea--multiplicity-from-inside-truddi-chase]
 status: new
 promoted_to: ""
 notes: "Year is the first paper (Hermans, Kempen and Van Loon, American Psychologist, 1992). The queue named two authors; the paper has three. The queue hook's 'it sickens when one silences the rest' is stronger than the sources read: they speak of monological relations between positions, not of sickness."
 analysed: 2026-12-02
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Dialogical_self
   - https://en.wikipedia.org/wiki/Hubert_Hermans
@@ -58,9 +58,9 @@ The parts are borrowed and the authors say so. From William James (1890) comes t
 
 **Where it fits:**
 
-- **The self as a dialogue.** The theory's core claim is that a person is a conversation among their own voices. The Whisp is each person's own inner dialogue oriented toward growth and compassion: the human, not a companion. This is the nearest scholarly account found so far of that premise.
-- **A voice that holds the floor.** In a monological relation one position speaks and the others are not answered. That is close to Mara, the person's own negative inner voice, obeyed without noticing.
-- **Voices written in by others.** In the theory a parent or a group lives on inside the self as a position that speaks. Mara is full of what experience wrote in as limits, so the theory offers one account of where such a voice comes from.
+- **The self as a dialogue.** The theory's core claim is that a person is a conversation among their own voices. The Whisp is each person's own inner dialogue oriented toward growth and compassion: the human, not a companion, and in the blueprint the FIM's own possible future self (FP-9). This is the nearest scholarly account found so far of that premise.
+- **A voice that holds the floor.** In a monological relation one position speaks and the others are not answered. That is close to Mara, the person's own inner voice (FP-3), obeyed without noticing: in row 1.2, choosing without knowing why is Mara deciding.
+- **Voices written in by others.** In the theory a parent or a group lives on inside the self as a position that speaks. Mara is full of what experience wrote in as limits, and row 1.3 gives it shared forms too, a rule between two people and a group's rule, so the theory offers one account of where such a voice comes from.
 - **Dialogue, not removal.** The practice does not try to delete a difficult position; it gives it a voice and sets it talking with the rest. That echoes the transfer, in which Mara's authority empties while the knowledge is kept, and the end in which both voices are internalised and the FIM is whole.
 
 **Where it clashes:**

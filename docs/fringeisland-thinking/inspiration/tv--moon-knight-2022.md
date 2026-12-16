@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 3
 one_liner: "Two selves sharing one body meet face to face in an afterlife that looks like a psychiatric ward, where their heart can only balance once they face the memory that split them."
 tags: [divided-self, inner-space, memory, wholeness, mental-illness, sacred-tradition]
-touches: [mara, transfer]
+touches: [mara, transfer, fixed-points]
 roots: [comic--moon-knight-2016]
 related: [idea--dissociation-pierre-janet, tv--legion-2017, comic--moon-knight-2016]
 status: new
 promoted_to: ""
 notes: "Six episodes, 30 March to 4 May 2022. The queue hook is right: Steven Grant, a gift-shop worker in London, finds he shares his body with the mercenary Marc Spector, and a third self appears at the end. Root: the directors Benson and Moorhead said the psychiatric-hospital turn and the embrace of the two selves come from Jeff Lemire and Greg Smallwood's Moon Knight run (2016-2017); comic--moon-knight-2016 is a placeholder slug for the lead. The character dates from Marvel's comics of the 1970s; the many selves are long part of his history."
 analysed: 2026-12-13
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Moon_Knight_(miniseries)
   - https://bleedingcool.com/tv/moon-knight-directors-e04-comics-influences-that-ending-spoilers
@@ -62,12 +62,12 @@ The divided hero is not new: Marvel's Moon Knight has had several selves through
 **Where it fits:**
 
 - **A divided person moving toward wholeness.** Steven and Marc start as strangers fighting over one body and end as partners who know they are one person; the directors saw their embrace, taken from Lemire's ending, as a step toward integration. FringeIsland's end state is also a whole person: both voices internalised and the FIM whole. The likeness is in that destination only; Steven and Marc are not the Whisp and Mara, and FringeIsland's way there is the transfer, not a truce between selves.
-- **A self made to survive.** Marc made Steven to get through his mother's abuse; the split was protection, not weakness. Mara is the person's immune system in the sense of Immunity to Change: intelligent self-protection that keeps a person safe by keeping them the same. The likeness is the shape, a protective part born of harm and treated with respect, not Mara being like an alter.
+- **A self made to survive.** Marc made Steven to get through his mother's abuse; the split was protection, not weakness. Mara is the person's immune system in the sense of Immunity to Change: intelligent self-protection that keeps a person safe by keeping them the same. Row 1.3 says the same of Mara: its harm "too often comes from trying to protect". The likeness is the shape, a protective part born of harm and treated with respect, not Mara being like an alter.
 - **A heart weighed down by what is hidden.** In the afterlife the scales will not balance until the two walk through the memories one of them had hidden from the other. That is the shape of the transfer: what has had a person unseen becomes something they can see, hold and test.
 
 **Where it clashes:**
 
-- **A god who steers.** Khonshu commands, threatens and uses Marc, and the hero's power comes from serving him. In FringeIsland the Whisp never steers and the choice stays with the human; the show's best moment, Marc refusing Khonshu, is the point where it comes closest to that, and the mid-credits scene takes it back.
+- **A god who steers.** Khonshu commands, threatens and uses Marc, and the hero's power comes from serving him. In FringeIsland the Whisp never steers and the choice stays with the human (the open rule of FP-9), and an outside being that commands is not how Mara works either (FP-3); the show's best moment, Marc refusing Khonshu, is the point where it comes closest to that, and the mid-credits scene takes it back.
 - **A real disorder in a superhero frame.** Diab himself said the supernatural story over-dramatizes dissociative identity disorder, and the season ends with a hidden third self killing on the god's orders, which comes close to the "evil alt" trope the writers said they studied Split in order to avoid. FringeIsland tells real problems accurately and never in a stigmatising way, by the rules for real problems in §5.6.
 
 **My suggestion:** Take three shapes from the series, and none of its gods or diagnosis. First, a divided person whose story ends in wholeness, set beside FringeIsland's own end state, the FIM whole; second, a protective part born of harm and treated with respect; third, an inner journey in which a weight cannot lift until a hidden memory is faced together. For the embrace and the hospital, the source is Jeff Lemire and Greg Smallwood's 2016 comic run, which the directors credit. Caveats: dissociative identity disorder is a real condition, linked to severe childhood trauma, and FringeIsland must never present the Whisp and Mara as alters, nor any person's selves as a superpower or a threat; the series also uses the gods and afterlife of ancient Egyptian religion, which some people practise today in revived forms, and which should not become scenery. Moon Knight, Khonshu and the characters are Marvel's. The related entry is Pierre Janet's dissociation (idea--dissociation-pierre-janet), the theory beneath the disorder. The research reports and the discovery file do not mention the series.

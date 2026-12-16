@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 2
 one_liner: "A virus meant to raise monkeys to intelligence lands on jumping spiders instead, and over thousands of years their civilisation, told from the inside, grows strong enough to meet the last humans, who arrive still carrying the war that ended their own world."
 tags: [uplift, made-beings, deep-time, evolution, first-contact, personhood, generation-ship]
-touches: [mara, backdrop, whisp, transfer]
+touches: [mara, backdrop, whisp, transfer, ways-of-choosing, chronicles, fixed-points]
 roots: []
 related: [novel--children-of-memory-2022, film--2001-a-space-odyssey-1968, novel--the-three-body-problem-2006, novel--children-of-ruin-2019]
 status: new
 promoted_to: ""
 notes: "First novel of the Children of Time series; root of I0314 (novel--children-of-memory-2022) with Children of Ruin (2019, Q329). Rated as the first book on its own reviews. No root is given: Tchaikovsky names real research on jumping spiders as the inspiration for the spiders, which is a scientific source for the setting rather than an earlier idea the library could hold; the uplift idea itself (H. G. Wells, David Brin) is named by critics and reference works, not by the author, so it is a precedent. The queue hook is close; one correction: the humans do not simply orbit and wait, they spend the novel trying to reach and take the planet. Not in the research reports or the discovery file."
 analysed: 2026-12-12
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Children_of_Time_(novel)
   - https://en.wikipedia.org/wiki/Uplift_(science_fiction)
@@ -60,15 +60,15 @@ Raising animals to human-like minds is an old idea in science fiction: Wikipedia
 
 **Where it fits:**
 
-- **A people that carries its war with it.** The humans of the Gilgamesh flee a world ruined by their own war and bring the same habits to the new one, until they nearly repeat the ruin. That echoes the backdrop's claim that Mara scales: the race toward a dark future is a collective immunity to change, and personal growth and the world's future are one mechanism at different sizes.
+- **A people that carries its war with it.** The humans of the Gilgamesh flee a world ruined by their own war and bring the same habits to the new one, until they nearly repeat the ruin. That echoes the backdrop's claim that Mara scales: the race toward a dark future is a collective immunity to change, and personal growth and the world's future are one mechanism at different sizes. The blueprint states it plainly: the ways of choosing hold for one person, two people and a society (row 1.2), and a race grows like a snowball as more join it (row 1.6).
 - **Not seeing the other as a person.** The crew cannot accept that a spider can think, and the book makes the reader cross that line first. As a story image this suits Mara's limits, written in by experience and obeyed without noticing, which narrow who a person can see as like themselves.
 
 **Where it clashes:**
 
-- **A made mind as a god.** Kern survives as an uploaded copy in a machine and is worshipped and obeyed by the species she made. FringeIsland puts humans first, with AI as an extension of human capability, and the Whisp, which the AI only carries, never steers.
-- **Empathy by injection.** The ending installs fellow-feeling in both species with an engineered virus. In FringeIsland change comes through the transfer, felt by the person through the zones, and the human decides: voluntariness sets the ceiling.
+- **A made mind as a god.** Kern survives as an uploaded copy in a machine and is worshipped and obeyed by the species she made. FringeIsland puts humans first, with AI as an extension of human capability, and the Whisp, which the AI only carries, never steers. AI in a story is never evil by nature and never the saviour (FP-12).
+- **Empathy by injection.** The ending installs fellow-feeling in both species with an engineered virus. In FringeIsland change comes through the transfer, felt by the person through the zones, and the human decides: voluntariness sets the ceiling. Row 1.5 says how one who chooses only for himself changes: when others stop letting him decide, or when what matters to him changes, never by something put into him.
 
-**My suggestion:** Leave the frame: uplifted animals, an AI god and a virus that rewires minds all pull against the canon. Take two strands for storytelling only. First, the ark crew as a picture of a people carrying an old fear forward into a new start, useful for showing how Mara works at the size of a community or a civilisation; whether Marath has a collective layer is open (Open W-03). Second, the slow, reader-first crossing into seeing a strange mind as a person, which could guide how a story lets a FIM meet something unfamiliar in Nalome or Marath without labels. Caveats: the novel and its sequels are in print and the spiders are distinctive enough to be recognised, so borrow neither the species nor the virus; the war and ecological collapse are told in story terms and name no real country.
+**My suggestion:** Leave the frame: uplifted animals, an AI god and a virus that rewires minds all pull against the canon. Take two strands for storytelling only. First, the ark crew as a picture of a people carrying an old fear forward into a new start, useful for showing how Mara works at the size of a community or a civilisation, which the blueprint now holds (rows 1.2, 1.3, 1.6), and as a picture of a chronicle's problem carried into a new start. Second, the slow, reader-first crossing into seeing a strange mind as a person, which could guide how a story lets a FIM meet something unfamiliar in Nalome or Marath without labels. Caveats: the novel and its sequels are in print and the spiders are distinctive enough to be recognised, so borrow neither the species nor the virus; the war and ecological collapse are told in story terms and name no real country.
 
 ## Experience
 

@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "A Western occult system that lays astrology, alchemy, pagan gods and the tarot onto the Tree of Life taken from Jewish Kabbalah, so that one diagram is read at once as a map of the cosmos and of the person climbing it."
 tags: [esoteric-tradition, living-tradition, sacred-tradition, correspondences, inner-map, tarot]
-touches: [backdrop]
+touches: [backdrop, ways-of-choosing]
 roots: [idea--christian-kabbalah, idea--kabbalah]
 related: [comic--promethea-1999, idea--imaginal-world, idea--christian-kabbalah, idea--kabbalah]
 status: new
 promoted_to: ""
 notes: "Year: 1888, when the Golden Dawn's first working temple, Isis-Urania, opened in London; the order developed Hermetic Qabalah into a full system. Its roots are older: Renaissance Christian Kabbalah from Pico della Mirandola in the fifteenth century, and Éliphas Lévi's writings in the 1850s and 1860s. Jewish Kabbalah, from which the Tree of Life comes, is a living Jewish tradition that arose in twelfth- and thirteenth-century Provence and Spain; this entry is about the Western occult reworking only, and does not rate or describe Jewish Kabbalah. Root: Christian Kabbalah, the documented parent (idea--christian-kabbalah)."
 analysed: 2026-12-13
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Hermetic_Qabalah
   - https://en.wikipedia.org/wiki/Kabbalah
@@ -61,9 +61,9 @@ Little in it is original by design: its Tree comes from Jewish Kabbalah, which t
 
 **Where it fits:**
 
-- **One map for the world and the person.** On the Tree each sphere stands for an aspect of existence and of the human psyche at once, so inner growth and the order of the cosmos are read on the same diagram. FringeIsland's backdrop holds that "personal growth and the world's future are the same mechanism at different sizes" (§4.5), and one of its principles is one system with two faces, outer and inner; Hermetic Qabalah is an old precedent for that double reading.
+- **One map for the world and the person.** On the Tree each sphere stands for an aspect of existence and of the human psyche at once, so inner growth and the order of the cosmos are read on the same diagram. FringeIsland's backdrop holds that "personal growth and the world's future are the same mechanism at different sizes" (§5.7), the blueprint says the ways of choosing hold "for one person, between two people, and in a group or a society" (row 1.2), and one of its principles is one system with two faces, outer and inner; Hermetic Qabalah is an old precedent for that double reading.
 
-There is no honest second strand. The obvious candidate, a climb through ordered stations, comes with grades and gates (see below), and the shared word "Tree" is a coincidence: the Tree in Nalome's village holds the FIMs' drips and is not a diagram.
+There is no honest second strand. The obvious candidate, a climb through ordered stations, comes with grades and gates (see below), and the shared word "Tree" is a coincidence: the Tree in Nalome holds a drip for every person (row 2.8) and is not a diagram.
 
 **Where it clashes:**
 

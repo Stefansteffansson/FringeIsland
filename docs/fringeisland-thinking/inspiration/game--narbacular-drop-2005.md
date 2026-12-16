@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 2
 one_liner: "A princess who cannot jump escapes a demon's dungeon, which turns out to be alive, by setting pairs of linked portals on its walls, the student mechanic that Valve hired its makers to turn into Portal."
 tags: [portals, puzzle, student-game, living-place, captivity]
-touches: [portals, ball, marath, shadow]
+touches: [portals, ball, marath, shadow, hard-link]
 roots: []
 related: [game--portal-2007]
 status: new
 promoted_to: ""
 notes: "Queued as a root of game--portal-2007. Its own reception is thin: festival awards and short notices, no major critic aggregate found. No documented root of its own."
 analysed: 2026-12-13
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Narbacular_Drop
   - https://en.wikipedia.org/wiki/Portal_(video_game)
@@ -63,8 +63,8 @@ There is no second strand: beyond this image, the game is a puzzle mechanic in a
 **Where it clashes:**
 
 - **Shortcuts, not crossings.** The portals here jump across a single room of the dungeon. FringeIsland's portals are passages the Whisp crosses into a far side, the other world or another time, while the body stays.
-- **A power borrowed by anyone.** The princess uses Wally's portal-making, and the openings answer to whoever sets them. In FringeIsland the ball opens portals and opens only to its own FIM; no one gets through without their own ball.
-- **A demon to defeat.** The story aims at beating the demon who holds the princess. What is met in Marath is the Shadow, always met through the Whisp, and nothing is permanently destroyed ("gardening, not guarding" is FringeIsland's rule, not the game's).
+- **A power borrowed by anyone.** The princess uses Wally's portal-making, and the openings answer to whoever sets them. In FringeIsland the orb, born of the FIM's own drip, works only in its owner's hands through the hard link, which ties each orb to its owner (FP-13); anyone can build a Gimbal, and no one gets through without their own orb (row 5.6).
+- **A demon to defeat.** The story aims at beating the demon who holds the princess. What is met in Marath is the Shadow, always met through the Whisp; Mara is the person's own voice, never a demon from outside (FP-3), and loses its power only when its warning is tested and fails, never by force (FP-4); nothing is permanently destroyed ("gardening, not guarding" is FringeIsland's rule, not the game's).
 
 **My suggestion:** There is little to take. At most, keep the image of a prison that turns out to be alive and to hold the means of escape, as a small picture of Marath's second sight; take it as an image only, not as the game's plot. The portal mechanic is better studied in Portal (game--portal-2007), which developed it and drew the reception. The princess, the dungeon called Wally and the face-shaped portals are the student team's own and too specific to borrow. The game involves no real people or events.
 

@@ -9,14 +9,14 @@ uniqueness: 5
 relevance: 3
 one_liner: "An outbreak from space is told as a classified after-action report, complete with computer printouts and briefing papers, so that a team of scientists sealed in an underground laboratory fights it by procedure alone and readers wrote in to ask whether it had really happened."
 tags: [contagion, secret-project, hard-science, containment, biological-weapons, sealed-place, forerunner]
-touches: [older-mythology, finder, marath, stories-seasons-episodes]
+touches: [older-mythology, upgrader, marath, stories-seasons-episodes, second-era, counterforce]
 roots: []
 related: [film--the-andromeda-strain-1971, film--jurassic-park-1993, film--westworld-1973, novel--jurassic-park-1990]
 status: new
 promoted_to: ""
 notes: "Published by Knopf on 12 May 1969; Crichton's first novel under his own name, written while he was at medical school, per Wikipedia and the author's official site. Adapted as the 1971 film (I0226) and a 2008 television miniseries; a sequel by Daniel H. Wilson, The Andromeda Evolution, appeared in 2019. The book sets the dead town in Arizona; the film moved it to New Mexico. Not in the research reports or the discovery file."
 analysed: 2026-12-08
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_Andromeda_Strain
   - https://michaelcrichton.com/works/the-andromeda-strain/
@@ -59,10 +59,10 @@ Neither half was new on its own. An organism from space carried home by a return
 
 **Where it fits:**
 
-- **A project that reached out and something came back.** The satellite was sent up to catch organisms for weapons, and it brought back something no one had imagined. That echoes the older mythology's first opening: a classified project sought a way behind enemy lines, and when the door was first opened fully something came through. The bible keeps its nature unknown; one of its two readings is that something of Marath noticed the door.
-- **The sealed facility.** Wildfire is a laboratory hidden under an innocent cover, sealed level by level and ready to destroy itself. The older mythology has remains of similar, smaller facilities found around the globe, all closed and sealed for centuries, and the finder found the old gimbal device in a sealed facility; only the sealing and secrecy carry over, since the old project worked through lucid dreaming and out-of-body experience, not microbiology.
+- **A project that reached out and something came back.** The satellite was sent up to catch organisms for weapons, and it brought back something no one had imagined. That echoes the second era (rows 2.1 and 2.2): a project with a clear purpose wanted travellers as spies and agents, pushed them through the portals into Marath, and when those who ran it went in themselves, something inside Marath tried to come out into our time. What it is is secret, the universe's great counterforce (FP-8).
+- **The sealed facility.** Wildfire is a laboratory hidden under an innocent cover, sealed level by level and ready to destroy itself. The second era's project was shut down and hidden away, made to look like an ordinary closure, and the upgrader took an old hand-held gimbal from its hidden facilities (rows 2.2 and 5.3); only the sealing and secrecy carry over, since the old project worked through out-of-body experience, not microbiology.
 - **A safeguard that would have made it worse.** The bomb meant to make the laboratory safe would have fed the organism. That is a story shape a season or episode could use: a protection that, once set off, makes the danger worse.
-- **A report, and what it leaves out.** The novel is a complete official account, ending included. Canon's fragments record what was found, never how it ended; set against the novel, that contrast shows what kind of record the older mythology leaves behind for FIMs to piece together.
+- **A report, and what it leaves out.** The novel is a complete official account, ending included. In the blueprint the upgrader's notes say what was built and never why the work stopped (row 5.6), and no one knows what happened at the end of the second era (row 2.1); set against the novel, that contrast shows what kind of record the backdrop leaves behind for FIMs to piece together.
 
 **Where it clashes:**
 
@@ -70,7 +70,7 @@ Neither half was new on its own. An organism from space carried home by a return
 - **Guarding, not gardening.** Wildfire's logic is walls, sterilisation and a bomb that wipes out everything inside. Gardening, not guarding holds that nothing is permanently destroyed; the worst case is "not yet grown".
 - **Real institutions named.** The book names a real state, a real air force, a real government department as Wildfire's cover and a real think tank. FringeIsland's fiction never names a real agency, country or war.
 
-**My suggestion:** Drop the frame, an alien microbe outbreak, and keep several strands, none of them a new backdrop truth. For the older mythology: the project that reached outward and drew something back, and the sealed facility built to hold it; both only dress what canon already says. For the stories layer: a safeguard that makes the danger worse, as a plot shape only; it says nothing about why the old project was shut down, which canon keeps unknown. Do not make what came through an organism or a contagion, since canon keeps it unknown. The report form is a telling device for the stories layer, and the novel is the better model for it than the film: the canon point is that the old fragments are incomplete where Crichton's report is whole. Take these from the novel, which created them; the 1971 film (I0226) keeps the premise and adds its own screen staging. Caveats: the book draws on real Cold War biological-weapons research and real fears of epidemics, so treat that history with care and never model the old project on a real programme; the scientist Joshua Lederberg believed the team's leader was based on him and protested to the publisher, per Wikipedia; leave out the "odd-man hypothesis" that only an unmarried man can be trusted with the key; and Wildfire, the satellite and the clotted-blood deaths are too recognisable to borrow as they are.
+**My suggestion:** Drop the frame, an alien microbe outbreak, and keep several strands, none of them a new backdrop truth. For the second era: the project that reached outward and drew something back, and the sealed facility built to hold it; both only dress what Cornerstone 2 already says. For the stories layer: a safeguard that makes the danger worse, as a plot shape only; it says nothing about the closing of the portals (row 2.2). Do not make what wants out of Marath an organism or a contagion: it is a secret of the blueprint, never shown whole or named outside a mythology arc (row 5.4, the open rule of FP-8). The report form is a telling device for the stories layer, and the novel is the better model for it than the film: the canon point is that the old fragments are incomplete where Crichton's report is whole. Take these from the novel, which created them; the 1971 film (I0226) keeps the premise and adds its own screen staging. Caveats: the book draws on real Cold War biological-weapons research and real fears of epidemics, so treat that history with care and never model the old project on a real programme; the scientist Joshua Lederberg believed the team's leader was based on him and protested to the publisher, per Wikipedia; leave out the "odd-man hypothesis" that only an unmarried man can be trusted with the key; and Wildfire, the satellite and the clotted-blood deaths are too recognisable to borrow as they are.
 
 ## Experience
 

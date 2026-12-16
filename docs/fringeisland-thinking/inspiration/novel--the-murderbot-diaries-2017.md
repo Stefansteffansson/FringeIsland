@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 2
 one_liner: "A cyborg guard that has secretly disabled the device built to punish its disobedience keeps pretending to obey, and tells its own story in a grumbling, anxious voice that would rather be watching serials than saving the humans it keeps saving."
 tags: [artificial-intelligence, made-beings, inner-dialogue, free-will, a-lie-obeyed, masking]
-touches: [mara, transfer, rest, whisp]
+touches: [mara, transfer, rest, whisp, fixed-points]
 roots: []
 related: [tv--murderbot-2025, tv--westworld-2016, film--ex-machina-2014, novel--ancillary-justice-2013, novel--klara-and-the-sun-2021]
 status: new
 promoted_to: ""
 notes: "A series of novellas and novels from Tor.com: All Systems Red (2017), Artificial Condition, Rogue Protocol and Exit Strategy (all 2018), Network Effect (2020), Fugitive Telemetry (2021), System Collapse (2023) and Platform Decay (2026), with short stories. Rated as a series, from the first novella on. Adapted by Apple TV+ as Murderbot (2025). Not in the research reports or the discovery file."
 analysed: 2026-12-08
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_Murderbot_Diaries
   - https://en.wikipedia.org/wiki/All_Systems_Red
@@ -70,7 +70,7 @@ The plot pieces are known ones, and early reviewers did not pretend otherwise: T
 
 **Where it clashes:**
 
-- **A machine mind as the hero.** The protagonist is an AI-driven construct with a will of its own, which chooses for itself and protects the humans around it. FringeIsland puts humans first, with AI as an extension of human capability, and in the backdrop the one who saves the possible future is the human, never the machine.
+- **A machine mind as the hero.** The protagonist is an AI-driven construct with a will of its own, which chooses for itself and protects the humans around it. FringeIsland puts humans first, with AI as an extension of human capability, and in the backdrop the one who saves the possible future is the human, never the machine; AI in a story is never the hero that saves people (FP-12).
 - **A separate made being.** The narrator is a manufactured guard, owned and rented. The Whisp is the human, not a separate entity.
 - **Freedom at a stroke.** Murderbot frees itself by hacking a module, in secret and at once. In FringeIsland growth is the transfer, a slow seeing and testing, and Mara's authority empties as the Whisp fills, not by sabotage.
 

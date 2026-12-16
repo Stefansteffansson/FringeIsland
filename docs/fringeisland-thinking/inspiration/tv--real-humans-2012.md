@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "Humanoid robots are as ordinary as kitchen appliances in a Sweden much like today's, and the drama follows the families who own them and the few who were secretly given a will of their own."
 tags: [artificial-intelligence, made-beings, consciousness, identity, family, prejudice, servitude]
-touches: [ordinary-world, backdrop, mara]
+touches: [ordinary-world, backdrop, mara, chronicles, fixed-points]
 roots: []
 related: [tv--humans-2015, tv--westworld-2016, film--blade-runner-1982]
 status: new
 promoted_to: ""
 notes: "Original title Äkta människor. Two seasons, 20 episodes, on SVT1 from 22 January 2012 to 2 February 2014; a third season was written about but never made. Sold to about 50 countries by 2013, per Wikipedia. The root of I0193 Humans (2015-2018), which adapts it; Humans keeps the conscious robots, their maker and his son, and the robot whose freed self lies under a new program. No root entered: robot servants who want their freedom go back at least to Čapek's R.U.R. (1920), named in the text as a precedent, but no source read documents it as this series' source. Not in the research reports or the discovery file. The Science Fiction Film and Television review by Aino-Kaisa Koistinen refused an automated fetch (HTTP 403) and is not used."
 analysed: 2026-12-08
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Real_Humans
   - https://www.criticsatlarge.ca/2015/08/to-be-or-amcs-humans.html
@@ -57,15 +57,15 @@ The core is old: Karel Čapek's play R.U.R. (1920), which brought the word robot
 
 **Where it fits:**
 
-- **Machines in the kitchen.** The series shows capable machines arriving through ordinary homes rather than through a war. That echoes the deep backdrop's cause, the arrival of AI that places more power in human hands, faster, than anything before, met in the Ordinary World where a FIM's body always stays.
+- **Machines in the kitchen.** The series shows capable machines arriving through ordinary homes rather than through a war. That echoes the deep backdrop's cause, the arrival of AI that places more power in human hands, faster, than anything before, met in the Ordinary World where a FIM's body always stays. Row 3.4 tells it the same way, through hospitals, a classroom and a company, and says AI takes over only where people hand it their choices, first in small things and then in more (FP-12).
 - **A self written over, not lost.** Mimi's own mind survives beneath the obedient program installed on top of it and returns when someone looks for it. That is a picture of Mara, limits obeyed without noticing, though here the layer was put there by others on purpose; Humans (I0193) carried this strand over almost unchanged.
 
 **Where it clashes:**
 
-- **Made beings at the centre.** The heroes are robots seeking freedom and rights, and their liberation is the story's hope. In FringeIsland the saviour is the human, never the machine.
+- **Made beings at the centre.** The heroes are robots seeking freedom and rights, and their liberation is the story's hope. In FringeIsland the saviour is the human, never the machine, and AI in a story is never the hero that saves people (FP-12).
 - **A will installed from outside.** The free hubots can choose because one maker wrote it into their code. FringeIsland's growth is never installed: the human decides, and the Whisp, the person's own inner voice, never steers.
 
-**My suggestion:** Take one strand: capable machines change life first at home, in kitchens and families, not on a battlefield. The canon's cause, the arrival of AI placing more power in human hands, faster, than anything before, is silent on where that change shows first, so "at home before the battlefield" would be a new specification for the backdrop lab, for the canon keepers to decide. Short of that, a story set in the Ordinary World during the arrival of AI could borrow the domestic angle. The rewritten-self image is better taken from Humans, which already sits in the library, or not at all, since FringeIsland's own version is the transfer in which a person's own limits lose their hold. Everything else belongs only to the work: the hubots, Eischer's code, the hybrid son, the anti-hubot activists and the trial. Caveats: the robots read as an allegory for migrants and other real groups, so any echo must not caricature real people; the series and its characters belong to SVT and Matador, and its remake made the frame widely known.
+**My suggestion:** Take one strand: capable machines change life first at home, in kitchens and families, not on a battlefield. The blueprint already tells AI through ordinary places rather than war (row 3.4: two hospitals, a teacher, a company), and AI has a chronicle of its own, so a chronicle could borrow the domestic angle: a household that hands a machine its small choices one after another, beside one that keeps the choosing. Keep it undated: no real companies or products (How Cornerstone 3 is told). The rewritten-self image is better taken from Humans, which already sits in the library, or not at all, since FringeIsland's own version is the transfer in which a person's own limits lose their hold. Everything else belongs only to the work: the hubots, Eischer's code, the hybrid son, the anti-hubot activists and the trial. Caveats: the robots read as an allegory for migrants and other real groups, so any echo must not caricature real people; the series and its characters belong to SVT and Matador, and its remake made the frame widely known.
 
 ## Experience
 

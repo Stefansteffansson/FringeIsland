@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "One season of 14 episodes, shown out of order and cancelled within three months in 2002; the story was closed by the film Serenity (2005). No root is listed: by Wikipedia's account Whedon found the starting point after reading Michael Shaara's novel The Killer Angels (1974) and took John Ford's Stagecoach (1939) as a model for the kind of drama, but the first is a spark and the second a model of form, and neither holds the series' key idea. The lead agreed. Uniqueness moved from 3 to 2 after the check: the mixture of western and space story had been tried before, and what is the series' own is an angle and a tone."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Firefly_(TV_series)
   - https://www.salon.com/2002/10/03/firefly/

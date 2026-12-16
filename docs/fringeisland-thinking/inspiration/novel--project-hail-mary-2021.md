@@ -6,17 +6,17 @@ year: "2021"
 creator: "Andy Weir (Ballantine Books)"
 origin: "United States"
 uniqueness: 2
-relevance: 2
+relevance: 3
 one_liner: "A schoolteacher wakes alone on a starship believing he volunteered to save the Sun, and his returning memory shows he refused and was drugged aboard, so the brave choice he finally makes is his first."
 tags: [amnesia, memory, self-image, courage, first-contact, friendship, sacrifice, hard-science-fiction]
-touches: [backdrop, transfer, whisp]
+touches: [backdrop, transfer, whisp, taken, second-era, ways-of-choosing, fixed-points]
 roots: []
 related: [game--planescape-torment-1999, game--disco-elysium-2019]
 status: new
 promoted_to: ""
 notes: "Rated as the novel only; the 2026 film is not rated here (Stefan's rule on adaptations, 2026-12-03)."
 analysed: 2026-12-12
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Project_Hail_Mary
   - https://reactormag.com/book-reviews-andy-weir-project-hail-mary/
@@ -54,20 +54,22 @@ In the near future, a microbe that feeds on starlight starts to dim the Sun, and
 
 Both halves of the story have precedents: a human stranded with an alien, learning its language until enmity turns into friendship, drove Barry B. Longyear's novella "Enemy Mine" (1979), winner of the Hugo and the Nebula, and a lone scientist solving one crisis after another drove Weir's own The Martian (2011). Reviewers read the new book mostly against the latter: Leah Schnelbach at Reactor sees the same method of backing the hero into a corner and working each problem through, and Richard Estep at Den of Geek says it keeps to "Weir's favorite themes". A Locus reviewer, quoted on Wikipedia, answered that it "isn't a simple rehash" of The Martian, and praised it as a showcase for Weir's voice. What reviewers single out as new is the human core: Estep reports that Weir chose an everyman teacher rather than an elite astronaut, and Schnelbach praises the reveal that Grace was drugged and sent after saying no, while wishing the book had let him sit longer with it. Critics also named weaknesses: Schnelbach found clunky stretches, too much exposition and a thin Earth story, and Mary Robinette Kowal, in The Washington Post as Wikipedia reports, felt that some of Grace's crises were avoidable slips of the kind spaceflight's checklists exist to prevent. Its popularity is huge, with 4.51 on Goodreads from almost two million ratings, a place among the Hugo finalists and a 2026 film, but praise centres on voice, heart and the friendship with Rocky rather than on a new idea. A known premise, the lone scientist solving his way out of disaster, with a few fresh parts (the alien friend and the hidden refusal): a 2.
 
-## Relevance to FringeIsland: 2/5
+## Relevance to FringeIsland: 3/5
 
 **Where it fits:**
 
+- **Sent without choosing, memory in pieces.** Grace wakes far from home after a task force sedated him and sent him, and what happened before comes back in pieces. That is close to the taken of Cornerstone 2: some of the second era's travellers were deceived or could not choose (row 2.1), and in Marath they remember their lives and names while what happened at the facility is in pieces, and those who were deceived do not know why they are there (row 2.5).
+- **A self-image that turns out false.** Grace believes he is a hero and learns he refused out of fear, and only then does he make a brave choice of his own. That is a vivid picture of what the transfer works on: something that had him unseen, here a fear dressed up as a reason, becomes something he can see and act against. In the blueprint's terms he moves from choosing without knowing why, where his own fear decided, to choosing knowingly, with others in mind (row 1.2).
+- **Overcoming it by choosing to go.** At the end Grace turns back from home to save the friend he made, at a cost to himself. Row 2.6 has one of the taken overcome her own Mara in just that way, "by choosing herself to go, knowingly and with others in mind", and the homecoming follows from it.
 - **Truth recovered in fragments.** Grace's past comes back in pieces, each one changing how he reads the last. That echoes the deep backdrop, which is discovered breadcrumb by breadcrumb, never told.
-- **A self-image that turns out false.** Grace believes he is a hero and learns he refused out of fear, and only then does he make a brave choice of his own. That is a vivid picture of what the transfer works on: something that had him unseen, here a fear dressed up as a reason, becomes something he can see and act against.
-- **A truth that hurts and still helps.** The memory that shames him is also what lets him choose differently. That echoes the Whisp's tough love, which tells the truth even when the truth hurts, though in the book no voice delivers it; memory does.
 
 **Where it clashes:**
 
-- **Drugged and sent against his will.** The mission is forced on Grace by a task force that sedates him and wipes his memory. That pulls against everything the Whisp offers being voluntary, and against the principle that the human decides.
-- **No inner worlds.** The book is hard science fiction about microbes, fuel and orbits; nothing in it maps to the Whisp, Mara, Nalome or Marath.
+- **Drugged and sent against his will, as the hero's way in.** The mission is forced on Grace by a task force that sedates him and wipes his memory. That wrong can belong to the second era's past (row 2.1), but never to a FIM: all travel is wholly voluntary (§5.10), and the book makes the coercion the start of its hero's story.
+- **No inner worlds.** The book is hard science fiction about microbes, fuel and orbits; nothing in it maps directly to the Whisp, Mara, Nalome or Marath, so the fit is in the human arc, not the setting.
+- **The body goes, and the world is saved by one man.** Grace travels in person and the stakes are the end of the world, met by one man's sacrifice. No FIM can be trapped, lost or harmed (FP-7), and the future turns through how many people choose, never one switch (row 1.6, §5.7).
 
-**My suggestion:** Take one strand and leave the frame. The strand is the hero who learns from his own returning memory that his story about himself was false, and who then, seeing it, makes the choice he once refused; storytellers can use it as a picture of a FIM's limit coming into view, with the truth reached by the FIM's own growth rather than handed over. Drop the coercion entirely: in FringeIsland no one is sent anywhere against their will. Leave the hard science, the space mission and the world-saving stakes. Caveats: Rocky, Astrophage and the plot's twists are recognisable and under copyright, and a recent major film has made them more so.
+**My suggestion:** Take the human arc and leave the space mission. A person sent without truly choosing, who recovers in pieces why he is there, learns that his story about himself was false, and then chooses, knowingly and with others in mind, the thing he once refused: that is a near-complete picture of one of the taken overcoming her Mara on the way home (rows 2.5, 2.6), and a usable model for authors of a chronicle in which a FIM helps one of the taken. The truth must come through the person's own growth and doing (row 2.7), never handed over. Keep the coercion in the past of the taken and the second era only: in FringeIsland no FIM is sent anywhere against her will. Leave the hard science, the space mission and the world-saving stakes. Caveats: Rocky, Astrophage and the plot's twists are recognisable and under copyright, and a recent major film has made them more so.
 
 ## Experience
 

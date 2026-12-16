@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 2
 one_liner: "A country doctor told his readers that the self they call I is only a mask, and that each of them is lived by an unknown force, the It, which shapes their body, their illnesses and their healing as much as their thoughts."
 tags: [unconscious, divided-self, psychosomatic, psychoanalysis, contested-science, inner-force]
-touches: [mara, transfer]
+touches: [mara, transfer, ways-of-choosing]
 roots: []
 related: [idea--the-id-freud]
 status: new
 promoted_to: ""
 notes: "Original title: Das Buch vom Es (1923), written as letters to a fictional woman friend; English translation 1949, introduced by Lawrence Durrell. Root of idea--the-id-freud (I0251): Freud credits Groddeck in The Ego and the Id (1923) for the word das Es and the insight. No root of its own is documented here. Groddeck's pre-1914 writings accepted eugenics and völkisch ideology (Wikipedia, citing Fuechtner 2011); see the caveat. Not named in the research reports or the discovery file."
 analysed: 2026-12-08
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Georg_Groddeck
   - https://en.wikipedia.org/wiki/Id,_ego_and_superego
@@ -66,7 +66,7 @@ The hidden part of the mind was not new in 1923: Freud already had his unconscio
 
 **Where it fits:**
 
-- **Lived without noticing.** Groddeck's people are moved by what they cannot see and do not notice. That is near Mara, the person's own negative inner voice, obeyed without noticing, and near the transfer, in which what has had a person unseen becomes something they can see, hold and test. Compare, never equate: Groddeck's It is the whole of a life's hidden force, healing as well as harmful, while Mara holds only the limits experience wrote in.
+- **Lived without noticing.** Groddeck's people are moved by what they cannot see and do not notice. That is near Mara, the person's own negative inner voice, obeyed without noticing, and near choosing without knowing why, where her own fear or an old rule decides (row 1.2), and near the transfer, in which what has had a person unseen becomes something they can see, hold and test. Compare, never equate: Groddeck's It is the whole of a life's hidden force, healing as well as harmful, while Mara holds only the limits experience wrote in.
 - **The healer who assists.** Groddeck's motto in Nasamecu, that nature heals and the doctor only tends, casts the helper as a servant of a force inside the person. That echoes, at a distance, the rule that the Whisp never steers and the choice stays with the human.
 
 **Where it clashes:**
@@ -74,7 +74,7 @@ The hidden part of the mind was not new in 1923: Freud already had his unconscio
 - **The I as a mask.** For Groddeck the conscious self is passive and the It does the living. FringeIsland's principle is that the human decides, and the transfer ends with what had the person losing its authority, not with a deeper force taking over.
 - **Illness as a message.** Reading illness as something the inner force expresses is contested medicine, and it risks making the sick feel they chose their illness. FringeIsland is never a therapy service, and "growth, not deficiency" rules out anything that runs on blame.
 
-**My suggestion:** Nothing here is a candidate for a backdrop truth; the one strand that fits belongs to surface canon, where Mara and the transfer already live. Take only the felt sense Freud borrowed, that a person can be lived by what they have not yet seen, as a touchstone for how Mara feels from inside before the transfer begins, and take it from Groddeck's own account rather than from Freud's map. Everything else belongs only to the work: the It as maker of body and illness, the letters to an imagined friend and the quarrel with Freud. Caveats: Groddeck's writings before the First World War, as Wikipedia records, fully accepted eugenics and völkisch ideology; nothing from those strands belongs anywhere near FringeIsland, and any use of Groddeck should say so. His psychosomatic claims are contested medicine and must never be presented as fact. Mara is the person's own voice and never an It that lives them: informed by, never equal to.
+**My suggestion:** Nothing here is a candidate for a backdrop truth; the one strand that fits belongs to surface canon, where Mara and the transfer already live. Take only the felt sense Freud borrowed, that a person can be lived by what they have not yet seen, as a touchstone for how Mara feels from inside before the transfer begins, and take it from Groddeck's own account rather than from Freud's map. Everything else belongs only to the work: the It as maker of body and illness, the letters to an imagined friend and the quarrel with Freud. Caveats: Groddeck's writings before the First World War, as Wikipedia records, fully accepted eugenics and völkisch ideology; nothing from those strands belongs anywhere near FringeIsland, and any use of Groddeck should say so. His psychosomatic claims are contested medicine and must never be presented as fact. Mara is the person's own voice and never an It that lives them (FP-3): informed by, never equal to.
 
 ## Experience
 

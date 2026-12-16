@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 3
 one_liner: "An experience too overwhelming to be taken in splits off from the person's awareness and lives on by itself, acting on them from where they cannot see it."
 tags: [divided-self, inner-voice, hidden-knowledge, hypnosis, memory, wholeness, contested-science, real-patients, mental-distress]
-touches: [mara, shadow, transfer, whisp, older-mythology]
+touches: [mara, shadow, transfer, whisp, older-mythology, ways-of-choosing, second-era, fixed-points]
 roots: []
 related: [idea--hidden-observer, idea--split-brain, idea--dialogical-self, idea--hearing-voices-movement, novel--genji-rokujo-living-spirit-1008, idea--the-id-freud, comic--doom-patrol-1989, tv--moon-knight-2022, comic--the-new-mutants-legion-1985, comic--moon-knight-2016, idea--multiplicity-from-inside-truddi-chase]
 status: new
 promoted_to: ""
 notes: "Date checked: Janet's first papers on the subject are from 1886 and 1887; the year given is that of his thesis, L'Automatisme psychologique (1889), the main statement. Root of idea--hidden-observer: van der Hart and Horst say Hilgard's theory was directly inspired by Janet. The queue hook is right in outline; two points to add: Janet was not the first to use the concept (Moreau de Tours, 1845), and for him the split-off part keeps an awareness of its own. Earlier users of the term are precursors, not roots worth queuing. Real patients are involved; see the caveat. Not in the research reports."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://www.onnovdhart.nl/articles/dissociationtheory.pdf
   - https://link.springer.com/article/10.1007/BF00974598
@@ -63,19 +63,19 @@ Janet did not invent the concept: Onno van der Hart and Rutger Horst trace it to
 
 **Where it fits:**
 
-- **What has a person, unseen.** A fixed idea is written in by experience, runs by itself and acts on the person from outside their awareness. That is close to Mara: obeyed without noticing, and full of what experience wrote in as limits.
+- **What has a person, unseen.** A fixed idea is written in by experience, runs by itself and acts on the person from outside their awareness. That is close to Mara: obeyed without noticing, and full of what experience wrote in as limits; Mara does not tell a danger that exists now from one that existed long ago (row 1.3), and when it decides, the person chooses without knowing why (row 1.2).
 - **Joining, not removing.** Janet's treatment aims to restore the unity that was lost, bringing the split-off part back into the person's own consciousness. This echoes the transfer, in which what has had a person unseen becomes something they can see, hold and test, and the end in which both voices are internalised and the FIM is whole.
 - **The person's own, not a visitor.** Janet rejected the view of his day that the subconscious had superhuman or supernatural powers; for him it was the person's own mental life. FringeIsland says the same of its two voices: Mara is not a separate being, and the Whisp is the human, not a companion.
-- **Period colour for the older mythology.** The work was done in the 1880s through hypnosis and induced sleepwalking states. That world of trances and automatic writing suits the older mythology, the only place in the canon where altered states belong.
+- **Period colour for the first era.** The work was done in the 1880s through hypnosis and induced sleepwalking states. That world of trances and automatic writing suits the first era, long ago, when a scientist who studied dreams held a person at the threshold between waking and sleep (row 5.1), and the earlier work in neighbouring fields that the second era's project searched for (row 2.1): the only places in the canon where altered states belong.
 
 **Where it clashes:**
 
 - **Illness and weakness.** The theory was built on patients given the old diagnosis of hysteria, and it explains the split by a weak power of binding. FringeIsland holds to "Growth, not deficiency" and is never a therapy service.
 - **Terror as the cause.** For Janet the typical split-off part is the memory of a frightening event. Mara is ordinary: every person's own negative inner voice. The human is never the thing at risk, and harm is told in story terms.
-- **Second selves with names.** In the strongest cases the split-off part answers as another person; one patient's writing hand signed with a different name. That pulls against Mara as the person's own voice, and the Shadow is one FIM's Mara made visible, not a second person inside them.
-- **Hypnosis and the questioning doctor.** The split-off part is reached under hypnosis, by a physician who suggests and asks. Nothing in FringeIsland asks a FIM to induce an altered state, the Whisp never steers, and the human decides.
+- **Second selves with names.** In the strongest cases the split-off part answers as another person; one patient's writing hand signed with a different name. That pulls against Mara as the person's own voice (FP-3), and the Shadow is one FIM's Mara made visible, not a second person inside them.
+- **Hypnosis and the questioning doctor.** The split-off part is reached under hypnosis, by a physician who suggests and asks. Nothing in FringeIsland asks a FIM to induce an altered state, the Whisp never steers, and the human decides. Mara loses its power when the person tests it, never by someone else's word (FP-4).
 
-**My suggestion:** Take two strands and leave the clinical frame, which is why the relevance is 3 and not 4. The first is the picture of a fixed idea: something experience wrote in that keeps running by itself until it is seen. The second is the direction of the cure: the part is joined back to the person and not cut out, so the knowledge is kept. Both can serve as background for how the team thinks about Mara and the transfer, and as period colour for the older mythology. Take them from Janet, through van der Hart and Horst's summary, and not from later popular writing on trauma. Keep the theory out of anything a FIM reads. The canon's substrate is Kegan's Immunity to Change, "informed by, never equal to", and Janet's theory should not stand beside it as science. Caveats: the science is contested, as the uniqueness paragraph shows, and the central role of trauma is disputed. The cases are real people: women treated in a French hospital in the 1880s, known only by the first names Janet gave them, studied under hypnosis by the standards of that time. They deserve respect, and their stories should not be retold or reused as fiction. Dissociation is also a present-day clinical term for real distress; FringeIsland makes no health claim and must not use the word to describe a FIM. "Hysteria" is a diagnosis no longer in use. Janet is the root of the hidden observer entry (`idea--hidden-observer`). He does not appear in the research reports.
+**My suggestion:** Take two strands and leave the clinical frame, which is why the relevance is 3 and not 4. The first is the picture of a fixed idea: something experience wrote in that keeps running by itself until it is seen. The second is the direction of the cure: the part is joined back to the person and not cut out, so the knowledge is kept. Both can serve as background for how the team thinks about Mara and the transfer, and as period colour for the first era (row 5.1). Take them from Janet, through van der Hart and Horst's summary, and not from later popular writing on trauma. Keep the theory out of anything a FIM reads. The canon's substrate is Kegan's Immunity to Change, "informed by, never equal to", and Janet's theory should not stand beside it as science. Caveats: the science is contested, as the uniqueness paragraph shows, and the central role of trauma is disputed. The cases are real people: women treated in a French hospital in the 1880s, known only by the first names Janet gave them, studied under hypnosis by the standards of that time. They deserve respect, and their stories should not be retold or reused as fiction. Dissociation is also a present-day clinical term for real distress; FringeIsland makes no health claim and must not use the word to describe a FIM. "Hysteria" is a diagnosis no longer in use. Janet is the root of the hidden observer entry (`idea--hidden-observer`). He does not appear in the research reports.
 
 ## Experience
 

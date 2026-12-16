@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 2
 one_liner: "Nothing in quantum physics ever picks one outcome: every possible result of every event happens, each in its own branch of one vast reality, and each copy of the observer sees only its own."
 tags: [parallel-lives, parallel-worlds, quantum-physics, determinism, choice, contested-science, identity]
-touches: [near-side, fringe, dark-future, backdrop, portals]
+touches: [near-side, fringe, dark-future, backdrop, portals, chronicles, contact-across-time, fixed-points]
 roots: []
 related: [tv--dark-matter-2024, tv--the-tatami-galaxy-2010, novel--dark-matter-2016, idea--grandfather-paradox, film--source-code-2011, tv--loki-2021]
 status: new
 promoted_to: ""
 notes: "Proposed by Hugh Everett in his 1957 doctoral thesis as the 'relative state' formulation; named 'many-worlds' by Bryce DeWitt in the 1970s. Root of tv--dark-matter-2024 (I0090). Standing: one of the mainstream interpretations of quantum mechanics, supported by some physicists and rejected by others, with no consensus; it is a reading of an accepted theory, not a separately confirmed finding. In the research reports: research--worlds--parallel-worlds.md has 'parallel-timeline/many-worlds' as one of its five kinds of parallel world and a one-line glossary entry, but does not treat Everett or the physics; this entry adds the idea itself and its standing."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Many-worlds_interpretation
   - https://plato.stanford.edu/entries/qm-manyworlds/
@@ -61,16 +61,16 @@ Stories had set worlds side by side before physics did: Wikipedia credits Murray
 
 - **Worlds in the same place.** The Stanford entry describes the other worlds as existing in the same space and time as ours. FringeIsland's near sides are laid over the Ordinary World's coordinates and seen through the Shimmer.
 - **Who am I, when there is more than one of me?** The interpretation forces the question of which copy a person is, and the Stanford entry gives it a section of its own. "Who am I?" is the first of FringeIsland's founding questions, and its deep backdrop also holds another self, the person's own future, whole self reaching back.
-- **Good and dark outcomes side by side.** In many-worlds the better and the worse result of one event are equally real. FringeIsland sets a good future and a dark future as two poles of a continuum.
+- **Good and dark outcomes side by side.** In many-worlds the better and the worse result of one event are equally real. FringeIsland sets a good future and a dark future as two poles of a continuum, and in a chronicle past, present and both futures exist at once (row 4.1).
 
 **Where it clashes:**
 
-- **Every choice is made anyway.** If all outcomes happen, no decision closes anything off, and the whole is fixed in advance. In FringeIsland the human decides, a future is possible, never fixed, and the choice stays with the human.
+- **Every choice is made anyway.** If all outcomes happen, no decision closes anything off, and the whole is fixed in advance. In FringeIsland the human decides, a future is possible, never fixed (FP-2), and which future comes depends on how people choose (row 1.2).
 - **No way across.** Everett's branches cannot exchange anything. FringeIsland is built on crossing: the Gimbal opens the Shimmer, and the Whisp walks the Fringe on the cord.
-- **Countless worlds, none special.** The theory has no limit on worlds and no warm or cold ones. FringeIsland has two, Nalome and Marath, and each means something to the person.
+- **Countless worlds, none special.** The theory has no limit on worlds and no warm or cold ones. FringeIsland has two, Nalome and Marath, the two possible futures (FP-1), and each means something to the person.
 - **Physics as the ground.** The theory makes its worlds a fact of nature. FringeIsland speaks its own language under "informed by, never equal to", and its worlds are entered by choosing and seeding.
 
-**My suggestion:** Take almost nothing as mechanics, and keep one thought. The thought is the one the theory presses hardest: that the life a person did not choose is not nothing, and that the question "which of these is me?" has force. FringeIsland can use that as story feeling, in the way its backdrop already sets a good future beside a dark one, without saying that both are real somewhere. Do not use many-worlds to explain Nalome and Marath or the portals. It would bring in a universe where every choice is taken by some copy, which empties the choosing that FringeIsland rests on, and what a time portal is remains open (Open W-10) and should not be settled by borrowing a physics theory. Caveats: this is contested science, held by some physicists and rejected by others, and it is a reading of quantum mechanics, not a tested result of its own, so it must never be offered to FIMs as fact; the popular version, with doors between worlds, is fiction's addition; and stories of the path not taken can feed regret, which needs care under "Growth, not deficiency". The research report on parallel worlds already lists many-worlds as one kind of parallel world; this entry is the place to send anyone who wants to know what the theory actually claims.
+**My suggestion:** Take almost nothing as mechanics, and keep one thought. The thought is the one the theory presses hardest: that the life a person did not choose is not nothing, and that the question "which of these is me?" has force. FringeIsland can use that as story feeling, in the way its backdrop already sets a good future beside a dark one, without saying that both are real somewhere. Do not use many-worlds to explain Nalome and Marath or the portals. It would bring in a universe where every choice is taken by some copy, which empties the choosing that FringeIsland rests on, and the blueprint has now settled what time travel may do without it: only a Whisp travels in time, and the past is reached but never rewritten (Cornerstone 4, FP-14). Caveats: this is contested science, held by some physicists and rejected by others, and it is a reading of quantum mechanics, not a tested result of its own, so it must never be offered to FIMs as fact; the popular version, with doors between worlds, is fiction's addition; and stories of the path not taken can feed regret, which needs care under "Growth, not deficiency". The research report on parallel worlds already lists many-worlds as one kind of parallel world; this entry is the place to send anyone who wants to know what the theory actually claims.
 
 ## Experience
 

@@ -6,17 +6,17 @@ year: 2012
 creator: "Lana Wachowski, Lilly Wachowski and Tom Tykwer (writers and directors)"
 origin: "Germany and United States"
 uniqueness: 3
-relevance: 3
+relevance: 4
 one_liner: "Six stories in six centuries are cut together as one, with the same few actors returning in each as different people, so that a life looks like one appearance of a soul and each kindness or cruelty is felt ages later."
 tags: [reincarnation, nested-stories, deep-time, message-to-the-future, future-at-stake, many-selves, genre-mix, adaptation, breadcrumbs]
-touches: [backdrop, dark-future, stories-seasons-episodes, seeds, lines, respawn]
+touches: [backdrop, dark-future, stories-seasons-episodes, seeds, lines, respawn, chronicles, ways-of-choosing, contact-across-time]
 roots: [novel--cloud-atlas-2004]
 related: [myth--myth-of-er, novel--the-manuscript-found-in-saragossa-1805, event--human-interference-task-force-1980, novel--cloud-atlas-2004, tv--bodies-2023, film--intolerance-1916]
 status: new
 promoted_to: ""
 notes: "First release confirmed: premiere at the Toronto International Film Festival in September 2012 (Wikipedia gives the 8th in its lead and the 9th in its reception section). slantmagazine.com refused an automated fetch (403), so Calum Marsh's verdict is taken from Wikipedia's reception section. Rotten Tomatoes' own page shows 65% from 288 reviews; Wikipedia gives 66% of 293. Intolerance (1916) is a model for the film's cross-cutting, not the source of its key idea, so it is named in the text and not in roots."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Cloud_Atlas_(film)
   - https://www.rottentomatoes.com/m/cloud_atlas_2012
@@ -57,11 +57,12 @@ The film tells six stories set between 1849 and 2321: a lawyer at sea who befrie
 
 The six stories and their links come from David Mitchell's 2004 novel, named here as the root, and Andrew O'Hehir in Salon names D. W. Griffith's Intolerance (1916), a film that cuts between four stories set centuries apart, as "a major model and influence". The film's own inventions are the single cast carried across every era, which the directors said shows "the continuity of souls", and the cutting of all six stories into one stream where the novel nests them; Mitchell had thought the book could not be filmed and later praised the way its structure was taken apart, according to Wikipedia. Critics split hard. Rotten Tomatoes shows 65% from 288 critics and 66% from audiences, Wikipedia gives a Metacritic score of 55, and the film sat on fourteen critics' top-ten lists while Time and the Village Voice named it the worst of 2012. Both camps treated it as a one-off: Roger Ebert, in Wikipedia's summary, gave it his top rating and wanted to watch it again, Slant's Calum Marsh thought it had failed at the root, and Danny Bowes in Reactor found it "even more a strange and singular thing" than the book. The message, that everything is connected, is the familiar part: O'Hehir, who loved the film, admits that it labours the point. In short, borrowed parts, the novel's stories and an old way of cutting between eras, were joined in an original combination by one cast and one stream of cutting, and what the film says is familiar.
 
-## Relevance to FringeIsland: 3/5
+## Relevance to FringeIsland: 4/5
 
 **Where it fits:**
 
-- **A future at stake.** A small act in one century, a stranger defended or a truth spoken, shapes what the next ones become, and the film shows the dark outcomes too: a city that feeds on its workers, and a world after its fall. That echoes the deep backdrop, where a possible future is at stake and the good and dark futures are two poles of one continuum.
+- **One problem across time.** A small act in one century, a stranger defended or a truth spoken, shapes what the next ones become, and the film shows the dark outcomes too: a city that feeds on its workers, and a world after its fall. Its six stories follow one problem, the strong feeding on the weak, from the past into a dark future, all cut together as if they existed at once. That is very near a chronicle (§5.13 intro, row 1.1): the story of one problem across time, past, present and both futures at once, with Marath where it broke through.
+- **How people choose decides the future.** The predators choose only for their own sake, and each turn comes from someone who chooses knowingly, with others in mind, at a cost (row 1.2); a single act spreads to those nearest and on into other times, the way change spreads in row 1.6.
 - **Acts as seeds.** Each life plants something that grows after it, a manuscript, a piece of music, a testimony. That echoes seeds, which both protect and grow the world.
 - **Breadcrumb by breadcrumb.** No one explains the links; each era stumbles on a trace of the one before. That echoes a backdrop discovered breadcrumb by breadcrumb, never told.
 - **Bonds that return.** The same souls seem to meet again in each era, in changed relations to each other. That echoes the lines between FIMs, and the Whisp's loop of trying again, where the loop is the medium.
@@ -70,9 +71,9 @@ The six stories and their links come from David Mitchell's 2004 novel, named her
 
 - **Rebirth as the frame.** The film's frame is souls returning in new bodies across centuries. In FringeIsland's backdrop the Whisp is the person's own future, whole self reaching back: one life, not a soul passing through many.
 - **The message is said aloud.** Characters state the moral outright, and even an admirer such as O'Hehir found the point laboured, as noted above. FringeIsland keeps stories first and themes invisible.
-- **The dark future arrives.** For all the brave acts, civilisation still falls. In FringeIsland a future is possible, never fixed, the dark future is a stake and never a whip, and by "gardening, not guarding" nothing is permanently destroyed.
+- **The dark future arrives.** For all the brave acts, civilisation still falls, and the film shows no good future beside it. In FringeIsland a future is possible, never fixed: Marath and Nalome are never final (the open rule of FP-1 and FP-2), every chronicle holds both futures, the dark future is a stake and never a whip, and by "gardening, not guarding" nothing is permanently destroyed.
 
-**My suggestion:** Drop the frame of rebirth and keep the structure. A chain of stories in which each leaves behind one thing the next will find, and in which a small act in one story changes what is possible in another, is a strong pattern for how seasons and episodes could carry breadcrumbs of the backdrop without telling it. The handing on of a testimony until it becomes a people's sacred text is the sharpest single image, and it sits close to `event--human-interference-task-force-1980`. Whether any of this could run across time inside the universe depends on how time is travelled, which is open (Open W-10). Take the device from the novel, `novel--cloud-atlas-2004`, which is named as the root. Leave out the six plots, the names and the recurring cast, which are too recognisably this work's. Four cautions apply. The film's use of white actors made up as East Asian characters was criticised by an advocacy group for Asian Americans, and the idea of one cast across races should not be copied. The first story shows the enslavement of a Moriori man; the Moriori are a real people and that history is not material to borrow. The composer's story ends in suicide, which needs care. Rebirth is also a living belief in several religions and deserves respect. The film and the novel are not in the research reports or the discovery file.
+**My suggestion:** Drop the frame of rebirth and keep the structure, which is the frame that matters here and is why the relevance is 4: one problem followed through many times, cut together so that past, present and future stand side by side, is how a chronicle is built (§5.13 intro), and Cloud Atlas is the best-known model for it. Add what the film lacks: the good future beside the dark one, so that each chronicle shows both Marath and Nalome. A chain of stories in which each leaves behind one thing the next will find, and in which a small act in one story changes what is possible in another, is also a strong pattern for how seasons and episodes could carry breadcrumbs of the backdrop without telling it. The handing on of a testimony until it becomes a people's sacred text is the sharpest single image, and it sits close to `event--human-interference-task-force-1980`. Inside the universe, only a Whisp travels between times and everyone else leaves signs, so the traces handed from one era to the next fit Cornerstone 4 as long as no later story undoes what an earlier one told (FP-14). Take the device from the novel, `novel--cloud-atlas-2004`, which is named as the root. Leave out the six plots, the names and the recurring cast, which are too recognisably this work's. Four cautions apply. The film's use of white actors made up as East Asian characters was criticised by an advocacy group for Asian Americans, and the idea of one cast across races should not be copied. The first story shows the enslavement of a Moriori man; the Moriori are a real people and that history is not material to borrow. The composer's story ends in suicide, which needs care. Rebirth is also a living belief in several religions and deserves respect. The film and the novel are not in the research reports or the discovery file.
 
 ## Experience
 

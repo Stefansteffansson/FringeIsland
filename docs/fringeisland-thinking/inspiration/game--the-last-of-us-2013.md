@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "A fungus that steers insects is imagined steering people, and the player spends the whole game earning a bond with the girl they escort, only to be made to carry out, with no choice offered, the act that saves her and dooms the cure."
 tags: [zombies, contagion, fungus, journey, found-family, lies, choice, post-apocalypse]
-touches: [lines, whisp, shadow, stories-seasons-episodes]
+touches: [lines, whisp, shadow, stories-seasons-episodes, fixed-points]
 roots: [game--ico-2001, tv--planet-earth-2006]
 related: [tv--the-last-of-us-2023, film--night-of-the-living-dead-1968, tv--z-nation-2014, game--ico-2001, tv--planet-earth-2006, tv--sweet-tooth-2021, comic--sweet-tooth-2009, game--half-life-2-2004]
 status: new
 promoted_to: ""
 notes: "Released for PlayStation 3 on 14 June 2013; Remastered for PlayStation 4 in 2014; remade as The Last of Us Part I in 2022 (PlayStation 5) and 2023 (Windows); sequel The Last of Us Part II (2020). Root of tv--the-last-of-us-2023 (I0215). Roots, both documented on Wikipedia's development page: Ico (2001), whose character interaction the team set out to blend with the tension of Resident Evil 4, and which Druckmann's 2004 student concept already joined to a Romero-style zombie story (Night of the Living Dead is in the library, so it sits in related); and the Cordyceps segment of the BBC's Planet Earth (2006), the documented source of the infected. Reviewers' comparisons with The Road and Children of Men are precedents, not documented sources. Metacritic scores read on 2026-12-08 from the PlayStation 3 page. The Trusted Reviews review refused the fetch (HTTP 403) and is not used. Not in the research reports or the discovery file."
 analysed: 2026-12-08
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_Last_of_Us_(video_game)
   - https://en.wikipedia.org/wiki/Development_of_The_Last_of_Us
@@ -69,7 +69,7 @@ Kirk Hamilton's Kotaku review admitted that it leans on nearly every stock eleme
 **Where it clashes:**
 
 - **The player is made to act.** The designers chose to give no choice at the hospital. In FringeIsland the human decides and the choice stays with the human; a story may put the Whisp in a hard place, but never force the FIM's own hand.
-- **The human is the thing at risk.** One bite ends a person, and the infected are lost for good. In FringeIsland the human is never the thing at risk, and gardening, not guarding, means nothing is permanently destroyed.
+- **The human is the thing at risk.** One bite ends a person, and the infected are lost for good. In FringeIsland the human is never the thing at risk (FP-7), and gardening, not guarding, means nothing is permanently destroyed.
 - **Fear and loss as the engine.** Dread, grief and killing drive the whole game. A FringeIsland story never aims at the FIM's fear for themselves (§5.3), and growth, not deficiency, rules out motivation by threat or guilt.
 
 **My suggestion:** Leave the frame: an infected wasteland where survival costs lives clashes with the core. Take two strands from the game itself, both for story and design rather than for the backdrop. First, the winter reversal, where the one being protected becomes the one who protects, as a pattern for stories told along a line. Second, the hospital as a design lesson: the game's power comes from denying the player a choice, which is exactly what FringeIsland must not do, so it marks a line for the Dreamineers who write stories. The Listen Mode image could inform how form and force are shown, though how much a FIM sees of a shared Shadow beyond form and force is open (Open B-15). No strand here is a backdrop truth; all of it belongs to the work. The two sources that shaped it, Ico and Planet Earth, are named in `roots:`. Caveats: the game and its series are in copyright and very recognisable; its pandemic and its violence touch real fears and real victims, so any echo needs care; and FringeIsland's fiction never names a real agency, country or war.

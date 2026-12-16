@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "Sources disagree on the start: Wikipedia says 1972, the Psi Encyclopedia says 1973, with the first phenomena about a year later. The file name keeps 1972. Controls were weak; treated here as a study of shared belief, not as proof of anything paranormal."
 analysed: 2026-12-02
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Philip_experiment
   - https://psi-encyclopedia.spr.ac.uk/articles/philip-psychokinesis-experiments/

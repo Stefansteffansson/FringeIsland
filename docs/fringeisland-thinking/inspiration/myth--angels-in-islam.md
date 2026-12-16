@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "Arabic: malāʾika (singular malak). A living sacred tradition: CLAUDE.md rule 7 applies in full, and this entry describes it from reference and scholarly sources only; see the caveat. Filed as 'myth' because the library has no other kind for religious tradition; no judgement on its truth is meant. Year: the century of the Qur'an, the tradition's principal source. Queued as the root named in idea--rilke-angels (I0064): the link is a letter of Rilke's of 1925, in which, by Scott Horton's account, he also wrote that he had been reading the Qur'an and a life of the Prophet in the months before Duino. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://www.saet.ac.uk/Islam/Angels
   - https://en.wikipedia.org/wiki/Angels_in_Islam

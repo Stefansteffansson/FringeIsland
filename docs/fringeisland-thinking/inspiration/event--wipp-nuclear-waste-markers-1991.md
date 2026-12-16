@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 3
 one_liner: "Experts were asked to design a warning that strangers will still understand in ten thousand years, when every language and symbol in use today may be gone."
 tags: [deep-time, warning, message-to-the-future, sealed-place, symbols]
-touches: [older-mythology, finder, backdrop, dark-future, marath, beyond, stories-seasons-episodes]
+touches: [older-mythology, upgrader, backdrop, dark-future, marath, beyond, stories-seasons-episodes, second-era, contact-across-time, fixed-points]
 roots: [event--human-interference-task-force-1980]
 related: [film--stalker-1979, event--british-premonitions-bureau-1967, event--human-interference-task-force-1980, tv--fallout-2024, tv--silo-2023, tv--foundation-2021]
 status: new
 promoted_to: ""
 notes: "Dates: 99% Invisible puts the invitation to the panel in 1990 and captions a photograph of the panel November 1991; the report (SAND92-1382) is dated November 1993. The queue row said 1991-1993 and the file name keeps 1991. A real agency and a real site are named here as source facts only."
 analysed: 2026-12-02
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://www.osti.gov/biblio/10117359
   - https://en.wikipedia.org/wiki/Long-term_nuclear_waste_warning_messages
@@ -64,19 +64,19 @@ The question was not asked here first: the Human Interference Task Force put it 
 
 **Where it fits:**
 
-- **A sealed place and those who come later.** The whole exercise imagines a finder: someone, long after, who comes upon a closed site with no idea what it is. FringeIsland has that scene in its fiction: the Gimbal is a centuries-old device found in a sealed facility, and the older mythology tells of a project shut down so fast that the door may never have been closed properly. The panel's question, what the makers owed the finder, is one the older mythology could ask of itself.
+- **A sealed place and those who come later.** The whole exercise imagines a finder: someone, long after, who comes upon a closed site with no idea what it is. FringeIsland has that scene in its fiction: the second era's project was shut down and hidden away, made to look like an ordinary closure (row 2.2), and the upgrader later took the research and an old gimbal from its hidden facilities (row 5.3); behind a door marked as a closed archive, a cold sphere still lies in its cradle. The panel's question, what the makers owed the finder, is one the second era could ask of itself.
+- **A sign that crosses time and changes nothing.** The markers are messages to a reader who lives in another time, and they can warn but not act. That is the shape of Cornerstone 4: everyone but a Whisp can only leave signs across time, the past is reached and never rewritten (FP-14), and the sleepers' warning, the same words spoken on different wards in one night (row 2.2), is a message from a future the researchers did not heed.
 - **The same message at several depths.** The panel wanted a warning that works as a feeling, then as a picture, then as text, each for a reader who can take in more. That echoes a backdrop discovered breadcrumb by breadcrumb and never told, and the principle "Stories first, themes invisible".
-- **Tell the truth and leave the choice.** The panel ruled that the messages must be truthful and informative; it rejected hiding the site. That matches the Whisp, which tells the truth, even when the truth hurts, and never steers: the choice stays with the human.
 - **A warning that draws people in.** A place built to look terrible may attract the curious. Marath is hostile and cold, evil at first sight but not at last sight, and Marath's beyond is optional. The panel's worry is a useful study of how a forbidding place reads to a visitor.
 
 **Where it clashes:**
 
 - **Fear as the tool.** The spike fields and the shunned land are meant to frighten people away. In FringeIsland every mechanic that motivates by threat, guilt or comparison is ruled out, and the dark future is a stake, never a whip.
-- **Guarding for ever.** The site holds something that must never be touched, and the best outcome is that nobody comes. FringeIsland works by gardening, not guarding: nothing is permanently destroyed, the worst case is "not yet grown", and even Marath is there to be met.
-- **The message runs the wrong way.** Here the present warns the future. In FringeIsland's deep backdrop the future reaches back: the Whisp is the person's own future, whole self, and a future is possible, never fixed.
+- **Guarding for ever.** The site holds something that must never be touched, and the best outcome is that nobody comes. FringeIsland works by gardening, not guarding: row 2.2 says nothing in the world is guarded and no one keeps watch, the portals into Marath are closed only to those without a Whisp and an orb, and even Marath is there to be met.
+- **The message runs mostly one way.** Here the present warns a far future that cannot answer. Contact in Cornerstone 4 runs every way, and the one that matters most runs back: the Whisp is the FIM's own possible future self reaching her (FP-9), and the futures are possible, never fixed (the open rule of FP-1 and FP-2).
 - **Keepers of secret knowledge.** Sebeok's priesthood would hold what others may not know, and Wikipedia lists the objection that it would make a ruling class. In FringeIsland every ball glows equal, and nobody ranks FIMs against each other.
 
-**My suggestion:** Take the problem, not the answers: how do you leave a true message for someone who shares nothing with you, and what happens when a warning becomes a lure? It suits the older mythology well. What the old project left behind when it was shut down, beyond a wound and a door perhaps not properly closed, belongs to the older mythology's open parts (Open S-13), so anything here is an offer to an open point: marks at several depths, some felt before they are read, would make good breadcrumbs for the finder and for FIMs afterwards. The layered message is worth taking for the backdrop in general. Take the root from the 1981 task force as well as from the Sandia report, since the priesthood and the cats come from there. Caveats: this entry names a real laboratory, a real government programme and a real site as source facts, and FringeIsland's own fiction never names a real agency or country, so nothing of that may pass into the story. The site is a working store for weapons waste with real neighbours, and 99% Invisible notes that people are being harmed by such waste now, so it is not a subject for play. The spike designs and the "not a place of honor" wording are widely known and belong to this report: do not echo them. Do not take the fear.
+**My suggestion:** Take the problem, not the answers: how do you leave a true message for someone who shares nothing with you, and what happens when a warning becomes a lure? It suits the second era and Cornerstone 4 well. The blueprint leaves room for what the closed facilities still hold and for how the taken reach FIMs by signs (rows 4.5, 5.7), so anything here is an offer to an open point: marks at several depths, some felt before they are read, would make good signs from the taken and good breadcrumbs, planted only once the breadcrumb register holds their answer (§5.9). The layered message is worth taking for the backdrop in general. Take the root from the 1981 task force as well as from the Sandia report, since the priesthood and the cats come from there. Caveats: this entry names a real laboratory, a real government programme and a real site as source facts, and FringeIsland's own fiction never names a real agency or country, so nothing of that may pass into the story. The site is a working store for weapons waste with real neighbours, and 99% Invisible notes that people are being harmed by such waste now, so it is not a subject for play. The spike designs and the "not a place of honor" wording are widely known and belong to this report: do not echo them. Do not take the fear.
 
 ## Experience
 

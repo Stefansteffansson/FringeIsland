@@ -9,14 +9,14 @@ uniqueness: 2
 relevance: 2
 one_liner: "A post-apocalypse in which the adults have become monsters and the surviving teenagers rebuild their high school cliques as armed tribes, told by narrators who talk straight to the audience."
 tags: [post-apocalypse, zombies, coming-of-age, survivors, satire, comedy, genre-mix, found-family, adaptation]
-touches: [mara, shadow, transfer, marath, community, dark-future]
+touches: [mara, shadow, transfer, marath, community, dark-future, ways-of-choosing, fixed-points]
 roots: [comic--daybreak-2006]
 related: [tv--all-of-us-are-dead-2022, tv--z-nation-2014, tv--the-society-2019, comic--daybreak-2006, novel--lord-of-the-flies-1954]
 status: new
 promoted_to: ""
 notes: ""
 analysed: 2026-12-13
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Daybreak_(2019_TV_series)
   - https://www.denofgeek.com/tv/daybreak-review-spoiler-free/
@@ -63,15 +63,15 @@ Children left to rule themselves once the adults are gone is an old premise, set
 
 **Where it fits:**
 
-- **Old ranks outliving the world.** After the bombs the teenagers rebuild the same cliques and pecking order that ruled their school, as if the hierarchy survived the world that made it. That is close in shape to Mara, limits that experience wrote in and that are obeyed without noticing, and to the canon's shared Shadow of a pair or a community; whether Marath has a collective layer is still open (Open W-03).
+- **Old ranks outliving the world.** After the bombs the teenagers rebuild the same cliques and pecking order that ruled their school, as if the hierarchy survived the world that made it. That is close in shape to Mara, limits that experience wrote in and that are obeyed without noticing, and to row 1.3, where Mara holds for a group's rule too ("That's not how we do things here"); and to row 1.6, where many keep doing the same because the others do.
 - **Distance as armour.** Looking back over his life, Josh realises that his loneliness was his own doing, a wall he built so that no one could wound him. A protection that once made sense and has quietly become the limit is the kind of thing the transfer turns from something that has a person into something they can see and test; in the show the insight comes from memory and danger, with no guiding voice.
 
 **Where it clashes:**
 
-- **Adults as monsters.** Parents and teachers become Ghoulies to be fled, trapped or killed. Marath in the canon is evil at first sight but not at last sight, and gardening, not guarding holds that nothing is permanently destroyed.
-- **A world ended by a weapon.** The ruin is finished and comes from biological warfare. FringeIsland's dark future is possible, never fixed, and its fiction never names a real agency, country or war.
+- **Adults as monsters.** Parents and teachers become Ghoulies to be fled, trapped or killed: a whole people labelled by kind. FP-5 holds that no one is one kind of person all through, and Marath in the canon is evil at first sight but not at last sight.
+- **A world ended by a weapon.** The ruin is finished and comes from biological warfare. Marath is the dark future, and it is never final: every place in it can still turn (the open rule of FP-1 and FP-2); and FringeIsland's fiction never names a real agency, country or war.
 
-**My suggestion:** Take two small things and leave the frame. The picture of old rankings rebuilt in a ruin could inform how a shared Shadow of a community might look in Marath, as a structure everyone keeps obeying after the reason for it is gone, though that depends on Open W-03. Josh's late insight about keeping people at a distance is a usable story beat of the kind the transfer names. The series is a loose adaptation of Brian Ralph's graphic novel Daybreak, named in `roots`: it first came out in three volumes from 2006 to 2008 and was collected in 2011 (The Hollywood Reporter gives 2013), and Ralph told the paper he had little to do with the show. The book is a different and quieter idea, a zombie story seen through the eyes of a silent survivor who is the reader, led by a one-armed stranger, and it may deserve its own look. Caveats: the series is too recognisable in its tone and casting to borrow from directly; it plays violence against children and a child dealing drugs for laughs; and a plot point credits a real vaccine with the teenagers' survival, so anything taken from it should keep real medicine out of the fiction.
+**My suggestion:** Take two small things and leave the frame. The picture of old rankings rebuilt in a ruin could inform how a group's rule looks in Marath, the future where today's problems broke through (row 1.1), as a structure everyone keeps obeying after the reason for it is gone (rows 1.3, 1.6). Josh's late insight about keeping people at a distance is a usable story beat of the kind the transfer names. The series is a loose adaptation of Brian Ralph's graphic novel Daybreak, named in `roots`: it first came out in three volumes from 2006 to 2008 and was collected in 2011 (The Hollywood Reporter gives 2013), and Ralph told the paper he had little to do with the show. The book is a different and quieter idea, a zombie story seen through the eyes of a silent survivor who is the reader, led by a one-armed stranger, and it may deserve its own look. Caveats: the series is too recognisable in its tone and casting to borrow from directly; it plays violence against children and a child dealing drugs for laughs; and a plot point credits a real vaccine with the teenagers' survival, so anything taken from it should keep real medicine out of the fiction.
 
 ## Experience
 

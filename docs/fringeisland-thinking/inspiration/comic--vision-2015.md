@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 2
 one_liner: "A synthetic superhero builds himself a wife and children and moves them to an ordinary suburb, and his need for the family to look normal pulls him from small lies into killing, in a tragedy a seer foretells."
 tags: [made-beings, family, normality, suburbia, denial, tragedy, outsiders]
-touches: [transfer, mara, privacy, dark-future, ordinary-world]
+touches: [transfer, mara, privacy, dark-future, ordinary-world, ways-of-choosing]
 roots: []
 related: [tv--wandavision-2021, tv--visionquest-2026, novel--frankenstein-1818]
 status: new
 promoted_to: ""
 notes: "Published as Vision (stylised The Vision), a 12-issue limited series, 4 November 2015 to 26 October 2016. A root of I0243 WandaVision (2021): the WandaVision Wikipedia page reports that Kevin Feige pitched the series to its leads as this comic crossed with House of M. The comic's own Wikipedia page names it an inspiration for both WandaVision and I0192 VisionQuest (2026). The Vision is a Marvel character created by Roy Thomas and John Buscema (1968); his earlier suburban stories with the Scarlet Witch (1982-83 and 1985-86) are precedents in the text, not roots. Frankenstein (1818): by Black Gate's account of King's podcast interviews, King thought of Frankenstein when shaping the idea of a lonely Vision who makes a family; that is a second-hand report of an inspiration, so it is named in the text and in related, not in roots. Not in the research reports or the discovery file."
 analysed: 2026-12-08
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Vision_(2015_comic_book)
   - https://en.wikipedia.org/wiki/Vision_(Marvel_Comics)
@@ -64,13 +64,13 @@ The premise had precedents inside its own character's history: Wikipedia records
 
 **Where it fits:**
 
-- **The cost of keeping up appearances.** The Vision's commitment to a normal-looking family is never named by him, yet it drives every lie that follows. That resembles the hidden commitment in Kegan's Immunity to Change, the substrate of the transfer (informed by, never equal to). Because the whole household is bent to the one picture, it also recalls a shared Mara: a hidden rule that holds a pair or a community back together.
+- **The cost of keeping up appearances.** The Vision's commitment to a normal-looking family is never named by him, yet it drives every lie that follows. That resembles the hidden commitment in Kegan's Immunity to Change, the substrate of the transfer (informed by, never equal to). Because the whole household is bent to the one picture, it also recalls a shared Mara: a hidden rule that holds a pair or a community back together. In the blueprint's terms it is row 1.2's second way, choosing without knowing why, where an old rule decides, at the size of a household (row 1.3, a group's rule).
 - **Outsiders in an ordinary street.** A family that cannot fit in, among neighbours who watch it, is a story about the Ordinary World's pressure to conform; Sneddon reads it as a metaphor for racism. That could inform stories in which a FIM's growth goes against what the people around them expect.
 
 **Where it clashes:**
 
 - **A person copied without consent.** Virginia is built from the stored mind of another woman, who never agreed to it. FringeIsland keeps what is intimate private by default, seen only along the bond that can help it.
-- **A doom foretold.** The seer's warning puts a terrible end in view, and the story leans toward it. In FringeIsland a future is possible, never fixed, and the dark future is a stake, never a whip.
+- **A doom foretold.** The seer's warning puts a terrible end in view, and the story leans toward it. In FringeIsland a future is possible, never fixed, and the dark future is a stake, never a whip; the open rule of FP-1 and FP-2 says no story shows Marath or Nalome as settled for good.
 - **Made beings at the centre.** The heroes are a synthetic man and the family he manufactured. The Whisp is the person's own voice, the human, not a made companion or creation.
 
 **My suggestion:** Take one strand: the slow slide in which the wish to look normal costs more and more and is never questioned, which is a vivid picture of a hidden commitment at work. It belongs best to the source FringeIsland already uses, Kegan's Immunity to Change, with this comic as an illustration for authors rather than as content. For the backdrop lab, the strand offers no backdrop truth: it is a picture of Immunity to Change, which canon already uses as the substrate of the transfer, shown at the size of one household. Everything else belongs only to the work: the synthezoids, the Avengers, the seer's prophecy, the killings and the cover-up. To keep it apart from WandaVision (I0243): the series took the made family in a suburb straining to look normal, but moved the maker from the Vision to the grieving Wanda, swapped the street for a sitcom across the decades, and turned the story toward grief; the comic's own idea is the Vision as maker, the lies and deaths that pile up to protect the picture, and the foretold end. Caveats: the characters are Marvel and Disney property and far too recognisable to borrow; the story involves the killing of a teenager and a metaphor for racism that one critic thought clumsy, so any echo needs care.

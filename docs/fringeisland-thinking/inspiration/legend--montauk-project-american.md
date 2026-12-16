@@ -6,17 +6,17 @@ year: 1992
 creator: "American conspiracy lore; given its shape by Preston B. Nichols and Peter Moon in a 1992 book and its sequels, and added to by many later tellers"
 origin: "United States (Long Island, New York)"
 uniqueness: 2
-relevance: 3
+relevance: 4
 one_liner: "A secret project in a disused radar station is said to have opened a tunnel through time and space by the power of trained minds, to have let something through it, and to have ended when the tunnel collapsed."
 tags: [secret-project, conspiracy, urban-legends, experiment, sealed-place, thresholds, crowd-authorship, contested-source]
-touches: [older-mythology, finder, portals, backdrop]
+touches: [older-mythology, upgrader, portals, backdrop, second-era, counterforce]
 roots: [legend--philadelphia-experiment-american]
 related: [tv--stranger-things-2016, legend--the-backrooms, tv--the-x-files-1993, legend--philadelphia-experiment-american, event--project-mkultra-1953, game--half-life-1998]
 status: new
 promoted_to: ""
 notes: "The root of tv--stranger-things-2016 (I0106), which was first titled Montauk. A conspiracy legend, treated here as a story and never as fact: nothing documents any of it, and the sources read call it invention. The year is that of the book that fixed the story; Wikipedia says versions have gone round since the early 1980s. The legend names a real place, a real country's forces and real people, some of them dead; the entry names only the two authors of the published book and the place, and no real agency or country may enter FringeIsland's own fiction. The root, the Philadelphia Experiment story (from 1955), is the tale this one claims to continue. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Montauk_Project
   - https://en.wikipedia.org/wiki/The_Montauk_Project:_Experiments_in_Time
@@ -54,23 +54,23 @@ At the eastern tip of Long Island stands a Cold War radar station that was close
 
 The parts are older than the legend. Its starting point is the Philadelphia Experiment, a tale of a ship made to vanish in 1943, which Wikipedia traces to letters and notes sent in 1955 and says is widely understood to be a hoax; the Montauk story presents itself as that experiment carried on. Around it the book gathers motifs that were already common in American conspiracy lore, among them mind control, contact with beings from elsewhere, a hidden base and recovered memories. It is unusually easy to trace: Wikipedia has versions going round from the early 1980s, cites the researcher Jacques Vallée for the finding that they lead back to the accounts of two men, and names the 1992 book as the point where they became one story. The sources read treat it as invention: Brian Dunning of Skeptoid finds "zero plausibility or evidence" and notes that the supposed secret site is open to any walker, and Wikipedia reports that the authors themselves invited readers to take the book as "science fiction or non-fiction". What is distinctive is its afterlife: sequels, a body of further tales by other hands, a film in 2015, and the series Stranger Things, which was first titled Montauk. In short, known motifs with a few fresh parts: a real ruin that anyone can visit, and a project undone by the collapse of its own doorway.
 
-## Relevance to FringeIsland: 3/5
+## Relevance to FringeIsland: 4/5
 
 **Where it fits:**
 
-- **A classified project that opened a way.** The legend's researchers reach other places and times by training minds, not by building ships. FringeIsland's older mythology has a classified project that reached the worlds through lucid dreaming and out-of-body experience.
-- **A sudden end.** The story ends with the tunnel collapsing when the project becomes entangled with the earlier experiment. The older mythology has a project shut down so fast that the door may never have been closed properly, leaving a wound; the difference is that in canon no one knows the cause.
-- **A place left standing.** A disused station with its great antenna still in place is the legend's proof and its stage. That echoes the sealed facility where the finder came on an old gimbal device.
+- **A secret project that sent minds out.** The legend's researchers reach other places and times by training minds, not by building ships, and its subjects are used as instruments. That is the second era (row 2.1): a project with a clear purpose, built on out-of-body experience, that wanted travellers as spies and agents and found earlier hidden work in the same field, as the legend's project finds an earlier experiment.
+- **Something let through, and a sudden end.** The legend has something come through the tunnel and the project end when the tunnel collapses. Row 2.2 has the same shape: when those who ran the project went into Marath, something in Marath tried to come out into our time, every portal to Marath was quickly closed, and the project was shut down and hidden away (FP-8, the counterforce).
+- **A place left standing.** A disused station with its great antenna still in place is the legend's proof and its stage. That echoes the hidden facilities that look like ordinary closures (row 5.8), the closed archive where three beds still stand (row 2.4), and the facility from which the upgrader took an old hand-held gimbal (row 5.3).
 - **A story that grows by many hands.** Later tellers have added their own episodes to the first book. That is close to how a backdrop met breadcrumb by breadcrumb can spread among FIMs.
 
 **Where it clashes:**
 
-- **Told as fact.** The legend's whole force is the claim that it happened, at a real place, by a real country's forces. FringeIsland's fiction never names a real agency, country or war, and the older mythology is always framed as fiction, never as a real-world event.
-- **Cruelty as the engine.** The story dwells on unwilling subjects, children among them. FringeIsland tells harm in story terms, rests on consent, and holds that the human is never the thing at risk.
-- **An enemy from outside.** What comes through the tunnel is a monster from elsewhere. In FringeIsland what is met in Marath is Mara made visible, the person's own voice, and it is evil at first sight but not at last sight.
+- **Told as fact.** The legend's whole force is the claim that it happened, at a real place, by a real country's forces. FringeIsland's fiction never names a real agency, country or war, the older mythology is always framed as fiction, never as a real-world event, and a real programme is history and inspiration only, never pointed at or named ("How Cornerstone 2 is told").
+- **Cruelty as the engine.** The story dwells on unwilling subjects, children among them. The second era has travellers who were deceived or could not choose (row 2.1), but harm is told in story terms and with care, never as spectacle, and no FIM can ever be taken (FP-7).
+- **The thing let through, shown whole.** What comes through the tunnel is a named monster, seen and described. In FringeIsland what in Marath wants out is secret and is never shown whole, named or explained, except in a mythology arc (the open rule of FP-8); what is met in Marath as a figure is the person's own Mara (FP-3).
 - **Altered minds as the way in.** The legend's travellers are made by force into instruments. Entry today is by choosing and seeding, through the Gimbal and the ball, and nothing ever asks a FIM to induce an altered state.
 
-**My suggestion:** Take nothing by name, and treat this mainly as a warning with two useful lessons inside it. Canon already holds the shape that makes the legend work: a hidden project, a way opened by the mind, a sudden shutdown, a place left behind. The first lesson is how much such a story gains from a real, visitable ruin and from stopping short of an explanation; the older mythology can have its own sealed place and its own unexplained ending without borrowing this one, and canon's unknown cause is stronger than the legend's explanations. The second lesson is what to avoid: the book blurs fiction and fact on purpose, and its readers include people who believe it. FringeIsland must do the opposite and keep the older mythology plainly inside the fiction. Caveats: this is a conspiracy theory about a real place and a real country's forces, with real named people, some of them dead, and with unevidenced claims of harm to children; none of that belongs in FringeIsland, and the place, the names and the events should never be echoed. It is also the acknowledged source of a very well-known series, so any likeness would be read as borrowing from that.
+**My suggestion:** Take the frame, never the legend. Its shape is now very close to Cornerstone 2: a hidden project that sent minds out, found earlier work, let something through, ended in a sudden closing, and left a place behind. That makes the legend a useful study of how such a story is told, and a pressing warning about how it must not be. Take nothing by name, place or event. The first lesson is how much such a story gains from a visitable ruin and from stopping short of an explanation; the second era can have its own invented facility and its own secret at the centre (row 5.4: what in Marath wants out, and why) without borrowing this one, and the blueprint's secret is stronger than the legend's explanations. The second lesson is what to avoid: the book blurs fiction and fact on purpose, and its readers include people who believe it. FringeIsland must do the opposite and keep the older mythology plainly inside the fiction. Caveats: this is a conspiracy theory about a real place and a real country's forces, with real named people, some of them dead, and with unevidenced claims of harm to children; none of that belongs in FringeIsland, and the place, the names and the events should never be echoed. It is also the acknowledged source of a very well-known series, so any likeness would be read as borrowing from that.
 
 ## Experience
 

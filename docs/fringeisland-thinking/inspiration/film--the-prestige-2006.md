@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "First release confirmed: premiere at the El Capitan Theatre on 17 October 2006; United States release 20 October 2006. Adapts Christopher Priest's novel The Prestige (1995), named as the root. The film puts real people into its fiction, above all the inventor Nikola Tesla; see the caveat in the suggestion. Scores read on 2026-12-03. The Guardian and Variety review pages were not found at the addresses tried; Variety's and other first reviews are cited as Wikipedia reports them."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_Prestige_(film)
   - https://en.wikipedia.org/wiki/The_Prestige_(novel)

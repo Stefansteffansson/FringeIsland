@@ -6,17 +6,17 @@ year: "1927"
 creator: "No single author; raised in readers' letters to the magazine Amazing Stories in the 1920s, first used in a novel by René Barjavel (1944), and later debated by philosophers, among them David Lewis (1976), and by physicists"
 origin: "United States (the magazine letters) and France (the first novel); the later debate is international"
 uniqueness: 3
-relevance: 3
+relevance: 2
 one_liner: "If someone could travel into the past and stop their own grandparents from meeting, they would never be born to make the trip, so any journey that changes the past seems to undo itself."
 tags: [time-travel, loops, free-will, fate, choice, the-past, contested-science]
-touches: [backdrop, portals, whisp, dark-future]
+touches: [backdrop, portals, whisp, dark-future, contact-across-time, fixed-points]
 roots: []
 related: [idea--bootstrap-paradox, film--back-to-the-future-1985, idea--many-worlds-interpretation, film--the-terminator-1984, film--the-call-2020, tv--signal-2016, film--dont-let-go-2019, tv--bodies-2023, idea--counterfactual-history, novel--11-22-63-2011]
 status: new
 promoted_to: ""
 notes: "The root of I0134 Back to the Future (1985); agrees with that entry, which cites Wikipedia's Temporal paradox page. Also called the consistency paradox; variants include killing one's younger self and the 'Hitler paradox'. Year: a July 1927 letter in Amazing Stories states the paradox in its shoot-your-younger-self form; the grandfather form follows in January 1928 (Historical Dictionary of Science Fiction; set 2026-12-08). Wikipedia also says that Barjavel's Le Voyageur imprudent (1944; in English Future Times Three, 1958) is the first novel to present it. No page read names who first used the phrase 'grandfather paradox'. Close kin of I0117 (idea--bootstrap-paradox): see the Uniqueness and Relevance sections. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Temporal_paradox
   - https://en.wikipedia.org/wiki/Future_Times_Three
@@ -54,21 +54,21 @@ Imagine a person who can go back in time and who uses the chance to kill their o
 
 The puzzle has no single inventor: Wikipedia traces it, and a version in which the traveller kills their own younger self, to readers' letters in Amazing Stories in the 1920s, and names René Barjavel's Future Times Three (1944) as the first novel to use it. The Encyclopedia of Science Fiction treats the grandfather question as the standard way of dramatising what is paradoxical about time travel, and finds stories of a present replaced by a changed past as early as Nat Schachner's "Ancestral Voices" (1933), with Ray Bradbury's "A Sound of Thunder" (1952) as the best known. Its standing in philosophy is high. The Stanford Encyclopedia of Philosophy calls it the most important objection to travel into the past, quotes Isaac Asimov concluding from it that such travel must be impossible, and sets out David Lewis's answer of 1976: the traveller would simply fail, "for some commonplace reason", such as a jammed gun. Physicists answer it in other ways, Wikipedia notes, with Novikov's rule that only self-consistent histories occur, or with travellers who arrive in another branch of a many-worlds universe, an idea Stephen Hawking doubted. Next to its twin in the library, the bootstrap paradox, it is the other half of the same problem: that loop closes without contradiction but has no origin, while this one breaks because the change cancels its own cause. It is the most famous puzzle of its kind and widely used, but it was never one person's idea, and famous is not unique, so it is a 3.
 
-## Relevance to FringeIsland: 3/5
+## Relevance to FringeIsland: 2/5
 
 **Where it fits:**
 
-- **A future reaching back to change its own past.** The deep backdrop has the Whisp as the person's own future, whole self reaching back, and a possible future at stake. If the future self changes the person, the grandfather question follows at once: does the self that reached back still come to exist? It is a real question for how the backdrop is told, not a problem to hide.
-- **Portals to another time.** Portals to another time exist, but what a time portal is and how time is travelled are open (Open W-10). The paradox lists the choices any answer must face: a fixed past that cannot be changed, a past that changes and carries its consequences, or a branch into another history.
-- **A future possible, never fixed.** Only the answers that let the past or the future change at all keep the backdrop's promise that a future is possible, never fixed. The paradox makes clear which answers do.
+- **The fixed-past answer is the one the blueprint took.** Of the answers the paradox forces, a fixed past, a past that changes, or a branch, Cornerstone 4 chose the first for the past and kept the futures open: what a contact with the past does has always been part of history, a Whisp in the past can leave a sign and never prevent what happened, and the futures have happened but are not locked (rows 4.3, 2.6; FP-14). David Lewis's answer, that a traveller can do only what is consistent with what happened, is the philosophy beneath that rule, and it explains why the rule needs no exceptions.
+
+There is no second fit: the paradox's frame, a traveller who sets out to undo the past, is the very thing FP-14 forbids, so what is left is the reason for a rule already made.
 
 **Where it clashes:**
 
-- **The past as a trap.** The puzzle's usual moral is that the past cannot be changed, and the traveller who tries is stopped by chance. That pulls against the backdrop's open future, and against the human deciding.
+- **Preventing what happened.** The puzzle's heart is a traveller who tries to stop an event in the past. FP-14 rules that no one but a Whisp travels in time, that a Whisp in the past can never change or prevent what happened, and that no later story undoes what was told (rows 4.2, 4.3, 5.9). This is the frame, so it caps the rating at 2.
+- **Undoing a person.** The example's heart is a person erased from existence. In FringeIsland no FIM can be trapped, lost or harmed (FP-7), a FIM's own life is never reached by travel (row 4.4), and nothing is permanently destroyed.
 - **Contested ground.** Whether any of this is possible is unsettled science and philosophy. FringeIsland's rule is informed by, never equal to: the universe speaks its own language, and the science sits beneath it.
-- **Undoing a person.** The example's heart is a person erased from existence. In FringeIsland the human is never the thing at risk, and nothing is permanently destroyed.
 
-**My suggestion:** Do not use the paradox as story. Use it as a checklist for Open W-10 and for the deep backdrop: before time portals and the future self reaching back are told, settle which answer the universe gives, a fixed past, a past that can change with consequences, or a branching one, and keep to it. The bootstrap paradox, already in the library, covers the loop that holds; this entry covers the loop that breaks, and between them they show that a Whisp reaching back from the future must not erase the person it reaches. Since the backdrop says the future is possible, never fixed, the branching or changing answers fit better than Lewis's fixed past. The idea is common property, so there are no rights issues, but it is also so familiar that any story leaning on it needs its own twist. The idea is not in the research reports or the discovery file.
+**My suggestion:** Do not use the paradox as story. Its use as a checklist is now spent: the blueprint has chosen a past that is reached but never rewritten, with open futures (Cornerstone 4, FP-14), which is Lewis's consistent past for what has happened and an open continuum for what has not. Keep the entry as the reason behind that rule, for authors who ask why a Whisp in 1974 can leave a sign but not stop the young researcher (row 4.3). The Whisp reaching back from the future does not raise the paradox either, since it brings wisdom, never content, and the future it comes from is possible, never guaranteed (FP-9, §5.7). The bootstrap paradox, already in the library, covers the loop that holds; this entry covers the loop that breaks, which the blueprint rules out. The idea is common property, so there are no rights issues, but it is also so familiar that any story leaning on it needs its own twist. The idea is not in the research reports or the discovery file.
 
 ## Experience
 

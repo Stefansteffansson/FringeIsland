@@ -9,14 +9,14 @@ uniqueness: 2
 relevance: 2
 one_liner: "In a crowded, lonely future a small boy who cannot finish a letter to the mother he loves turns out to be a manufactured child, kept in a garden set always to summer and due to be returned the day the couple win the right to a real one."
 tags: [made-beings, loneliness, parenthood, unexpressed-love, replacement, overpopulation]
-touches: [transfer, mara, nalome, home]
+touches: [transfer, mara, nalome, home, fixed-points]
 roots: []
 related: [film--a-i-artificial-intelligence-2001, film--westworld-1973, tv--westworld-2016]
 status: new
 promoted_to: ""
 notes: "The root of film--a-i-artificial-intelligence-2001 (I0141), whose first act it underlies; the film also draws on two later Supertoys stories (Supertoys When Winter Comes and Supertoys in Other Seasons, first published in the 2001 collection) and on Collodi's Pinocchio, I0141's second root. First published in the UK edition of Harper's Bazaar, December 1969 (Wikipedia and the Encyclopedia of Science Fiction agree; the Encyclopedia spells the title 'Super-Toys'). Wikipedia's page on the story carries a warning about unreliable sources, so its plot is checked against Mark R. Kelly's Locus review. Rated on the story's own reception, which is thin and mostly comes with the 2001 collection. No documented source for the key idea was found; earlier robot stories named in the text are precedents, not roots. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Supertoys_Last_All_Summer_Long
   - https://locusmag.com/2001/Reviews/ShFReviewsKelly1.html
@@ -66,7 +66,7 @@ The machine that cares for a child, or longs to be loved, was an old figure by 1
 **Where it clashes:**
 
 - **The made being is the child.** The frame turns on a manufactured person and whether he counts. FringeIsland's NPCs are authored composites, not beings whose personhood is in question, and the Whisp is the person's own inner dialogue, not a made companion.
-- **The machine as the cure.** Henry's firm sells synthetic beings to end loneliness. In FringeIsland the saviour is the human, never the machine, and AI is an extension of human capability.
+- **The machine as the cure.** Henry's firm sells synthetic beings to end loneliness. In FringeIsland the saviour is the human, never the machine, and AI is an extension of human capability; AI in a story is never the hero that saves people (FP-12).
 - **A child sent back.** The ending discards a loving child. FringeIsland tells harm in story terms and holds that the human is never the thing at risk; a story may make a FIM afraid for their Whisp, but never aims at the FIM's own fear.
 
 **My suggestion:** Leave the frame, the made child and the population laws, and take one strand from the story itself rather than the film, since only the story has it: the unfinished letters, a love that is real but cannot yet be said. It could shape a quiet scene about the transfer, in which what a person carries but cannot voice becomes something they can see and hold; I0141 already suggests going to this story for the lonely household. The ever-summer garden is worth keeping only as a contrast, a picture of what Nalome is not. Caveats: the story is in copyright, and through A.I. a robot boy longing for his mother is widely recognised, so the boy, the teddy and the garden should not be borrowed; and a child rejected by his mother is painful material for many readers, which calls for care in any echo.

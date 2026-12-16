@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 3
 one_liner: "A small girl takes a film monster for a real spirit she can call by closing her eyes, goes looking for him, and meets him where her own reflection was."
 tags: [childhood, monsters, imagination, calling-a-spirit, reflection, silence, allegory]
-touches: [whisp, mara, shadow, marath, backdrop]
+touches: [whisp, mara, shadow, marath, backdrop, fixed-points]
 roots: []
 related: [tv--over-the-garden-wall-2014, novel--frankenstein-1818, film--frankenstein-1931]
 status: new
 promoted_to: ""
 notes: "Original title: El espíritu de la colmena. Queue hook partly unconfirmed: the pages read say Ana ends at the window silently calling the spirit; none of them confirms that she says her own name. Frankenstein (1931) is treated as a source of parts, not a root: it supplies the monster and one scene, not the film's key idea."
 analysed: 2026-12-02
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_Spirit_of_the_Beehive
   - https://www.empireonline.com/movies/reviews/empire-essay-spirit-beehive-review/
@@ -60,7 +60,7 @@ The film borrows its monster openly: the figure, and the lakeside scene it re-st
 
 - **Close your eyes and call.** Isabel's rule is that the spirit comes to the one who calls him. Everything the Whisp offers is voluntary, and a FIM enters by choosing; a presence that answers only when called is close to that spirit of invitation.
 - **A monster that is gentle at second sight.** The village film shows a killer, and Ana meets someone who kneels beside her. That echoes Marath, evil at first sight but not at last sight.
-- **The face in the water.** At the pool Ana's reflection ripples and the monster's takes its place. In the canon Mara met in Marath takes form as the Shadow, one FIM's Mara made visible; a feared figure that appears where one's own face was is a strong image for that. The glossary says the Shadow is met as a form but not what that form looks like, so this is an image to weigh, not a fit.
+- **The face in the water.** At the pool Ana's reflection ripples and the monster's takes its place. In the canon Mara met in Marath takes form as the Shadow, one FIM's Mara made visible; a feared figure that appears where one's own face was is a strong image for that, and it keeps FP-3: a story may give Mara a shape, but what the figure says is the person's own fear speaking. The glossary says the Shadow is met as a form but not what that form looks like, so this is an image to weigh, not a fit.
 - **Nothing is explained.** The film never says whether the monster is there. That suits "stories first, themes invisible" and a backdrop that is discovered and never told.
 
 **Where it clashes:**

@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "Title means 'Howling Metal' or 'Screaming Metal'. Sources differ on the dates: Wikipedia gives December 1974 to July 1987 for the first run; the Encyclopedia of Science Fiction gives a launch in January 1975 and a last issue, #133, in August 1987. The founding is dated December 1974, so the slug keeps 1974. Later runs: 14 issues from 2002 to 2004, and a third run from 2021 (Wikipedia also records a 2024 crowdfunding drive). Its American licensed edition, Heavy Metal (1977), is in the library. Not in the research reports or the discovery file."
 analysed: 2026-12-08
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/M%C3%A9tal_hurlant
   - https://sf-encyclopedia.com/entry/metal_hurlant
@@ -71,7 +71,7 @@ Its parts were not new in 1974: Jean-Claude Forest's Barbarella (1962) was alrea
 
 - **No shared world.** An anthology has many worlds and no cosmology, while FringeIsland is one universe with one backdrop beneath every story.
 - **Sex and shock as the draw.** Roberts calls some of its art quasi-pornographic and much of it violent and grotesque, and the cover sold it as adults only. That pull sits far from an edutainment universe built to help people live, grow and matter, whose stories never aim at the FIM's fear for themselves.
-- **Dystopia as spectacle.** Its grimy futures fed the look of film dystopia; Marath is dystopian too, but evil at first sight and not at last sight, and the dark future is a stake, never a whip.
+- **Dystopia as spectacle.** Its grimy futures fed the look of film dystopia. Marath is the dark future, where today's problems have broken through (row 1.1), but no place in it is ever final (the open rule of FP-1 and FP-2), and the dark future is a stake, never a whip. A dystopia shown as a finished, spectacular end pulls against both.
 
 **My suggestion:** Take two small things from the magazine itself and no content. The first is Moebius's 1980 remark that older science fiction confused outer space with inner space; my reading of it, which goes beyond what he said, is that imagined worlds can stand for inner ones. Read so, it is not a new backdrop truth but an outside echo of one already held, that Marath is Mara made into a place, and it may help explain the universe's logic to collaborators. The second is Arzach's method, a world shown without words and left unexplained, as a model for how stories can let the backdrop be found rather than told; the dream comparison is the critics', and FringeIsland keeps dreams and altered states for the older mythology only. The stories, the characters and the look belong to the work. Caveats: much of the magazine is sexually explicit and violent; every story is the copyrighted work of an individual artist, several of them living; and the Moebius look is too recognisable to borrow. Claims that it shaped particular films should be cited only as far as the sources go.
 

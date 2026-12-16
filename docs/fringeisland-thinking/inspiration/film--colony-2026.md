@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "Original title 군체 (Gunche), shown at Cannes as Gun-Che. Title and year confirmed: Cannes Midnight Screenings premiere 15 May 2026, South Korean release 21 May 2026, per Wikipedia. Released about six months ago, so the reception is still forming. No root named: critics compare the learning swarm with The Last of Us and the mall scenes with Dawn of the Dead, but no page read says the film drew on either; they are precedents. The Haitian zombi is not named as a root: the infected are living people taken by a mould. RogerEbert.com's review refused an automated fetch (HTTP 403); its view is taken from the Wikipedia reception section. Pluribus (I0083) is related for its infectious hive mind. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Colony_(2026_film)
   - https://www.screendaily.com/reviews/colony-review-train-to-busan-director-yeon-sang-ho-returns-with-fun-forgettable-zombie-horror/5216949.article

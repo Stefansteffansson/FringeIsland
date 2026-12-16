@@ -9,14 +9,14 @@ uniqueness: 5
 relevance: 2
 one_liner: "The last uninfected man spends years staking the vampires a germ has made of everyone else, only to learn that a new society of the infected is growing and that, to them, he is the monster of their legends."
 tags: [last-man, plague, vampires, siege, isolation, perspective-flip, cautionary-tale]
-touches: [mara, marath, lines, backdrop]
+touches: [mara, marath, lines, backdrop, fixed-points]
 roots: []
 related: [film--night-of-the-living-dead-1968, film--28-days-later-2002, novel--the-night-stalker-1973, novel--the-day-of-the-triffids-1951]
 status: new
 promoted_to: ""
 notes: "Root of I0212 Night of the Living Dead (1968), whose roots name it; Romero acknowledged the influence of the book and of The Last Man on Earth (1964). Wikipedia names Mary Shelley's The Last Man (1826) as a major influence on Matheson and the genre, but as an influence on the last-man theme, not as the source of the book's key idea (a germ theory of vampirism and the last man turned into the new race's legend), so it is named in the text, not in roots. Adapted as The Last Man on Earth (1964), The Omega Man (1971) and I Am Legend (2007). Not named in the research reports or the discovery file. No Goodreads figure checked."
 analysed: 2026-12-08
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/I_Am_Legend_(novel)
   - https://sf-encyclopedia.com/entry/matheson_richard
@@ -63,9 +63,9 @@ The last survivor of a plague was an old figure by 1954, and Wikipedia names Mar
 **Where it clashes:**
 
 - **Killing as the daily work.** Neville stakes the sleeping infected by the hundred and is himself put to death; the book's world settles things by destruction. That pulls against gardening, not guarding, where nothing is permanently destroyed and the worst case is "not yet grown".
-- **One man against everyone.** The book's whole frame is total isolation: no bond survives, and every other being is an enemy or a threat. In FringeIsland, bonds are lines drawn between drips on the Tree, where every ball glows equal.
+- **One man against everyone.** The book's whole frame is total isolation: no bond survives, and every other being is an enemy or a threat. In FringeIsland, bonds are lines drawn between drips on the Tree, where every ball glows equal. Neville sees the infected as one kind, to be killed; FP-5 rules that no character or people is labelled as one kind all through.
 
-**My suggestion:** The frame does not fit: a lone siege, a plague of monsters and an ending by execution belong only to the work. Two strands are worth taking, both from Matheson himself. The first is a candidate for the backdrop lab: limits learned from a culture's stories and then obeyed as if they were laws of nature. That echoes Mara as the person's own learned limits, and the canon's backdrop already holds that Mara scales from a person to a society; whether Marath has a collective layer is still open (Open W-03), and this strand could inform that question without settling it. The second is a story strand, not a backdrop truth: a late turn of view in which the one who hunted monsters sees that he is the monster in the other side's story, which could serve a tale set in Marath. The book is in copyright and widely adapted; take the ideas, not its images of stakes, garlic and a besieged house, which are too recognisable.
+**My suggestion:** The frame does not fit: a lone siege, a plague of monsters and an ending by execution belong only to the work. Two strands are worth taking, both from Matheson himself. The first is a candidate for the backdrop lab: limits learned from a culture's stories and then obeyed as if they were laws of nature. That echoes Mara as the person's own learned limits, and the canon's backdrop already holds that Mara scales from a person to a society; the blueprint now holds that Mara works for a group or a society too, through its shared rules (row 1.3: "That's not how we do things here"), and that Marath resonates with Mara at every size (§5.7); how Marath's collective layer is shown is still open (Open W-03), and this strand could inform that without settling it. The second is a story strand, not a backdrop truth: a late turn of view in which the one who hunted monsters sees that he is the monster in the other side's story, which could serve a tale set in Marath. The book is in copyright and widely adapted; take the ideas, not its images of stakes, garlic and a besieged house, which are too recognisable.
 
 ## Experience
 

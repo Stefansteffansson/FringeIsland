@@ -9,14 +9,14 @@ uniqueness: 2
 relevance: 2
 one_liner: "The last part of an ancient weapon against a cosmic evil is a person, and it does nothing until she has a reason to think life is worth saving."
 tags: [secret-society, guardian, left-behind-things, genre-mix, comedy, cult-following]
-touches: [gimbal, ball, older-mythology, backdrop, dark-future]
+touches: [gimbal, ball, older-mythology, backdrop, dark-future, hard-link, counterforce, fixed-points]
 roots: []
 related: [film--blade-runner-1982]
 status: new
 promoted_to: ""
 notes: "Original title: Le Cinquième Élément. First release confirmed: premiere 7 May 1997 (Cannes). No root named: the story is Besson's own; the look draws on comics by Jean-Claude Mézières and Jean 'Moebius' Giraud. Stephen Dalton's BFI essay lists the film among those in debt to Blade Runner, whose entry (film--blade-runner-1982) is a draft in the same batch. Scores read on 2026-12-03; Rotten Tomatoes' own page shows 71% from 69 reviews, where Wikipedia gives 70% of 71. The Variety review page returned no readable text, so Variety's verdict is taken from Wikipedia."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_Fifth_Element
   - https://www.rottentomatoes.com/m/fifth_element
@@ -65,16 +65,16 @@ Luc Besson began the story at sixteen and it adapts no book, but reviewers heard
 
 **Where it fits:**
 
-- **The instrument is not enough.** The four stones can be found, carried and set in place by anyone, and they still do nothing without the fifth element, who is a person. That matches the rule that anyone can build the instrument but no one gets through without their own ball, and the deep backdrop's line that the saviour is the human, never the machine.
-- **An old thing kept across the centuries.** A weapon far older than its keepers is hidden, removed and returned, with an order that passes the knowledge on. The older mythology has the same outline: a centuries-old device, a project that was shut down and a finder who reopens the way.
+- **The instrument is not enough.** The four stones can be found, carried and set in place by anyone, and they still do nothing without the fifth element, who is a person. That matches the rule that anyone can build the instrument but no one gets through without their own orb (row 5.6), the hard link, which ties each orb to its owner (FP-13), and the deep backdrop's line that the saviour is the human, never the machine.
+- **An old thing kept across the centuries.** A weapon far older than its keepers is hidden, removed and returned, with an order that passes the knowledge on. The blueprint has a similar outline: a gimbal built on a design from the first era, a project of the 1900s that was shut down and hidden, and an upgrader who took the old device and reopened the way (rows 5.1 and 5.3).
 - **The choice stays with her.** At the last moment nothing can make Leeloo act; she has seen the truth about human cruelty and must decide for herself. In FringeIsland the truth is told even when it hurts, and the human decides.
 
 **Where it clashes:**
 
-- **Evil from outside.** The enemy is a wordless ball of darkness from deep space, evil all the way through. In FringeIsland Mara is the person's own voice, not a separate being, and Marath is evil at first sight but not at last sight.
+- **Evil from outside.** The enemy is a wordless ball of darkness from deep space, evil all the way through. In FringeIsland Mara is the person's own voice, not a separate being (FP-3), and Marath is evil at first sight but not at last sight. What in Marath works against a better world is never shown whole or named outside a mythology arc (the open rule of FP-8), and a cosmic evil shown whole pulls against that.
 - **A perfect being and a prize.** Leeloo is billed as a perfect being, and Brian Ott and Eric Aoki, as Wikipedia reports, fault the film for presenting its women as passive objects. FringeIsland never ranks FIMs against each other, and every ball glows equal.
 - **Saved by a deadline.** The plot runs on a countdown to the end of the world, with gunfights along the way. The dark future is a stake, never a whip, and the human is never the thing at risk.
-- **An answer supplied by someone else.** Leeloo's doubt is settled by another person's declaration of love. In FringeIsland the Whisp never steers and has no preferred answer, and the choice stays with the human.
+- **An answer supplied by someone else.** Leeloo's doubt is settled by another person's declaration of love. In FringeIsland the Whisp never chooses for the FIM and has no preferred answer (the open rule of FP-9), a fear is never overcome by someone else's word (FP-4), and the choice stays with the human.
 
 **My suggestion:** Take one small thing and leave the frame. The scene at the temple is a clear way to stage a rule FringeIsland already has: every part of the instrument is in place, and nothing happens until a person chooses. A story could use that shape for a ball that will not open a portal until its own FIM is ready, with the difference that nobody else supplies the reason. Take it from the film itself, since the idea is Besson's own. Leave the cosmic evil, the chosen perfect being and the romance that rewards the hero. The caveats are recognisability and rights, since Leeloo, the stones and the flying taxi are well-known images, and the film's treatment of women, which has been criticised and should not be copied. The film does not appear in the research reports.
 

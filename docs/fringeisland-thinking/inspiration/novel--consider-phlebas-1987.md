@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 2
 one_liner: "A genuinely post-scarcity utopia, run by benevolent machine Minds and peopled by humans free to do as they please, is introduced through the eyes of a shapeshifter who hates it enough to fight for a religious empire he does not believe in."
 tags: [artificial-intelligence, good-future, utopia-tested, post-scarcity, war, identity, sealed-place, moral-ambiguity]
-touches: [backdrop, dark-future, nalome, gimbal, ball, birth, older-mythology]
+touches: [backdrop, dark-future, nalome, gimbal, ball, birth, older-mythology, hard-link, second-era, fixed-points]
 roots: []
 related: [game--halo-2001, novel--i-robot-1950, tv--star-trek-the-next-generation-1987, novel--ringworld-1970]
 status: new
 promoted_to: ""
 notes: ""
 analysed: 2026-12-08
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Consider_Phlebas
   - https://en.wikipedia.org/wiki/The_Culture
@@ -119,12 +119,12 @@ Machines that quietly run human affairs for humanity's good were not new: in Isa
 
 - **What makes an AI future good.** The Culture is one picture of a good future after machines surpass their makers: plenty for all, and Minds that are made to care for humans and, on the whole, do not try to rule them. FringeIsland's deep backdrop holds that the arrival of AI puts more power in human hands, faster, than anything before, with Nalome as the good future and Marath as the dark one. As a backdrop question the Culture is a useful contrast for Nalome: its good future is kept by the machines, while FringeIsland's must be grown by the humans.
 - **The fear of being made pointless.** Horza's charge, that the Minds keep humans as indulged animals whose work no longer matters, is the fear the Culture series keeps raising and answering. It belongs to the dark-future side of the backdrop as a fear people hold, not a truth: Marath is evil at first sight but not at last sight, and the dark future is a stake, never a whip.
-- **A man who forgets his own face.** Horza has worn so many shapes that, dying, he cannot recall his own name and needs his enemy to give it back. This is a story strand, not a backdrop truth; it echoes the ball, which works only in its true owner's hands, and the birth, at which the Whisp is delivered with a face.
-- **A world kept closed in memory of the dead.** Schar's World, sealed by beings who forbid entry, keeps an extinct civilization's shelters intact. As a backdrop image it echoes the sealed facilities of the older mythology, but its cause, a civilization ended by its own weapons, belongs to the novel.
+- **A man who forgets his own face.** Horza has worn so many shapes that, dying, he cannot recall his own name and needs his enemy to give it back. This is a story strand, not a backdrop truth; it echoes the orb, which works only in its owner's hands through the hard link, which ties each orb to its owner (FP-13), and the birth, at which the Whisp is delivered with a face.
+- **A world kept closed in memory of the dead.** Schar's World, sealed by beings who forbid entry, keeps an extinct civilization's shelters intact. As a backdrop image it echoes the second era's facilities, hidden away and made to look like ordinary closures (row 2.2), but its cause, a civilization ended by its own weapons, belongs to the novel.
 
 **Where it clashes:**
 
-- **The machines carry the decisions.** In the Culture the Minds run the daily business of society, and the series keeps letting its characters suspect that the people's votes are quietly shaped by the machines. FringeIsland's deep backdrop says the saviour is the human, never the machine; its principles put humans first, with AI as an extension of human capability, and nothing ships that a human did not choose. The Gimbal's AI is the medium, never the Whisp.
+- **The machines carry the decisions.** In the Culture the Minds run the daily business of society, and the series keeps letting its characters suspect that the people's votes are quietly shaped by the machines. FringeIsland's deep backdrop says the saviour is the human, never the machine; its principles put humans first, with AI as an extension of human capability, and nothing ships that a human did not choose. In the blueprint an AI that chooses for people, "for their own good", leads toward Marath, and AI takes control only where people hand it their choices (row 3.4, FP-12); the Culture is that handing-over made benign. The Gimbal's AI is a tool that chooses nothing for anyone (row 3.1).
 - **War as the medium.** The novel runs on a galactic war, killing at close range and the destruction of a whole Orbital. FringeIsland holds Growth, not deficiency, keeps the human from ever being the thing at risk, and practises gardening, not guarding.
 - **Utopia given, not grown.** The Culture's citizens are free because the Minds made scarcity vanish. FringeIsland's arrival is the FIM's own: in the end both voices are internalised and the FIM is whole, and graduation has no gate; the research's principle that the saga ends in rest and arrival, not triumph, points the same way.
 

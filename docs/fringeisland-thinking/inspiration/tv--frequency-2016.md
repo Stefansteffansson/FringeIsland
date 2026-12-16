@@ -6,17 +6,17 @@ year: "2016-2017"
 creator: "Jeremy Carver (developer); Jeremy Carver Productions, Lin Pictures, New Line Cinema and Warner Bros. Television for The CW"
 origin: "United States"
 uniqueness: 2
-relevance: 3
+relevance: 2
 one_liner: "The film's radio across time handed to a daughter who resents her dead father, where only she remembers each present her words have erased."
 tags: [time-crossing, future-reaching-back, father-and-daughter, family, grief, detective, old-device, memory]
-touches: [backdrop, whisp, portals, gimbal, lines]
+touches: [backdrop, whisp, portals, gimbal, lines, contact-across-time, fixed-points, upgrader]
 roots: [film--frequency-2000]
 related: [film--frequency-2000, tv--signal-2016, film--the-call-2020, film--the-lake-house-2006]
 status: new
 promoted_to: ""
 notes: "One season of 13 episodes on The CW, 5 October 2016 to 25 January 2017; cancelled in May 2017, after which The CW released a short epilogue. Adapts the 2000 film (I0156), which is in roots; rated on the series' own reviews. Stefan confirmed on 2026-12-08 that the series keeps its own entry."
 analysed: 2026-12-08
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Frequency_(TV_series)
   - https://www.thewrap.com/frequency-review-cw-joins-tvs-time-travel-craze-with-peyton-list-drama
@@ -52,22 +52,23 @@ In 2016 Raimy Sullivan, a New York detective of 28, has never forgiven her fathe
 
 The premise is the 2000 film's, which the series credits as its source, and its critics treated it as a remake with new touches. TheWrap's reviewer called it a "flawed but watchable small-screen reimagining", praising how it was brought up to date and its cast, and noted that it arrived in a season crowded with time-travel shows. Angie Han at /Film found the premise strong but the characters thin, and the early scenes too close to any other police drama. By Wikipedia's account Rotten Tomatoes gives it 75% from 24 reviews, with a consensus that weighs a confusing timeline and a "somewhat familiar dramatic framework" against the acting, and Metacritic gives 64. What is its own is small: the son becomes a daughter who believes her father was dirty, and she is the only one who remembers each erased version of the present. The CW cancelled it after one season, and no later work is credited with borrowing from it. A known premise with a few fresh parts.
 
-## Relevance to FringeIsland: 3/5
+## Relevance to FringeIsland: 2/5
 
 **Where it fits:**
 
-- **Only a voice crosses.** Raimy and Frank never meet; the voice passes between the years while each body stays where it is. That echoes the deep backdrop, where the Whisp is the person's own future self reaching back across time and sending back wisdom, never content. The bodies staying where they are has a separate echo: the Whisp walks the Fringe on the cord while the body stays safe.
-- **The one who remembers.** After each change Raimy alone carries the memory of the present that was lost. Canon has portals to another time, and leaves open what a time portal is, how a FIM crosses to another time and whether the past is a place (Open W-10). What the one who crosses remembers is not among those questions, so a rule that only they keep the erased present would be a new proposal beside W-10.
-- **A future that is possible, never fixed.** Every exchange rewrites what follows, often for the worse. That matches the backdrop: a future is possible, never fixed, and the dark future is a stake, never a whip.
-- **An old set woken in the family house.** A radio put away for years comes alive and opens a channel only two people can use. That faintly echoes the Gimbal, an old device brought back to work, and the lines, seen only by those who share them.
+- **Only a voice crosses.** Raimy and Frank never meet; the voice passes between the years while each body stays where it is. That echoes Cornerstone 4, where contact runs between times in every direction and everyone but a Whisp can at most leave signs, words among them (rows 4.1, 4.2), and the Whisp, the FIM's own possible future self, reaching back across time and sending back wisdom, never content (FP-9). The bodies staying where they are has a separate echo: the Whisp travels on the cord while the body stays safe.
+- **An old set woken in the family house.** A radio put away for years comes alive and opens a channel only two people can use. That faintly echoes the Gimbal, an old hand-held device the upgrader took from a closed archive and brought back to work (row 5.3), and the channel that leads to one Whisp only (row 3.2).
+
+The series' other strands, the erased present and the future rewritten by each call, rest on changing the past, which the blueprint rules out, so they move to the clashes.
 
 **Where it clashes:**
 
+- **The past is rewritten.** Every exchange changes what happened, and the series runs on undoing deaths and crimes; only Raimy remembers the present that was lost. FP-14 rules that a Whisp in the past can leave a sign but never prevent what happened, and that what a story has told as having happened stays happened. That is the core of the series' frame, which is why it falls to 2.
 - **The future sends content.** Raimy sends back dates, names and the outcome of a crime, and tells her father what to do. The Whisp sends back wisdom, never content, and never steers: the choice stays with the human.
 - **The other voice is someone else's.** The pull of the series is a daughter reaching her lost father. In FringeIsland the voice from the future is the person's own, and the Whisp borrows no authority from the backstory.
-- **A real police force and a killer of nurses.** The series names the New York police and runs on a serial killer. FringeIsland's fiction never names a real agency, and harm is told in story terms.
+- **A real police force and a killer of nurses.** The series names the New York police and runs on a serial killer. FringeIsland's fiction never names a real agency, and harm is told in story terms; no one relives their own hard past in a story (how Cornerstone 4 is told).
 
-**My suggestion:** Most of what the series offers is in the film, so take the voice that crosses time, the open future and the woken device from the 2000 film's entry. Take one strand from the series itself: the one who crossed is the only one who remembers what the change erased. It could be a backdrop truth if Stefan wants one for time crossings, but it is a new proposal beside Open W-10, not an answer to it, and it would have to fit the rule that the Whisp sends back wisdom, never content; in the series the memory serves a detective plot, which belongs only to the work. The rest belongs to the series too: the corrupt-cop mystery, the Nightingale and the ham radio woken by lightning, which is too recognisably this story's. The series names the New York police; FringeIsland's fiction names no real agency, and the serial killer stays with the series. It is not in the research reports or the discovery file.
+**My suggestion:** Most of what the series offers is in the film, so take the voice that crosses time, the open future and the woken device from the 2000 film's entry. The one strand once offered from the series itself, the one who crossed alone remembering what the change erased, no longer fits: the blueprint rules that the past is reached but never rewritten (FP-14), so there is no erased present to remember. What can be kept is the feel of a voice heard across the years that cannot change what happened, as a sign left in a chronicle's past (row 4.3); in the series the memory serves a detective plot, which belongs only to the work. The rest belongs to the series too: the corrupt-cop mystery, the Nightingale and the ham radio woken by lightning, which is too recognisably this story's. The series names the New York police; FringeIsland's fiction names no real agency, and the serial killer stays with the series. It is not in the research reports or the discovery file.
 
 ## Experience
 

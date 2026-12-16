@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: ""
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_Walking_Dead_(TV_series)
   - https://en.wikipedia.org/wiki/The_Walking_Dead_(comic_book)
@@ -62,14 +62,14 @@ The walkers come almost unchanged from George A. Romero, the director of Night o
 
 **Where it fits:**
 
-- **Already carrying it.** The turn that every living person already holds the change, and death only sets it loose, has the shape of Mara: a voice already inside, obeyed without being noticed, not an invader from outside. Only the shape carries over; in the show it is a sentence that cannot be lifted, while Mara can be seen and its authority emptied in the transfer.
+- **Already carrying it.** The turn that every living person already holds the change, and death only sets it loose, has the shape of Mara: a voice already inside, obeyed without being noticed, never an invader from outside (FP-3). Only the shape carries over; in the show it is a sentence that cannot be lifted, while Mara can be seen and its authority emptied in the transfer.
 - **A group and its rules.** Bands of survivors who keep living by the rules that once kept them alive are a picture of a community's shared Mara, a hidden rule that holds them all back; in the bible its form, the shared Shadow, is met in Marath through the Whisp by those who share it. Who may face it, all of them or one for the others, is open (Open B-15).
 - **A long serial.** A cast that changes over many seasons and a lead who leaves partway is one model for how long FringeIsland seasons might carry a community without one fixed hero.
 
 **Where it clashes:**
 
 - **Fear aimed at the person.** The show runs on the dread of being bitten and of losing everyone; FringeIsland never aims at a FIM's fear for themselves, and the human is never the thing at risk (§5.3). In a FringeIsland story only the Whisp could stand in the walkers' path.
-- **Nothing grows back.** The plague is never undone and the lost stay lost, while gardening, not guarding holds that nothing is permanently destroyed and the worst case is "not yet grown".
+- **Nothing grows back.** The plague is never undone and the ruined world never turns, while Marath and Nalome are never final (the open rule of FP-1 and FP-2), and gardening, not guarding holds that nothing is permanently destroyed and the worst case is "not yet grown".
 - **A horde to be killed.** Endless killing of former people as faceless obstacles pulls against Growth, not deficiency and the rule that a story never pushes the person on with fear; it would also make Marath simply hostile, where the bible makes it evil at first sight but not at last sight.
 
 **My suggestion:** Take only the shape of the "already inside" turn, and only as a breadcrumb about Mara: what a FIM fears in Marath was never a stranger. Leave the walkers, the horde and the siege behind. Marath's other creatures are NPCs unless a session says otherwise, and what they are is open (Open W-04); making them a horde of former people would decide that open question, and in a way that sits badly with gardening, not guarding. The walking dead as a figure belong to Romero's films, the root under the series, and the comic is the series' own source; both are named in `roots`. Caveats: the series is graphically violent, which critics themselves called gratuitous by its seventh season, and its look and its walkers are too recognisable to borrow directly.

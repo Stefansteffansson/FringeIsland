@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 3
 one_liner: "Every time a soldier is killed in his first battle the day starts over, so he learns the war the way a player learns a game level, death by death, while nobody around him knows what he has already lived through."
 tags: [loops, death-as-loop, war, coming-of-age, sacrifice, video-game-logic]
-touches: [respawn, whisp, zones, lines, stories-seasons-episodes]
+touches: [respawn, whisp, zones, lines, stories-seasons-episodes, seeds, cord, fixed-points]
 roots: []
 related: [film--edge-of-tomorrow-2014, tv--the-tatami-galaxy-2010, game--planescape-torment-1999, film--groundhog-day-1993, novel--some-desperate-glory-2023]
 status: new
 promoted_to: ""
 notes: "The root of I0143 Edge of Tomorrow (2014); facts agree with that entry (Wikipedia calls the film loosely based on this light novel). First published 18 December 2004 by Shueisha. Rated as a novel on its own reception. No root named, but one candidate for the lead: Wikipedia reports that before writing, Sakurazaka consulted time-loop fiction such as the film Groundhog Day (1993); the idea itself came from a video-game player's online account of restarting after each death, which has no slug. Groundhog Day is not in the library or the queue. Other adaptations: a manga by Takeshi Obata (2014), an American graphic novel (2014) and an anime film by Studio 4°C (2025-2026). The discovery file treats Edge of Tomorrow as a combat-training loop (trained loops against discovered loops); the novel itself is not named there or in the research reports. Goodreads figure read on 2026-12-03."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/All_You_Need_Is_Kill
   - https://strangehorizons.com/non-fiction/reviews/the-lord-of-the-sands-of-time-by-issui-ogawa-and-all-you-need-is-kill-by-hiroshi-sakurazaka/
@@ -57,14 +57,14 @@ The repeated day had a famous model, and the author used it knowingly: Wikipedia
 
 **Where it fits:**
 
-- **Death as a way to learn.** Keiji dies, wakes and tries again, and each failure leaves him better. That is close to respawn, in which the Whisp can be hurt, die and try again, and the loop is the medium.
+- **Death as a way to learn.** Keiji dies, wakes and tries again, and each failure leaves him better. That is close to respawn, in which the Whisp can be hurt, die and try again, and the loop is the medium; the blueprint gives it a place: if Mara damages the cord, the Whisp falls back to the last seed the FIM planted, or to the orb (row 3.2, FP-7).
 - **Experience nobody else can see.** Each morning his platoon meets the same new recruit, with no idea that he has already died beside them many times over. That echoes growth as felt from inside, and the zones, where courage is gained step by step past fear.
 - **Two who share the loop.** Only Keiji and Rita know what the repeated days have cost, and they help each other through them. That echoes the lines, the bonds that only those who share them can see.
 
 **Where it clashes:**
 
 - **War and killing.** The loop exists to make Keiji a better killer of aliens, and the story's reward is victory in battle. FringeIsland's world contains threat but the experience does not, and Marath is evil at first sight but not at last sight.
-- **A trap, not a medium.** The loop is a prison to break out of, and it ends only when one of the two loopers dies. In FringeIsland respawn is the medium, the cord is never severed, and the human is never the thing at risk.
+- **A trap, not a medium.** The loop is a prison to break out of, and it ends only when one of the two loopers dies. In FringeIsland respawn is the medium, the cord is never severed, and no FIM can ever be trapped, lost or taken (FP-7). The loop also resets the day, which time in FringeIsland never does: the Whisp falls back in place, not in time, and what has happened stays happened (FP-14).
 - **Grinding through pain.** Keiji dies more than 150 times and the novel treats endurance of agony as the path to strength. That pulls against "Growth, not deficiency" and against the rule that rest is legitimate and panic is a fence the Whisp never opens.
 
 **My suggestion:** Drop the frame, a soldier trapped in a war loop, and keep two strands for respawn. The first is hidden experience: what a FIM's Whisp learns through repeated tries shows in how it moves, not in any badge. The second is the shared loop: two FIMs whose Whisps have lived the same hard passage can see what it cost each other along their line. Change two things: the loop is a medium chosen freely, never a prison, and nobody has to die for it to end. The discovery file already uses Edge of Tomorrow as its example of a trained loop; this novel, the film's root, is the cleaner source, with its smaller cast and its game-player origin in plain view. The armour, the Mimics and the red and blue suits are too recognisably this story's to copy. The novel is not in the research reports, and the discovery file names only the film.

@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 3
 one_liner: "A series from a franchise about travelling on stays in one place: a mixed crew keeps a battered station beside a wounded world and a newly found passage, and learns that a good society lasts only if it is tended."
 tags: [staying-put, community, wounded-world, thresholds, utopia-tested, war, serial-story, faith]
-touches: [nalome, marath, home, community, portals, beyond, rest, stories-seasons-episodes]
+touches: [nalome, marath, home, community, portals, beyond, rest, stories-seasons-episodes, counterforce, second-era, contact-across-time]
 roots: [tv--star-trek-1966]
 related: [tv--mushishi-2005, tv--star-trek-the-next-generation-1987, tv--star-trek-1966]
 status: new
 promoted_to: ""
 notes: "Seven seasons, 176 episodes, January 1993 to 1999. The Federation and its values come from Star Trek (1966-1969), the root; the immediate parent is The Next Generation (1987), a separate entry, which this series answers. Set apart from both by staying in one place, by letting its characters clash and by telling one long story. Wikipedia records a dispute over likeness to Babylon 5 (1994-1998), whose creator had offered his plan to the same studio in 1989; that is noted as a dispute, not as a root. The Uniqueness text was rewritten on this series' own reception, under the rule for sequels (Stefan, 2026-12-03); the rating stays 3."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Star_Trek:_Deep_Space_Nine
   - https://gizmodo.com/to-boldly-stay-how-deep-space-nine-upended-star-trek-b-1823186821
@@ -67,7 +67,7 @@ The series follows Star Trek (1966-1969), the root entry `tv--star-trek-1966`, b
 
 - **Stay and tend.** The work here is not to arrive somewhere but to keep one place and its neighbour world alive after harm. That is gardening, not guarding, and it is close to a village whose FIMs have homes and tend what is wounded.
 - **A good world that can be wounded.** A line the series is known for, as Gizmodo quotes it, runs "It's easy to be a saint in paradise". The canon says the same of Nalome: it is not a comfort zone, and everything in it except each FIM's own ball can be tended and wounded.
-- **A passage to an unmapped side.** The wormhole is a single doorway to a region nobody knows, with beings in it that the series never fully explains. That echoes portals, the far side and a beyond kept unmapped on purpose.
+- **A passage to an unmapped side.** The wormhole is a single doorway to a region nobody knows, with beings in it that the series never fully explains. That echoes portals, the far side and a beyond kept unmapped on purpose. When a threat starts coming through, the passage is closed at a cost, which is close to the closing of the portals into Marath after the second era, against what wants out into our time (row 2.2, FP-8); and the wormhole's beings, who live outside linear time, brush Cornerstone 4's rule that in a chronicle all times exist at once.
 - **One long story in episodes.** Events carry over and people change slowly across years. That is a model for seasons and episodes in which a FIM's growth is lived, not announced.
 
 **Where it clashes:**
@@ -75,7 +75,7 @@ The series follows Star Trek (1966-1969), the root entry `tv--star-trek-1966`, b
 - **It becomes a war story.** The later seasons run on battles, deaths and deceit. In FringeIsland the human is never the thing at risk and nothing is permanently destroyed.
 - **Good people do wrong to win.** The series is admired for showing its heroes break their own rules under threat. FringeIsland rules out motivation by threat, and its Whisp tells the truth.
 - **A chosen one.** Sisko is marked out by higher beings as their Emissary. In FringeIsland every ball glows equal, the saviour is the human, and the Whisp never steers.
-- **The enemy comes from outside.** The threat arrives through the passage from elsewhere. Every wound in Nalome has a cause in Marath, and Marath is Mara made into a place, the person's own.
+- **The enemy comes from outside.** The threat arrives through the passage from elsewhere. Every wound in Nalome has a cause in Marath, and Marath is the dark future that how people choose leads toward (row 1.1), resonant with each person's own Mara. The Dominion is also shown whole and named, which canon's counterforce never is outside a mythology arc (the open rule of FP-8).
 
 **My suggestion:** Part of the frame can be taken with real adaptation: a settled community at a threshold, made of people who did not choose each other, looking after a world that has been hurt, beside a way through to somewhere unmapped. Take that, and take it from this series, which is where the franchise first tried it. It is a good pattern for the village on Nalome's far side and for how tending a wound can carry years of story. Take also its answer to The Next Generation: a good world is believable only when it costs something to keep. Leave the war, the secret services and the moral compromises, which are the series' fame and FringeIsland's opposite, and leave the Emissary, since nobody in FringeIsland is chosen above another. The faith of the Bajorans is invented, but it is modelled on living religions and the occupation on real ones, so borrow nothing of either. The names and designs belong to the franchise's owner and are widely known.
 

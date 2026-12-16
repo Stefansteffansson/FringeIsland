@@ -9,14 +9,14 @@ uniqueness: 2
 relevance: 3
 one_liner: "A Titan whose name means forethought steals fire for a humanity he may have shaped himself, keeps back what he knows of the future, and is chained to a mountain where his wound is opened again every day."
 tags: [fire-theft, forbidden-knowledge, trickster, forethought, gift-with-a-cost, punishment, made-beings]
-touches: [backdrop, dark-future, finder, whisp]
+touches: [backdrop, dark-future, upgrader, whisp, hard-link]
 roots: []
 related: [film--prometheus-2012, novel--frankenstein-1818]
 status: new
 promoted_to: ""
 notes: "Greek: Προμηθεύς, usually read as 'forethought'. Root of I0318 film--prometheus-2012 (its makers name the myth as the film's central theme) and the source of the subtitle of I0244 novel--frankenstein-1818. The year is Hesiod's Theogony, the oldest written account, which Wikipedia places in the late eighth century BCE and the Prometheus Bound article at about 700 BCE; Theoi dates Hesiod to the eighth or seventh century BCE. The myth is not in the research reports or the discovery file."
 analysed: 2026-12-12
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Prometheus
   - https://www.theoi.com/Titan/TitanPrometheus.html
@@ -59,8 +59,8 @@ The core motif is among the most widely told there is: Stith Thompson classed th
 
 **Where it fits:**
 
-- **Power handed over too fast.** Fire comes to humans all at once, and the troubles come with it. The bible's cause for the whole backdrop is that AI places more power in human hands, faster, than anything before, so that a possible future is at stake, with Marath as its dark pole. Prometheus is the oldest picture of exactly that moment, and Oppenheimer and others reached for it when the atomic bomb came.
-- **A gift that opens more than it meant to.** Fire brings Pandora's jar behind it, and the giver's own brother lets it in. The finder reverse-engineered an old device to let the Whisp go out on a cord, and the Gimbal opened Marath as well as Nalome, which was never the intention.
+- **Power handed over too fast.** Fire comes to humans all at once, and the troubles come with it. The bible's cause for the whole backdrop is that AI places more power in human hands, faster, than anything before, so that a possible future is at stake, with Marath as its dark pole; whether the power helps or ruins depends on how people use it, since AI takes control only where people hand it their choices (row 3.4, FP-12). Prometheus is the oldest picture of exactly that moment, and Oppenheimer and others reached for it when the atomic bomb came.
+- **A gift that opens more than it meant to.** Fire brings Pandora's jar behind it, and the giver's own brother lets it in. The upgrader rebuilt an old device to let the Whisp go out on a cord, and the Gimbal opened Marath as well as Nalome, which was never the intention; the drawings and the software then reached the public, so that anyone can build a Gimbal (rows 5.3, 5.6). Like Prometheus, the giver is gone: the upgrader is missing today (row 5.5).
 - **Forethought that gives the how and keeps the what.** In Prometheus Bound the god of forethought teaches crafts but takes away the foresight of one's own doom. The Whisp is the FIM's own future self, and it sends back wisdom, never content: how to see and how to meet what has you, never who you became.
 
 **Where it clashes:**
@@ -69,7 +69,7 @@ The core motif is among the most widely told there is: Stith Thompson classed th
 - **The secret as a bargaining chip.** Prometheus keeps his knowledge of the future to win his freedom from Zeus. The Whisp borrows no authority from the backstory and never says "trust me, I have seen it"; its knowledge is never leverage.
 - **A torment with no way out.** The eagle returns every day and Prometheus cannot leave until another frees him. In FringeIsland the FIM can always reel in, the Whisp never refuses a retreat, and in genuine distress the game stops (§5.3).
 
-**My suggestion:** Take three strands and leave the frame of gods, theft and punishment. The first is the image of power that comes too fast and brings troubles with it; it belongs to the backdrop's cause, as an old echo the story can let FIMs find, never as a warning used to hurry them, since the dark future is a stake, never a whip. The second is the gift that opened more than it meant to: the finder's story already has that shape, and the myth's jar could give it a breadcrumb or an episode, though who the finder is stays open (Open S-13). The third is the contrast between forethought and afterthought, and between teaching the how and keeping back the what, which says in an old language what "wisdom, never content" means. Take them from the Greek sources themselves (Hesiod, Prometheus Bound, Ovid), which belong to no one, and not from the 2012 film or later versions. Caveats: the name Prometheus is so worn by modern use that it should not appear in FringeIsland's own fiction, only its shape; Hesiod's Pandora story blames the first woman for human misery, and nothing of that should come across; and the fire theft is told by many living traditions (Cherokee, Polynesian, San and others), so any fire-bringer should stay FringeIsland's own and not borrow from them. The myth is not in the research reports or the discovery file.
+**My suggestion:** Take three strands and leave the frame of gods, theft and punishment. The first is the image of power that comes too fast and brings troubles with it; it belongs to the backdrop's cause, as an old echo the story can let FIMs find, never as a warning used to hurry them, since the dark future is a stake, never a whip. The second is the gift that opened more than it meant to: the upgrader's story already has that shape, and the myth's jar could give it a breadcrumb or an episode. Who the upgrader is and what became of the upgrader are secrets of the blueprint (row 5.4), so no story may let the chained, punished giver point toward an answer before the canon keepers have set it; and unlike Prometheus, the upgrader's gift was made safe for others by the hard link, which ties each orb to its owner (row 5.6, FP-13). The third is the contrast between forethought and afterthought, and between teaching the how and keeping back the what, which says in an old language what "wisdom, never content" means. Take them from the Greek sources themselves (Hesiod, Prometheus Bound, Ovid), which belong to no one, and not from the 2012 film or later versions. Caveats: the name Prometheus is so worn by modern use that it should not appear in FringeIsland's own fiction, only its shape; Hesiod's Pandora story blames the first woman for human misery, and nothing of that should come across; and the fire theft is told by many living traditions (Cherokee, Polynesian, San and others), so any fire-bringer should stay FringeIsland's own and not borrow from them. The myth is not in the research reports or the discovery file.
 
 ## Experience
 

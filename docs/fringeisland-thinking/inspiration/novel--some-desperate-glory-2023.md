@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "A space opera told from inside the head of the cruel, devoted girl a militant cult has raised to avenge Earth, whose slow unlearning of everything she was taught is pushed through a machine that can rewrite reality and hand her the memories of another life."
 tags: [a-lie-obeyed, deradicalisation, coming-of-age, war, artificial-intelligence, alternate-timelines]
-touches: [mara, transfer, marath, whisp, backdrop]
+touches: [mara, transfer, marath, whisp, backdrop, ways-of-choosing, fixed-points]
 roots: [tv--avatar-the-last-airbender-2005]
 related: [novel--wool-2011, novel--all-you-need-is-kill-2004, tv--avatar-the-last-airbender-2005]
 status: new
 promoted_to: ""
 notes: "Tesh's first full-length novel, after the Greenhollow novellas. Hugo Award for Best Novel 2024 (verified). Rated as a stand-alone novel. Reviewers and readers read it against Orson Scott Card's Ender's Game (1985), which is a precedent, not a documented source. Not in the research reports or the discovery file."
 analysed: 2026-12-12
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Some_Desperate_Glory_(novel)
   - https://reactormag.com/book-review-some-desperate-glory-by-emily-tesh/
@@ -61,12 +61,12 @@ The outline is an old one: a gifted child trained for a war against aliens who d
 
 **Where it fits:**
 
-- **A creed obeyed because it is home.** Tesh told Publishers Weekly she wanted to show the pull of what one has always believed and "how difficult it can be to change your mind". Mara is the person's own negative inner voice, full of what experience wrote in as limits and obeyed without noticing; Kyr's slow, unwilling testing of Gaea's teaching, which Pierce finds believable step by step, is a strong picture of the transfer, where what has had a person becomes something they can see and test.
+- **A creed obeyed because it is home.** Tesh told Publishers Weekly she wanted to show the pull of what one has always believed and "how difficult it can be to change your mind". Mara is the person's own inner voice, full of old rules followed without knowing it, which is the second way of choosing in row 1.2, choosing without knowing why; Kyr's slow, unwilling testing of Gaea's teaching, which Pierce finds believable step by step, is a strong picture of the transfer, where what has had a person becomes something they can see and test.
 - **The enemy seen at last sight.** The majo Kyr was raised to hate turn out to be many peoples living at peace, the opposite of her picture of them. Marath is evil at first sight but not at last sight; the novel shows how a closer look can undo a picture of evil that was taught, not seen.
 
 **Where it clashes:**
 
-- **The machine decides the future.** In the novel it was the Wisdom that ended Earth, and it is the Wisdom again that throws Kyr into another history and back. The backdrop holds that the saviour is the human, never the machine; the book is itself critical of its machine, but its frame still puts the turning of history in the machine's hands.
+- **The machine decides the future.** In the novel it was the Wisdom that ended Earth, and it is the Wisdom again that throws Kyr into another history and back. The backdrop holds that the saviour is the human, never the machine, and AI in a story is never evil by nature nor the hero that saves people (FP-12); the book is itself critical of its machine, but its frame still puts the turning of history in the machine's hands. The other history also rewrites what happened, where in FringeIsland what has happened stays happened (FP-14).
 - **Memories handed over whole.** In the other history, the Wisdom pours Kyr's memories into her other self, and she returns to her own past knowing what happened. The Whisp is the person's own future, whole self reaching back, but it sends wisdom, never content: how to see, never who you became or what you chose.
 
 **My suggestion:** Leave the frame: a species war, a reality-bending machine and a second chance in time pull against the backdrop's human saviour and its rule of wisdom, never content. Two strands are worth keeping for storytelling. The first is the inside view of a belief that holds a person because it is familiar and once kept them safe, and of how hard and slow letting go of it is, which writers could study for how Mara feels from within. The second is the enemy who looks different on a closer look, a useful pattern for scenes in Marath. Take both from Tesh's novel; the villain-to-ally arc it borrows from Avatar: The Last Airbender is the older pattern. Caveats: the book deals with genocide, sexual abuse by a commander and a cult-like community, and Tesh ties it to recent real-world politics, so anything taken must be told in FringeIsland's own story terms, naming no real country or movement; the novel is recent and award-winning, so nothing recognisable should be lifted.

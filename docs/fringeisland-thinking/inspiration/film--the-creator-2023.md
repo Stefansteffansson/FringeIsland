@@ -9,14 +9,14 @@ uniqueness: 2
 relevance: 2
 one_liner: "A war on AI turns out to rest on a human mistake blamed on the machines, and the soldier sent to destroy the enemy's ultimate weapon finds that it is a robot child he cannot bring himself to kill."
 tags: [artificial-intelligence, made-beings, war, machines-as-enemy, father-and-daughter, coexistence, genre-mix]
-touches: [backdrop, dark-future, nalome, marath]
+touches: [backdrop, dark-future, nalome, marath, fixed-points]
 roots: []
 related: [film--blade-runner-1982, film--terminator-2-judgment-day-1991, film--the-terminator-1984, film--a-i-artificial-intelligence-2001, film--the-matrix-1999, film--ex-machina-2014]
 status: new
 promoted_to: ""
 notes: "Release confirmed: United States, 29 September 2023. Original story by Gareth Edwards. The film names the United States government and military and draws openly on the imagery of a real war in Asia; see the caveat. The related slug film--ex-machina-2014 is a draft in the same batch. Scores read on 2026-12-03."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_Creator_(2023_film)
   - https://www.rottentomatoes.com/m/the_creator_2023
@@ -58,13 +58,13 @@ Edwards was open about his models, and Wikipedia lists among them Apocalypse Now
 
 **Where it fits:**
 
-- **The catastrophe is human, not the machine's.** The blast that starts the war was a human error, and blaming AI made it worse. That is close to §5.7, where the dark future comes from short-term greed letting the race run loose, so that the danger lies in how people choose, not in the tool itself.
+- **The catastrophe is human, not the machine's.** The blast that starts the war was a human error, and blaming AI made it worse. That is close to row 3.4 and FP-12: AI is not evil by nature, it takes over only where people hand it their choices, and the race, where everyone hurries because the others do (row 1.6), drives it toward Marath.
 - **Two pictures of living with AI.** New Asia, with machines and people living together, and the West, armed with an orbiting weapon, are a crude version of the two poles the backdrop sets out: a balanced world with AI part of a well-balanced whole, and a dark one. The bible insists the future is a continuum, not a fork, which the film's two camps lack.
 - **Fear as the engine of the war.** The West's dread of AI drives it to the cruelty it fears. Read through FringeIsland, that is Mara at the size of a civilisation, a collective immunity to change; §5.7 says Mara scales and Marath resonates with it at every size.
 
 **Where it clashes:**
 
-- **The machine child as saviour.** Alphie is the hope of the world, and the human soldier's role is to protect her. FringeIsland's backdrop holds that the saviour is the human's own future self, never the machine.
+- **The machine child as saviour.** Alphie is the hope of the world, and the human soldier's role is to protect her. FringeIsland's backdrop holds that the saviour is the human's own future self, never the machine, and AI in a story is never the hero that saves people (FP-12).
 - **Real states and a real war.** The film names the United States government and army and borrows the look of a real war in Asia. FringeIsland's fiction never names a real agency, country or war.
 - **War, killing and a world split in two.** The story moves by battle and death, with one side right and the other wrong. FringeIsland's harm is told in story terms, nothing is permanently destroyed, and the future is never a single switch between doom and paradise.
 

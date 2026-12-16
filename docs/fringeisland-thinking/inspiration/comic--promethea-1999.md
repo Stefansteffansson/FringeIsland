@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 2
 one_liner: "A heroine who is a story given life passes from one imaginer to the next, and the superhero comic she lives in slowly turns into a guided climb through a mystical map of consciousness that ends the world by changing how it is seen."
 tags: [imagination, living-story, in-between-world, lineage, apocalypse-as-awakening, esoteric-tradition]
-touches: [older-mythology, village-tree-drips, backdrop]
+touches: [older-mythology, village-tree-drips, backdrop, second-era, ways-of-choosing]
 roots: [idea--hermetic-qabalah]
 related: [idea--imaginal-world, legend--david-neel-tulpa, event--philip-experiment-1972, idea--hermetic-qabalah]
 status: new
 promoted_to: ""
 notes: "32 issues, 1999 to 2005, collected in five books. The queue hook is right: Sophie Bangs, a college student, becomes the latest vessel of Promethea and travels through the Immateria. Root: Moore built the series on his own version of Hermetic Qabalah, the Western occult reading of the Kabbalistic Tree of Life, with the tarot; queued as idea--hermetic-qabalah. The Tree of Life here is a diagram of ten spheres, not a tree in a village: the shared word is a coincidence."
 analysed: 2026-12-13
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Promethea
   - https://www.salon.com/2005/07/01/promethea/
@@ -67,8 +67,8 @@ The series began, as Douglas Wolk wrote in Salon at its close, looking like Moor
 
 **Where it fits:**
 
-- **The ones who went before.** Every earlier Promethea lives on in the Immateria, and Sophie finds and learns from them. In the older mythology the old travellers each had a drip in the Tree, and those drips still hang there for FIMs to find, never told. Promethea shows how traces of predecessors can wait in another world to be discovered without being explained; whether a FIM learns anything more from the old travellers than that their drips are there is not settled.
-- **An end that is an awakening.** Promethea's apocalypse leaves the planet standing and ends only the old way of seeing it. In the backdrop personal growth and the world's future are one mechanism at different sizes, and gardening, not guarding, means nothing is permanently destroyed. The comic is a model for a world-sized change told as a change of sight, not a catastrophe.
+- **The ones who went before.** Every earlier Promethea lives on in the Immateria, and Sophie finds and learns from them. In the blueprint every person has a drip in the Tree (row 2.8); the travellers of the second era found their own there and their orbs lit only in memory (row 2.1), and some of them are still in Marath today, the taken. Promethea shows how traces of predecessors can wait in another world to be discovered without being explained; what a FIM meets of the old travellers is now story, through the taken (rows 2.5–2.7), not a lineage that teaches.
+- **An end that is an awakening.** Promethea's apocalypse leaves the planet standing and ends only the old way of seeing it. In the backdrop personal growth and the world's future are one mechanism at different sizes, and change spreads like a snowball once enough people see and choose differently (row 1.6). The comic is a model for a world-sized change told as a change of sight, not a catastrophe; in FringeIsland it is never final (the open rule of FP-1 and FP-2).
 
 There is no honest third strand: the Immateria as a real world of imagination is a likeness in shape only, shared with any other-world fantasy, and the rest belongs to the frame that clashes.
 
@@ -76,9 +76,9 @@ There is no honest third strand: the Immateria as a real world of imagination is
 
 - **A lecture in a costume.** Moore openly uses the story to teach a cosmology, and the last issue is a lesson. FringeIsland works by lived experience, not instruction, with stories first and themes invisible.
 - **A belief system offered as true.** The Immateria is mapped on a real esoteric system that Moore practises. FringeIsland is informed by, never equal to, the thought beneath it, and the Whisp starts empty of content and full of wisdom; it does not hand down a map of the cosmos.
-- **The self replaced by another.** Sophie becomes Promethea, a separate mythic person with her own past. The Whisp is the person's own inner dialogue, the human and not a companion, and no one becomes someone else to grow.
+- **The self replaced by another.** Sophie becomes Promethea, a separate mythic person with her own past. The Whisp is the person's own inner dialogue, the human and not a companion, in the deep bible her own possible future self (FP-9), and no one becomes someone else to grow.
 
-**My suggestion:** Take two shapes from the work itself, and none of its system. The first is traces of predecessors left in another world to be found, not explained, a model for how the old travellers' drips might one day be found. The second is the ending as a change of sight rather than ruin, a world-sized change told without catastrophe. Leave the Tree of Life, the tarot and the sphere-by-sphere climb alone: they are Moore's teaching, built on a real esoteric practice, and the shared word "Tree" would invite a confusion FringeIsland does not need. Caveats: Hermetic Qabalah is a Western occult reworking of Kabbalah, which is a living Jewish mystical tradition, and neither should be used as scenery; Promethea itself is owned by DC, and its 2018 use in DC's main line drew a public objection from Williams. The series also contains a sexual initiation with a manipulative older man, and the death of Bill Woolcott, a gay comic artist who became Promethea and was shot by Promethea's lover when he found out; both need care if ever discussed. Related entries: Corbin's imaginal world (idea--imaginal-world) and two beings made by imagination, the tulpa and the Philip experiment. The research reports and the discovery file do not mention Promethea or Moore.
+**My suggestion:** Take two shapes from the work itself, and none of its system. The first is traces of predecessors left in another world to be found, not explained, a model for how traces of the second era's travellers might be found in story. The second is the ending as a change of sight rather than ruin, a world-sized change told without catastrophe. Leave the Tree of Life, the tarot and the sphere-by-sphere climb alone: they are Moore's teaching, built on a real esoteric practice, and the shared word "Tree" would invite a confusion FringeIsland does not need. Caveats: Hermetic Qabalah is a Western occult reworking of Kabbalah, which is a living Jewish mystical tradition, and neither should be used as scenery; Promethea itself is owned by DC, and its 2018 use in DC's main line drew a public objection from Williams. The series also contains a sexual initiation with a manipulative older man, and the death of Bill Woolcott, a gay comic artist who became Promethea and was shot by Promethea's lover when he found out; both need care if ever discussed. Related entries: Corbin's imaginal world (idea--imaginal-world) and two beings made by imagination, the tulpa and the Philip experiment. The research reports and the discovery file do not mention Promethea or Moore.
 
 ## Experience
 

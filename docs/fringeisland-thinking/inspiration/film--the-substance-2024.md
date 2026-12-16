@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 3
 one_liner: "A fading star splits into a younger, perfect self who shares her one life on a strict weekly swap, and the two halves forget they are the same woman and turn on each other."
 tags: [doubles, self-hatred, ageing, beauty-standards, body-horror, split-self]
-touches: [mara, whisp, transfer, backdrop]
+touches: [mara, whisp, transfer, backdrop, fixed-points]
 roots: []
 related: [idea--the-double, novel--the-picture-of-dorian-gray-1890]
 status: new
 promoted_to: ""
 notes: "Premiered at the Cannes Film Festival on 19 May 2024; released in the United Kingdom and the United States on 20 September 2024. Rated on its own reviews; the reception is recent and its long-term standing is still forming. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_Substance
   - https://bfi.org.uk/sight-and-sound/reviews/substance-thrilling-ultimately-hollow-body-horror
@@ -58,13 +58,13 @@ Critics found the film's parts in many places, and Wikipedia gathers them: sever
 
 - **Two of one person who forget they are one.** The supplier's rule is that Elisabeth and Sue are the same person and must keep the balance; everything goes wrong once they treat each other as enemies. FringeIsland's Whisp and Mara are also two voices of one person, and the bible's end point is that both are internalised and the FIM is whole.
 - **A voice of self-hatred obeyed without noticing.** Elisabeth's self-loathing, written in by a world that discards older women, rules her more than any outside force. That is close to Mara: the person's own negative voice, full of what experience wrote in as limits, and obeyed without being seen.
-- **The wrong "better self".** The film's better self is younger and prettier, and it feeds on the original. The bible's deep backdrop holds the opposite: the Whisp is the person's own future, whole self reaching back, and it grows by the transfer, as Mara's authority empties, not by consuming anyone.
+- **The wrong "better self".** The film's better self is younger and prettier, and it feeds on the original. The bible's deep backdrop holds the opposite: the Whisp is the person's own possible future self reaching back (FP-9), and it grows by the transfer, as Mara's authority empties, not by consuming anyone.
 
 **Where it clashes:**
 
 - **Motivation by deficiency.** The whole machine runs on "you are not good enough", the exact engine FringeIsland rules out under "growth, not deficiency", along with every mechanic that motivates by comparison.
 - **The body is the thing at risk.** The film's horror is bodily ruin, shown at length. In FringeIsland the human is never the thing at risk, and stories never aim at the FIM's fear for themselves (§5.3).
-- **Destruction, not integration.** The story ends with one half killing the other. In FringeIsland Mara is never destroyed but emptied and internalised, and nothing is permanently destroyed.
+- **Destruction, not integration.** The story ends with one half killing the other. In FringeIsland Mara is never destroyed but emptied and internalised: it loses its power when its warning is tested and does not come true, never by force (FP-4), and nothing is permanently destroyed.
 
 **My suggestion:** Leave the frame and take the central warning: two parts of one person who stop recognising each other as one, and what that costs. It is a vivid mirror for the Whisp and Mara, whose story in FringeIsland runs the other way, from two voices to one whole person, so the strand works best as a contrast and needs real adaptation. The film's "better version of yourself" is also a useful foil for how the Whisp is never written: it is the person grown whole, not a newer model. Caveats: the film is in copyright and very recent; it is graphic body horror throughout; it depicts self-loathing, binge-eating and the abuse of ageing women by an industry, which call for care; and FringeIsland's own fiction never names a real agency, country or war.
 

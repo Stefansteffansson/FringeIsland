@@ -9,14 +9,14 @@ uniqueness: 1
 relevance: 1
 one_liner: "A fond copy of Star Trek that puts ordinary, joking, fallible people on the bridge of a mid-level exploration ship, and adds almost nothing else to its source."
 tags: [homage, space-exploration, optimistic-future, workplace-comedy, moral-tale]
-touches: [dark-future, stories-seasons-episodes]
+touches: [dark-future, stories-seasons-episodes, ways-of-choosing, fixed-points]
 roots: [tv--star-trek-1966]
 related: [tv--star-trek-the-next-generation-1987, tv--star-trek-1966]
 status: new
 promoted_to: ""
 notes: "Three seasons, 36 episodes: two on Fox (10 September 2017 to 25 April 2019) and a third on Hulu as The Orville: New Horizons (2 June to 4 August 2022). The idea belongs to the root, Star Trek (1966), and to Star Trek: The Next Generation (1987), which the makers name as their main inspirations; the uniqueness rating is for what this series adds. Both ratings are low on purpose: the echoes listed under Where it fits are thin and belong to the root. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_Orville
   - https://en.wikipedia.org/wiki/The_Orville_season_2
@@ -61,13 +61,13 @@ The premise is taken whole from Star Trek (1966) and Star Trek: The Next Generat
 
 **Where it fits:**
 
-- **Exploration that turns inward.** In Brett's reading the third season all but stops visiting unknown space and spends its time on what goes on inside its crew. FringeIsland looks the same way: it is built around three founding questions about the person, and Marath is Mara made into a place. The echo is real but general, and it comes from the root.
+- **Exploration that turns inward.** In Brett's reading the third season all but stops visiting unknown space and spends its time on what goes on inside its crew. FringeIsland looks the same way: it is built around three founding questions about the person, and its futures are decided by how people choose (row 1.2). The echo is real but general, and it comes from the root.
 - **One problem, one episode.** Most episodes set the crew a single moral question and let them work it out by living through it. That is the canon principle of lived experience, not instruction, in a familiar television shape.
 
 **Where it clashes:**
 
 - **Bodies in ships.** Everything happens to real bodies travelling in real space. In canon the body always stays in the Ordinary World, and the Whisp travels on the cord.
-- **The machine as the enemy.** The central threat is a race of artificial beings that sets out to exterminate life. FringeIsland puts humans first, with AI as an extension of human capability, and Marath is Mara made into a place, the person's own, not an outside army.
+- **The machine as the enemy.** The central threat is a race of artificial beings that sets out to exterminate life. FringeIsland puts humans first, with AI as an extension of human capability: AI in a story is never evil by nature, and takes control only where people hand it their choices (FP-12). Marath is the future people's own choices lead toward, not an outside army (row 1.1).
 - **War carries the story.** Fleets, invasion and thousands of deaths drive the later seasons. In FringeIsland the human is never the thing at risk; the world contains threat and the experience does not.
 - **Themes on the surface.** Episodes often state their lesson in plain speech. Canon asks for stories first, with themes invisible.
 

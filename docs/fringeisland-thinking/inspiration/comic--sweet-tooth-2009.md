@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "A deer-antlered boy raised on his father's warning that the world past the trees is on fire walks out into a plague-wrecked land, where the last humans hunt the animal children who will outlive them."
 tags: [hybrids, pandemic, protector, journey, coming-of-age, extinction]
-touches: [mara, transfer, dark-future]
+touches: [mara, transfer, dark-future, fixed-points]
 roots: []
 related: [tv--sweet-tooth-2021, comic--the-walking-dead-2003, game--the-last-of-us-2013]
 status: new
 promoted_to: ""
 notes: "40 issues, cover-dated November 2009 to January 2013, collected in six volumes. A six-issue sequel, Sweet Tooth: The Return (2020-2021), follows a cloned Gus 300 years later. Source of the Netflix series, which Lemire and Jim Mickle made deliberately lighter."
 analysed: 2026-12-13
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Sweet_Tooth_(Vertigo)
   - https://www.denofgeek.com/books/sweet-tooth-out-of-the-deep-woods-graphic-novel-review/
@@ -64,7 +64,7 @@ The bones of the story were already familiar when the first issue appeared in 20
 
 **Where it clashes:**
 
-- **An ending that is fixed.** The comic closes on humanity's extinction as settled fact. In FringeIsland's deep backdrop the dark future is one pole of a continuum, possible but never fixed, and it is found breadcrumb by breadcrumb rather than shown.
+- **An ending that is fixed.** The comic closes on humanity's extinction as settled fact. In FringeIsland's deep backdrop the dark future is one pole of a continuum, possible but never fixed, and it is found breadcrumb by breadcrumb rather than shown. The open rule of FP-1 and FP-2 says no story shows Marath or Nalome as settled for good.
 - **Guilt at the root.** The story's central secret makes a child the cause of the world's catastrophe, and much of the road is cruelty to children: kidnapping, captivity, experiments, a child forced to kill. FringeIsland rules out stories that run on guilt or blame (growth, not deficiency), and its worlds are built so that nothing is permanently destroyed.
 
 **My suggestion:** Take the image of the false fire from the comic itself, since the Netflix series softened it into a fence: a protective warning, handed down with love and fear, that turns out to guard nothing but more open land. It could serve as a quiet picture of what testing a limit feels like when a FIM finally looks. The epilogue's grown Gus, holding a hard truth about himself without being ruled by it, is a second, smaller echo. Leave the extinction, the plague and the hybrid-child origin behind; they run on catastrophe and guilt. The comic depicts sexual exploitation, harm to children and a religious fanatic as a source of the apocalypse; any borrowing would need care not to echo those, or to cast faith itself as the danger.

@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 2
 one_liner: "Freud gave the hidden part of the mind a place in a map of three agencies: an unknowing store of raw urges out of which the conscious self grows, and which steers that self more often than it admits."
 tags: [unconscious, divided-self, drives, psychoanalysis, contested-science]
-touches: [mara, transfer]
+touches: [mara, transfer, fixed-points]
 roots: [idea--the-it-groddeck]
 related: [film--forbidden-planet-1956, idea--collective-unconscious, idea--dissociation-pierre-janet, idea--the-it-groddeck]
 status: new
 promoted_to: ""
 notes: "Set out in The Ego and the Id (Das Ich und das Es, Vienna, April 1923); the structural model was first sketched in Beyond the Pleasure Principle (1920), per Wikipedia. Freud wrote das Es, 'the It'; 'id' is the Latin chosen by his English translator James Strachey. Root: Georg Groddeck, whom Freud names in The Ego and the Id as the source of both the word das Es and the insight that we are 'lived' by unknown forces (Groddeck's own Das Buch vom Es appeared the same year). Not studied in the research reports: Freud appears in research--growth--thinkers-and-models-behind-the-whisp.md only as Jung's colleague, in the entry on the Unintegrated Self. No hit for Freud in the discovery file. The root of I0157 Forbidden Planet."
 analysed: 2026-12-08
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Id,_ego_and_superego
   - https://en.wikipedia.org/wiki/The_Ego_and_the_Id
@@ -71,8 +71,8 @@ The thought of a hidden part of the self that the person does not rule was not n
 
 **Where it clashes:**
 
-- **Appetite, not limits.** The id is raw drive, sexual and aggressive, with no negation and no values. Mara is full of what experience wrote in as limits, which sits nearer to Freud's superego, a conscience taken in from parents and authorities, than to the id.
-- **Managed, not made whole.** Freud's ego can at best steer the id as a rider steers a stronger horse. In FringeIsland the transfer empties Mara's authority while the knowledge is kept, and in the end both voices are internalised and the FIM is whole.
+- **Appetite, not limits.** The id is raw drive, sexual and aggressive, with no negation and no values. Mara is full of what experience wrote in as limits, which sits nearer to Freud's superego, a conscience taken in from parents and authorities, than to the id; row 1.3 has Mara keep the balance, treat every change as danger and hold back with alarms, routines and rules about who one is.
+- **Managed, not made whole.** Freud's ego can at best steer the id as a rider steers a stronger horse. In FringeIsland the transfer empties Mara's authority while the knowledge is kept (FP-4: Mara loses its power when what it predicted does not happen), and in the end both voices are internalised and the FIM is whole.
 - **Contested clinical theory.** The id belongs to a clinical theory whose testable claims have largely failed. FringeIsland is never a therapy service, and its sources sit beneath the universe as informed by, never equal to.
 
 **My suggestion:** Take one strand and only as background: the experience of being "lived" by an unseen part of oneself, which runs from Groddeck through Freud, can inform how Mara is understood. It adds little that canon does not already hold, since the bible sets the substrate of Mara and of the Shadow as Kegan's Immunity to Change, not Jung's shadow (§3.3), and the id has no place there either. The rider steered by his horse is the one image worth keeping, as a way for a story to show a FIM's choices feeling like their own while Mara leads. For the backdrop lab, that strand is no new backdrop truth, since it is already canon as Mara; the id's contents (sex and aggression, the three-agency map, the drives) belong only to Freud. Never use the words id, ego or superego in the fiction, since the universe speaks its own language. Caveats: psychoanalysis is contested science; Freud's sexual theories and his views on women are dated and should not be carried over; nothing taken here may be framed as therapy. If Groddeck is queued as a root, note that Wikipedia records his pre-1914 writing as fully accepting eugenics and völkisch ideology.

@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 4
 one_liner: "The hero cannot die for good, so every death is a waking and not an ending, and his quest is to learn who he has been and take back the mortality he cut away."
 tags: [death-as-loop, amnesia, identity, split-self, wholeness, regret, belief-shapes-world]
-touches: [whisp, respawn, cord, mara, shadow, transfer, marath]
+touches: [whisp, respawn, cord, mara, shadow, transfer, marath, ways-of-choosing, fixed-points]
 roots: []
 related: [game--disco-elysium-2019, novel--a-wizard-of-earthsea-1968, tv--the-tatami-galaxy-2010, film--the-saragossa-manuscript-1965, novel--the-tatami-galaxy-2004, tv--doctor-who-1963, film--total-recall-1990, film--edge-of-tomorrow-2014, novel--all-you-need-is-kill-2004, game--eve-frontier-2024, novel--project-hail-mary-2021]
 status: new
 promoted_to: ""
 notes: ""
 analysed: 2026-12-02
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Planescape:_Torment
   - https://www.filfre.net/?p=6776
@@ -63,14 +63,14 @@ The parts were borrowed and the makers said so. The world is Planescape, an exis
 - **The loop is the medium.** The Nameless One dies and wakes again, and some doors open only by dying. That is close to respawn: the Whisp can be hurt, die and try again, and the loop is the medium.
 - **Who am I?** He starts with no name and no past and pieces himself together from what others remember of him. That is the first founding question, asked from an empty start.
 - **A cut-off part of oneself, met and taken back.** His mortality, split from him and grown into a being that works against him unseen, can be persuaded to rejoin him, and he absorbs his former selves by talking with them. That echoes Mara, which is not a separate being, taking form as the Shadow in Marath, and the end in which both voices are internalised and the FIM is whole.
-- **A question with no right answer.** The game keeps asking "What can change the nature of a man?" and never rules on it; by Wikipedia's account the witch who asks it is pleased only by an answer that is the hero's own. That echoes the Whisp, which has no preferred answer, and "the human decides".
+- **A question with no right answer.** The game keeps asking "What can change the nature of a man?" and never rules on it; by Wikipedia's account the witch who asks it is pleased only by an answer that is the hero's own. That echoes the Whisp, which has no preferred answer (the open rule of FP-9), and row 1.5's own answer to the same question: the one who already sees changes when what matters to him changes.
 
 **Where it clashes:**
 
 - **Driven by guilt.** The whole quest runs on regret for past wrongs, and every ending sends the hero to fight in an endless war as his due. That pulls against "Growth, not deficiency", which rules out motivating by guilt, and against the research principle (from the Foundational Mission, not yet in the bible) that the saga ends in rest and arrival.
-- **Death that erases.** Each past death cost him his memory, so he starts over as a stranger to himself. In FringeIsland the cord is never severed and the Whisp fills as the person grows; a respawn that wiped what was learned would undo the transfer, in which the knowledge is kept.
+- **Death that erases.** Each past death cost him his memory, so he starts over as a stranger to himself. In FringeIsland a damaged cord sends the Whisp back to the last seed or the orb (row 3.2), and the Whisp fills with what lasts as the person grows; a respawn that wiped what was learned would undo the transfer, in which the knowledge is kept.
 - **Harm that cannot be mended.** His earlier selves left people dead, bound and broken, and companions follow him out of debt or an oath they cannot leave. That pulls against "gardening, not guarding", where nothing is permanently destroyed, and against voluntariness, which sets the ceiling.
-- **A man sorted and scored.** The game tracks him on scales of good and evil and of law and chaos, and builds him from points. FringeIsland's scaffolding stays invisible and the Whisp never judges the person; where naming becomes a label is open (Open B-20).
+- **A man sorted and scored.** The game tracks him on scales of good and evil and of law and chaos, and builds him from points. FringeIsland's scaffolding stays invisible and the Whisp never judges the person; FP-5 holds that no one is one kind of person all through, and FP-11 that nothing reads a person to rank or profile them. Where naming becomes a label is open (Open B-20).
 
 **My suggestion:** Take two things from the game itself. The first is death as a waking: a loop in which falling is how the story moves on, and each return starts from what was learned. Keep the learning and drop the forgetting, so the respawn serves the transfer. The second is the ending by persuasion: the thing that worked against the hero turns out to be his own, and the best outcome is to talk it into coming back. That is the Shadow's story in Marath, and it sits well beside `novel--a-wizard-of-earthsea-1968`, where the same joining is done by naming. Take the open question as a model for how a founding question can run through a whole story with no answer supplied. Leave the motive: a hero driven by sins and atonement tells the player they are lacking, and one of the three endings is a suicide, which needs care and should not be borrowed. Leave the setting, which belongs to the Dungeons & Dragons property, and the names Sigil, Nameless One and Transcendent One. The idea that belief shapes the world comes from the Planescape setting and the amnesiac hero from Zelazny's Nine Princes in Amber (1970); they are sources of parts, not of the game's key idea, and both deserve their own look. How a Whisp's death and return are felt is open (Open S-02), and so is what persists across a rewind and what it costs (Open S-04). This is the root of `game--disco-elysium-2019`, which kept the talk and the lost self and moved the voices inside the head. The game is not in the research reports or the discovery file.
 

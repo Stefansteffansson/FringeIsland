@@ -6,17 +6,17 @@ year: 2020
 creator: "Susanna Clarke"
 origin: "United Kingdom"
 uniqueness: 4
-relevance: 3
+relevance: 4
 one_liner: "A man who loves the endless house he lives in learns from his own old journals that he was put there, that it took his name, and that he must now build a third self from the two he has been."
 tags: [other-world, lost-name, journals, memory, wholeness, labyrinth]
-touches: [older-mythology, backdrop, cord, portals, far-side, nalome, mara, graduation, ordinary-world]
+touches: [older-mythology, backdrop, cord, portals, far-side, nalome, mara, graduation, ordinary-world, taken, second-era, sleepers]
 roots: [story--the-house-of-asterion-1947, novel--the-magicians-nephew-1955]
 related: [novel--a-wizard-of-earthsea-1968, novel--solaris-1961, story--the-house-of-asterion-1947, novel--the-magicians-nephew-1955, myth--the-minotaur-greek, idea--platos-cave]
 status: new
 promoted_to: ""
 notes: "Roots, by Clarke's own account: Borges's short story The House of Asterion (with The Library of Babel) and C. S. Lewis's Narnia, above all The Magician's Nephew. The engraver Giovanni Battista Piranesi's Imaginary Prisons give the title and the look, a source of a part and not a root. Plato's cave is a critics' comparison. The scout's hook is right as far as it goes; it leaves out that he was imprisoned there by someone else. Goodreads did not return a score."
 analysed: 2026-12-02
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Piranesi_(novel)
   - http://www.theguardian.com/books/2020/sep/12/susanna-clarke-i-was-cut-off-from-the-world-bound-in-one-place-by-illness
@@ -54,23 +54,23 @@ The narrator lives in the House, a world of endless halls lined with statues, wi
 
 Clarke names her sources: she told Better Reading that the book began in the 1980s as a few pages about a "Borgesian sort of world", a vast house with an ocean shut inside it, and that on rereading Borges's The House of Asterion she found its details, even its sentence shapes, echoed in her own. She told the Guardian that Narnia is referenced throughout, and Wikipedia lists the debts to The Magician's Nephew: the villain's surname, the epigraph, and a world between worlds that makes newcomers forget and believe they have always been there. The title and the look come from the eighteenth-century engraver Piranesi's prints of imaginary prisons. What reviewers credit as hers is the joining and the voice: Wikipedia quotes Sarah Ditum of the Times calling it "close to perfect" and reports Gary K. Wolfe of Locus praising a hypnotic structure while noting the risk of keeping readers a step ahead of an innocent narrator. The Guardian's Paraic O'Donnell read it as a study in solitude and of the nature of fantasy itself. It won the Women's Prize for Fiction in 2021 and was a Hugo finalist, and film and stage versions are in preparation. In short, named roots joined in a way reviewers found clearly fresh; by the rule that named roots do not cap the rating, it earns a 4, and it is too recent for later works to have borrowed from it.
 
-## Relevance to FringeIsland: 3/5
+## Relevance to FringeIsland: 4/5
 
 **Where it fits:**
 
-- **A traveller of the older mythology.** An occult circle found a way into another world, its people went in with nothing to bring them back, one was lost there for years, and its leader ended in prison. FringeIsland's older mythology has this frame already: a project that reached the worlds by other means, travellers with no Whisp and no cord, a shutdown, a wound. The novel shows what such a traveller's story looks like from the inside.
+- **One of the taken.** A circle found a way into another world, its people went in with nothing to bring them back, one was lost there for years, put there by a man who used him for his own ends. That is close to the taken of the second era: travellers who went with no Whisp, no seed and no cord, some of them deceived, who got stuck and remember their lives while what happened to them is in pieces (rows 2.1, 2.5). The novel shows what such a traveller's story looks like from the inside, and how one is found and helped home by someone from outside (rows 2.6, 2.7).
 - **Found in fragments.** He learns the truth from his own journals, an index, torn scraps and one question from outside, and nobody tells him. That is the backdrop's rule: discovered breadcrumb by breadcrumb, never told.
 - **Whole, not restored.** He does not go back to being who he was; he makes a third self from both. In FringeIsland both voices are internalised in the end and the FIM is whole, and Mara's authority empties while the knowledge is kept.
 - **The other world stays open.** After he goes home he still visits the House, and he begins to see the ordinary world as part of the same thing. The Fringe is laid over the Ordinary World, and what a graduate keeps is open (Open G-02).
 
 **Where it clashes:**
 
-- **The world itself takes the self.** The House erodes memory and identity. In FringeIsland the body stays, the cord is never severed, and the human is never the thing at risk; the Whisp fills as the person grows and nothing empties the person.
-- **No consent.** He was put there by another man's rite and kept there by lies. Everything in FringeIsland is voluntary, and becoming a FIM is a consent.
-- **Entry by rite.** The way in is an occult ritual. Entry today is by choosing and seeding, through the Gimbal and the ball; anything else belongs to the older mythology only.
-- **A human villain.** The Other uses and deceives him and dies for it. FringeIsland has no enemy of that kind: Mara is the person's own voice, and nothing is permanently destroyed.
+- **The traveller is there in the body.** He lives in the House in his own flesh, and the House itself erodes his memory. The taken lie in dreaming sleep while they are stuck in Marath (row 2.4), and no FIM can ever be trapped, lost or taken (FP-7), so the loss of self belongs to the lore and never to what a FIM undergoes.
+- **Home without facing his own Mara.** He is found and brought home by someone from outside. The way home for the taken opens only when one overcomes her own Mara, choosing herself to go, knowingly and with others in mind; the FIM helps and never does it for her (row 2.6, FP-4).
+- **Entry by rite.** The way in is an occult ritual. The second era went out of body (FP-6), and entry today is by choosing and seeding, through the Gimbal and the orb.
+- **A human villain.** The Other uses and deceives him and dies for it. Those who ran the second era chose only for their own sake, yet they are not labelled and can turn (row 1.2, FP-5), and nothing is permanently destroyed.
 
-**My suggestion:** Take the frame for the older mythology: one lost traveller, a record in their own hand that they can no longer read as theirs, and a truth pieced together from scraps. It fits because that lore already has travellers with no cord, and it is lore, never what a FIM undergoes. Which parts of the older mythology are fixed is open (Open S-13), so offer it to that session. Take the ending for the personal reveal and for graduation: a self that is neither the old one nor the new one but made of both, and an other world that stays visitable (how the breadcrumbs lead to the reveal is Open S-11; what a graduate keeps is Open G-02). Keep the loss of self out of a FIM's own experience: the frame fits the lore only, which is why this is a 3. FringeIsland has studied one of the roots in passing: `research--worlds--parallel-worlds.md` has an entry on Narnia that names The Magician's Nephew, though not its Wood between the Worlds; Piranesi and Borges are not in that report. Go to Clarke for the frame, to Borges's The House of Asterion for the dweller who loves his labyrinth, and to Lewis's The Magician's Nephew for the world between worlds that makes one forget. All three are protected works, and so are the House, its statues and its tides: take the shape and none of the furniture. The engraver's prints are long in the public domain.
+**My suggestion:** Take the frame for the taken: one lost traveller, put there by someone who used him, a record in their own hand that they can no longer read as theirs, a truth pieced together from scraps, and a homecoming as someone made of both selves. It fits Cornerstone 2 closely, with two adaptations: the traveller's body lies as a sleeper in the Ordinary World, and the way home opens when the traveller overcomes their own Mara, with FIMs beside them, never by an outsider's rescue alone (row 2.6). No one has come home yet, so a first homecoming built on this would be a mythology arc (row 5.9). Take the ending also for the personal reveal and for graduation: a self that is neither the old one nor the new one but made of both, and an other world that stays visitable (how the breadcrumbs lead to the reveal is Open S-11; what a graduate keeps is Open G-02). Keep the loss of self out of a FIM's own experience (FP-7). FringeIsland has studied one of the roots in passing: `research--worlds--parallel-worlds.md` has an entry on Narnia that names The Magician's Nephew, though not its Wood between the Worlds; Piranesi and Borges are not in that report. Go to Clarke for the frame, to Borges's The House of Asterion for the dweller who loves his labyrinth, and to Lewis's The Magician's Nephew for the world between worlds that makes one forget. All three are protected works, and so are the House, its statues and its tides: take the shape and none of the furniture. The engraver's prints are long in the public domain.
 
 ## Experience
 

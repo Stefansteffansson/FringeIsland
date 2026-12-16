@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "The way home is knowledge hidden in the hero's own mind where he cannot reach it, and his enemy, to dig it out, plants a copy of himself in the hero's head that only the hero can see and argue with."
 tags: [inner-voice, lost-travellers, way-home, living-ship, hidden-knowledge, found-family]
-touches: [mara, shadow, ball, portals, home, lines, community]
+touches: [mara, shadow, ball, portals, home, lines, community, hard-link, fixed-points]
 roots: []
 related: [game--disco-elysium-2019, idea--hearing-voices-movement, tv--westworld-2016, film--inception-2010]
 status: new
 promoted_to: ""
 notes: "Four seasons from 19 March 1999, cancelled abruptly on a cliffhanger, and closed by the miniseries Farscape: The Peacekeeper Wars. First conceived in the early 1990s under the title Space Chase. No root: its sources are general space-opera furniture, named in the file as precedents. Review-site scores exist but rest on few reviews (33 on Rotten Tomatoes, 14 on Metacritic), so the rating leans on the Encyclopedia of Science Fiction and one retrospective. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Farscape
   - https://sf-encyclopedia.com/entry/farscape
@@ -63,17 +63,17 @@ The starting point is second-hand, and its admirers say so. The Encyclopedia of 
 **Where it fits:**
 
 - **A voice in the head given a face.** Harvey is seen and heard by Crichton alone, argues with him, and works against him from inside. In canon Mara is the negative inner voice, and in Marath it takes form as the Shadow, one person's Mara made visible. The series shows how such a figure can be played as a character over years.
-- **A key that only its owner carries.** The way through the wormholes is locked in one mind and cannot simply be taken. In canon anyone can build the instrument, and no one gets through without their own ball, which opens only to its own FIM.
-- **A home that is alive.** Moya shelters her crew, and is damaged and mended like a living thing. In Nalome only each FIM's own ball is inviolable, and everything else can be tended and wounded.
+- **A key that only its owner carries.** The way through the wormholes is locked in one mind and cannot simply be taken. In canon anyone can build the instrument, and no one gets through without their own orb (row 5.6): the hard link ties each orb to its owner, and in anyone else's hands the Gimbal shows only noise (FP-13).
+- **A home that is alive.** Moya shelters her crew, and is damaged and mended like a living thing. In Nalome only each FIM's own orb is inviolable, and everything else can be tended and wounded.
 
 **Where it clashes:**
 
-- **The voice is somebody else's.** Harvey is an enemy's copy, forced in by surgery. Mara is the person's own voice and not a separate being, and nothing in FringeIsland is done to a person without consent: becoming a FIM is the consent.
+- **The voice is somebody else's.** Harvey is an enemy's copy, forced in by surgery. Mara is the person's own voice and never an outside being that invades a person (FP-3), and nothing in FringeIsland is done to a person without consent: becoming a FIM is the consent.
 - **The person is the thing at risk.** Crichton is tortured, hunted and driven close to madness. In FringeIsland the human is never the thing at risk, and panic is a fence the Whisp never opens.
 - **The body is lost.** The hero is physically far from Earth and cannot return. A FIM's body always stays in the Ordinary World, the Whisp walks on the cord, and the FIM can always reel in.
 - **War as the frame.** The story is driven by rival military powers hunting one man's knowledge. FringeIsland tells harm in story terms and is about one person's growth.
 
-**My suggestion:** Don't take the frame. Take one strand from the series itself: the inner adversary as a person on screen, with a face, a voice and a manner, whom the hero talks back to. As craft it is a strong reference for how a Shadow might be met and spoken with. It must be turned round before it is used, because Harvey is an invader and the Shadow is the FIM's own Mara, always met through the Whisp. The second strand, the key that sits in one mind and cannot be taken by force, already matches the ball and needs nothing added. Caveats: the Harvey storyline shows a mind being broken into and controlled, which touches on real experiences of intrusive voices and of coercion and should be handled with care; FringeIsland is never a therapy service.
+**My suggestion:** Don't take the frame. Take one strand from the series itself: the inner adversary as a person on screen, with a face, a voice and a manner, whom the hero talks back to. As craft it is a strong reference for how a Shadow might be met and spoken with. It must be turned round before it is used, because Harvey is an invader and the Shadow is the FIM's own Mara, always met through the Whisp. The second strand, the key that sits in one mind and cannot be taken by force, already matches the orb and the hard link, which ties each orb to its owner (FP-13), and needs nothing added. Caveats: the Harvey storyline shows a mind being broken into and controlled, which touches on real experiences of intrusive voices and of coercion and should be handled with care; FringeIsland is never a therapy service.
 
 ## Experience
 

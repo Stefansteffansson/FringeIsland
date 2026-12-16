@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "A scientist who has given up on humanity answers a warning from the stars and invites an invasion, and the invaders, still centuries away, send ahead particles that watch everything and make Earth's science stop working."
 tags: [first-contact, deep-time, despair, secret-society, hidden-game, surveillance, future-at-stake]
-touches: [dark-future, backdrop, gimbal, becoming-a-fim, mara]
+touches: [dark-future, backdrop, gimbal, becoming-a-fim, mara, ways-of-choosing, chronicles]
 roots: [novel--the-three-body-problem-2006]
 related: [novel--roadside-picnic-1972, novel--solaris-1961, novel--the-three-body-problem-2006]
 status: new
 promoted_to: ""
 notes: "Adapts Liu Cixin's trilogy Remembrance of Earth's Past, whose first volume, The Three-Body Problem (三体), was serialised in 2006 and published as a book in 2008; the root slug uses 2006, the first year. Wikipedia calls this the third adaptation; a Chinese series, Three-Body, came out in 2023. One season of eight episodes had aired on the day of writing; the second is scheduled for 14 January 2027. Re-rated on 2026-12-03 under the rule that an adaptation is rated as a work in its own right: uniqueness moved from 1 to 3, on the reception of the series itself; the novel is named as the root."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/3_Body_Problem_(TV_series)
   - https://en.wikipedia.org/wiki/The_Three-Body_Problem_(novel)
@@ -60,14 +60,14 @@ Reviewers place the series among science fiction's oldest premises, the alien in
 
 **Where it fits:**
 
-- **A future centuries off that the present must answer for.** The fleet will arrive long after everyone alive is dead, and the story asks what people owe a future they will not see. FringeIsland's deep backdrop also puts a possible future at stake, with a dark future as one pole.
+- **A future centuries off that the present must answer for.** The fleet will arrive long after everyone alive is dead, and the story asks what people owe a future they will not see. FringeIsland's deep backdrop also puts a possible future at stake, with a dark future as one pole, and a chronicle tells one problem across time, how it grew, where it stands and the two futures it can lead to (§5.13, row 1.1).
 - **A game that is a doorway.** The headset game looks like play and is in fact a way into a hidden matter, open only to those it invites; Wikipedia's page on the novel says the movement uses it to find recruits. That echoes the Gimbal and becoming a FIM: entertainment is the surface, and a newcomer steps through by choice.
-- **The belief that we cannot save ourselves.** Ye Wenjie's act grows from one sentence she has come to believe: that humanity is past saving. That is close to Mara, a voice full of what experience wrote in as limits and obeyed without noticing, and the whole dark future of the story follows from it.
+- **The belief that we cannot save ourselves.** Ye Wenjie's act grows from one sentence she has come to believe: that humanity is past saving. That is close to Mara, a voice full of what experience wrote in as limits and obeyed without noticing, and the whole dark future of the story follows from it, as row 1.2 has choosing without knowing why lead toward Marath.
 
 **Where it clashes:**
 
 - **The threat is a whip.** A countdown burned into a person's sight and an enemy who watches everything are there to frighten people into giving up. In FringeIsland the dark future is a stake, never a whip, and every mechanic that motivates by threat is ruled out.
-- **The trouble comes from outside.** The San-Ti are another species with a fleet. Marath is Mara made into a place, and Mara is the person's own voice, not a separate being.
+- **The trouble comes from outside.** The San-Ti are another species with a fleet. Marath is the dark future, where today's problems broke through because of how people choose (FP-1), and Mara is the person's own voice, not a separate being (FP-3). Even what in Marath wants out is never shown whole or named (the open rule of FP-8).
 - **The human is the thing at risk.** Scientists die, and the species itself faces its end. In FringeIsland the human is never the thing at risk; the world contains threat and the experience does not.
 - **The game recruits with a hidden purpose.** The headset game selects people for a cause they have not been told about. FringeIsland keeps its scaffolding out of sight, but everything it offers is voluntary and the human decides.
 
