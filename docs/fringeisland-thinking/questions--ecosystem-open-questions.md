@@ -1,6 +1,6 @@
 # Ecosystem — Open Questions
 
-**Last Updated:** 2026-12-14 (CQ-024, the many taken and AI-written stories, from discovery Session 10); 2026-10-14 (CQ-023, rewards and the internal good, from discovery work on MacIntyre); 2026-09-28 (CQ-022, from Session 06's open threads; the day before, the Session 06 notes on CQ-009 and CQ-021, and CQ-021 itself)
+**Last Updated:** 2026-12-16 (CQ-025, how a real person's Gimbal knows its own FIM, from discovery Session 11); 2026-12-14 (CQ-024, the many taken and AI-written stories, from discovery Session 10); 2026-10-14 (CQ-023, rewards and the internal good, from discovery work on MacIntyre); 2026-09-28 (CQ-022, from Session 06's open threads; the day before, the Session 06 notes on CQ-009 and CQ-021, and CQ-021 itself)
 
 ---
 
@@ -145,6 +145,14 @@ FringeIsland is a gamified platform, and points, badges, levels, streaks and ran
 **In the bible:** NPCs are authored composites with no Whisp, and AI may produce an NPC's voice (chapter 3; B-17). Cornerstone 2 (candidate) holds two levels of stories for the taken: NPCs with main roles in the chronicles get a thorough background, written by Dreamineers; many others get a short one.
 **Blocks:** authoring Marath's people at scale; the chronicles that hold many of the taken
 **Context:** There are many of the taken in Marath, each with her own Mara to be found and overcome with a FIM's help (row 2.5). Stefan asked whether it is hard to tell all their stories clearly, or whether it is not, with AI. The taken are what remains of real people in the fiction, carry losses (decades of sleep, death on both sides) and must be told with care (rows 2.3, 2.4). Questions: whether AI writes the short stories, from templates within canon, and under which review; how a generated story is kept from echoing a real person or a FIM's own life (the matching rule: the Whisp suggests whom to help, never assigns, and never names a FIM's own challenge, S214); how the care rules of Cornerstone 2 are enforced in generated text; and how this sits with CQ-013 (NPC behaviour authoring) and CQ-021 (telling people they are talking with an AI).
+
+### CQ-025: How a Real Person's Gimbal Knows Its Own FIM — Recognition and Privacy
+**Status:** Open — Active (owed before the Gimbal recognises its holder)
+**Scope:** Platform identity; privacy; the Gimbal as the phone app
+**Raised:** 2026-12-15 (discovery Session 11, S269, S270; Cornerstone 3, row 3.2)
+**In the bible:** every orb holds a signature that is its FIM's alone, like a fingerprint, and says whose orb it is, never what kind of person she is; read with anyone but its own FIM, an orb gives only noise (Cornerstone 3, §5.13 when baked; Open S-17). On the platform the Gimbal is the FIM's phone running the app, locked to the FIM's account at the birth (glossary, *Gimbal*).
+**Blocks:** any feature in which the Gimbal recognises who holds it, beyond the account
+**Context:** In the fiction the Gimbal reads the orb's signature and knows its own FIM. On the platform that could be the account alone, or something more (device binding, biometrics). Questions: whether anything beyond the account is needed; if so, what may be stored and where, under GDPR (biometric data is special-category data); how the fiction's "signature" is kept from reading as biometric surveillance (Cornerstone 3's risk); and how this sits with the privacy model and CQ-021.
 
 ## Open — Parked
 
