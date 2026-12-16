@@ -39,7 +39,7 @@ const SECTIONS = [
   '4.1', // what the universe is for
   '4.2', // the three questions and the three perspectives
   '4.9', // the two ways of engaging
-  '5.1', '5.2', '5.3', '5.4', '5.5', '5.6', '5.7', '5.8', '5.9', '5.10', // story, whole but for the first hour and lineage
+  '5.1', '5.2', '5.3', '5.4', '5.5', '5.6', '5.7', '5.8', '5.9', '5.10', '5.13', // story, whole but for the first hour and lineage; 5.13 the blueprint
   '6.10', // who holds the canon
 ];
 
