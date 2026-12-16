@@ -11,7 +11,7 @@ one_liner: "People chained from birth take shadows on a wall for the whole of re
 tags: [appearance, awakening, education, ascent, hidden-layer, thresholds, return, philosophy]
 touches: [ordinary-world, shimmer, near-side, whisp, zones, transfer, mist, lines, graduation, ways-of-choosing]
 roots: []
-related: [myth--myth-of-er, film--the-matrix-1999, novel--piranesi-2020, idea--simulacra-and-simulation]
+related: [myth--myth-of-er, film--the-matrix-1999, novel--piranesi-2020, idea--simulacra-and-simulation, film--dark-city-1998]
 status: new
 promoted_to: ""
 notes: "Republic, Book VII, 514a-520a, told by Socrates to Plato's brother Glaucon; the passage on education as turning the soul follows at 518b-d. Year is the date Wikipedia gives for the Republic, as in myth--myth-of-er, the tale that closes the same book. Root of film--the-matrix-1999 (I0139). No root named: a 2023 study announced by the University of Würzburg's classics institute argues that Plato reworked an older cosmic image of a cave found in Empedocles; that is one scholar's argument and is recorded in the text. Not in the research reports: research--growth--what-fills-a-life.md mentions Plato only for Socrates' inner voice and the Myth of Er. Not in the discovery file. The Würzburg page names no author. Relation to myth--myth-of-er: both come from the Republic and both end in a return (Er comes back from death to report, the freed prisoner goes back down); the cave is about seeing in this life, Er about choosing before the next."

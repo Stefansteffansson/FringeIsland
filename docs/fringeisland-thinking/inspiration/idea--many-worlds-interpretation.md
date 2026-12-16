@@ -11,7 +11,7 @@ one_liner: "Nothing in quantum physics ever picks one outcome: every possible re
 tags: [parallel-lives, parallel-worlds, quantum-physics, determinism, choice, contested-science, identity]
 touches: [near-side, fringe, dark-future, backdrop, portals, chronicles, contact-across-time, fixed-points]
 roots: []
-related: [tv--dark-matter-2024, tv--the-tatami-galaxy-2010, novel--dark-matter-2016, idea--grandfather-paradox, film--source-code-2011, tv--loki-2021]
+related: [tv--dark-matter-2024, tv--the-tatami-galaxy-2010, novel--dark-matter-2016, idea--grandfather-paradox, film--source-code-2011, tv--loki-2021, film--coherence-2013]
 status: new
 promoted_to: ""
 notes: "Proposed by Hugh Everett in his 1957 doctoral thesis as the 'relative state' formulation; named 'many-worlds' by Bryce DeWitt in the 1970s. Root of tv--dark-matter-2024 (I0090). Standing: one of the mainstream interpretations of quantum mechanics, supported by some physicists and rejected by others, with no consensus; it is a reading of an accepted theory, not a separately confirmed finding. In the research reports: research--worlds--parallel-worlds.md has 'parallel-timeline/many-worlds' as one of its five kinds of parallel world and a one-line glossary entry, but does not treat Everett or the physics; this entry adds the idea itself and its standing."

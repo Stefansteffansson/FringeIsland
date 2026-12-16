@@ -11,7 +11,7 @@ one_liner: "A heist film turned inside out: the thieves break into a sleeping mi
 tags: [dreams, dream-or-waking, levels, guilt, grief, consent, shadow-self, puzzle-box, sleep]
 touches: [shadow, mara, older-mythology, cord, far-side, beyond, privacy, ordinary-world, second-era, sleepers, fixed-points]
 roots: [idea--lucid-dreaming]
-related: [myth--king-lavanas-dream-indian, film--the-saragossa-manuscript-1965, tv--farscape-1999, novel--hard-boiled-wonderland-1985, film--the-prestige-2006, idea--lucid-dreaming, comic--the-sandman-1989]
+related: [myth--king-lavanas-dream-indian, film--the-saragossa-manuscript-1965, tv--farscape-1999, novel--hard-boiled-wonderland-1985, film--the-prestige-2006, idea--lucid-dreaming, comic--the-sandman-1989, film--dark-city-1998]
 status: new
 promoted_to: ""
 notes: "rogerebert.com refused an automated fetch (403), so Roger Ebert's phrase is taken from the search result for his review page. npr.org did not load, so David Edelstein's and David Denby's dissent is taken from Wikipedia's reception section. First release confirmed: world premiere in London on 8 July 2010."

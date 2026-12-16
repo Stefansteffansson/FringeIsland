@@ -11,7 +11,7 @@ one_liner: "A surveillance screen that seems to replay the last four days turns 
 tags: [time-crossing, future-reaching-back, surveillance, detective, causal-loop, love]
 touches: [backdrop, portals, near-side, shimmer, respawn, contact-across-time, chronicles, fixed-points]
 roots: []
-related: [film--frequency-2000, idea--bootstrap-paradox, film--12-monkeys-1995, film--la-jetee-1962]
+related: [film--frequency-2000, idea--bootstrap-paradox, film--12-monkeys-1995, film--la-jetee-1962, film--time-lapse-2014]
 status: new
 promoted_to: ""
 notes: "US release 22 November 2006, after a New York premiere on 20 November (Wikipedia); year 2006 confirmed. Filmed in New Orleans after Hurricane Katrina. The bomber was partly modelled on the man behind the 1995 Oklahoma City bombing, which director and actor both acknowledged (Wikipedia). The writers later said Scott shot it as an action film at the cost of their plot (Wikipedia; Inverse). Timeline type: a causal loop for most of the film (the call to the investigator's office, the note to himself) that is broken at the end, so that one version of the hero dies and another lives. Peter Rainer set it beside The Lake House and Frequency (Wikipedia); The Lake House is drafted in the same batch (film--the-lake-house-2006). Not in the research reports or the discovery file."

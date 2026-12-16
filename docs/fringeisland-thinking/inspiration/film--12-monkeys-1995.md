@@ -11,7 +11,7 @@ one_liner: "A man sent back from a ruined future to trace its cause is taken for
 tags: [time-travel, loops, future-reaching-back, fate, memory, post-apocalypse, mental-distress, remake]
 touches: [dark-future, backdrop, portals, whisp, marath, chronicles, contact-across-time, fixed-points]
 roots: [film--la-jetee-1962]
-related: [idea--bootstrap-paradox, tv--dark-2017, film--je-taime-je-taime-1968, film--frequency-2000, film--la-jetee-1962, tv--signal-2016, film--deja-vu-2006]
+related: [idea--bootstrap-paradox, tv--dark-2017, film--je-taime-je-taime-1968, film--frequency-2000, film--la-jetee-1962, tv--signal-2016, film--deja-vu-2006, film--predestination-2014]
 status: new
 promoted_to: ""
 notes: "Also written Twelve Monkeys. First release confirmed: premiere 8 December 1995 (New York). Scores read on 2026-12-03."

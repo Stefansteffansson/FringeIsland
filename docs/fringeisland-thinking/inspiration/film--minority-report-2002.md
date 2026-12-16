@@ -11,7 +11,7 @@ one_liner: "Police arrest people for murders that three captive seers have fores
 tags: [prediction, premonitions, free-will, fate, early-warning, surveillance, detective, adaptation]
 touches: [dark-future, backdrop, older-mythology, privacy, whisp, second-era, sleepers, fixed-points]
 roots: [story--the-minority-report-1956]
-related: [event--british-premonitions-bureau-1967, tv--person-of-interest-2011, story--the-minority-report-1956]
+related: [event--british-premonitions-bureau-1967, tv--person-of-interest-2011, story--the-minority-report-1956, film--time-lapse-2014]
 status: new
 promoted_to: ""
 notes: "First release confirmed: premiere 17 June 2002 (New York). Wikipedia calls the source, Philip K. Dick's The Minority Report (1956), a novella on the film's page and a novelette on the story's page; the root slug uses story. Scores read on 2026-12-03; Metacritic showed no user score on the day."
