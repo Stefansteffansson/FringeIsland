@@ -35,6 +35,7 @@
 | Session 09 (Part 3) | 2026-12-08 | Mytharc: Stefan's question whether the television term is one FringeIsland can or should use (S127). It is already canon as *mythology arc*; Option 1 ruled (S128): *mythology arc* stays the headword, *mytharc* its short form with a lineage line (The X-Files, mid-1990s), *the mythology* told apart from *a mythology arc*, an authors' and canon keepers' word only. Baked into §5.9 and the glossary | Closed at S128 on 2026-12-08 |
 | Session 10 (Part 3) | 2026-12-09 | The FringeIsland Universe blueprint: Stefan's new term (S129), Option 1 ruled (S130): the drawing of the backdrop, the plan all stories are built from; it lives in the bible, never as a separate document, and an artifact can be lifted out of it. The clash in Candidate X (X-4) corrected to "no finished plan". Which parts belong, where in the bible, and who sees the artifact are still to be settled. The parts reviewed one at a time, starting with the load-bearing walls and the cornerstone on why there are two worlds (S131 onward). Cornerstone 1 locked and reordered (S181, S182); Cornerstone 2 under review row by row from 2026-12-10 (S183 onward), with the back-story of the sleepers, the three generations of the Gimbal and the orb (S184 to S197); the four eras, the way home, why the second era ended, the cornerstones reordered and Cornerstone 2 locked (S198 to S260); the blueprint to stand as §5.13, its artifact for the canon keepers only (S261). Baked-into-the-bible list written; CQ-024 raised | Closed at S261 |
 | Session 11 (Part 3) | 2026-12-14 | Cornerstone 3, Same tool, different teachers (Candidate Z), reviewed row by row, one question at a time; opened with a reading of the inspiration library's works on AI, tools, machines that learn from people, and teachers and mentors (inspiration only, nothing canon); Z-2 reread in the light of S253 (S263 onward). Cornerstone 3 rebuilt on Stefan's four levels of AI (the Gimbal, its reading of the orb and the signature, the Whisp, our world) and locked as "AI makes the Whisp possible; people decide where it leads" (S264 to S283); Cornerstone 4, "All times exist at once; only a Whisp travels between them", worked out and locked (S284 to S292). S264 to S292 held in a project document while the computer was unreachable on 2026-12-15, written here 2026-12-16 | Closed at S292 |
+| Session 12 (Part 3) | 2026-12-16 | Cornerstone 5, what has happened: the present up to today, as rules in the blueprint and not events; opened with a reading of the inspiration library's works on vanished inventors, found devices, hidden research and the one who takes up a work after another (inspiration only, nothing canon); the secrets of S248, S251, S254, S255 and the rollback (S187, S262) kept (S293 onward). Rows 5.1 to 5.9 ruled one at a time: the four eras on a timeline, the present as the real today, the upgrader (one person, also the finder), the Whisp channel and the hard link (S299 to S302), three secrets named and never answered, the missing upgrader, the workshop and the drawings that reached the public, the shared present, what the world knows, what has happened stays happened (S294 to S314); a review of all five cornerstones moved the eras from 2.1, trimmed 2.3, rebuilt 3.2 as the orb and the Whisp channel, and moved the upgrader's conditions to Cornerstone 5 (S315 to S320); Cornerstone 5 locked (S321); a backlog row added for writing the back story out | Closed at S321 on 2026-12-16 |
 ---
 
 ### Discovery backlog (open topics awaiting sessions)
@@ -48,6 +49,7 @@ Topics awaiting a discovery session. The universe questions among them are carri
 | Universe questions — the working detail of both worlds, the first hour, who holds the mythology, narrative beyond respawn, community formation, the founding moment | Each is an Open box in the bible (W-05, S-14, S-12, S-07, C-01, C-02) with what it waits for; the fundamentals (W-05) block the first hour and all experience design | Carried in the bible's [chapter 8](bible--fringeisland-universe.md#8-open-questions--the-index); none scheduled |
 | Hub experiential trajectory + DESCRIPTION ambition (CQ-016) — *Hub-spec framing, not universe canon* | Routed from Phase-1 finding F-07. Two sizes: a **framing slice** (does the Hub DESCRIPTION convey the "doorway into a world" ambition, or undersell it as a utility?) and the **full trajectory design** (wave-staging the six experiential gap-map mechanisms) | **Framing slice — runnable now** (one focused session; framing, not experience-mechanics, so not blocked; note 2026-09-17: CQ-016 sits in the register's Parked section, and the Hub v2 rebuild of 2026-08-12 re-derived the DESCRIPTION — re-read the question against it before scheduling the slice). **Full design — deferred**, multi-session, blocked on the universe-mechanics fundamentals above + CQ-010/012/014 |
 | Our own backstory, built from the inspiration library | Stefan, 2026-12-03: "We will later pick different parts and construct our own backstory based on multiple ideas from our library." The library (`inspiration/`, 110 ideas on 2026-12-03) is the raw material; several entries already carry lore proposals marked as Stefan's call (Dark, Stranger Things, Fringe, Person of Interest). Bears on the backdrop and the older mythology (bible §5.7, §5.10; Open S-12, S-13; queue row 12) | Not scheduled. An idea reaches a session as a Part 2 candidate when Stefan promotes it |
+| The back story written out, on the blueprint | Stefan, 2026-12-16 (Session 12, S305, S306): the description of the upgrader's workshop and of the upgrader belongs to the back story of the universe, which means a back story has to be written. The blueprint (§5.13) holds the rules and truths; the back story told as story is *the mythology* (§5.9), whose words belong to authors and canon keepers. Starts from Cornerstones 1 to 5 once they are locked and their fixed points marked (S-12), with the secrets of row 5.3 kept in the breadcrumb register; draws on the row above (our own backstory from the inspiration library) and on S-13 (the device in technical detail) | Not scheduled. After Cornerstone 5 and the fixed points; rides with row 12 of the discovery queue |
 | Backdrop lab: two cornerstones still to come | Stefan, 2026-12-04, while Candidate Y was worked out: how contact works across the eras (between the taken in Marath, FIMs in the Ordinary World, and Nalome), and how the watch posts work: which places, and which acts the collective of FIMs performs there. Both are named as open in Candidate Y | Not scheduled. Each starts from a seed Stefan sets in a backdrop lab session |
 | Backdrop lab: two threads parked on 2026-12-06 | Stefan, 2026-12-06: how the taken come home is to be investigated (Candidate Y, Y-7); and what keeps the dark future alive, and how it loses ground, must be specified better than "repetition", which he called imprecise and vague (Candidate X, X-6) | Parked by Stefan. Not scheduled |
 | Analysis of the TV series 1899 and Dark | Stefan, 2026-12-08: wants both series analysed for FringeIsland, before the backdrop lab's "dystopia" thread resumes. Dark (2017–2020) is already in the inspiration library (I0088, [`inspiration/tv--dark-2017.md`](inspiration/tv--dark-2017.md)); 1899 (2022), by the same makers, is not. *Claude's note:* both bear on the backdrop lab's open threads, contact across the eras and the taken, whose minds are elsewhere while their bodies stay behind | Handed to the inspiration team (Stefan, 2026-12-08): a new library entry for 1899 and a fresh read of Dark (I0088) against the backdrop lab's open threads. Only its librarian writes in `inspiration/` |
@@ -1706,6 +1708,72 @@ Its rows are settled. They enter the bible when baked in at the close of Session
 **Relations.** Needs Cornerstones 2 and 3; works with Cornerstone 1 (the futures stay open). Partly answers W-10.
 
 ---
+### Cornerstone 5 — What has happened (2026-12-16; locked by Stefan 2026-12-16)
+
+**Date:** 2026-12-16, worked out row by row with Stefan (Session 12, S293 to S320); locked the same day (S321), with the moves M1 to M5 between the cornerstones (S315 to S320).
+**Status:** LOCKED BY STEFAN, 2026-12-16 (S321) -- waiting to be baked into the bible's §5.13; its fixed points are still to be marked (S-12).
+**Kind:** A backdrop cornerstone, the last of the blueprint, named in Session 10 (S130) and Session 11's open threads: the present, what has happened up to today. Deep-bible tier. The rules of the present live here; its events belong to the chronicles (S284).
+**Relates to:** the bible's §5.6 (nothing dates fast), §5.7 (the backdrop), §5.9 (fixed points, breadcrumbs, the answer before the first clue), §5.10 (the older mythology, the reopening); Cornerstones 2 (2.1, 2.2, 2.5, 2.6), 3 (3.1, 3.3) and 4 (4.3); Open S-11, S-12, S-13, S-16; the inspiration library's I0108 (Fringe), I0150 and I0186 (Hugo), I0279 (Rogue One), I0196 (Signal), I0156 (Frequency), I0014 (Roadside Picnic), I0056 (the Dunhuang library cave), I0374 (Portal 2), I0057 (Piranesi), I0273 (Annihilation), I0269 (The Andromeda Strain), I0173 (La Jetée), read as inspiration only.
+
+**The truth, as the sentences it would become, with their concrete examples.**
+
+**5.1 The four eras.** What has happened runs in four eras. *Long ago:* a scientist who studied dreams held a person at the threshold between waking and sleep with an early gimbal; the work was forgotten, or hidden. *Some time in the 1900s:* a project with a clear purpose found the hidden work and sent travellers out of body; some got stuck in Marath, and at last those who ran it did too; the project was shut down and hidden away (Cornerstone 2). *Lately:* one person found the research and an old gimbal again, built the Whisp channel and the hard link, which ties each orb to its owner, and is missing (5.3 to 5.6). *Today:* FIMs do not travel themselves; their Whisps do, and every chronicle begins from the same present (5.7). *Ruled by Stefan, 2026-12-16 (S316).*
+
+**5.2 The present is the real today.** The universe's present is always the present day, and it moves with the calendar. The eras are given loosely: long ago, some time in the 1900s, lately. Today's world is never dated to a year (§5.6). A chronicle may date events in its own past, and the time since then passes in the universe as it passes for the FIMs. *Ruled by Stefan, 2026-12-16 (Session 12, S294).*
+- A sleeper who vanished in 1974 is one year older in her bed for every year the FIMs live.
+- A woman of the taken asks a FIM what year it is, and does not believe the answer (2.5).
+
+**5.3 The third era: the upgrader.** One person took up the work in the third era: the upgrader, also called the finder (§5.10). From the second era's hidden facilities the upgrader took the research and an old hand-held gimbal, built on a design from the first era. The upgrader added a battery, a signal processor and an AI, and built an interface between the Gimbal and the orb: the AI decodes the orb's signature, which is a unique key, and unlocks the channel through which the FIM's Whisp reaches her (3.2). The last software update made the Gimbal work only through an orb's channel, and so tied each orb to its owner, the FIM whose drip it was born of: that tie is the hard link. Before it, the Gimbal ran without an orb, and so without a Whisp. The upgrader did not know what answered when the channel opened. Who the upgrader is is left unsaid (5.4). *Ruled by Stefan, 2026-12-16 (S295 to S302).*
+- Behind a door marked as a closed archive lies a hand-held frame with a cold metal sphere in its cradle; beside it, the casing of a much newer battery, its seal broken.
+- A Gimbal with the upgrader's circuits and no orb starts, and shows only noise.
+
+*Notes to 5.3: the Whisp channel, added to row 3.2 of Cornerstone 3 (S299 to S302; M4, S319; confirmed at the lock, S321).* **The Whisp channel.** The orb's signature is a key. Today's AI in the Gimbal decodes it and opens a channel. The channel leads to one Whisp only, the future self of the FIM the orb was born for, and through the future's AI that Whisp reaches back and lands in the orb (3.3). Only that Whisp answers. It recognises its own FIM's hand, because her past is its past; it does not know who she is, as a person knows her own voice without knowing facts about herself. In anyone else's hands the Whisp does not answer, and the Gimbal shows only noise; with a wrong key nothing opens at all. The line reaches a possible future self, never a guaranteed one (§5.7).
+- A thief steals a FIM's Gimbal with her orb in it. The channel opens; the Whisp does not answer; the screen shows only noise.
+
+**5.4 What is kept secret.** Three things are secrets of the blueprint, named here and never answered here: who the upgrader is (5.3); what became of the upgrader (5.5); and what in Marath wants out into our time, and why (2.2). A mythology arc may plant a breadcrumb toward a secret only once the canon keepers have set its answer and written it in the breadcrumb register, outside the blueprint (§5.9). Until then a story may show only that it is unknown: characters may wonder, guess and disagree, and nothing points toward an answer. *Ruled by Stefan, 2026-12-16 (S304).*
+- In a chronicle, three theories about who built the Gimbal go round among those who know of it, and all of them fit what is known.
+- Two of the last researchers still disagree about who took the old gimbal from the closed archive. Neither knows.
+
+**5.5 The upgrader is missing.** The upgrader is missing today. Pieces of the puzzle point to the upgrader having come onto something important, and then either dropping everything or vanishing without a trace; what became of the upgrader is a secret (5.4). Whatever the answer, three rules hold: a FIM's Gimbal never works without its owner's orb, so a FIM never travels without her Whisp; only the upgrader, working by hand on the one prototype, could ever have run a Gimbal from before the hard link, which ties each orb to its owner; and no story shows a FIM vanishing, or invites a FIM to follow. *Ruled by Stefan, 2026-12-16 (S307).*
+- A FIM's Gimbal updates overnight. Whatever version it wakes up running, it does not start without her orb.
+
+*Notes to 5.5.* The idea of a temporary rollback of the software (S187, S192, S262) is one possible answer to what became of the upgrader, held in a new Open box, S-19, and never written into the row; it enters the breadcrumb register only if the canon keepers set it as the answer (5.4).
+
+**5.6 The upgrader and the workshop.** The upgrader was self-taught, stubborn and careful, and worked alone and for a long time, with ordinary means, in a small, ordinary room in an ordinary town, invented and never a real place. The choice shows in the work: the hard link made the Gimbal safe for others, so that no one would travel without a Whisp; that is choosing knowingly, with others in mind (1.2). Why the upgrader began is not said. The room is still there. The tools and the notes are left; the notes say what was built (the interface, the channel and the hard link) and never why the work stopped. The prototype and the upgrader's own orb are missing. The drawings and the software of the Gimbal were in the room, and they reached the public: anyone can build or get a Gimbal, and no one gets through without her own orb (§5.10, 5.3). Only versions with the hard link, which ties each orb to its owner, ever left the room (5.5). How they reached the public belongs to the back story. *Ruled by Stefan, 2026-12-16 (S308 to S311).*
+- On the workbench lies a notebook that explains, in a careful hand, how the channel is unlocked. Nowhere does it say who wrote it.
+- A FIM builds her Gimbal from the drawings at her kitchen table. It shows only noise until her own orb is in it.
+
+**5.7 Where things stand today.** Every chronicle begins from the same present: the sleepers still lie where they were placed (2.4), and no one has come home yet (2.6); the portals into Marath stay closed to all without a Whisp and an orb (2.2), and what wants out is still there (5.4); a few of the last researchers are alive and keep a responsibility they never speak of; and the world lies somewhere between Marath and Nalome (1.4). That present moves only through events in the chronicles, and a change that touches a fixed point goes through the canon keepers (§5.9). *Ruled by Stefan, 2026-12-16 (S312).*
+- An old man brings flowers to a long-term ward every Thursday and signs the visitors' book with his initials only.
+
+**5.8 What the world knows.** In the Ordinary World of the stories the old work is unknown: the facilities look like ordinary closures, and the sleepers like patients no one connects with them (2.2, 2.4). The Gimbal is known, since anyone can build or get one (5.6); what opens in it, a person learns only by becoming a FIM. Even FIMs are not told the back story: the Whisp as one's own future self, the dark future and the older mythology are found by growing, never told (§5.8). *Ruled by Stefan, 2026-12-16 (S313).*
+- A man at a bus stop sees a teenager staring into her Gimbal, and takes it for one more app.
+
+**5.9 What has happened stays happened.** An event told in a chronicle becomes part of the past, and no later story rewrites it (4.3). An event that changes the present every chronicle shares, such as the first homecoming (2.6), is a mythology arc: it goes through the canon keepers and, once told, holds in every chronicle. An event that stays inside one chronicle belongs to that chronicle alone. The rules of this blueprint change only in a discovery session, never through a story. *Ruled by Stefan, 2026-12-16 (S314).*
+- In one season the first of the taken wakes in her hospital bed. From then on, in every chronicle, someone has come home.
+
+**What it explains** *(Claude's)*. Why the universe's present is the FIM's own today; how one person's work became every FIM's Gimbal without making anyone unsafe; why someone else's orb, or a stolen Gimbal, shows only noise; why the upgrader can be described without being named; and how the chronicles share one present and one past.
+
+**Open questions it touches.** **S-13** (the older mythology's open parts): the device and the finder are partly answered (5.3, 5.6; the finder is the upgrader); who the finder is stays secret (5.4). **S-17** (Cornerstone 3's open parts): how the Gimbal knows that its own FIM holds it is answered in the world, since the Whisp recognises its own FIM's hand (the Whisp channel); the platform's side stays CQ-025. **S-11** (the reveal design): breadcrumbs toward the secrets wait for their answers in the register (5.4).
+
+**Open, raised by this cornerstone (Open S-19).** What became of the upgrader, a secret (5.4), with one possible answer held: a temporary rollback of the software to a version from before the hard link (S187, S192, S262); how the drawings and the software reached the public, for the back story (S310); who the upgrader is, a secret (S254).
+
+**Fixed-point candidates (for S-12; marked later).** "A FIM's Gimbal never works without her own orb." "Only a FIM's own Whisp answers through her orb." "What has happened stays happened."
+
+**Conditions any wording must keep.**
+
+- The secrets of 5.4 are never answered in the blueprint, and no breadcrumb points toward one before its answer is in the breadcrumb register.
+- No story shows a FIM vanishing, or invites a FIM to follow the upgrader (5.5).
+- A FIM's Gimbal never works without her own orb; no version from before the hard link ever left the workshop.
+- "The hard link" is always said with what it is, the tie between an orb and its owner, at its first mention in every row, condition and glossary entry; later mentions in the same place need not repeat it.
+- The Whisp's recognition of its FIM is not knowledge about her: it knows her hand, not who she is.
+- The workshop and its town are invented; no real place, person, company or product is pointed out (§5.6).
+- Nothing dates the world (5.2).
+
+**Risks.** The upgrader read as a hero a FIM should follow. Open drawings read as an invitation to tinker with the real app. A theory in a story read as a planted clue.
+
+**Relations.** Needs Cornerstones 2, 3 and 4; sharpens row 3.2 of Cornerstone 3 with the Whisp channel; answers part of S-13 and S-17.
+
 ### Candidate AA — Exploring Nalome's far side (2026-12-04; moved out of Cornerstone 1, then Candidate X, on 2026-12-09; candidate material, not locked)
 
 **Date:** 2026-12-04 (Stefan's idea and rulings); a candidate of its own since 2026-12-09
@@ -7344,3 +7412,310 @@ In chapter 8, after S-16's row (line 1120), add "| [S-17](#open-s-17) | Cornerst
 **Stays as it is:** §5.7 (the AI is the medium; the saviour is the human); §2.9 (portals, never keyed to traits); §3.6 (NPCs); Cornerstones 1 and 2.
 
 **Outside the bible:** CQ-025 in `questions--ecosystem-open-questions.md` (written in this session).
+
+### Session 12 — 2026-12-16 — Cornerstone 5: what has happened
+
+**Date:** 2026-12-16
+**Status:** Closed at S321 (2026-12-16)
+**Relates to:** Session 10 (S183 to S192, the back-story and the eras; S248, the upgrader did not know what answered; S249, the bodies moved; S251, S255, what wants out of Marath; S254, the brake and the third era left unsaid; S262, the rollback condition confirmed); Session 11 (S284, rules in the blueprint and events in the chronicles; S285, the past reached and not rewritten; S292, its close); the bible's §5.7 (the backdrop), §5.10 (the older mythology), §5.13 (the blueprint, Cornerstones 1 to 4; Open S-13, S-16, S-17, S-18), chapter 9; the inspiration library and its sheet *Inspirationsbiblioteket – upplevelseskalan* (https://claude.ai/artifact/CKsGCQXFrVjrivhVZZ9aPR), read as inspiration only. Not a queue row: the last cornerstone of the blueprint, named in Session 11's open threads.
+**Participants:** Stefan (Founder), Claude (Cowork)
+**Focus:** Cornerstone 5, the present: what has happened up to today, as rules in the blueprint and not as events.
+
+#### 293. Session 12 opened: Cornerstone 5, what has happened
+
+**Statement (Stefan, 2026-12-16, translated from Swedish):** "Start Session 12 in the discovery file: the last cornerstone of the FringeIsland Universe blueprint, Cornerstone 5, 'What has happened' (the present: what has happened up to today). Step 1, read in: the README, the bible's §5.13 (Cornerstones 1 to 4 and Open S-16, S-17, S-18), §5.10 (the older mythology) and §5.7, the glossary, and Session 11's close (S292, Patterns, Open threads). Statements continue from S293. Step 2, material from the inspiration library (the sheet 'Inspirationsbiblioteket – upplevelseskalan'): filter out the works about vanished inventors, found devices, hidden research and the one who takes up a work after someone else. Show them briefly with their experience profile (peak and whole), what the best of them do with the audience, and what is relevant for Cornerstone 5. Nothing becomes canon from this. Step 3, propose what the cornerstone should hold, as rules in the blueprint and not events (the events belong to the chronicles). Then take the rows one at a time, one question at a time, with Option 1/2/3 and your recommendation. Start from what is already said and respect what is deliberately secret: that who took up the work in the third era is left unsaid (S254); that the upgrader is missing today and did not know what answered; the idea of a temporary rollback of the software (S186, S187, S262); that what in Marath wanted out is secret (S251, S255). When the cornerstone is locked: write everything in, close the session with 'Baked into the bible' and list the changed files." *Original:* "Starta Session 12 i discovery-filen: den sista hörnstenen i FringeIsland Universe blueprint, Cornerstone 5, \"What has happened\" (nuet: vad som har hänt fram till idag). Steg 1 – läs in dig: README, bibelns §5.13 (Cornerstone 1–4 och Open S-16, S-17, S-18), §5.10 (den äldre mytologin) och §5.7, ordlistan, samt Session 11:s avslut (S292, Patterns, Open threads). Statements fortsätter från S293. Steg 2 – underlag från inspirationsbiblioteket (tabellen \"Inspirationsbiblioteket – upplevelseskalan\"): filtrera fram verk om försvunna uppfinnare, hittade apparater, gömd forskning och den som tar upp ett arbete efter någon annan. Visa dem kort med upplevelseprofil (topp och helhet), vad de bästa gör med publiken och vad som är relevant för Cornerstone 5. Inget blir kanon härifrån. Steg 3 – föreslå vad hörnstenen ska innehålla, som regler i ritningen och inte händelser (händelserna hör till krönikorna). Ta sedan raderna en i taget, en fråga i taget, med Option 1/2/3 och din rekommendation. Utgå från det som redan är sagt och respektera det som medvetet är hemligt: att det lämnas osagt vem som tog upp arbetet i den tredje eran (S254); att uppgraderaren saknas idag och inte visste vad som svarade; idén om en tillfällig återställning av mjukvaran (S186, S187, S262); att det är hemligt vad i Marath som ville ut (S251, S255). När hörnstenen är låst: skriv in allt, stäng sessionen med \"Baked into the bible\" och lista ändrade filer."
+
+**Held (interpretation check):**
+- **Step 2 is inspiration, never canon.** The sheet's cells are not readable from this session; its source, the library's `catalogue.csv` (the same rows and experience scales), was filtered by the library's own tags (*finder*, *inventor*, *old-device*, *lost-archive*, *buried-past*, *journals*, *secret-project*, *left-behind-things*, *found-manuscript*, *hidden-message*, *inheritance*) and read in each idea file's fit and suggestion. Shown to Stefan in the chat. Nothing from it is written into Cornerstone 5 unless Stefan rules it here.
+- **Rules, not events.** Cornerstone 5 says what is true of the present and what is kept secret, and how the present may grow; what happens in it belongs to the chronicles (S284).
+- **Four secrets are kept as secrets,** not answered: who took up the work in the third era (S254); the upgrader's disappearance and what answered (S248); the rollback, held as an idea (S187, S262); what in Marath wants out, and why (S251, S255).
+- **Claude's observation before the rows (for Stefan to rule on as the rows come):** the bible names the person of the third era twice, as "the finder" (§5.10, the glossary: found a device in a sealed facility) and as the one who "found the research again" and extended the Gimbal (§5.13, 2.1; "the upgrader" in 3.1); and the glossary still calls the Gimbal "a centuries-old device", while the found device holds a second-era sphere. Cornerstone 5 is where these meet.
+
+#### 294. Row 5.1: the present is the real today
+
+**Statement (Stefan, 2026-12-16):** "opt1"
+
+**Held (interpretation check):** ruled, Option 1. The universe's present is the real present day and moves with the calendar; the eras are given loosely; today's world is never dated to a year (§5.6); a chronicle may date its own past events, and time since then passes in the universe too. Options 2 (a year zero at the upgrader's first journey) and 3 (each chronicle its own present) not taken. Written as row 5.1 of Cornerstone 5 in Part 2, which opens with this statement as candidate material.
+
+#### 295. Row 5.2: the finder and the upgrader are one person; the hard link explained
+
+**Statement (Stefan, 2026-12-16, translated from Swedish):** "Option 1, but what do you mean by 'the hard link'?" *Original:* "option 1 men vad menar du med \"hårda länken\"?"
+
+**Held (interpretation check):**
+- **Ruled, Option 1.** The finder of §5.10 and the upgrader of §5.13 are one person, named the upgrader in the blueprint and also called the finder. The person found both the hidden research and a device from one of the second era's facilities, a gimbal holding a metal sphere that never glowed; the design goes back to the first era, the device is the second era's, so the glossary's "a centuries-old device" is to read "a device whose design is centuries old". Options 2 (two people) and 3 (left unsaid) not taken. S254's secret is untouched: it is who the person is, not how many.
+- **The hard link, explained:** Stefan's own term of S192 ("hård koppling"): the binding of a Gimbal to its own FIM's orb, the upgrader's last update; without the orb a Gimbal shows only noise; before it the Gimbal ran without an orb and so without a Whisp. Row 5.2 says it in plain words where the term first appears.
+- Written as row 5.2 of Cornerstone 5 in Part 2.
+
+#### 296. The hard link is the orb tied to its owner, always said so
+
+**Statement (Stefan, 2026-12-16, translated from Swedish):** "You cannot write 'and last laid the hard link' without explaining that it is about the orb being tied to its owner." *Original:* "Du kan inte skriva \"och lade sist den hårda länken.\" utan att förklara att det handlar om att orben knöts till sin ägare."
+
+**Held (interpretation check):**
+- **The hard link is the orb tied to its owner,** the one FIM whose drip it was born of, with the Gimbal working only with its owner's orb. Row 5.2 now says this before it names the term.
+- **A rule for all wording:** "the hard link" is never written without saying, in the same sentence or the one before, that it is the tie between an orb and its owner. This holds for the bible's Cornerstone 2 condition on the rollback ("a version from before the hard link") as well, which is to be reworded when this session is baked in.
+
+#### 297. The hard link was the last software update
+
+**Statement (Stefan, 2026-12-16, translated from Swedish), on row 5.2's wording:** "the last 'software update'?" *Original:* "den sista \"mjukvaruuppdateringen\"?"
+
+**Held (interpretation check):** yes. The hard link was the upgrader's last **software** update, as Stefan's S192 already has it: the tie between an orb and its owner lives in the Gimbal's software. Row 5.2 now says "the upgrader's last software update". This is also what makes the rollback idea hang together (S187, S192, S262): rolling the software back to an earlier version is what would have taken the hard link away; the idea stays held, not ruled (5.4).
+
+#### 298. Row 5.2 tightened
+
+**Statement (Stefan, 2026-12-16, translated from Swedish):** first, on the full row: "so how does all of 5.2 read now?"; then "do we really need 'that never glowed'?"; then, on Claude's three changes, "yes". *Original:* "så hur lyder hela 5.2 nu?" / "behöver vi verkligen ha med \"that never glowed\"?" / "ja"
+
+**Held (interpretation check):** three changes to row 5.2, ruled: (1) "which never glowed" struck, since row 2.1 and §5.10 already say the spheres never worked and the first example keeps the cold sphere; (2) "born of the person's own drip" becomes "born of its FIM's own drip", since "the person" otherwise reads as the upgrader; (3) the sentence on the time before the hard link stops at "ran without an orb, and so without a Whisp", so it says nothing of whether the upgrader's early versions sent anyone out in person; that belongs, if anywhere, to the disappearance (5.4).
+
+#### 299. The signature is a key; the upgrader built the interface and unlocked the channel
+
+**Statement (Stefan, 2026-12-16, translated from Swedish), after Claude's shorter row 5.2 and its explanations of "reads the orb's signature" (3.2) and "made the orb possible":** first: "So it is this signature that ties the orb to its FIM? 'The upgrader made the orb possible': made possible for what?"; then, on "an AI that recognises whose orb it holds": "This does not quite hold. I think the orb's signature works more as a unique key or combination: with this unique key or combination a channel or link opens where the Whisp can communicate with the FIM. Through this channel or link the FIM can then send out her Whisp with the cord and the small 'anchors' on missions beyond our ordinary world. If a wrong key or code is used (that is, the Gimbal's AI cannot decode or open the orb), nothing happens and the Gimbal shows only noise. What the finder managed to do was to implement some kind of API between the Gimbal and the orb and then unlock the channel or link between the two. For this unlocking or decryption, AI was needed. Somehow we need to explain why one cannot take someone else's orb, put it in one's own Gimbal and make it work. How is my orb tied to me as a unique person?" *Original:* "så det är denna signatur som kopplar orben till dess FIM? \"the upgrader made the orb possible\" -> made possible = möjlig till vad??" / "\"AI that recognises whose orb it holds\": detta håller inte riktigt. Jag tycker att orbens signatur på något sätt mer fungerar som en unik nyckel eller kombination dvs. med denna unika nyckel/ombination så öppnas en kanal/länk där Whispen kan kommunicera med FIM'en. Genom denna kanal/länk kan sedan FIM'en skicka ut sin Whisp med corden och de små \"ankarna\" på uppdrag bortanför vår vanliga värld. Används en felaktig nyckel/kod (dvs. gimbalens AI kan inte koda av / öppna Orben) häner inget och Gimbalen visar bara brus. Det upphittaren lyckades göra var att implementera något sorts API mellan Gimbalen och orben och sedan låsa upp kanalen/länken mellan dessa båda. För denna upplåsning/dekryptering krävdes AI. På något sätt behöver vi förklara varför man inte kan ta någon annans orb och placera i sin egen gimbal och få den att fungera. Hur är min orb kopplad till mig som unik person?"
+
+**Held (interpretation check):**
+- **The signature is a key,** a unique combination, not a name tag the AI recognises. With the right key a channel opens between the orb and the Gimbal, through which the Whisp and the FIM speak with each other, and through which the FIM sends her Whisp out on its cord, with seeds as the small anchors, beyond the Ordinary World. With a wrong key the Gimbal's AI cannot decode the orb: nothing opens, and the Gimbal shows only noise.
+- **What the upgrader did:** built an interface between the Gimbal and the orb (Stefan's "some kind of API"), and unlocked the channel between them; the unlocking, a decryption, needed AI. Claude's "made the orb possible" is withdrawn: the orb is born of the FIM's drip, and how is unknown (2.3); the upgrader made the Gimbal able to open it.
+- **This sharpens Cornerstone 3, row 3.2** (locked in Session 11), where the AI "reads" the orb and its signature: "reads" becomes "decodes the key and opens the channel"; its sentence "the AI reads the bond, it does not make it" still holds. To be confirmed by Stefan when Cornerstone 5 is locked, and then carried in this session's Baked into the bible.
+- **Open, asked next:** how an orb is tied to its FIM as a unique person, so that someone else's orb never works in one's own Gimbal.
+
+#### 300. The Whisp channel: today's key, the future's AI
+
+**Statement (Stefan, 2026-12-16, translated from Swedish):** "The Gimbal is started, then paired with an orb that has a unique signature. The orb opens a Whisp channel, but since the orb's signature is tied to the unique FIM's Whisp, only that FIM's Whisp answers. In this way the FIM's Whisp 'lands' in the orb. The Whisp comes from the FIM's future 'self' and was created through the future's AI, so today's signature in the orb opens the channel to the unique Whisp, and the Whisp reaches back to the orb from the future with the help of AI. Can this work and be explained in a logical way?" *Original:* "Gimbalen startas upp, paras sedan ihop med en orb som har en unika signatur. Orben upprättar en whisp-kanal men då orbens signatur är knuten till den unika FIM'ens whisp så är det bara dennes whisp som svarar. På detta sätt \"landar\" FIM'ens Whisp i orben. Whispen kommer från FIM'ens framtida \"jag\" och har skapats genom framtidens AI så dagens signatur i orben öppnar kanalen mot den unika Whispen och Whsipen når tillbaka till orben från framtiden med hjälp av AI. Kan detta fungera och förklaras på ett logiskt sätt?"
+
+**Held (interpretation check):** Stefan's model, in order: the Gimbal starts; it is paired with an orb; the orb's signature opens a Whisp channel; the signature is tied to one FIM's Whisp, so only that Whisp answers and "lands" in the orb; the Whisp is the FIM's future self, reaching back by the future's AI; today's AI in the Gimbal opens the channel, the future's AI carries the Whisp through it.
+
+**Challenge (Claude):** it holds, and explains more than before: two AIs at the two ends (today's in the Gimbal opens, the future's carries back, as row 3.3 already has it); the signature as an address in time to one future self; and it fits S248, since the upgrader opened a channel and something answered without the upgrader knowing what. One gap: a thief holding both the orb and its Gimbal would still open the channel to the owner's Whisp. Proposed rule (Option 1): the channel is a line between a person now and her own future self; the signature names the future end, and the present end can only be the person whose future it is; held by anyone else, the line does not close, the Whisp does not answer, and the Gimbal shows only noise; how the Gimbal knows who holds it stays open (S-17, CQ-025). Care from §5.7: the line reaches a possible future self, never a guaranteed one. Option 2: the model as stated, the thief left to S-17. Option 3: only the principle in the blueprint. With Option 1 the mechanism belongs in row 3.2; row 5.2 keeps only what the upgrader did.
+
+#### 301. The Whisp knows who holds the orb, because it has already happened
+
+**Statement (Stefan, 2026-12-16, translated from Swedish), on "how the Gimbal knows who holds it stays open (S-17, CQ-025)":** "Isn't it so that the Gimbal with the orb may very well land in someone else's hands, BUT since the Whisp comes from the future it also knows whether it should answer or not, as it knows who is holding the orb, since this has already happened? In that case the Whisp simply does not answer?" *Original:* "det är väl så att gimbalen med orben mycket väl kan landa i någon annans händer MEN eftersom Whispen kommer från framtiden vet den också om den ska svara eller ej då den vet vem som håller i orben då detta redan hänt? I så fall svarar helt enkelt inte Whispen?"
+
+**Held (interpretation check):** the Gimbal needs no way of knowing who holds it; the Whisp does. Coming from the FIM's own future, the Whisp has already lived every moment of her past, so it knows whose hands hold the orb; in anyone else's hands it does not answer, and the Gimbal shows only noise. This answers, in the world, S-17's question how the Gimbal knows its own FIM holds it; the platform's side (the account) stays CQ-025.
+
+**Challenge (Claude):** it fits Cornerstone 4 (the futures have happened, but are not locked) and S248. One tension to settle in the wording: the Whisp is empty of who the FIM is at the start and fills through curious questions (2.1, 3.2). So it is recognition, not knowledge: the Whisp does not know facts about its FIM, but it knows its own hand, as a person knows her own voice. And it is not the Whisp choosing for the FIM: it decides only whether it itself answers.
+
+#### 302. The Whisp recognises its own FIM's hand; row 5.2 rewritten
+
+**Statement (Stefan, 2026-12-16, translated from Swedish):** "opt1. Then give me the whole text for this 'row' again." *Original:* "opt1. ge mig sedan hela texten för denna \"rad\" igen"
+
+**Held (interpretation check):**
+- **Ruled, Option 1 of S301:** the Whisp knows who holds the orb because it has already happened in its past; it is recognition, not knowledge: it knows its own FIM's hand and answers no one else; it decides only whether it itself answers. With S299 and S300 this is the Whisp channel, written as a note to row 5.2 for row 3.2 of Cornerstone 3, where the mechanism belongs. S-17's question how the Gimbal knows that its own FIM holds it is answered in the world; the platform's side stays CQ-025.
+- **Row 5.2 rewritten** to say only what the upgrader did: took the research and the old gimbal, built the interface and the AI that decodes the key and unlocks the channel, and made the Gimbal work only through an orb's channel, which is the hard link. "Made the orb possible" and "recognises whose orb it holds" are gone.
+
+#### 303. Row 5.2 and the Whisp channel locked
+
+**Statement (Stefan, 2026-12-16, translated from Swedish):** "We lock this. Now show 5.3." *Original:* "vi låster detta. visa nu 5.3"
+
+**Held (interpretation check):** row 5.2 and the Whisp channel (its note, for row 3.2) are settled as they stand after S302. Row 5.3 next.
+
+#### 304. Row 5.3: three secrets, named and never answered
+
+**Statement (Stefan, 2026-12-16):** "opt1"
+
+**Held (interpretation check):** ruled, Option 1. The blueprint names three secrets and answers none: who the upgrader is (S254), what became of the upgrader, and what in Marath wants out and why (S251, S255). A breadcrumb toward one is planted only by a mythology arc, and only once the canon keepers have set the answer in the breadcrumb register, outside the blueprint (§5.9); until then stories show only that it is unknown. What answered when the Whisp came (S248) is no longer counted a secret of the blueprint: the deep bible holds the answer, the FIM's own future self (§5.7), and it is the myth discovered by growing (§5.8); only the upgrader did not know. Written as row 5.3.
+
+#### 305. The upgrader's workshop and the upgrader belong to the backdrop
+
+**Statement (Stefan, 2026-12-16, translated from Swedish), on Claude's draft example for row 5.4 (a FIM's Whisp finds the upgrader's workshop) and his question why it is a FIM's Whisp that finds it:** "Yes, the description of the upgrader's workshop and of the person themself shall be part of the back story of the FI universe." *Original:* "ja beskrivningen av upgraders verkstad och hen själv skall vara en del av bakgrundsberättelsen till FI universe."
+
+**Held (interpretation check):** the workshop and the upgrader are not left to the chronicles as an example; they are described in the backdrop, in the blueprint. How far that description may go beside row 5.3, which keeps who the upgrader is and what became of the upgrader secret, is asked next. Claude's draft example (a FIM's Whisp finding the workshop) is withdrawn: it was an event, which belongs to a chronicle.
+
+#### 306. Row 5.5, the upgrader and the workshop: a portrait without identity; a back story to write
+
+**Statement (Stefan, 2026-12-16, translated from Swedish):** "opt1. This also means that we need to write a back story? Do we have this on our to-do list?" *Original:* "opt1. detta betyder också att vi behöver skriva en bakgrundsberättelse? har vi detta på vår to-do list?"
+
+**Held (interpretation check):**
+- **Ruled, Option 1:** a new row 5.5, "The upgrader and the workshop": the workshop described as a fixed, invented place of the backdrop, what is left there and what is missing; the upgrader described by what is known (the work, the skill, how the person worked and chose, what the clues show); name, face, past and what became of the upgrader stay in the breadcrumb register (5.3). Its content is to be asked one thing at a time, the workshop first.
+- **The back story:** yes, it has to be written. Partly on the to-do list already: the backlog row "Our own backstory, built from the inspiration library" (Stefan, 2026-12-03, not scheduled) and queue row 12, the mythology (S-12, S-13). Claude has added a backlog row, "The back story written out, on the blueprint", to make it explicit: the blueprint holds the rules, the back story told as story is the mythology (§5.9), written after Cornerstone 5 is locked and the fixed points marked.
+
+#### 307. Row 5.4 ruled; its example tells a rule, not the person
+
+**Statement (Stefan, 2026-12-16, translated from Swedish):** on Claude's example for row 5.4 (a neighbour collects the post for the flat upstairs): "Why do we have this? Is it just an example?"; then, on Claude's answer and options, "ok". *Original:* "varför har vi \"A neighbour in a chronicle still collects the post for the flat upstairs. No one has opened the door in years.\"? är detta bara ett exempel?" / "ok"
+
+**Held (interpretation check):** read as Claude's two recommendations accepted. Row 5.4, Option 1: the upgrader is missing; the clues point to something important; what became of the upgrader is a secret (5.3); three rules hold; the rollback idea goes to a new Open box, S-19, not into the row. Its example, Option 1: an example shows a rule and adds nothing about the person, since examples are baked in with their row and read as fact; the neighbour and the flat are withdrawn, as they would have decided how the upgrader lived, which belongs to row 5.5. Written as row 5.4.
+
+#### 308. Row 5.5: the workshop is a small, ordinary room in an ordinary, invented town
+
+**Statement (Stefan, 2026-12-16):** "opt1"
+
+**Held (interpretation check):** ruled, Option 1. The workshop is a small, ordinary room in an ordinary, invented town in the Ordinary World (a back room, a garage, a rented space), where the upgrader worked alone and with ordinary means, not in a laboratory; never a real place. Options 2 (a hidden room in or near a closed second-era facility) and 3 (a place only on the near side) not taken. It keeps apart the second era's project of power and the one person who took up the work.
+
+#### 309. What is left in the workshop; the drawings and the software, so that every FIM can have a Gimbal
+
+**Statement (Stefan, 2026-12-16, translated from Swedish):** "opt1, and in the room the drawings for the Gimbal and the software must be, so that all FIMs can build, get or buy their own Gimbal?" *Original:* "opt1 och i rummet måste ritningarna till gimbal + mjukvaran finnas så att alla FIM's kan bygga/få/köpa sin egen gimbal?"
+
+**Held (interpretation check):**
+- **Ruled, Option 1:** the tools and the notes are left; the prototype and the upgrader's own orb are missing. The notes say what was built (the interface, the channel, the hard link), never why the work stopped.
+- **Stefan's addition, asked next:** the drawings for the Gimbal and its software are in the room, so that every FIM can build, get or buy her own Gimbal. This is the gap Claude had marked for the cornerstone, how the Gimbal went from one prototype to every FIM; how the drawings and software left the room is asked next.
+
+#### 310. The drawings reached the public; how is for the back story
+
+**Statement (Stefan, 2026-12-16, translated from Swedish):** "The drawings must come to the public's knowledge in some way, otherwise the FI experience would not exist, right? But how this happened should perhaps be in our back story?" *Original:* "ritningarna måste komma till allmänhetens kännedom på något sätt annars skulle ju inte FI experience finnas eller hur? men hur detta gick till kanske ska stå i vår bakgrundshistoria?"
+
+**Held (interpretation check):** ruled. The blueprint says that the drawings and the software of the Gimbal reached the public, so that anyone can build or get a Gimbal, and no one gets through without her own orb; only versions with the hard link ever left the room (5.4). How they reached the public is not a rule and not one of row 5.3's secrets: it belongs to the back story (the backlog row of S306), written before any breadcrumb points to it (§5.9). Claude's Options 1 (the upgrader gave them away) and 2 (someone else found and spread them) stay as material for the back story.
+
+#### 311. Row 5.5: the upgrader described by the work and the choice
+
+**Statement (Stefan, 2026-12-16):** "opt1"
+
+**Held (interpretation check):** ruled, Option 1. The upgrader is described by the work and by how the person chose: self-taught, stubborn and careful, working alone and for a long time; the hard link made the Gimbal safe for others, which is choosing knowingly, with others in mind (1.2); why the upgrader began is not said. Options 2 (a trained researcher, too close to S254) and 3 (no portrait) not taken. Row 5.5 written in full, from S308 to S311.
+
+#### 312. Row 5.6: every chronicle begins from the same present
+
+**Statement (Stefan, 2026-12-16):** "opt1"
+
+**Held (interpretation check):** ruled, Option 1. Every chronicle begins from the same present; what is new in the row is the shared starting point, the last researchers who are alive and keep a responsibility they never speak of (S249), and the rule that the present moves only through events in the chronicles, through the canon keepers where a fixed point is touched. The rest is referred to, not restated. Written as row 5.6.
+
+#### 313. Row 5.7: the Gimbal is known; what opens in it is not
+
+**Statement (Stefan, 2026-12-16):** "opt1"
+
+**Held (interpretation check):** ruled, Option 1. In the Ordinary World of the stories the old work is unknown; the Gimbal is known, since anyone can build or get one; what opens in it a person learns only by becoming a FIM; the back story is found by growing, never told (§5.8). It is true of the platform as well: anyone can install the app, and without one's own orb it shows only noise. Written as row 5.7.
+
+#### 314. Row 5.8: what has happened stays happened
+
+**Statement (Stefan, 2026-12-16):** "opt1"
+
+**Held (interpretation check):** ruled, Option 1. An event told becomes part of the past and is never rewritten (4.3); an event that changes the shared present is a mythology arc, through the canon keepers, and holds in every chronicle once told; an event inside one chronicle belongs to it alone; the blueprint's rules change only in a discovery session. Written as row 5.8. The cornerstone's closing sections (what it explains, the questions it touches, Open S-19, fixed-point candidates, conditions, risks, relations) are drafted by Claude in Part 2 for Stefan to lock with the rows.
+
+#### 315. Before locking: review all five cornerstones for what should move
+
+**Statement (Stefan, 2026-12-16, translated from Swedish):** "Before we lock anything I want you to go through all the cornerstones and their rows to see if anything needs to be moved around within or between the cornerstones to create more logic." *Original:* "innan vi låster något vill jag att du går igenom alla corner stones och dess rader för att se om något behöver flyttas runt inom/mellan hörnstenarna för att skapa mer logik?"
+
+**Held (interpretation check):** nothing is locked yet. Claude reviewed Cornerstones 1 to 4 as baked into §5.13 and Cornerstone 5 in Part 2, and proposes six moves, to be taken one at a time:
+- **M1.** The four eras move from row 2.1 to Cornerstone 5, as its first row: Session 10 named the eras as the cornerstone "What has happened", on a timeline (S130). Row 2.1 keeps the second era, which is Cornerstone 2's subject, and points to Cornerstone 5 for the rest.
+- **M2.** The third era in row 2.1 says that the person "made the orb" and "worked out what steers which paths a person takes"; that clashes with rows 5.2 and S299 (the orb is born of its FIM's drip, how is unknown; the upgrader unlocked a channel). Resolved with M1, rewritten to match.
+- **M3.** Row 2.3 restates today's mechanics (the orb as root anchor, the cord, the seeds, someone else's orb showing noise, how an orb is born) that row 3.2 holds; 2.3 keeps the contrast between then and now, and points to 3.2.
+- **M4.** Row 3.1's sentence on the one who extended the Gimbal is covered by 5.2; 3.1 keeps the Gimbal as the line and the window; 3.2 becomes the orb and the Whisp channel (S299 to S302).
+- **M5.** Cornerstone 2's conditions on the person who extended the Gimbal and on the rollback move to Cornerstone 5's conditions, beside row 5.4.
+- **M6.** Nothing moves in Cornerstone 1, in Cornerstone 4, or out of row 2.2 (the counterforce stays where the second era ended; row 5.6 points to it); row 5.1 stays in Cornerstone 5, which is about now, while Cornerstone 4 is about crossing between times.
+
+#### 316. M1: the four eras become row 5.1; the rows renumbered
+
+**Statement (Stefan, 2026-12-16):** "opt1"
+
+**Held (interpretation check):** ruled, Option 1 of M1 (S315). The timeline of the four eras is row 5.1 of Cornerstone 5, each era in a sentence or two with a pointer: the second era to Cornerstone 2, the third to 5.3 to 5.6, today to 5.7. The rows that were 5.1 to 5.8 are renumbered 5.2 to 5.9, with their cross-references; statements S294 to S314 keep the numbers they were ruled under. Row 2.1 keeps the second era's story and points to 5.1 (M2, next).
+
+#### 317. M2: row 2.1 keeps the second era; what fills the orb moves to row 3.2
+
+**Statement (Stefan, 2026-12-16):** "ok"
+
+**Held (interpretation check):** read as Option 1 of M2 accepted. Row 2.1 loses its list of four eras and opens with the second era, pointing to 5.1 for the whole; the second era's text, the sleepers and the examples stay as they are; the third and fourth eras go (they are 5.1, 5.3 and 5.7). What the third era held that is said nowhere else moves to row 3.2, as a property of the orb and the Whisp, not as the upgrader's discovery (S248, S299): the orb fills with what lasts, the FIM's personality and values, as her Whisp comes to know her through curious questions; the day's mood and emotional state the Whisp notices, and never stores as who she is. The new wording of both rows goes into this session's Baked into the bible.
+
+#### 318. M3: row 2.3 keeps then and now; the mechanics stay in row 3.2
+
+**Statement (Stefan, 2026-12-16):** "ok"
+
+**Held (interpretation check):** read as Option 1 of M3 accepted. Row 2.3's ending becomes: "Today's Gimbal works differently: the FIM does not go herself; her Whisp travels, on a cord from her own orb, while she stays awake in the Ordinary World and receives all the senses through it. So a FIM can go to Nalome and to Marath, the near side and the far side, perhaps the beyond, and can never get stuck; how the orb, the cord and the seeds keep her so is row 3.2." The sentences on the orb as root anchor, the seeds, the noise with someone else's orb, and "the person who extended the Gimbal presumably knows" go (the last clashes with S299 and 5.4). Examples kept: From Nalome, Into Marath, A FIM today; struck: Without the orb, Someone else's orb (covered by row 3.2 and the Whisp channel); No seeds moves to row 3.2.
+
+#### 319. M4: row 3.1 points to 5.3; row 3.2 becomes the orb and the Whisp channel
+
+**Statement (Stefan, 2026-12-16):** "ok"
+
+**Held (interpretation check):** read as Option 1 of M4 accepted. Row 3.1: the sentence on the one who extended the old Gimbal becomes "The AI in it was added in the third era (5.3), as a tool that helped a person build and chose nothing for anyone."; "What answers through it, the upgrader did not know (3.3)." goes. Row 3.2, retitled "The orb and the Whisp channel": the orb's three things from the birth (the signature as a unique key; the Whisp; the room that fills with what lasts, from M2); the Whisp channel (the note to 5.3, S302); the cord and the seeds as now; "the AI reads the bond" becomes "the AI opens the bond"; the sentences on the AI reading the orb go; the birth example says the key is decoded and the channel opens; the thief example becomes the Whisp channel's; No seeds comes in from row 2.3.
+
+#### 320. M5: the conditions on the upgrader and the rollback move to Cornerstone 5
+
+**Statement (Stefan, 2026-12-16):** "ok"
+
+**Held (interpretation check):** read as Option 1 of M5 accepted. Cornerstone 2's conditions "The person who extended the Gimbal" and "The rollback" leave "How Cornerstone 2 is told"; they live on in row 5.5 and Cornerstone 5's conditions, where the hard link is always said with what it is.
+
+#### 321. Cornerstone 5 locked; Session 12 closed
+
+**Statement (Stefan, 2026-12-16):** "ja", on Claude's question whether to lock Cornerstone 5 with the heading "What has happened", with the moves M1 to M5 and their consequences (row 3.2 with the Whisp channel, the wording of the hard link, the glossary).
+
+**Held (interpretation check):** Cornerstone 5, "What has happened", locked with rows 5.1 to 5.9, its conditions and Open S-19; the moves M1 to M5 (S316 to S320) carried into Cornerstones 2 and 3; M6, nothing else moves. Session 12 closes at S321. The blueprint's five cornerstones are complete; which sentences are fixed points is still to be marked (S-12).
+
+#### Patterns and cross-cutting observations
+
+- **Stefan's mechanism, not Claude's.** The Whisp channel came from Stefan in three steps (S299 to S301): the signature as a key, the channel to one future self through two AIs, and the Whisp that knows whose hand holds the orb because it has already happened. Claude's "recognises whose orb it holds" and "made the orb possible" were each corrected, and the one remaining care (recognition, not knowledge) keeps the Whisp empty of who she is.
+- **Say what a word means where it stands.** "The hard link" is never written without the tie between an orb and its owner (S296, S297); "mytharc" was asked about (Claude had misspelt it). Shorter rows, one sentence per thing (S298, after Stefan found row 5.2 hard to read and repetitive).
+- **Examples show rules, not people.** An example is baked in with its row and read as fact, so it may not decide what a row has not ruled (S305, S307): the neighbour and the flat were withdrawn.
+- **Secrets named, not answered; story kept out of the rules.** Three secrets in row 5.4; how the drawings reached the public is neither a rule nor a secret but back story (S310).
+- **One home per rule.** The review before the lock (S315) found the eras, the orb's mechanics and the upgrader's conditions said in two or three places; each now lives in one.
+
+#### Open threads
+
+- **The fixed points** of all five cornerstones (S-12), now that the blueprint is complete.
+- **The back story written out** (backlog row added in S306): the mythology told as story, built on the blueprint, with how the drawings reached the public (S310) and the upgrader's portrait kept without identity.
+- **Open S-19:** what became of the upgrader, with the rollback held as one possible answer; who the upgrader is; both secret until the canon keepers set them in the breadcrumb register.
+- **The platform's side of the Whisp channel:** the account as the FIM's half (CQ-025).
+- **Carried from Session 11:** the avatar (S-17), AI's chronicle (S-17), the dark lamps and the sleepers' warning (S-18).
+
+#### Baked into the bible
+
+For Claude Code to carry into `bible--fringeisland-universe.md`. Line numbers are those of the bible in the worktree on 2026-12-16 (its sha256 begins `cb05fa4a5a0c`); match on the quoted text if lines have moved. As for Sessions 10 and 11: leave out every statement number, every italic "*Ruled by …*" sentence, every "*Notes to …*" paragraph, and the Part 2 sections "What it explains", "Open questions it touches", "Open, raised by this cornerstone", "Fixed-point candidates", "Risks" and "Relations".
+
+**A. §5.13, Cornerstone 5.** After "**How Cornerstone 4 is told**" and its list, replace the line "*One more cornerstone is to come: what has happened. Which sentences are fixed points is still to be marked.*" (line 956) with the heading **Cornerstone 5 — What has happened**, rows 5.1 to 5.9 copied from Part 2 of `discovery--the-universe-in-the-making.md` as they stand on 2026-12-16 (bold heading, text, bulleted examples, row numbers and cross-references), then "**How Cornerstone 5 is told**", copied from the cornerstone's "Conditions any wording must keep", then the line "*Which sentences are fixed points is still to be marked.*". The note on the Whisp channel goes into row 3.2 (C), not into Cornerstone 5.
+
+**B. §5.13, Cornerstone 2.**
+- **Row 2.1 (lines 829 to 833).** "The research ran in four eras." and the numbered list go. The row reads: "**2.1 People got stuck in Marath in the 1900s.** In the second era (5.1), a project with a clear purpose, built on out-of-body experience, searched for earlier work in the same and neighbouring fields, and found what had been hidden." followed by the rest of item 2 as it stands, from "Its aim was missions in our own physical world" to "and some could not choose at all.", as one paragraph. Items 1, 3 and 4 go (they are row 5.1, rows 5.3 to 5.7, and row 3.2). The paragraph "A sleeper lies in dreaming sleep …" and the examples stay.
+- **Row 2.3 (line 844).** From "Today's Gimbal works differently:" to the end of the paragraph, replace with: "Today's Gimbal works differently: the FIM does not go herself; her Whisp travels, on a cord from her own orb, while she stays awake in the Ordinary World and receives all the senses through it. So a FIM can go to Nalome and to Marath, the near side and the far side, perhaps the beyond, and can never get stuck; how the orb, the cord and the seeds keep her so is row 3.2." Delete the examples "**No seeds:** …" (line 848, it moves to row 3.2), "**Without the orb:** …" (849) and "**Someone else's orb:** …" (850).
+- **How Cornerstone 2 is told (lines 889, 890).** Delete "*The person who extended the Gimbal:* …" and "*The rollback:* …"; both live in Cornerstone 5.
+
+**C. §5.13, Cornerstone 3.**
+- **Row 3.1 (line 895).** "The one who extended the old Gimbal in the third era (2.1) did it with AI, used as a tool that helped a person build and chose nothing for anyone." becomes "The AI in it was added in the third era (5.3), as a tool that helped a person build and chose nothing for anyone." Delete "What answers through it, the upgrader did not know (3.3)."
+- **Row 3.2 (lines 899 to 910)** is replaced whole by:
+
+> **3.2 The orb and the Whisp channel.** The orb is no machine. It is of the drip's own kind, from the FIM's own drip in the Tree, and from the birth it holds three things:
+> - a signature that is the FIM's alone, a unique key, which says whose orb it is and never what kind of person she is;
+> - the FIM's Whisp, rooted there, full of wisdom;
+> - room for what the Whisp comes to know of her: empty at the start, it fills with what lasts, her personality and values, as the Whisp comes to know her through curious questions; the day's mood and emotional state the Whisp notices, and never stores as who she is.
+>
+> **The Whisp channel.** The orb's signature is a key. Today's AI in the Gimbal decodes it and opens a channel. The channel leads to one Whisp only, the future self of the FIM the orb was born for, and through the future's AI that Whisp reaches back and lands in the orb (3.3). Only that Whisp answers. It recognises its own FIM's hand, because her past is its past; it does not know who she is, as a person knows her own voice without knowing facts about herself. In anyone else's hands the Whisp does not answer, and the Gimbal shows only noise; with a wrong key nothing opens at all. The line reaches a possible future self, never a guaranteed one (§5.7).
+>
+> The orb is the root anchor of every venture: the FIM's cord is fastened there, and the Whisp goes out at its far end. Seeds, if the FIM plants any, are optional anchors along the way. If Mara damages the cord, the Whisp falls back to the last seed, or to the orb with no seed planted, so the FIM is never stuck (2.3). The cord carries what the Whisp experiences back to the orb, and the Gimbal shows the FIM what comes back along it. How the signature comes to be, and how what the Whisp learns is held in the orb, stay unknown: the AI opens the bond, it does not make it.
+> - After the birth, a FIM sets her orb in the Gimbal for the first time. The Gimbal's AI decodes her key, the channel opens, the static clears, and her Whisp is there, asking her first question.
+> - The Whisp goes out past the Shimmer on its cord. What it sees runs back along the cord to the orb, and the Gimbal shows it to the FIM.
+> - Mara damages the cord far out in Marath. The Whisp falls back to the seed the FIM planted that morning, and the Gimbal shows her where it stands.
+> - **No seeds:** a FIM has planted none. The cord is damaged, and the Whisp comes back to her orb.
+> - Two FIMs meet past the Shimmer. Their Whisps meet, and each FIM sees the other's avatar through her own Gimbal, with the health of its cord. The face her own Whisp shows her, she alone sees, and no Whisp shows what it knows of its FIM.
+> - A thief steals a FIM's Gimbal with her orb in it. The channel opens; the Whisp does not answer; the screen shows only noise.
+> - *Known from the second era:* the researchers measured a unique magnetic signature in each traveller back from Nalome and took it for the orb itself. It was only the trace of the orb's signature (2.1).
+
+- **How Cornerstone 3 is told:** add "*The hard link is always said with what it is,* the tie between an orb and its owner." and "*The Whisp's recognition is not knowledge:* it knows its FIM's hand, not who she is."
+
+**D. §5.10, the reopening (line 735).** "…and an AI that reads the orb's signature, and above all…" becomes "…and an AI that decodes the orb's signature and opens the Whisp channel, and above all…". "The finder is unnamed, and is missing today." becomes "The finder, also called the upgrader, is unnamed, and is missing today (§5.13, Cornerstone 5)."
+
+**E. Open boxes.**
+- **S-13 (line 741).** After "*Waits for:* Stefan and a discovery session." add: "*Partly answered:* the finder is the upgrader; the device, the workshop and what is known of the person are in §5.13, Cornerstone 5, where who the finder is is kept secret."
+- **S-17 (line 960).** After "*Waits for:* Stefan, the chronicles, and design." add: "*Partly answered:* in the world the Gimbal need not know who holds it: only a FIM's own Whisp answers through her orb, recognising her hand (§5.13, row 3.2); the platform's side is CQ-025."
+- **New, after S-18 (line 962):**
+
+> <a id="open-s-19"></a>**Open S-19 — Cornerstone 5's open parts.** What became of the upgrader, a secret of the blueprint, with one possible answer held: a temporary rollback of the software to a version from before the hard link, which ties each orb to its owner; who the upgrader is, a secret; how the drawings and the software reached the public, for the back story. *Waits for:* the canon keepers and the breadcrumb register (row 5.4), and the back story.
+
+- **Chapter 8,** after S-18's row (line 1189): "| [S-19](#open-s-19) | Cornerstone 5's open parts | 5. Story | The canon keepers and the back story |".
+
+**F. Chapter 9, the glossary.**
+- **Finder, the** (line 1332) becomes: "**Finder, the** — Another name for the upgrader, used in the older mythology (§5.10). Deep-bible. See *Upgrader, the*."
+- **Gimbal, the** (line 1366): "in the fiction a centuries-old device, found in a sealed facility and reverse-engineered by its finder, with an AI added;" becomes "in the fiction a device whose design is centuries old, found in one of the second era's hidden facilities and extended by the upgrader, with an AI added;" and "and its AI reads the orb;" becomes "and its AI decodes the orb's key and opens the Whisp channel;".
+- **Signature, the** (line 1534): "like a fingerprint" becomes "a unique key"; "The Gimbal's AI reads it;" becomes "The Gimbal's AI decodes it and opens the Whisp channel;".
+- New entries, each in its alphabetical place:
+  - "**Hard link, the** — The tie between an orb and its owner, the FIM whose drip it was born of: the upgrader's last software update, which made the Gimbal work only through an orb's channel. Before it the Gimbal ran without an orb, and so without a Whisp; no such version ever left the workshop. Deep-bible. §5.13, Cornerstone 5."
+  - "**Upgrader, the** — The one person who took up the work in the third era, also called the finder: found the second era's research and an old gimbal, built the interface and the AI that open the Whisp channel, and the hard link; self-taught, worked alone in a small, ordinary room; missing today. Who the upgrader is, and what became of the upgrader, are secrets of the blueprint. Deep-bible. §5.13, Cornerstone 5."
+  - "**Whisp channel, the** — The line between a FIM now and her own future self: the Gimbal's AI decodes the orb's key and opens it, and the Whisp reaches back through it by the future's AI. Only a FIM's own Whisp answers, recognising her hand. Deep-bible. §5.13, row 3.2."
+
+**G. Chapter 8:** S-19 added (E); no box closed (S-13 and S-17 partly answered).
+
+**Stays as it is:** Cornerstones 1 and 4; row 2.2 (the counterforce); §5.7; §5.8; §5.9.
+
+**Outside the bible:** a backlog row, "The back story written out, on the blueprint", in Part 1 of `discovery--the-universe-in-the-making.md` (written in this session).
+
+#### 322. After the sweep: seven corrections
+
+**Statement (Stefan, 2026-12-16, translated from Swedish), after Claude Code's report on the sweep (commits 3bdeae12 and ae8544ab; the bible's sha256 begins `4ff4363dc1d7`) and Claude's seven proposed corrections:** "Should we ask CC for something?" *Original:* "ska vi be cc om något?"
+
+**Held (interpretation check):** read as the seven corrections accepted, to be carried by Claude Code:
+- Two cross-references made stale by the moves: row 3.3 "(3.1: what answered, the upgrader did not know)" points to 5.3; row 2.7 "A seed is only an anchor for the Whisp's cord (2.3)" points to 3.2.
+- Two "centuries-old" left outside the glossary's Gimbal entry: chapter 2 and the glossary's "Gimbal shell".
+- "The hard link" explained at its first mention in every row, condition and glossary entry, later mentions in the same place excepted (S296 made precise): row 5.6, "How Cornerstone 5 is told", and the glossary's "Upgrader, the". The rule is written into Cornerstone 5's conditions in Part 2.
+
+#### Addendum to Session 12's Baked into the bible (2026-12-16, after the sweep)
+
+For Claude Code, after commit ae8544ab. Line numbers are those of the bible after that commit (its sha256 begins `4ff4363dc1d7`); match on the quoted text.
+
+1. **Row 3.3.** "(3.1: what answered, the upgrader did not know)" becomes "(5.3: what answered, the upgrader did not know)".
+2. **Row 2.7.** "A seed is only an anchor for the Whisp's cord (2.3)" becomes "A seed is only an anchor for the Whisp's cord (3.2)".
+3. **Chapter 2 (line 92).** "In the fiction the Gimbal is a centuries-old instrument" becomes "In the fiction the Gimbal is an instrument whose design is centuries old".
+4. **Glossary, "Gimbal shell, the" (line 1409).** "the look of the centuries-old device" becomes "the look of the old device".
+5. **Row 5.6.** "the hard link made the Gimbal safe for others" becomes "the hard link, which ties each orb to its owner, made the Gimbal safe for others". The second mention, "(the interface, the channel and the hard link)", stays.
+6. **How Cornerstone 5 is told.** "no version from before the hard link ever left the workshop" becomes "no version from before the hard link, which ties each orb to its owner, ever left the workshop"; the condition on the hard link becomes: "*The hard link is always said with what it is,* the tie between an orb and its owner, at its first mention in every row, condition and glossary entry." (In "How Cornerstone 3 is told" likewise, if the condition stands there.)
+7. **Glossary, "Upgrader, the".** "…and the hard link;" becomes "…and the hard link, which ties each orb to its owner;".
