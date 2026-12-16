@@ -626,7 +626,7 @@ A story may put the FIM's Whisp in a hard place: deceived, drugged, betrayed. St
 
 ### 5.4 Respawn: the loop is the medium
 
-When the Whisp gets into trouble and dies, the FIM rewinds and tries again, and again, until the skill is mastered or the story's task is accomplished, alone, with a travelling partner, or with a group. It is the Whisp that dies and re-enters; the FIM holds continuity of self across every re-entry. Productive failure is built into the structure.
+When the Whisp gets into trouble and dies, the FIM rewinds and tries again, and again, until the skill is mastered or the story's task is accomplished, alone, with a travelling partner, or with a group. It is the Whisp that dies and re-enters; the FIM holds continuity of self across every re-entry. Productive failure is built into the structure. In the backdrop, a retry is what the cord makes possible, and a retried attempt was never part of the story's past (§5.13, row 4.6).
 
 **Respawn is plural, not singular.** Topologies coexist: event-local, for a FIM alone; round-bounded, where a group dies during a round and returns together at the next, as in Counter-Strike; day-bounded; episode-bounded. Different stories use different loop units, and group respawn is solvable because a round-bounded structure resets everyone at a shared boundary.
 
@@ -957,6 +957,9 @@ The orb is the root anchor of every venture: the FIM's cord is fastened there, a
 **4.5 The taken reach FIMs by signs.** Nothing comes out of Marath (2.2), but the taken can make signs. A FIM meets them through what her Whisp meets past the Shimmer, and through characters in the chronicles, in waking life or in their dreams; the sleepers at their bedsides are among them. The signs never reach a FIM in her own life or her own sleep.
 - On Marath's near side a FIM's Whisp finds the same three words carved in several places. In a chronicle, a night nurse has dreamt those words three nights running, and a sleeper says them aloud.
 
+**4.6 A Whisp that falls tries again; history does not.** In a story a Whisp can fall, and try again as often as it needs, because it is tied to its FIM's orb by the cord; the FIM never falls. A try that is retried was never part of the chronicle's past: what has happened is only what a story tells as done, and no retry undoes it (4.3). The travellers of the 1900s went themselves, with no cord, and had no second try (2.3); the taken die for real (2.5). How a retry works is §5.4.
+- A FIM's Whisp falls three times on the same bridge in Marath's far side. The fourth time it crosses. In the chronicle, the bridge was crossed once.
+
 **How Cornerstone 4 is told**
 
 - Nothing invites a FIM to look for signs in her own life, her own dreams, or her relatives in coma, in care or near death (Cornerstone 2).
@@ -1025,7 +1028,7 @@ These sentences of the blueprint are its fixed points: no story may contradict t
 | FP-11 | open | 3.2 | "a signature that is the FIM's alone, a unique key, which says whose orb it is and never what kind of person she is" |
 | FP-12 | open | 3.4 | "AI takes over only where people hand it their choices" |
 | FP-13 | open | 3.2, 5.5 | "In anyone else's hands the Whisp does not answer, and the Gimbal shows only noise" "a FIM's Gimbal never works without its owner's orb, so a FIM never travels without her Whisp" |
-| FP-14 | open | 4.2, 4.3, 5.9 | "Only a Whisp travels in time; everyone else leaves signs." "A Whisp in the past can leave a sign, and never prevent what happened." "An event told in a chronicle becomes part of the past, and no later story rewrites it" |
+| FP-14 | open | 4.2, 4.3, 4.6, 5.9 | "Only a Whisp travels in time; everyone else leaves signs." "A Whisp in the past can leave a sign, and never prevent what happened." "An event told in a chronicle becomes part of the past, and no later story rewrites it" "A try that is retried was never part of the chronicle's past" |
 
 **Words for authors** (the only words the open fixed points and open rules use):
 - **FIM** — a person who has become a member of FringeIsland and explores it through her Whisp.
@@ -1047,12 +1050,12 @@ These sentences of the blueprint are its fixed points: no story may contradict t
 - **FP-3. Mara is always the person's own voice.** Mara is never an outside being, a demon or an enemy that invades a person. A story may give Mara a shape, and in Marath it can be met as a figure, but what that figure says is the person's own fear speaking. *Example:* in Marath a FIM's Whisp meets a tall figure that whispers "they will laugh at you". It is her own fear, not a monster from elsewhere.
 - **FP-4. Mara loses its power when its warning does not come true.** Mara weakens when the person does the thing Mara warned against and what it predicted does not happen. Where the danger is real, Mara was right, and the person keeps that knowledge. A story never defeats Mara by force, by magic or by someone else's word. *Example:* she sings at the party, no one laughs, and the next time Mara's warning is weaker.
 - **FP-5. No one is one kind of person all through.** Every person, every couple and every society chooses well in some parts of life and badly in others. A story never labels a character as simply selfish, weak or good. *Example:* a factory owner who poisons the stream is also the most caring father in the chronicle.
-- **FP-7. No FIM can ever be trapped, lost or taken.** The FIM stays at home; only her Whisp travels, tied to her orb by its cord. If the cord is damaged, the Whisp falls back to the last seed or to the orb. A story may put a Whisp in danger; it never leaves a FIM stuck or harmed, in any world. *Example:* deep in Marath, Mara tears the cord, and the Whisp lands at the seed the FIM planted that morning.
+- **FP-7. No FIM can ever be trapped, lost or taken.** The FIM stays at home; only her Whisp travels, tied to her orb by its cord. If the cord is damaged, the Whisp falls back to the last seed or to the orb. A Whisp that falls in a story tries again; the FIM never falls. A story may put a Whisp in danger; it never leaves a FIM stuck or harmed, in any world. *Example:* deep in Marath, Mara tears the cord, and the Whisp lands at the seed the FIM planted that morning.
 - **FP-10. The Gimbal never speaks.** The Gimbal never talks, advises or decides. It shows the FIM what her Whisp sees and carries their conversation; every word she hears through it is her Whisp's. *Example:* the Gimbal never flashes "Danger ahead". The Whisp may say it.
 - **FP-11. An orb's signature says whose it is, never what kind of person.** Every orb carries a signature that is its owner's alone, like a key that fits one lock. No story uses it to rank, judge, sort or profile a FIM. *Example:* no device, character or group reads an orb to learn whether its owner is brave or weak.
 - **FP-12. AI takes control only where people hand it their choices.** AI in a story is never evil by nature and never the hero that saves people; what it becomes depends on how people use it. *Example:* two hospitals get the same AI. In one it decides which patients are worth a doctor's time; in the other it shows the doctors what it sees, and they decide.
 - **FP-13. A Gimbal works only with its owner's orb, and a Whisp answers only its own FIM.** Anyone else who holds the orb, or a stolen Gimbal, sees only noise. No FIM ever travels without her own Whisp. *Example:* a thief steals a FIM's Gimbal with her orb inside. The screen shows only noise.
-- **FP-14. Only a Whisp travels in time, and what has happened stays happened.** Everyone else, in any time, can at most leave signs: words, symbols, dreams. A Whisp in a chronicle's past can leave a sign but never change or prevent what happened. Whatever a story has told as having happened stays happened; no later story undoes it. *Example:* a Whisp watches a bridge being built a hundred years ago. It can leave a sign on a stone, not stop the bridge.
+- **FP-14. Only a Whisp travels in time, and what has happened stays happened.** Everyone else, in any time, can at most leave signs: words, symbols, dreams. A Whisp in a chronicle's past can leave a sign but never change or prevent what happened. Whatever a story has told as having happened stays happened; no later story undoes it. A retried attempt was never part of what happened. *Example:* a Whisp watches a bridge being built a hundred years ago. It can leave a sign on a stone, not stop the bridge.
 
 **The open rules of the hidden fixed points** (go into the story bible in their place):
 
@@ -1630,7 +1633,7 @@ When two documents disagree about what a word means, this list wins. Entries are
 
 **Research anchors, the** — The dual continuum, the multi-system requirement, the Three Perspectives meta-lens and Immunity to Change, named without statistics. *Origins: Corey Keyes's dual continuum model; the [What Fills a Life](research--growth--what-fills-a-life.md), [Kegan](research--growth--kegan-immunity-to-change.md), [Theory U](research--growth--theory-u.md) and [thinkers-behind-the-Whisp](research--growth--thinkers-and-models-behind-the-whisp.md) reports.* Chapter 4.
 
-**Respawn (rewind)** — The Whisp dying inside a story and re-entering it; the FIM rewinds and retries, inside the story, nested and scaled. Chapter 5.
+**Respawn (rewind)** — The Whisp dying inside a story and re-entering it; the FIM rewinds and retries, inside the story, nested and scaled. Chapter 5; §5.13, row 4.6.
 
 **Respawn topology** — The loop unit a story uses: event-local, round-bounded (as in Counter-Strike), day-bounded, episode-bounded. Chapter 5.
 

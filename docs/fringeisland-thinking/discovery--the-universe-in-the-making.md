@@ -2631,6 +2631,96 @@ The case leads to a tribunal on the harbour, where armed mercenaries confront th
 
 
 
+### Candidate AE — The inspiration library read for the back story and the chronicles (2026-12-16)
+
+**Date:** 2026-12-16
+**Status:** CANDIDATE MATERIAL -- NOT LOCKED
+**Kind:** A reading of the whole inspiration library (377 ideas, relevance re-rated against the blueprint on 2026-12-16) for Session 14 (S337). Part 1 serves the back story, chapter by chapter of its outline; Part 2 holds seeds for the chronicles, not ruled now. Each point in Part 1 is marked **technique** (a way of telling: Claude's to use, Stefan may strike it) or **fact** (true in the world only with Stefan's yes, then baked into the blueprint by S333). A **constraint** marks a line the chapter must not cross.
+**Relates to:** Session 14 (S332 to S337); the bible's §5.9, §5.10, §5.13 (Cornerstones 1 to 5, the fixed points, row 2.8); Candidate AB (the technique vocabulary, the experience dimensions); Open S-11, S-13, S-16, S-19; the P3 Dystopia sheet (Part 2).
+
+Nothing here is truth, and nothing in the library becomes canon by being named here. No work is ever named in the back story itself; the IDs below are sources for the canon keepers only. Nothing in `inspiration/` is changed by this reading.
+
+**How it was read.** All 377 records were filtered on their blueprint touches (older mythology, second era, sleepers, the taken, upgrader, hard link, counterforce, contact across time, the Tree) and their techniques; the 94 at relevance 3 or 4 among them were read in their rewritten "Relevance to FringeIsland" sections, and a handful more for single strands (Rogue One, Prometheus, the Human Interference Task Force on how a work reaches the public). Ratings are the re-rated ones.
+
+#### Part 1 — For the back story
+
+**AE-0. For every chapter.**
+- **AE-0.1 (technique) — Plain at the core, textured at the edges.** The back story is the answer key (S335), so what happened is told plainly; the mystery techniques the library is rich in (*mystery-box*, *slow-drip-reveal*) belong to the breadcrumbs and the mythology arcs, not here. Texture comes from documents and objects set between the scenes.
+- **AE-0.2 (technique) — Named only by role.** Inside the project nobody has a name: the director, the night nurse, the technician, the traveller of the third ward (*named-only-by-role*; Annihilation, I0273). It keeps every real agency and person out (§5.10, Cornerstone 2's conditions) and leaves names free for the chronicles.
+- **AE-0.3 (constraint) — The real programmes stay history.** MKUltra (I0334), the Montauk Project (I0120), the Philadelphia Experiment (I0159) and the Premonitions Bureau (I0009) show how such projects look from inside and how they are remembered; none is pointed at, echoed by name, date or place, or retold.
+
+**AE-1. Chapter 1, The threshold (the first era).**
+- **AE-1.1 (technique) — Senses before explanation.** The chapter opens inside the threshold, seeing and unable to move, before anything is named (*senses-before-explanation*; Yume Nikki, I0029; Ico, I0291).
+- **AE-1.2 (technique) — The scientist sees and does not understand.** Told close to the dream scientist's own notes, which record what was seen and misread it (*narrator-sees-not-understands*; Piranesi, I0057).
+- **AE-1.3 (fact) — The scientist called the shadow "the mare".** The first era's notes name the shadow at the threshold after the old night-rider of folk belief, and the second era kept the word from the notes it found. In the world, that is where Mara's name comes from; the scientist read it as a visitor from outside, which is the scientist's error, never the world's truth (FP-3). *Sources:* the Nordic mare (I0075, capped at 2 for exactly that error), the Old Hag (I0041).
+- **AE-1.4 (fact) — The weight in the cradle swung.** The early gimbal's metal weight swung slowly in its cradle, and its rhythm held the sleeper at the threshold, a cue the body could feel without waking. *Sources:* lucid dreaming and the cue device (I0165; Candidate U).
+- **AE-1.5 (fact, clarification) — Hidden, not forgotten.** §5.10 says the work was "forgotten, or hidden"; row 2.1 says the second era found "what had been hidden". The chapter tells it as hidden, by the scientist; §5.10's "forgotten, or" goes.
+
+**AE-2. Chapter 2, The project (the second era begins).**
+- **AE-2.1 (technique) — Fiction dressed as record.** Short fragments of the project's own papers between the scenes: a recruitment notice, a ward log, a memo (*fiction-dressed-as-record*; The Andromeda Strain, I0226 and I0269; The Manuscript Found in Saragossa, I0074).
+- **AE-2.2 (technique) — The three ways in, each one scene.** The young researcher who tests it on herself, the man who answered an advertisement, the woman from the care home: each told once, with the care of Cornerstone 2's conditions (no real hospital; dementia before the travelling, never caused by it).
+- **AE-2.3 (fact) — Ordinary covers.** The project ran from a few invented facilities under ordinary covers, a sleep clinic and a research institute among them, which is why its closing could look like an ordinary closure (row 2.2). *Source:* MKUltra's front institutions (I0334), as shape only.
+- **AE-2.4 (fact) — Travellers were numbers.** In the project's papers a traveller has a number, never a name; that is one reason no one connects the sleepers with the old work (row 5.8), and a reason a family never found out (row 2.4).
+
+**AE-3. Chapter 3, The spheres that stayed cold (Nalome and the Tree).**
+- **AE-3.1 (technique) — The Tree first seen.** A traveller under the Tree among countless dark drops, one lighting as she looks at it (row 2.8's example), told slowly, as a place before it is a mechanism (*senses-before-explanation*; Mutazione, I0052, a village round one tree).
+- **AE-3.2 (technique) — The failure as procedure.** The loading of the metal spheres told as the technicians' own protocol, current, magnet and signature, so that the cold sphere lands as the procedure's last line (*fiction-dressed-as-record*).
+- **AE-3.3 (fact) — Calmer after Nalome.** Travellers who came back from Nalome came back calmer and kinder for a while; the project logged it as a side effect it had no use for. *Constraint:* it is never a cure and never measured as a trait (FP-11).
+
+**AE-4. Chapter 4, The portals they feared.**
+- **AE-4.1 (technique) — A future shown as a warning.** The glimpses from Marath's near side reach the researchers as reports they misread as intelligence, not warnings (*future-shown-as-warning*; Minority Report, I0146; The Minority Report, I0168).
+- **AE-4.2 (constraint) — Only the bible's pictures of the future.** What the returners saw uses only images already in the bible (heat, people underground; voices no one can tell from fake; signs of the dark future over today's places), so that nothing presupposes the chronicles (S337).
+- **AE-4.3 (technique) — The pushing, once, from inside.** The traveller who turned back three times at the same portal, told from her side on the night she is sent through (row 2.1's example).
+
+**AE-5. Chapter 5, The warning, and the closing.**
+- **AE-5.1 (technique) — The same words in separate books.** The warning reaches the reader as the same words entered in the night books of wards with no contact between them, dated the same night (*fiction-dressed-as-record*; the Premonitions Bureau's pattern, I0009).
+- **AE-5.2 (technique) — The threat kept unseen.** What tried to come out is never shown, only what it did to instruments and people in the room (*threat-kept-unseen*); FP-8 and row 5.4 hold.
+- **AE-5.3 (technique) — Love against the lever.** The researcher who pulled the brake knowing it shut a loved one in, told without a name (*release-out-of-love*; Fringe, I0108; Rogue One, I0279, the maker who acts against the work from inside).
+- **AE-5.4 (fact, for Stefan, at the chapter) — The warning's words.** S-16 and row 2.2 leave them unsaid. Options at the chapter.
+- **AE-5.5 (fact, for Stefan, at the chapter) — How the closing works.** S-16. Options at the chapter.
+- **AE-5.6 (constraint) — The researcher is not shown to be the upgrader,** nor shown not to be: row 5.3 leaves it unsaid (S-16).
+
+**AE-6. Chapter 6, The long quiet (between the eras).**
+- **AE-6.1 (technique) — Two strands that meet.** The Ordinary World and Marath told in alternation: the wards and the Thursday visitor on one side, the taken mapping where portals once stood on the other, until they touch in a sign (*alternating-strands-converge*; Hard-Boiled Wonderland, I0028; Cloud Atlas, I0133).
+- **AE-6.2 (technique) — Time that passed elsewhere.** The taken know that a long time has passed, not how long (*years-elsewhere-no-time-home*; Rip Van Winkle, I0306; Peter Klaus, I0307; The Navigator, I0038).
+- **AE-6.3 (fact) — The keepers keep the rule, not all of its reason.** The last researchers still alive keep the closed archive and its beds and keep the portals' closing secret; over the years what they remember of why has thinned, and they keep the rule more faithfully than they understand it. *Source:* the Human Interference Task Force's drift (I0073). Sharpens row 5.7.
+
+**AE-7. Chapter 7, The room (the third era).**
+- **AE-7.1 (technique) — Told from the room, never from inside the person.** The upgrader appears through the work: the bench, the notebook in a careful hand, the battery casing, the frame (*sketch-leaves-gaps*; Hugo, I0150; The Invention of Hugo Cabret, I0186; the Dunhuang Library Cave, I0056). It keeps who the upgrader is secret without the gap showing (row 5.4).
+- **AE-7.2 (technique) — Who took the gimbal, as rival accounts.** Two or three accounts of who took the old gimbal from the closed archive, all fitting what is known (row 5.4's example; *rival-records-of-one-story*; The Prestige, I0183).
+- **AE-7.3 (technique) — The same find, the opposite question.** Set beside the second era: the project asked what the find could do for it, the upgrader what it was for (Leviathan Wakes, I0123, as the dark twin; Frankenstein, I0244, the maker who made more than he meant).
+- **AE-7.4 (fact) — The hard link came after Marath.** The notebook shows the order: the first crossings with the Whisp, then Marath opening unintended, then the hard link written as the answer, so that no one would ever travel without a Whisp. The safety was a choice made after seeing the danger, with others in mind (rows 5.3, 5.6, 1.2).
+- **AE-7.5 (constraint) — Nothing points at the upgrader's fate.** No entry that breaks off, no last date, no packed bag, no farewell: anything that ends the notebook must fit every possible answer to row 5.4's second secret.
+
+**AE-8. Chapter 8, The drawings go out.**
+- **AE-8.1 (fact, for Stefan, at the chapter) — How the drawings and the software reached the public** (S310, Open S-19). Material for the options: the upgrader gave them away (Prometheus, I0328: the gift and the giver gone); someone found the room and carried them out (Rogue One, I0279; the Dunhuang cave's caretaker, who did not know what he had, I0056); or they went out in pieces and were pieced together by many hands (Tlön, I0044; the Human Interference Task Force's relay, I0073).
+- **AE-8.2 (constraint) — The way they went out must fit every answer to row 5.4's second secret,** and only versions with the hard link, which ties each orb to its owner, went out (row 5.6).
+- **AE-8.3 (fact) — No name and no promise.** The drawings and the software carry no author's name and say nothing of what opens: only how to build the instrument and that it needs an orb. That is why the Gimbal is known and what opens in it is not (row 5.8).
+
+**AE-9. Chapter 9, Today.**
+- **AE-9.1 (technique) — The ordinary eye.** Today seen first by someone who takes it all for granted, the man at the bus stop, a teenager with her Gimbal (*outsider-eyes*; Dennō Coil, I0025).
+- **AE-9.2 (technique) — Ending where it began.** The story closes at a threshold again, a bedside or the room, where the chronicles take over (*ending-returns-to-start*; La Jetée, I0173).
+- **AE-9.3 (constraint) — No one has come home yet,** and the chapter ends before any chronicle begins (row 5.7).
+
+**AE-X. Kept out, and why.**
+- **A past that can be rewritten** (Back to the Future, Frequency, Il Mare, 11/22/63, Signal; the grandfather paradox): FP-14.
+- **A fixed future** (Dark): FP-2.
+- **An invading inner enemy** (Legion; the mare as an outside rider): FP-3; the mare survives only as the scientist's misreading (AE-1.3).
+- **The counterforce shown whole and fought** (Stranger Things, Half-Life): FP-8.
+- **The body that travels** (the Philadelphia Experiment, Piranesi, Source Code's borrowed body): the second era went out of body.
+
+#### Part 2 — Seeds for the chronicles (not ruled; for a session on the chronicles with the P3 Dystopia sheet, best after the target profile, AB-4)
+
+- **The earth and the climate.** Silo (I0091) and Wool (I0115): people underground in a ruined future, a sealed place whose cause is lost; Mortal Engines (I0147, I0185): a way of living grown into the whole order; Fallout (I0087); The Deluge (I0317); for the Nalome side, the Svalbard seed vault's first withdrawal (I0045), the Uros reed islands (I0059) and The Quiet Year (I0040): ground that exists because it is tended.
+- **Voices and truth.** Tlön (I0044): an invented world replacing the real one an entry at a time; Person of Interest (I0109); Black Mirror (I0086).
+- **AI, its own chronicle or part of voices and truth (Open S-17).** WarGames (I0152), I, Robot (I0153), Terminator 2 (I0132), The Institute (I0333), Her (I0188), Prometheus (I0328).
+- **The race and the society.** Years and Years (I0331): one family across the years, rows 1.1, 1.2 and 1.5 almost word for word; Brave New World (I0241); Andor (I0085); Train to Busan (I0207).
+- **The chronicle as a form across time.** Cloud Atlas (I0133, I0177), Intolerance (I0262), counterfactual history (I0255), Hauntology (I0034), The Navigator (I0038).
+- **Frames for helping the taken (mythology arcs more than chronicles).** Ico (I0291), Haibane Renmei (I0024), Piranesi (I0057), Over the Garden Wall (I0006), Project Hail Mary (I0311).
+
+---
+
+
 ## Part 3 — The sessions (the record, S001 onward)
 
 The statements, verbatim, in the order they were made. Each session is one heading; each statement is one sub-heading with Stefan's words, Claude's held interpretation, and the open threads it left. Append-only.
@@ -8013,3 +8103,104 @@ For Claude Code, while Session 14 stays in progress. The bible's sha256 begins `
 - **The discovery queue** (`docs/planning/universe-discovery-queue.md`), row 12: Session 14 in progress, the back story (placement, readership and the breadcrumb register ruled; row 2.8, the drips, added).
 
 **Stays as it is:** Open S-19 and its index line (how the drawings reached the public stays open until the back story's chapter on it is ruled); the secrets of row 5.4.
+
+#### 337. The library read as a whole before the chapters; its relevance re-rated against the blueprint first
+
+**Statement (Stefan, 2026-12-16, translated from Swedish), on Claude's proposal to read the library chapter by chapter:** "Shouldn't we do a more comprehensive analysis of our inspiration library to see which thoughts we want to build into our back story, and then perhaps what should be proposed for coming chronicles?" Then: "Didn't we redo the analysis of all the works so there were many more parameters under 'uniqueness'?"; "Explain step by step what Option 1 means"; and "Short question: we have now created our cornerstones with rows. Do we need to ask Claude Code to analyse the works' 'relevance' for FringeIsland to get a fair picture of each work?" Then he ran the re-rating with the inspiration team and relayed its report. *Original:* "ska vi inte göra en mer övergripande analys av vårt inspirationsbibliotek för att se vilka tankar vi vill bygga in i vår bakgrundsgostoria och sedan kanske vad som bör föreslås till kommande chronicles?" / "gjorde vi inte om analysen av alla verk så det fanns många fler parametrar under \"unikhet\"?" / "förklara steg för steg vad option 1 innebär" / "kort fråga, vi har nu skapat våra corner stones med rader. behöver vi be claudecode att analysera om vekrens \"relevans\" för fringeisland för att få en rättvisnade bild över respektive verk?"
+
+**Held (interpretation check):**
+- **Read as Option 1 taken** (Stefan ran the re-rating that Option 1 was paired with; correct this if it is wrong): Claude reads the whole library once and writes **Candidate AE — the inspiration library read for the back story and the chronicles** in Part 2. Part 1, for the back story, chapter by chapter, each point marked **technique** (form, Claude's to use) or **fact** (true in the world only with Stefan's yes, baked into the blueprint by S333). Part 2, seeds for the chronicles by problem, not ruled now: it goes with the P3 Dystopia sheet to a session on the chronicles, best after the target profile (AB-4). Stefan rules Part 1 one chapter at a time; each chapter is written after its points are ruled. Options 2 (the inspiration team does the analysis) and 3 (two separate analyses) not taken. **The outline of the back story** (nine chapters, the threshold to today) is taken as approved with it.
+- **The library's parameters, corrected:** Claude had said the read should go by content and not by experience profile; in fact every record already carries spec 1.1 (uniqueness read as historical originality, fourteen experience dimensions with peak, whole, split, confidence and basis, and a controlled vocabulary of 162 story techniques). Only the FringeIsland target profile (AB-4) is unruled. The techniques become the ground of Part 1's techniques; the dimensions choose motifs.
+- **Relevance re-rated, relevance only,** by the inspiration team on 2026-12-16 against the blueprint (§5.13, the fixed points, row 2.8): 64 rose, 13 fell, 300 stayed (5 at 1, 200 at 2, 135 at 3, 37 at 4, none at 5); 13 capped at 2 because a fixed point clashes with the core of their frame (FP-14: Back to the Future, Frequency, Il Mare, Mirage, the grandfather paradox, 11/22/63, Bodies, Signal; FP-2: Dark; FP-3: Legion, the Nordic mare). Uniqueness, the experience block, techniques, summaries and sources untouched; the catalogue rebuilt (PR #742). The team's report is `D:\WebDev\GitHub\FringeIsland-inspiration\work\reports\relevance-rerate-2026-12-16\REPORT.md`.
+
+**Challenge (Claude):** two calls in the report to weigh. (1) **The Nordic mare capped at 2:** the rating reads the mare as an outside rider, against FP-3; but the bible itself names the mare as the root of Mara's name and of the Shadow seen at the threshold (§3.2, §5.10), so for the back story's chapter 1 it is first-hand material, whatever its rating. Its cap is fair for chronicles, where a story must not make Mara an outside being. (2) **"Finder" removed from 37 library files** as the same person as "upgrader": right by the bible's row 5.3, which keeps "finder" only as another name; the glossary entry **Finder, the** stays. Also noted from the report: the team's canon background (`canon/canon-background.md`, in the inspiration repository) was built on 2026-12-08, before the blueprint, and needs a rebuild; that is the team's work, not this session's.
+
+#### 337. The inspiration library: relevance re-rated against the blueprint before it is read for the back story
+
+**Statement (Stefan, 2026-12-16, translated from Swedish), after Claude's proposed outline of the back story (nine chapters, from the first era to today) and the question of when the library and the P3 Dystopia sheet are used:** "Shouldn't we make a more overarching analysis of our inspiration library, to see which thoughts we want to build into our back story, and then perhaps what should be proposed for coming chronicles?" Then: "Didn't we redo the analysis of all works so that there were many more parameters under 'uniqueness'?" Then: "Explain step by step what Option 1 means." Then: "Short question: we have now created our cornerstones with rows. Do we need to ask Claude Code to analyse the works' 'relevance' to FringeIsland, to get a fair picture of each work?" Then, relaying the inspiration team's report: "cc result". *Original:* "ska vi inte göra en mer övergripande analys av vårt inspirationsbibliotek för att se vilka tankar vi vill bygga in i vår bakgrundsgostoria och sedan kanske vad som bör föreslås till kommande chronicles?" / "gjorde vi inte om analysen av alla verk så det fanns många fler parametrar under \"unikhet\"?" / "förklara steg för steg vad option 1 innebär" / "kort fråga, vi har nu skapat våra corner stones med rader. behöver vi be claudecode att analysera om vekrens \"relevans\" för fringeisland för att få en rättvisnade bild över respektive verk?" / "cc result"
+
+**Held (interpretation check):**
+- **The library is read as a whole before the back story is written,** not work by work per chapter; the reading also yields seeds for the chronicles, ruled later.
+- **Spec 1.1 is already in every record** (Candidate AB): uniqueness read as historical originality; fourteen experience dimensions, each with peak, whole, split, confidence and basis; a controlled vocabulary of 162 story techniques; all 377 records rated on 2026-12-13 and 2026-12-14. Only the FringeIsland target profile (AB-4) is unruled, so the dimensions can select, not score a fit. Claude's earlier line that the reading should go by content rather than the experience profile was wrong and is withdrawn: the techniques become the ground of the back story's devices, and mystery, weight, afterglow and talk value weigh most in choosing its motifs.
+- **Relevance was stale:** every rating and "Relevance to FringeIsland" section was written against the bible before the blueprint (most on 2026-12-03 and 2026-12-08); no file named a cornerstone, the upgrader or the hard link. Ruled in effect by Stefan's commission: relevance alone re-rated against §5.13 and its fixed points, by the inspiration team, uniqueness, the experience block and the techniques untouched.
+- **The team's report** (PR #742; checked 2026-12-16 on all 377 records in this worktree): 64 rose, 13 fell, 300 stayed; now 5 at 1, 200 at 2, 135 at 3, 37 at 4, none at 5. The risers are the second era, the sleepers, the taken and the way home, the found machine and the vanished maker, signs across time, and one problem told across years (Years and Years, Stranger Things, the Montauk and Philadelphia legends, Minority Report, The Andromeda Strain, Annihilation, Piranesi, Haibane Renmei, Ico, Hugo, WarGames, Interstellar, Cloud Atlas, A Christmas Carol, the British Premonitions Bureau). Thirteen are capped at 2 by a fixed point at the core of their frame (FP-14: rewritable pasts; FP-2: Dark's fixed future; FP-3: Legion and the Nordic mare). 278 readings name at least one clash, most on single strands.
+
+**Challenge (Claude):**
+- **The mare's cap is right for a chronicle's frame and wrong for the back story.** The rider from outside clashes with FP-3, but §3.2 and §5.10 take Mara's name from her, and chapter 1 of the back story is where the first era glimpsed "Mara seen as a shadow". For the back story it is read as the name's root, not as a frame to borrow; the rating stays as the team set it.
+- **The team's canon background** (`canon/canon-background.md` in the inspiration repository) was built on 2026-12-08, before the blueprint, and needs a rebuild; it is the team's to do, and an open thread here.
+- **"Finder" is gone from the library** in favour of "upgrader"; the bible keeps **Finder, the** as a glossary cross-reference, which stays.
+
+#### 338. Respawn in the blueprint: a Whisp that falls tries again; history does not
+
+**Statement (Stefan, 2026-12-16, translated from Swedish):** "Question: when a FIM takes part in a story arc or chronicle, we said long ago that he or she can 'die' any number of times and be reborn, just as in a game where you respawn. Should this be part of our blueprint?" Then, on Claude's answer and options: "opt1" *Original:* "fråga: när en FIM deltar i en story arc/chronicle så har vi för länge sedan sagt att han/hon kan \"dö\" hur många gånger som helst och återfödas precis som i ett spel där man respawnas. Ska detta finnas med som en del av vår blueprint?" / "opt1"
+
+**Held (interpretation check):**
+- **A correction of wording, held from §5.4:** it is the Whisp that dies and re-enters, never the FIM, who stays at home and holds continuity of self across every re-entry (§5.4, FP-7).
+- **Why it belongs in the blueprint:** §5.4 gives the mechanics, and the blueprint never names respawn; FP-14 ("no later story rewrites it") clashes with a rewind unless a rule says what a retry is; the contrast with the second era, whose travellers went themselves with no cord and had no second try, is backdrop, not mechanics, and chapter 4 of the back story needs it; and the taken, who die for real (2.5), must stand clearly apart from a Whisp.
+- **Ruled, Option 1:** a new row 4.6 in Cornerstone 4, since a respawn is a loop in time and the clash with FP-14 lives there:
+
+> **4.6 A Whisp that falls tries again; history does not.** In a story a Whisp can fall, and try again as often as it needs, because it is tied to its FIM's orb by the cord; the FIM never falls. A try that is retried was never part of the chronicle's past: what has happened is only what a story tells as done, and no retry undoes it (4.3). The travellers of the 1900s went themselves, with no cord, and had no second try (2.3); the taken die for real (2.5). How a retry works is §5.4.
+
+  FP-7's open text gains "A Whisp that falls in a story tries again; the FIM never falls."; FP-14's open text gains "A retried attempt was never part of what happened."; FP-14's row in the table gains row 4.6. Options 2 (the two sentences only, with no row) and 3 (respawn left to §5.4, the clash left to Open S-04) not taken.
+
+**Challenge (Claude):** "what a story tells as done" makes the finished run the one that counts. Whether a story may keep a failed run as part of its past on purpose (a scar the FIM chooses to keep) is Open S-04's question, and stays there.
+
+#### Baked into the bible, part 2 (S337 to S338, 2026-12-16, while the session runs)
+
+For Claude Code, after part 1 is baked; match on the quoted text (no line numbers, since part 1 moves them). Leave out every statement number.
+
+**A. §5.13, Cornerstone 4: a new row 4.6** (S338), after row 4.5 and its example, before "**How Cornerstone 4 is told**":
+
+> **4.6 A Whisp that falls tries again; history does not.** In a story a Whisp can fall, and try again as often as it needs, because it is tied to its FIM's orb by the cord; the FIM never falls. A try that is retried was never part of the chronicle's past: what has happened is only what a story tells as done, and no retry undoes it (4.3). The travellers of the 1900s went themselves, with no cord, and had no second try (2.3); the taken die for real (2.5). How a retry works is §5.4.
+> - A FIM's Whisp falls three times on the same bridge in Marath's far side. The fourth time it crosses. In the chronicle, the bridge was crossed once.
+
+**B. §5.13, the fixed points.**
+- In the table, FP-14's Row column "4.2, 4.3, 5.9" becomes "4.2, 4.3, 4.6, 5.9", and its sentence column gains, last: "A try that is retried was never part of the chronicle's past".
+- Under "**The open fixed points**", FP-7: after "If the cord is damaged, the Whisp falls back to the last seed or to the orb." add "A Whisp that falls in a story tries again; the FIM never falls."
+- FP-14: after "Whatever a story has told as having happened stays happened; no later story undoes it." add "A retried attempt was never part of what happened."
+
+**C. §5.4.** At the end of the first paragraph ("…Productive failure is built into the structure.") add: "In the backdrop, a retry is what the cord makes possible, and a retried attempt was never part of the story's past (§5.13, row 4.6)."
+
+**D. Chapter 9, the glossary.** **Respawn (rewind)**: "Chapter 5." becomes "Chapter 5; §5.13, row 4.6."
+
+**E. Discovery queue,** row 12: row 4.6 added (respawn in the blueprint).
+
+**Not baked:** S337 (the inspiration library's relevance re-rating) changes nothing in the bible.
+
+#### 339. A chronicle run as a campaign: each episode loops for a time, or until the FIMs solve it
+
+**Statement (Stefan, 2026-12-16, translated from Swedish):** "One thought could also be that a long chronicle with seasons and episodes is run as campaigns, where each episode loops for a certain time, say a week, or until the episode reaches its goal as a result of the FIMs mastering this episode's level, mystery, …?" *Original:* "ett tänk kan också vara att en lång chronicls med seasons/episodes körs som kampanjer där varje episod loopas under en viss tid, säg en vecka, eller tills denna episod når sitt mål som resultat att FIM'arna klarar denna episods nivå/mysterium/...?"
+
+**Held (interpretation check):** a chronicle can be run live, as a campaign: its seasons and episodes are released one after another, and each episode stays open and loops, either for a set time (a week, say) or until the FIMs, together, have reached its goal (solved its mystery, passed its level), after which the next episode opens. The loop here is the episode's, shared by all who play it, beside each Whisp's own respawn inside it (§5.4). It is a question of a chronicle's cadence and shape, which is Open S-07 (narrative beyond respawn), not of the back story; it is held here and carried to that session.
+
+**Challenge (Claude):**
+- **What it fits.** §5.4 already names round-, day- and episode-bounded respawn; a campaign makes the episode the shared loop unit. Season Zero is already a campaign (§5.11, chapter 7). An episode that turns when enough FIMs have mastered it is Cornerstone 1.6 made playable: when enough do differently, a threshold is passed. And a campaign's outcome that changes the present every chronicle shares is a mythology arc, held by row 5.9 (what has happened stays happened).
+- **What it must not break.** A set time must never become a whip: no countdown that hurries a FIM, no "the world fails if you miss the week" (§5.7, §5.3); whoever rests or stays home is not behind (§4.8, §5.5), so a closed episode stays open to be lived later, as part of the chronicle's past (FP-14). "Until the FIMs master it" must be a shared threshold, never a ranking: FringeIsland never compares FIMs (S120), so no leaderboard and no visible count of who carried it.
+- **Two loops at once.** The individual retry (row 4.6, §5.4) and the episode's shared loop need a rule for how they meet: does a FIM's mastery count toward the shared goal at once, or only at the episode's boundary? For S-07.
+- **Sequencing.** This is experience design; by the standing rule (2026-06-14) it is ruled in the S-07 session, after the mechanics it rests on. Held, not ruled.
+
+#### 340. "Mastering" an episode means solving it in the story, never levelling up inside
+
+**Statement (Stefan, 2026-12-16, translated from Swedish), on S339:** "Important to note: that the FIMs 'master it' means that they solve the mystery or similar, and not that the FIM only gets further if they manage to level up 'internally'." *Original:* "viktigt att notera: att FIMarna \"klarar det\" betyder att de löser mysteriet eller liknande och inte att FIM'en bara kommer vidare om de klarar av att levla \"internt\""
+
+**Held (interpretation check):** the goal that closes an episode's shared loop (S339) is an achievement in the story: a mystery solved, a task done, a place reached, a problem turned. It is never the FIM's inner growth: no FIM is held back in a campaign until she has grown, seen through a hidden rule or filled her Whisp, and no episode waits for anyone's inner level. Inner growth stays the FIM's own and is never a gate on the shared story (§4.4: growth is registered in the Whisp's filling, never ranked). Carried with S339 to Open S-07.
+
+**Challenge (Claude):** two rules already in the bible let growth open something, and they stay apart from this: a portal "may wait for what a FIM has done or grown through, never for who she is" (§2.9), and the reveal of the myth is gated by growth, not by the calendar (§5.9). Both are a FIM's own door, opened for her alone. S340 holds that the shared story, the episode the many play together, is never gated that way. The S-07 session should say so beside the portal rule, so that a Teller cannot read §2.9 as leave to gate an episode.
+
+#### 341. The shared story is never gated by inner growth: a rule in §5.5, not a cornerstone
+
+**Statement (Stefan, 2026-12-16, translated from Swedish):** "Does any of this need to go into our cornerstones?" Then, on Claude's answer and options: "opt1" *Original:* "behöver något av detta in i våra cornerstones?" / "opt1"
+
+**Held (interpretation check):** ruled, Option 1. Nothing of S339 or S340 goes into the cornerstones: the campaign (S339) is how a chronicle is run, experience design for Open S-07, and what carries it in the backdrop already stands in the blueprint (the threshold of row 1.6, the shared present of row 5.9, FP-14). S340 is a principle, not design, and is baked now as a rule in §5.5, beside "no progression is required", with a pointer from §2.9, so that the portal rule cannot be read as leave to gate an episode. S339 stays held for S-07. Options 2 (S340 as a condition under "How Cornerstone 1 is told", the wrong place for a rule on how stories are built) and 3 (both wait for S-07) not taken.
+
+#### Baked into the bible, part 3 (S341, 2026-12-16, while the session runs)
+
+For Claude Code, after parts 1 and 2; match on the quoted text. Leave out every statement number.
+
+**A. §5.5.** After the sentence ending "…is inhabiting FringeIsland completely, and no progression is required." add:
+
+> The shared story is never gated by inner growth: an episode many play together moves on when its task is done in the story, a mystery solved or a place reached, and never waits for any FIM to have grown; only a FIM's own doors, a portal (§2.9) and the reveal (§5.9), may wait for that.
+
+**B. §2.9.** After "a portal may wait for what a FIM has done or grown through, what Mara has released included, never for who the FIM is." add: "A portal is a FIM's own door; the shared story is never gated by growth (§5.5)."
+
+**C. Open S-07 (§5.5).** After its *Waits for:* add: "*Held for it:* a chronicle run as a campaign, each episode looping for a set time or until the FIMs solve it in the story, never as a whip and never ranked (discovery file, Session 14)."
