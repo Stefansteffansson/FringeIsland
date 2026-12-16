@@ -206,9 +206,9 @@ Portals are doors, passages, rabbit holes: discrete crossings, as distinct from 
 
 **The village** is the commons on Nalome's far side: a bursting little sea-village where FIMs relax, contemplate, socialise and simply are. It is one place within the world, possibly an island; the world holds much more. It is FIM-only, because a Mist has no ball and so no way there. "The village" is a working name.
 
-**The Tree** stands in the village. There is one Tree, never many. It has roots, one or more trunks, and a crown of branches and limbs; on the small limbs hang the drips, one per FIM, as a leaf hangs on an ordinary tree, each by a small stalk. Which limb a drip hangs from carries no meaning. The Tree's roots light the soil and the rest of the universe: at each birth a new drip appears on a limb and the roots bring more dead ground to life. The Tree is the passage between the commons and every private place.
+**The Tree** stands in the village. There is one Tree, never many. It has roots, one or more trunks, and a crown of branches and limbs; on the small limbs hang the drips, one per FIM, as a leaf hangs on an ordinary tree, each by a small stalk. Which limb a drip hangs from carries no meaning. The Tree's roots light the soil and the rest of the universe: at each birth a drip lights on a limb, dark there since the person's life began, and the roots bring more dead ground to life. The Tree is the passage between the commons and every private place.
 
-**The drip** is what hangs in the Tree for each FIM, born at the birth. Its lower part forms **the ball**, which is released into the Ordinary World and attached to the FIM's Gimbal: one ball in two places, in the Tree as the bottom of the drip and with its FIM. The drip stays in the Tree. The ball is what crosses: it opens portals, it buds seeds, and it is the root anchor of every venture.
+**The drip** is what hangs in the Tree for every person, dark and unseen until she reaches it; for a FIM it lights at the birth (§5.13, row 2.8). Its lower part forms **the ball**, which is released into the Ordinary World and attached to the FIM's Gimbal: one ball in two places, in the Tree as the bottom of the drip and with its FIM. The drip stays in the Tree. The ball is what crosses: it opens portals, it buds seeds, and it is the root anchor of every venture.
 
 The ball is also the gateway. It has an inside and a rim. Press the inside and the FIM is in their private home; press the rim and they are in the village. Centre is inward and private, edge is outward and social, and the ball is always one step away beside the FIM in the Ordinary World. Its picture needs no sensors, so it appears on the Hub as well as on the Gimbal. Each FIM's own ball is the one inviolable thing in Nalome; it opens only to its FIM. Every ball glows equal, and the variable signals of a life live on the cord and the lines, never on the ball. A physical glass ball, linked to the account, and a Gimbal shell that gives the phone the look of the ancient instrument are optional keepsakes: a talisman, never a key, and someone who picks up another FIM's physical ball gains nothing.
 
@@ -721,10 +721,13 @@ The backdrop needs rules for who knows what, inside the authoring community as w
 | The showrunner's mythology: the whole truth, the answers to the mysteries | The deep bible, the blueprint among it | The canon keepers only |
 | The series bible the writers receive | The story bible: the world's rules, the open fixed points, what may be hinted | Every author |
 | The few things no episode writer may break | The fixed points: the open ones in the story bible without what they mean; the hidden ones in the deep bible only | Open: every author. Hidden: the canon keepers |
+| The showrunner's mythology, written out as story | The back story: the mythology told as story, from the first era to today | The canon keepers; passages by commission to a mythology arc's author |
 
 An author who receives "only a FIM's own Whisp answers through her orb" can write a stolen Gimbal that shows the thief only noise, without knowing that the Whisp is the FIM's own future self.
 
 Four rules go with the tiers. A **fixed point** is one of the deep bible's unchangeable truths, a backdrop fact no story may contradict. A fixed point is open, given to every author in the story bible, or hidden, held in the deep bible only, because telling it would tell the myth; a hidden fixed point may carry an open rule that keeps it without telling it. The list is at the end of §5.13. A story that turns on a fixed point, touches a hidden one or plants a breadcrumb is a **mythology arc**, a *mytharc* for short; it passes through the canon keepers and is commissioned through the canon function. A story that only keeps an open fixed point is not a mythology arc. Each mythology arc carries a piece of *the mythology*, the deep story told across seasons; the words belong to authors and canon keepers, and a FIM is never shown that a story is a mythology arc. Every other story is a **free episode**, which any Teller may write, bound only by canon; most seasons and episodes are free. Every planted hint is recorded in the **breadcrumb register** with what it points to. The answer exists before the first clue, so the mystery can always pay its clues off. And the reveal is gated by growth, not by the calendar: a FIM discovers that the Whisp is their own future self as their Whisp fills, not when an episode airs.
+
+**The back story** is the mythology told as story, from the first era to today: prose, held by the canon keepers in [`mythology--the-back-story.md`](mythology--the-back-story.md), never part of this bible. The blueprint (§5.13) wins wherever the two differ, and a fact the back story adds becomes true only when a discovery session bakes it into the blueprint. An author commissioned to write a mythology arc receives the passages the commission needs, and only those. Every entry in the breadcrumb register points to a fixed point and, where the clue is about an event, to the passage of the back story that pays it off. The back story plants nothing, and the answers to the blueprint's secrets (§5.13, row 5.4) are written in the breadcrumb register only, never in the back story.
 
 Canon keeping is a function inside Universe Studio, not a rank: entry to the deep bible is by commission, never by position, and the founder is the first canon keeper. The repository where the design is written is not the vault. Authors stay on their toes because they write inside a world whose deepest layer they can discover the way FIMs do. *Lineage, translated and not copied: the practice of television writers' rooms, where a showrunner holds the mythology and the room writes toward it, writers receive a series bible while the mythology is shared on a need-to-know basis, mythology episodes stand beside standalone ones, a continuity group and its database track what has been hinted, and good rooms seed clues that support more than one reading; and the failure of shows that seeded a mystery before its answer existed. The short form, mytharc, came out of The X-Files around the mid-1990s, among its staff and fans; who first coined it is not known.*
 
@@ -876,6 +879,10 @@ A sleeper lies in dreaming sleep: every sign of dreaming is there, the body is s
 - **Learning:** a new FIM follows two experienced FIMs for a few evenings and only watches. The next time, she leads, and one of them stays beside her.
 - **Together:** five FIMs who had never met help one of the taken over a season. Afterwards, they keep meeting on the square.
 - **Lifting the eyes:** after a rescue, the Whisp asks: "Have you seen that silence anywhere else?" The FIM thinks of her brother, and says nothing. The Whisp does not ask again.
+
+**2.8 Every person has a drip in the Tree.** The Tree in Nalome holds a drip for every person, dark and unseen until she reaches it. The travellers of the 1900s found their own there, and their orbs lit only in memory (2.1); the taken find theirs on the way home (2.6). For a FIM the drip lights at the birth, and its orb comes loose to her Gimbal (3.2). Why the Tree is there, and what made it, is not known; it is left unmapped (§5.8). Every person has one, so a drip ranks no one, and where it hangs carries no meaning (§2.10).
+- **A traveller of the 1900s:** she stands under the Tree among countless dark drops, and one of them lights as she looks at it. She wakes in her bed and remembers a glowing ball she cannot hold.
+- **A FIM:** at the birth her drip, dark all her life, lights, and its orb comes loose to her Gimbal.
 
 **How Cornerstone 2 is told**
 
@@ -1341,6 +1348,8 @@ When two documents disagree about what a word means, this list wins. Entries are
 
 **Backdrop, the** — The myth of the universe, never told: the Whisp is the FIM's own future, whole self reaching back; a possible future is at stake; the Whisp's mission is the growth, never the conclusion; the saviour is the human, never the machine. Discovered, kept for a while, not forever. Deep-bible tier. Chapter 5.
 
+**Back story, the** — The mythology told as story, from the first era to today: prose held by the canon keepers in `mythology--the-back-story.md`, outside the bible. The blueprint wins where they differ; a fact it adds is true only once a session bakes it into the blueprint; passages go to a mythology arc's author by commission; the answers to the blueprint's secrets are never written in it. Deep-bible. §5.9.
+
 **Ball, the** — See *Orb*.
 
 **Basic profile, the** — The profile every FIM receives at the birth, created then and never before consent; enough to open the default portals. Chapter 2.
@@ -1361,7 +1370,7 @@ When two documents disagree about what a word means, this list wins. Entries are
 
 **Breadcrumb** — A clue planted in a story that points toward a fixed point of the backdrop; what FIMs find in the world. Chapter 5.
 
-**Breadcrumb register, the** — The record of every planted hint and what it points to, kept by the canon function. Chapter 5.
+**Breadcrumb register, the** — The record of every planted hint and what it points to, kept by the canon function. Each entry points to a fixed point and, where the clue is about an event, to the passage of the back story that pays it off; the answers to the blueprint's secrets are written here only. Chapter 5.
 
 **Breath-rhythm, the** — Venture out for challenge, return home for safety, and out again; a return to comfort is part of the rhythm. Chapter 4.
 
@@ -1421,7 +1430,7 @@ When two documents disagree about what a word means, this list wins. Entries are
 
 **Dreaming session** — A human-first facilitated ideation ritual before AI expands the field; AI facilitates, never generates. Chapter 6.
 
-**Drip, the (the glass drip)** — What hangs in the Tree for each FIM, born at the birth, from a limb by a small stalk, as a leaf. Its lower part forms the ball. Where it hangs carries no meaning. The drip stays in the Tree; never confused with the ball. Chapter 2.
+**Drip, the (the glass drip)** — What hangs in the Tree for every person, dark and unseen until she reaches it, and lit for a FIM at the birth; from a limb by a small stalk, as a leaf. Its lower part forms the ball. Where it hangs carries no meaning. The drip stays in the Tree; never confused with the ball. Chapter 2; §5.13, row 2.8.
 
 **Engagement spectrum, the** — The two ways of engaging as a FIM: *cultivate the home*, or *go on expeditions* near or far from it. Neither is behind the other. Chapter 4.
 
@@ -1581,7 +1590,7 @@ When two documents disagree about what a word means, this list wins. Entries are
 
 **Observer** — A support role within a group: watches. Chapter 6.
 
-**Older mythology, the** — The universe's second, older story, in four eras: the first opening through lucid dreaming and sleep paralysis; the second era's travellers of the 1900s, its sleepers in Marath, and its closing; the finder's upgrade and the orb; and today. Lore, not mechanics; deep-bible. Its truth is Cornerstone 2 of the blueprint (§5.13). Chapter 5.
+**Older mythology, the** — The universe's second, older story, in four eras: the first opening through lucid dreaming and sleep paralysis; the second era's travellers of the 1900s, its sleepers in Marath, and its closing; the finder's upgrade and the orb; and today. Lore, not mechanics; deep-bible. Its truth is the blueprint: the four eras in row 5.1, the second era in Cornerstone 2, the third in Cornerstone 5 (§5.13); told as story in the back story. Chapter 5.
 
 **One system, two faces** — Fiction names and platform permissions are the same system seen from two sides. Chapter 6. *Platform: [ADR-U006](../architecture/decisions/ADR-U006-universal-group-pattern.md) and [ADR-U007](../architecture/decisions/ADR-U007-three-layer-permission-model.md).*
 
@@ -1649,7 +1658,7 @@ When two documents disagree about what a word means, this list wins. Entries are
 
 **Shimmer, the** — The one membrane between the Ordinary World and both worlds; an edge, not a band; opened by the Gimbal. Chapter 2.
 
-**Signature, the** — The mark in every orb that is its FIM's alone, a unique key: it says whose orb it is, never what kind of person she is. The Gimbal's AI decodes it and opens the Whisp channel; how it comes to be is unknown. The second era's researchers measured only its trace. Deep-bible. §5.13, Cornerstone 3.
+**Signature, the** — The key in every orb that is its FIM's alone, unique to her: it says whose orb it is, never what kind of person she is. The Gimbal's AI decodes it and opens the Whisp channel; how it comes to be is unknown. The second era's researchers measured only its trace. Deep-bible. §5.13, Cornerstone 3.
 
 **Signature journey / charter trip** — A journey bespoke to this FIM, grown from disclosure, against the same bus for everyone. Chapter 5.
 
@@ -1665,7 +1674,7 @@ When two documents disagree about what a word means, this list wins. Entries are
 
 **Stories first, themes invisible** — Stories stand alone as entertainment while the developmental scaffolding stays underneath; the fear zone is never a story's target, the dark future drives the plot and never the FIM. Chapter 5.
 
-**Story bible, the** — What authors receive: the rules, the fixed points, and what may be hinted but not what it means; cut from the deep bible, without the backdrop. Chapter 5.
+**Story bible, the** — What authors receive: the rules, the open fixed points and the open rules of the hidden ones, and what may be hinted but not what it means; cut from the deep bible, without the backdrop. Chapter 5.
 
 **Subject and object** — See *Immunity to Change*.
 
