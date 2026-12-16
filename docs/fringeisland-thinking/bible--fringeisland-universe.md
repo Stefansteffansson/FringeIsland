@@ -713,14 +713,22 @@ Leaving something unmapped is a design principle of the whole universe. The beyo
 The backdrop needs rules for who knows what, inside the authoring community as well as in the world, so that both FIMs and the authors of seasons and episodes stay on their toes. Knowledge is held in three tiers.
 
 - **The deep bible** is the whole truth, backdrop included: this document. It is held by the canon keepers.
-- **The story bible** is what authors receive: the rules of the world, the fixed points, and what may be hinted but not what it means. It leaves out the backdrop and is cut from the deep bible.
+- **The story bible** is what authors receive: the rules of the world, the open fixed points and the open rules of the hidden ones, and what may be hinted but not what it means. It leaves out the backdrop and is cut from the deep bible.
 - **Breadcrumbs** are what FIMs find in the world: clues planted in stories that point toward a fixed point.
 
-Four rules go with the tiers. A **fixed point** is one of the deep bible's unchangeable truths, a backdrop fact no story may contradict. A story that touches a fixed point or plants a breadcrumb is a **mythology arc**, a *mytharc* for short; it passes through the canon keepers and is commissioned through the canon function. Each mythology arc carries a piece of *the mythology*, the deep story told across seasons; the words belong to authors and canon keepers, and a FIM is never shown that a story is a mythology arc. Every other story is a **free episode**, which any Teller may write, bound only by canon; most seasons and episodes are free. Every planted hint is recorded in the **breadcrumb register** with what it points to. The answer exists before the first clue, so the mystery can always pay its clues off. And the reveal is gated by growth, not by the calendar: a FIM discovers that the Whisp is their own future self as their Whisp fills, not when an episode airs.
+| In a television series | In FringeIsland | Who sees it |
+|---|---|---|
+| The showrunner's mythology: the whole truth, the answers to the mysteries | The deep bible, the blueprint among it | The canon keepers only |
+| The series bible the writers receive | The story bible: the world's rules, the open fixed points, what may be hinted | Every author |
+| The few things no episode writer may break | The fixed points: the open ones in the story bible without what they mean; the hidden ones in the deep bible only | Open: every author. Hidden: the canon keepers |
+
+An author who receives "only a FIM's own Whisp answers through her orb" can write a stolen Gimbal that shows the thief only noise, without knowing that the Whisp is the FIM's own future self.
+
+Four rules go with the tiers. A **fixed point** is one of the deep bible's unchangeable truths, a backdrop fact no story may contradict. A fixed point is open, given to every author in the story bible, or hidden, held in the deep bible only, because telling it would tell the myth; a hidden fixed point may carry an open rule that keeps it without telling it. The list is at the end of §5.13. A story that turns on a fixed point, touches a hidden one or plants a breadcrumb is a **mythology arc**, a *mytharc* for short; it passes through the canon keepers and is commissioned through the canon function. A story that only keeps an open fixed point is not a mythology arc. Each mythology arc carries a piece of *the mythology*, the deep story told across seasons; the words belong to authors and canon keepers, and a FIM is never shown that a story is a mythology arc. Every other story is a **free episode**, which any Teller may write, bound only by canon; most seasons and episodes are free. Every planted hint is recorded in the **breadcrumb register** with what it points to. The answer exists before the first clue, so the mystery can always pay its clues off. And the reveal is gated by growth, not by the calendar: a FIM discovers that the Whisp is their own future self as their Whisp fills, not when an episode airs.
 
 Canon keeping is a function inside Universe Studio, not a rank: entry to the deep bible is by commission, never by position, and the founder is the first canon keeper. The repository where the design is written is not the vault. Authors stay on their toes because they write inside a world whose deepest layer they can discover the way FIMs do. *Lineage, translated and not copied: the practice of television writers' rooms, where a showrunner holds the mythology and the room writes toward it, writers receive a series bible while the mythology is shared on a need-to-know basis, mythology episodes stand beside standalone ones, a continuity group and its database track what has been hinted, and good rooms seed clues that support more than one reading; and the failure of shows that seeded a mystery before its answer existed. The short form, mytharc, came out of The X-Files around the mid-1990s, among its staff and fans; who first coined it is not known.*
 
-> <a id="open-s-12"></a>**Open S-12 — Who holds the mythology after the founder.** How canon keepers are chosen; how an author moves from the story bible to the deep bible, by growing into it or by appointment; which facts are fixed points; and where the deep bible lives, given that the repository is not the vault and must be split before outside contributors arrive. *Waits for:* Stefan for the fixed-point list; the Council and the Dreamineers for the rest.
+> <a id="open-s-12"></a>**Open S-12 — Who holds the mythology after the founder.** How canon keepers are chosen; how an author moves from the story bible to the deep bible, by growing into it or by appointment; which facts are fixed points; and where the deep bible lives, given that the repository is not the vault and must be split before outside contributors arrive. *Waits for:* the Council and the Dreamineers. *Partly answered:* the fixed points are listed at the end of §5.13, open and hidden; who holds the mythology after the founder, and where the deep bible lives, stay open.
 
 ### 5.10 The older mythology
 
@@ -991,7 +999,70 @@ The orb is the root anchor of every venture: the FIM's cord is fastened there, a
 - The workshop and its town are invented; no real place, person, company or product is pointed out (§5.6).
 - Nothing dates the world (5.2).
 
-*Which sentences are fixed points is still to be marked.*
+**The fixed points**
+
+These sentences of the blueprint are its fixed points: no story may contradict them (§5.9). An **open** fixed point goes into the story bible as it stands. A **hidden** fixed point stays in the deep bible, because telling it would tell the myth; where it has an open rule, the rule goes into the story bible in its place. The open fixed points and the open rules use only the words for authors, so that they can be read without the blueprint; they are what the story bible receives.
+
+| No. | Kind | Row | The sentence |
+|---|---|---|---|
+| FP-1 | hidden | 1.1 | "Marath is the future where most people do not choose, choose without knowing why, or choose only for their own sake, and where today's problems have broken through in full. Nalome is the future where more and more people choose knowingly, with others in mind, and where the problems were turned." |
+| FP-2 | hidden | 1.1, 1.4 | "Both are possible, and neither is fixed." |
+| FP-3 | open | 1.3 | "Mara is the person's own inner voice." |
+| FP-4 | open | 1.3 | "When the FIM tests it and what Mara predicted does not happen, Mara loses its power." |
+| FP-5 | open | 1.4 | "The ways of choosing are not kinds of people." "No one always chooses in the same way." |
+| FP-6 | hidden | 2.1 | "Some travellers got stuck in Marath: the sleepers." "…some of them are still alive today." |
+| FP-7 | open | 2.3 | "So a FIM can go to Nalome and to Marath, the near side and the far side, perhaps the beyond, and can never get stuck" |
+| FP-8 | hidden | 2.2 | "…something in Marath that wants out into our time. What it is is secret; it is the universe's great counterforce." |
+| FP-9 | hidden | 3.3 | "A future AI made it possible for the Whisp, the FIM's own possible future self, to reach her in the present" "The voice and the wisdom are the future self's; the AI is the medium" |
+| FP-10 | open | 3.1 | "The Gimbal never speaks to the FIM: it is the line and the window, never the voice." |
+| FP-11 | open | 3.2 | "a signature that is the FIM's alone, a unique key, which says whose orb it is and never what kind of person she is" |
+| FP-12 | open | 3.4 | "AI takes over only where people hand it their choices" |
+| FP-13 | open | 3.2, 5.5 | "In anyone else's hands the Whisp does not answer, and the Gimbal shows only noise" "a FIM's Gimbal never works without its owner's orb, so a FIM never travels without her Whisp" |
+| FP-14 | open | 4.2, 4.3, 5.9 | "Only a Whisp travels in time; everyone else leaves signs." "A Whisp in the past can leave a sign, and never prevent what happened." "An event told in a chronicle becomes part of the past, and no later story rewrites it" |
+
+**Words for authors** (the only words the open fixed points and open rules use):
+- **FIM** — a person who has become a member of FringeIsland and explores it through her Whisp.
+- **Whisp** — a FIM's own inner voice of wisdom. It travels the other worlds for her while she stays at home, and talks with her.
+- **Gimbal** — the device (on the platform, the app) through which a FIM sees what her Whisp sees and talks with it.
+- **Orb** — a small glowing ball that belongs to one FIM only. It sits in her Gimbal, and her Whisp lives in it.
+- **Signature** — the key in every orb that belongs to its owner alone; it opens the way between the Gimbal and her Whisp.
+- **Cord** — the line that ties a travelling Whisp to its orb.
+- **Seed** — an anchor a FIM may plant along the way. If the cord is damaged, the Whisp falls back to the last seed, or to the orb.
+- **Mara** — a person's own inner voice that holds her back, trying to keep her safe and the same.
+- **Marath** — the dark world a Whisp can reach, where hidden fears and old patterns take shape; hostile at first sight.
+- **Nalome** — the warm world a Whisp can reach, where growth and care take shape.
+- **The sleepers** — people who lie in a sleep no one can wake them from, while they are stuck in Marath.
+- **Chronicle** — the story of one problem humanity faces, across time; every season and episode stands on one.
+- **Mythology arc** — a story that carries a piece of the universe's deep story; it goes through the canon keepers.
+
+**The open fixed points** (go into the story bible):
+
+- **FP-3. Mara is always the person's own voice.** Mara is never an outside being, a demon or an enemy that invades a person. A story may give Mara a shape, and in Marath it can be met as a figure, but what that figure says is the person's own fear speaking. *Example:* in Marath a FIM's Whisp meets a tall figure that whispers "they will laugh at you". It is her own fear, not a monster from elsewhere.
+- **FP-4. Mara loses its power when its warning does not come true.** Mara weakens when the person does the thing Mara warned against and what it predicted does not happen. Where the danger is real, Mara was right, and the person keeps that knowledge. A story never defeats Mara by force, by magic or by someone else's word. *Example:* she sings at the party, no one laughs, and the next time Mara's warning is weaker.
+- **FP-5. No one is one kind of person all through.** Every person, every couple and every society chooses well in some parts of life and badly in others. A story never labels a character as simply selfish, weak or good. *Example:* a factory owner who poisons the stream is also the most caring father in the chronicle.
+- **FP-7. No FIM can ever be trapped, lost or taken.** The FIM stays at home; only her Whisp travels, tied to her orb by its cord. If the cord is damaged, the Whisp falls back to the last seed or to the orb. A story may put a Whisp in danger; it never leaves a FIM stuck or harmed, in any world. *Example:* deep in Marath, Mara tears the cord, and the Whisp lands at the seed the FIM planted that morning.
+- **FP-10. The Gimbal never speaks.** The Gimbal never talks, advises or decides. It shows the FIM what her Whisp sees and carries their conversation; every word she hears through it is her Whisp's. *Example:* the Gimbal never flashes "Danger ahead". The Whisp may say it.
+- **FP-11. An orb's signature says whose it is, never what kind of person.** Every orb carries a signature that is its owner's alone, like a key that fits one lock. No story uses it to rank, judge, sort or profile a FIM. *Example:* no device, character or group reads an orb to learn whether its owner is brave or weak.
+- **FP-12. AI takes control only where people hand it their choices.** AI in a story is never evil by nature and never the hero that saves people; what it becomes depends on how people use it. *Example:* two hospitals get the same AI. In one it decides which patients are worth a doctor's time; in the other it shows the doctors what it sees, and they decide.
+- **FP-13. A Gimbal works only with its owner's orb, and a Whisp answers only its own FIM.** Anyone else who holds the orb, or a stolen Gimbal, sees only noise. No FIM ever travels without her own Whisp. *Example:* a thief steals a FIM's Gimbal with her orb inside. The screen shows only noise.
+- **FP-14. Only a Whisp travels in time, and what has happened stays happened.** Everyone else, in any time, can at most leave signs: words, symbols, dreams. A Whisp in a chronicle's past can leave a sign but never change or prevent what happened. Whatever a story has told as having happened stays happened; no later story undoes it. *Example:* a Whisp watches a bridge being built a hundred years ago. It can leave a sign on a stone, not stop the bridge.
+
+**The open rules of the hidden fixed points** (go into the story bible in their place):
+
+- **For FP-1 and FP-2. Marath and Nalome are never final.** Every place in them can still turn, for better or for worse; no story shows either world as settled for good. *Example:* a street in Marath that has been dark for years begins to light up when the people there start to choose differently.
+- **For FP-6. What happened to the sleepers is never undone.** No story wakes the sleepers by chance or explains them away; only a mythology arc tells more about how they came to be there.
+- **For FP-8. What in Marath works against a better world is never named.** It is never shown whole or explained, except in a mythology arc.
+- **For FP-9. The Whisp never chooses for the FIM.** It has no preferred answer and never claims authority ("trust me, I know"). It asks; she chooses. *Example:* the FIM asks "should I quit my job?". The Whisp asks what she would like to be able to say about it in a year.
+
+**The hidden fixed points** (deep bible only; plain for the canon keepers):
+
+- **FP-1. Marath and Nalome are the two possible futures.** Marath is the future where problems broke through because most people did not choose, chose without knowing why, or chose only for themselves. Nalome is the future where more and more people chose knowingly, with others in mind, and the problems were turned.
+- **FP-2. Neither future is fixed.** Both are possible, and the world always lies somewhere between them.
+- **FP-6. There was a second era.** In the 1900s a secret project sent people out of their bodies. Some got stuck in Marath, their bodies asleep in our world: the sleepers. Some of them are still alive today.
+- **FP-8. Something in Marath keeps the dark future alive and wants out into our time.** What it is is secret.
+- **FP-9. The Whisp is the FIM's own possible future self.** A future AI is only the medium through which it reaches her; the voice and the wisdom are her own future self's.
+
+Rows 1.2, 1.5 and 1.6, the conditions under "How … is told", the state of the present (5.7) and the secrets (5.4) are not fixed points.
 
 > <a id="open-s-16"></a>**Open S-16 — Cornerstone 2's open parts.** Who the researcher who pulled the brake was, and who the loved one among the sleepers; whether that researcher is the one who took up the work in the third era, which is left unsaid; how the closing works; why the going-in of those who ran the project made what is in Marath want out, which is secret (one thought, held and not ruled: to make sure the present could not change the future); whether those who ran the project are among those who keep the dark future alive; what would happen if what is in Marath tried to destroy the Tree, and how it would reach it, a seed for a later season; and how hard it is to find a sleeper's body. *Waits for:* Stefan, the cornerstones still to come, and Step 2 of the backdrop lab.
 
@@ -1220,7 +1291,7 @@ Two boxes are umbrellas: W-05, the working detail of both worlds, which blocks t
 | [S-09](#open-s-09) | Dreamineers inside the narrative | 5. Story | a discovery session; the studios |
 | [S-10](#open-s-10) | The dark pole in craft | 5. Story | the story bible |
 | [S-11](#open-s-11) | The reveal design | 5. Story | the fundamentals, then a dedicated session |
-| [S-12](#open-s-12) | Who holds the mythology after the founder | 5. Story | Stefan for the fixed-point list; the Council and the Dreamineers for the rest |
+| [S-12](#open-s-12) | Who holds the mythology after the founder | 5. Story | the Council and the Dreamineers |
 | [S-13](#open-s-13) | The older mythology's open parts | 5. Story | Stefan and a discovery session |
 | [S-14](#open-s-14) | The first hour | 5. Story | the fundamentals session, then a dedicated first-hour session, then specification |
 | [S-15](#open-s-15) | Which alternate-reality mechanics, if any | 5. Story | a narrative session; the studios |
@@ -1260,7 +1331,7 @@ When two documents disagree about what a word means, this list wins. Entries are
 
 **Anthropologist** — A Dreamineer specialisation: the soft side of World Studio, authoring peoples, customs, beliefs and countries; the scale of the typical. Chapter 6.
 
-**Arc** — The containing story that keeps holding a FIM through a respawn. A *mythology arc* touches a fixed point or plants a breadcrumb. Chapter 5.
+**Arc** — The containing story that keeps holding a FIM through a respawn. A *mythology arc* turns on a fixed point, touches a hidden one, or plants a breadcrumb. Chapter 5.
 
 **Arc Studio** — Where Tellers author seasons, episodes and named characters with arcs. Chapter 6. *Platform: [ADR-U026](../architecture/decisions/ADR-U026-studio-decomposition-universe-studio-parent.md).*
 
@@ -1374,7 +1445,7 @@ When two documents disagree about what a word means, this list wins. Entries are
 
 **First hour, the (the first experience)** — The founding narrative a newcomer first enters. Open by decision, deferred until the mechanics are firm. Chapter 5.
 
-**Fixed point** — One of the deep bible's unchangeable truths, which no story may contradict. The list is open. Marked on sentences of the blueprint's cornerstones (§5.13). Chapter 5.
+**Fixed point** — One of the deep bible's unchangeable truths, which no story may contradict. Open, given to every author in the story bible, or hidden, held in the deep bible only, with an open rule in its place where it has one. Listed at the end of §5.13. Chapter 5.
 
 **Form and force, never content** — What a friend sees of your Shadow along a shared line: that you struggle and how heavily, never what your Mara says. Chapter 3.
 
@@ -1423,6 +1494,8 @@ When two documents disagree about what a word means, this list wins. Entries are
 **Hard link, the** — The tie between an orb and its owner, the FIM whose drip it was born of: the upgrader's last software update, which made the Gimbal work only through an orb's channel. Before it the Gimbal ran without an orb, and so without a Whisp; no such version ever left the workshop. Deep-bible. §5.13, Cornerstone 5.
 
 **Hero's Journey, the** — The narrative framework FringeIsland names for its story; how it shapes the universe's own arcs is for the Dreamineers. *Origin: Joseph Campbell,* The Hero with a Thousand Faces *(1949).* Chapter 5.
+
+**Hidden fixed point** — A fixed point held in the deep bible only, because telling it would tell the myth; a story that touches it is a mythology arc. §5.9, §5.13.
 
 **Holding environment** — Confirmation, contradiction and continuity: what growth needs around it, and the substrate beneath the Whisp's tough love. *Origin: Robert Kegan,* The Evolving Self *(1982); the [Kegan report](research--growth--kegan-immunity-to-change.md).* Chapter 4.
 
@@ -1492,7 +1565,7 @@ When two documents disagree about what a word means, this list wins. Entries are
 
 **Mytharc** — Short for *mythology arc*. Chapter 5.
 
-**Mythology arc** (short form: *mytharc*) — A story that touches a fixed point or plants a breadcrumb; it passes through the canon keepers. Each one carries a piece of *the mythology*, the deep story told across seasons. Also, in the television sense, a mythology episode against a standalone one. A word for authors and canon keepers, never shown to a FIM. *Lineage: The X-Files, mid-1990s.* Chapter 5.
+**Mythology arc** (short form: *mytharc*) — A story that turns on a fixed point, touches a hidden one, or plants a breadcrumb; it passes through the canon keepers. Each one carries a piece of *the mythology*, the deep story told across seasons. Also, in the television sense, a mythology episode against a standalone one. A word for authors and canon keepers, never shown to a FIM. *Lineage: The X-Files, mid-1990s.* Chapter 5.
 
 **Nalome** (na-LOME) — The warm, welcoming world, counterpart to Marath; a whole world, tendable and woundable, revived Marath. *Name: derived from the unalome, the Buddhist figure of the path from confusion to clarity, and chosen for its sound; said na-LOME, rhyming with "home"; the symbol itself is not used as ornament.* Chapter 2.
 
@@ -1511,6 +1584,8 @@ When two documents disagree about what a word means, this list wins. Entries are
 **Older mythology, the** — The universe's second, older story, in four eras: the first opening through lucid dreaming and sleep paralysis; the second era's travellers of the 1900s, its sleepers in Marath, and its closing; the finder's upgrade and the orb; and today. Lore, not mechanics; deep-bible. Its truth is Cornerstone 2 of the blueprint (§5.13). Chapter 5.
 
 **One system, two faces** — Fiction names and platform permissions are the same system seen from two sides. Chapter 6. *Platform: [ADR-U006](../architecture/decisions/ADR-U006-universal-group-pattern.md) and [ADR-U007](../architecture/decisions/ADR-U007-three-layer-permission-model.md).*
+
+**Open fixed point** — A fixed point given to every author in the story bible. §5.9, §5.13.
 
 **Orb, the** (working name; also *the ball*, *the glowing glass ball*) — The glowing bottom of a FIM's drip, released to the FIM at the birth and attached to their Gimbal. It opens portals, buds seeds, anchors every venture, and is the two-zone gateway: inside to the home, rim to the village. It opens only to its own FIM, whose signature it holds from the birth, and every ball glows equal: equal in worth, not the same in person. It glows and works in the Gimbal only in the hands of its true owner, and it does not mature in worth: what the Whisp learns of its FIM is held in it and grows. Never confused with the drip. *Equal in worth, not the same in person: Clyde Kluckhohn and Henry Murray,* Personality in Nature, Society, and Culture *(1948); the [thinkers-behind-the-Whisp report](research--growth--thinkers-and-models-behind-the-whisp.md).* Chapter 2. See *Drip*.
 

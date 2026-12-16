@@ -36,6 +36,7 @@
 | Session 10 (Part 3) | 2026-12-09 | The FringeIsland Universe blueprint: Stefan's new term (S129), Option 1 ruled (S130): the drawing of the backdrop, the plan all stories are built from; it lives in the bible, never as a separate document, and an artifact can be lifted out of it. The clash in Candidate X (X-4) corrected to "no finished plan". Which parts belong, where in the bible, and who sees the artifact are still to be settled. The parts reviewed one at a time, starting with the load-bearing walls and the cornerstone on why there are two worlds (S131 onward). Cornerstone 1 locked and reordered (S181, S182); Cornerstone 2 under review row by row from 2026-12-10 (S183 onward), with the back-story of the sleepers, the three generations of the Gimbal and the orb (S184 to S197); the four eras, the way home, why the second era ended, the cornerstones reordered and Cornerstone 2 locked (S198 to S260); the blueprint to stand as §5.13, its artifact for the canon keepers only (S261). Baked-into-the-bible list written; CQ-024 raised | Closed at S261 |
 | Session 11 (Part 3) | 2026-12-14 | Cornerstone 3, Same tool, different teachers (Candidate Z), reviewed row by row, one question at a time; opened with a reading of the inspiration library's works on AI, tools, machines that learn from people, and teachers and mentors (inspiration only, nothing canon); Z-2 reread in the light of S253 (S263 onward). Cornerstone 3 rebuilt on Stefan's four levels of AI (the Gimbal, its reading of the orb and the signature, the Whisp, our world) and locked as "AI makes the Whisp possible; people decide where it leads" (S264 to S283); Cornerstone 4, "All times exist at once; only a Whisp travels between them", worked out and locked (S284 to S292). S264 to S292 held in a project document while the computer was unreachable on 2026-12-15, written here 2026-12-16 | Closed at S292 |
 | Session 12 (Part 3) | 2026-12-16 | Cornerstone 5, what has happened: the present up to today, as rules in the blueprint and not events; opened with a reading of the inspiration library's works on vanished inventors, found devices, hidden research and the one who takes up a work after another (inspiration only, nothing canon); the secrets of S248, S251, S254, S255 and the rollback (S187, S262) kept (S293 onward). Rows 5.1 to 5.9 ruled one at a time: the four eras on a timeline, the present as the real today, the upgrader (one person, also the finder), the Whisp channel and the hard link (S299 to S302), three secrets named and never answered, the missing upgrader, the workshop and the drawings that reached the public, the shared present, what the world knows, what has happened stays happened (S294 to S314); a review of all five cornerstones moved the eras from 2.1, trimmed 2.3, rebuilt 3.2 as the orb and the Whisp channel, and moved the upgrader's conditions to Cornerstone 5 (S315 to S320); Cornerstone 5 locked (S321); a backlog row added for writing the back story out | Closed at S321 on 2026-12-16 |
+| Session 13 (Part 3) | 2026-12-16 | The fixed points of the blueprint (S-12): few and load-bearing (S324); open and hidden, with the who-sees-what table for §5.9 (S326, S327); fourteen fixed points, nine open and five hidden, on Claude's recommendations (S328); rewritten so that a newcomer understands them, with words for authors (S329) | Closed at S329 on 2026-12-16 |
 ---
 
 ### Discovery backlog (open topics awaiting sessions)
@@ -7719,3 +7720,204 @@ For Claude Code, after commit ae8544ab. Line numbers are those of the bible afte
 5. **Row 5.6.** "the hard link made the Gimbal safe for others" becomes "the hard link, which ties each orb to its owner, made the Gimbal safe for others". The second mention, "(the interface, the channel and the hard link)", stays.
 6. **How Cornerstone 5 is told.** "no version from before the hard link ever left the workshop" becomes "no version from before the hard link, which ties each orb to its owner, ever left the workshop"; the condition on the hard link becomes: "*The hard link is always said with what it is,* the tie between an orb and its owner, at its first mention in every row, condition and glossary entry." (In "How Cornerstone 3 is told" likewise, if the condition stands there.)
 7. **Glossary, "Upgrader, the".** "…and the hard link;" becomes "…and the hard link, which ties each orb to its owner;".
+
+### Session 13 — 2026-12-16 — the fixed points of the blueprint
+
+**Date:** 2026-12-16
+**Status:** Closed at S329 (2026-12-16; S329 added after the close at S328)
+**Relates to:** Session 12 (S321, the blueprint complete; S322, the sweep's corrections, bible sha256 `e8fa176b7f72`); Sessions 10 to 12, each cornerstone's fixed-point candidates in Part 2; the bible's §5.9 (fixed points, mythology arcs, the breadcrumb register), §5.13 (the blueprint, Cornerstones 1 to 5); Open S-12. Queue row 12, the mythology.
+**Participants:** Stefan (Founder), Claude (Cowork)
+**Focus:** which sentences of the blueprint's five cornerstones are fixed points.
+
+#### 323. Session 13 opened: the fixed points, prepared while the sweep ran
+
+**Statement (Stefan, 2026-12-16, translated from Swedish), while Claude Code baked Session 12 in:** "While CC is working, shall we look at 'the next step is to mark fixed points in all five cornerstones (S-12); then the back story can be written out; it has its own row in the backlog', or wait?" *Original:* "medan cc jobbar, ska vi kika på \"Nästa steg är att markera fixed points i alla fem hörnstenarna (S-12). Därefter kan bakgrundsberättelsen skrivas ut. Den har en egen rad i backloggen.\" eller vänta?"
+
+**Held (interpretation check):** the choice of fixed points was prepared in the chat while the sweep ran and is written here after it (commits 88c3b2ad and 363dbce1). The marking itself is on the bible's sentences, through this session's Baked into the bible; the read-through of §5.13 after the sweep comes with it.
+
+#### 324. What makes a sentence a fixed point: few and load-bearing
+
+**Statement (Stefan, 2026-12-16):** "opt1"
+
+**Held (interpretation check):** ruled, Option 1. A fixed point is one of few load-bearing sentences, some ten to twenty: a sentence is one if a story that contradicted it would break the universe's logic (the two futures, the Whisp as the FIM's own future self) or its promise to the FIM (no FIM can get stuck, only her own Whisp answers). The conditions under "How … is told" are rules for authors, not truths about the world, and are not fixed points. A fixed point never changes, so a state of the present that a story may move (no one has come home yet) is not one. Options 2 (the whole blueprint fixed) and 3 (only the backdrop's core, some five sentences) not taken.
+
+**Challenge (Claude):** fifteen candidates proposed, drawn from the cornerstones' fixed-point candidates in Part 2 and corrected for Session 12: two struck ("How an orb is born … is known only to the one who made it possible", which clashes with S299 and row 5.3; "No one has come home yet", a state, not a truth). Next: how to go through them.
+
+#### 325. The candidates taken one cornerstone at a time, against the bible's own sentences
+
+**Statement (Stefan, 2026-12-16):** "opt1"
+
+**Held (interpretation check):** ruled, Option 1: one question per cornerstone, in the order Cornerstone 1, 2, 3, then 4 and 5 together; each candidate checked against the sentence as it now stands in §5.13 (sha256 `e8fa176b7f72`), so that what is marked is the bible's own wording.
+
+#### 326. Who sees what: the deep bible, the story bible and the fixed points, kept as a table
+
+**Statement (Stefan, 2026-12-16, translated from Swedish), on Claude's explanations of why there are cornerstones and fixed points:** first "a short question before we decide and go on: why do we have cornerstones and fixed…?"; then "so are our fixed points the same thing as the showrunner's mythology? I don't quite follow"; then, on Claude's table: "Can that table be saved in a suitable place so that we can refer to it from now on, if we haven't already done so? I will forget ;-)" *Original:* "kort fråga innan vi bestämme roch går vidare, varför har vi corner stones och fixed...?" / "så är våra fixed points samma sak som showrunnerns mytologi? jag hänge rinte riktigt med" / "kan den där tabellen läggas sparas på lämpligt ställe så vi kan referera till den framöver om vi nu inte redan gjort det? jag kommer glömma ;-)"
+
+**Held (interpretation check):**
+- **Why the blueprint:** many authors write in one world independently; the cornerstones hold the backdrop's truths by theme, and the chronicles stand on them (§5.13). **Why fixed points:** the few sentences no story may ever contradict; they are what can be handed to authors without telling the backdrop, they mark where a story becomes a mythology arc, and they protect the FIM's promise and let the mystery pay off (§5.9).
+- **The table, kept.** Not yet in the bible in this form: §5.9 describes the three tiers in prose. Its home is §5.9, as a short table after the tiers; it goes into this session's Baked into the bible. Until then it is here:
+
+| In a television series | In FringeIsland | Who sees it |
+|---|---|---|
+| The showrunner's mythology: the whole truth, the answers to the mysteries | **The deep bible**, the blueprint and its five cornerstones among it | The canon keepers only (§5.9) |
+| The series bible the writers receive | **The story bible**: the world's rules, the fixed points, and what may be hinted | Every author |
+| The few things no episode writer may break | **The fixed points** | In the story bible, without what they mean |
+
+  *Example:* an author receives the fixed point "only a FIM's own Whisp answers through her orb" and can write a stolen Gimbal that shows the thief only noise, without knowing that the Whisp is the FIM's future self; that stays in the deep bible.
+- **Raised by the table (open, asked next):** two of Claude's fifteen candidates, the Whisp as the FIM's own future self and its voice as the future self's, would hand the myth to every author if fixed points go into the story bible, against §5.8 and §5.9. Claude's Option 1: open fixed points (in the story bible) and hidden fixed points (deep bible only, always through the canon keepers). The table's last row follows that ruling.
+
+#### 327. Two kinds of fixed point: open and hidden
+
+**Statement (Stefan, 2026-12-16):** "opt1"
+
+**Held (interpretation check):** ruled, Option 1. **Open fixed points** go into the story bible as rules every author receives (no FIM can get stuck; only a FIM's own Whisp answers through her orb). **Hidden fixed points** stay in the deep bible only, and any story that touches one is a mythology arc, through the canon keepers (the Whisp as the FIM's own future self; Marath and Nalome as the two futures). A hidden fixed point may carry an open rule in story-bible terms that keeps it without telling it (the Whisp never takes sides and never chooses for the FIM). §5.9 is to say so, with the table of S326, whose last row becomes: open fixed points in the story bible, without what they mean; hidden fixed points in the deep bible only. Both go into this session's Baked into the bible.
+
+#### 328. All of Claude's recommendations taken; the fixed points set; Session 13 closed
+
+**Statement (Stefan, 2026-12-16, translated from Swedish), on Claude's proposal for Cornerstone 1:** "We go with all your recommended options." *Original:* "vi går på alla dina rekommenderade optioner"
+
+**Held (interpretation check):** read as Claude's recommendation taken for Cornerstone 1 and, without further questions, for Cornerstones 2 to 5, with the whole list shown to Stefan afterwards to strike or change. Claude's calls, in Stefan's name: the marked sentences are the bible's own wording (sha256 `e8fa176b7f72`); "the dark future has no sender" is struck (not in the bible); candidates 6 and 7 are one hidden fixed point, in row 3.3; the list is kept at the end of §5.13 rather than as marks inside the rows, so that the rows stay readable; a story that only keeps an open fixed point is not a mythology arc, one that turns on a fixed point is. Fourteen fixed points, nine open and five hidden, four of the hidden with an open rule:
+
+| No. | Kind | Row | The sentence | Open rule for authors |
+|---|---|---|---|---|
+| FP-1 | hidden | 1.1 | "Marath is the future where most people do not choose, choose without knowing why, or choose only for their own sake, and where today's problems have broken through in full. Nalome is the future where more and more people choose knowingly, with others in mind, and where the problems were turned." | Marath and Nalome are never shown as final: every place in them can still turn. |
+| FP-2 | hidden | 1.1, 1.4 | "Both are possible, and neither is fixed." | as FP-1 |
+| FP-3 | open | 1.3 | "Mara is the person's own inner voice." | |
+| FP-4 | open | 1.3 | "When the FIM tests it and what Mara predicted does not happen, Mara loses its power." | |
+| FP-5 | open | 1.4 | "The ways of choosing are not kinds of people." "No one always chooses in the same way." | |
+| FP-6 | hidden | 2.1 | "Some travellers got stuck in Marath: the sleepers." "…some of them are still alive today." | No story undoes what happened to the sleepers. |
+| FP-7 | open | 2.3 | "So a FIM can go to Nalome and to Marath, the near side and the far side, perhaps the beyond, and can never get stuck" | |
+| FP-8 | hidden | 2.2 | "…something in Marath that wants out into our time. What it is is secret; it is the universe's great counterforce." | The great counterforce is never named, shown whole or explained outside a mythology arc. |
+| FP-9 | hidden | 3.3 | "A future AI made it possible for the Whisp, the FIM's own possible future self, to reach her in the present" "The voice and the wisdom are the future self's; the AI is the medium" | The Whisp never chooses for the FIM, has no preferred answer, and never says "trust me, I have seen it". |
+| FP-10 | open | 3.1 | "The Gimbal never speaks to the FIM: it is the line and the window, never the voice." | |
+| FP-11 | open | 3.2 | "a signature that is the FIM's alone, a unique key, which says whose orb it is and never what kind of person she is" | |
+| FP-12 | open | 3.4 | "AI takes over only where people hand it their choices" | |
+| FP-13 | open | 3.2, 5.5 | "In anyone else's hands the Whisp does not answer, and the Gimbal shows only noise" "a FIM's Gimbal never works without its owner's orb, so a FIM never travels without her Whisp" | |
+| FP-14 | open | 4.2, 4.3, 5.9 | "Only a Whisp travels in time; everyone else leaves signs." "A Whisp in the past can leave a sign, and never prevent what happened." "An event told in a chronicle becomes part of the past, and no later story rewrites it" | |
+
+Not fixed points, and why: rows 1.2, 1.5, 1.6 (tools of telling); the conditions under "How … is told" (rules for authors, S324); "No one has come home yet" (a state of the present, row 5.7); the secrets of row 5.4 (named, never answered). Session 13 closes at S328.
+
+#### Patterns and cross-cutting observations
+
+- **A question about why turned into a rule.** Stefan's "why do we have cornerstones and fixed points?" (S326) showed that two candidates would have handed the myth to every author; the answer was a second kind of fixed point (S327).
+- **The bible's own words.** Every fixed point is a sentence already in §5.13, checked against the baked text; none is written for the list.
+- **Kept where it can be found.** The who-sees-what table goes into §5.9, where Stefan can refer to it (S326).
+
+#### Open threads
+
+- **Stefan's review of FP-1 to FP-14,** taken on Claude's recommendation (S328): strike, change or add at any time, in a session.
+- **The back story written out** (the backlog row of S306), now that the blueprint and its fixed points stand.
+- **The rest of S-12:** who holds the mythology after the founder, how an author moves from the story bible to the deep bible, and where the deep bible lives before outside contributors arrive.
+- **The story bible itself:** cut from the deep bible, with the open fixed points and the open rules (CQ-019).
+
+#### Baked into the bible
+
+For Claude Code to carry into `bible--fringeisland-universe.md`. Line numbers are those of the bible after commit 363dbce1 (its sha256 begins `e8fa176b7f72`); match on the quoted text. Leave out every statement number.
+
+**A. §5.13, the fixed points.** Replace the line "*Which sentences are fixed points is still to be marked.*" (line 994) with:
+
+> **The fixed points**
+>
+> These sentences of the blueprint are its fixed points: no story may contradict them (§5.9). An **open** fixed point goes into the story bible as it stands. A **hidden** fixed point stays in the deep bible, because telling it would tell the myth; where it has an open rule, the rule goes into the story bible in its place.
+
+followed by the table of S328 (columns No., Kind, Row, The sentence, Open rule for authors), copied as it stands in `discovery--the-universe-in-the-making.md`, and by: "Rows 1.2, 1.5 and 1.6, the conditions under "How … is told", the state of the present (5.7) and the secrets (5.4) are not fixed points."
+
+**B. §5.9.**
+- "**The story bible** is what authors receive: the rules of the world, the fixed points, and what may be hinted but not what it means." becomes "**The story bible** is what authors receive: the rules of the world, the open fixed points and the open rules of the hidden ones, and what may be hinted but not what it means."
+- "A **fixed point** is one of the deep bible's unchangeable truths, a backdrop fact no story may contradict." gets, after it: "A fixed point is open, given to every author in the story bible, or hidden, held in the deep bible only, because telling it would tell the myth; a hidden fixed point may carry an open rule that keeps it without telling it. The list is at the end of §5.13."
+- "A story that touches a fixed point or plants a breadcrumb is a **mythology arc**" becomes "A story that turns on a fixed point, touches a hidden one or plants a breadcrumb is a **mythology arc**"; a story that only keeps an open fixed point is not.
+- After the three tiers' list, add:
+
+> | In a television series | In FringeIsland | Who sees it |
+> |---|---|---|
+> | The showrunner's mythology: the whole truth, the answers to the mysteries | The deep bible, the blueprint among it | The canon keepers only |
+> | The series bible the writers receive | The story bible: the world's rules, the open fixed points, what may be hinted | Every author |
+> | The few things no episode writer may break | The fixed points: the open ones in the story bible without what they mean; the hidden ones in the deep bible only | Open: every author. Hidden: the canon keepers |
+>
+> An author who receives "only a FIM's own Whisp answers through her orb" can write a stolen Gimbal that shows the thief only noise, without knowing that the Whisp is the FIM's own future self.
+
+**C. Open S-12 (§5.9).** After its *Waits for:* add: "*Partly answered:* the fixed points are listed at the end of §5.13, open and hidden; who holds the mythology after the founder, and where the deep bible lives, stay open." In chapter 8, S-12's "Waits for" column: "the Council and the Dreamineers".
+
+**D. Chapter 9, the glossary.** **Fixed point** (line 1377): "The list is open. Marked on sentences of the blueprint's cornerstones (§5.13)." becomes "Open, given to every author in the story bible, or hidden, held in the deep bible only, with an open rule in its place where it has one. Listed at the end of §5.13." New entries in their places: "**Open fixed point** — A fixed point given to every author in the story bible. §5.9, §5.13." and "**Hidden fixed point** — A fixed point held in the deep bible only, because telling it would tell the myth; a story that touches it is a mythology arc. §5.9, §5.13."
+
+- **Arc** (line 1263) and **Mythology arc** (line 1495): "touches a fixed point or plants a breadcrumb" becomes, in both, "turns on a fixed point, touches a hidden one, or plants a breadcrumb".
+
+**E. The discovery queue** (`docs/planning/universe-discovery-queue.md`), row 12: S-12 partly answered (the fixed points).
+
+**Stays as it is:** the rows of Cornerstones 1 to 5.
+
+#### 329. The fixed points rewritten so that a newcomer understands them
+
+**Statement (Stefan, 2026-12-16, translated from Swedish), after S328:** "The table with C1 to C5 is hard to interpret. Is the idea that an ordinary person, a FIM, a Teller or a Dreamineer, should understand what the sentences refer to? If yes, the table must be rewritten so that it becomes much more specific and unambiguous." Then: "As a test, read the table's content from the perspective that you are completely new to the FringeIsland universe." Then, on Claude's test (one of fourteen understandable without prior knowledge, FP-12; and FP-9, the hidden one, the easiest): "Yes, rewrite." *Original:* "tabellen med C1 till C5 är svårtolkad. skulle det vara meningen att en vanlig människa FIM/teller/dreamineer ska förstå vad meningarna syftar på? Om ja så måste tabellen skrivas om så den blir mycket mer specifik och entydig." / "Som test, läsa tabellens innehåll utifrån perspektivet att du är helt ny för FringeIslans Universe." / "ja skriv om"
+
+**Held (interpretation check):**
+- **Who must understand them.** FIMs never see the fixed points. Tellers, Wayfinders and Dreamineers receive the open ones and the open rules in the story bible, without the blueprint, so those must stand on their own. Canon keepers see all, and need each one unambiguous to judge a story by it.
+- **The rewrite.** Every fixed point keeps the bible's sentence as its anchor (the S328 table), and gets a plain statement of what it means for a story, what a story may do and never does, and an example. The open ones and the open rules use only the words in a short list of words for authors; no row numbers, no "she" or "it" without saying who or what; nothing in them tells a hidden fixed point. The hidden ones are explained plainly for the canon keepers only.
+- **Claude's second test, as a newcomer with only the words for authors:** all nine open fixed points and all four open rules read on their own; none uses a word outside the list; none lets an author work out that the Whisp is the FIM's future self, that the worlds are futures, or that there was a second era. One example was changed for that reason (FP-14 no longer uses the researcher of 1974).
+
+**Words for authors** (the only words the open fixed points and open rules use):
+- **FIM** — a person who has become a member of FringeIsland and explores it through her Whisp.
+- **Whisp** — a FIM's own inner voice of wisdom. It travels the other worlds for her while she stays at home, and talks with her.
+- **Gimbal** — the device (on the platform, the app) through which a FIM sees what her Whisp sees and talks with it.
+- **Orb** — a small glowing ball that belongs to one FIM only. It sits in her Gimbal, and her Whisp lives in it.
+- **Signature** — the key in every orb that belongs to its owner alone; it opens the way between the Gimbal and her Whisp.
+- **Cord** — the line that ties a travelling Whisp to its orb.
+- **Seed** — an anchor a FIM may plant along the way. If the cord is damaged, the Whisp falls back to the last seed, or to the orb.
+- **Mara** — a person's own inner voice that holds her back, trying to keep her safe and the same.
+- **Marath** — the dark world a Whisp can reach, where hidden fears and old patterns take shape; hostile at first sight.
+- **Nalome** — the warm world a Whisp can reach, where growth and care take shape.
+- **The sleepers** — people who lie in a sleep no one can wake them from, while they are stuck in Marath.
+- **Chronicle** — the story of one problem humanity faces, across time; every season and episode stands on one.
+- **Mythology arc** — a story that carries a piece of the universe's deep story; it goes through the canon keepers.
+
+**The open fixed points** (go into the story bible):
+
+- **FP-3. Mara is always the person's own voice.** Mara is never an outside being, a demon or an enemy that invades a person. A story may give Mara a shape, and in Marath it can be met as a figure, but what that figure says is the person's own fear speaking. *Example:* in Marath a FIM's Whisp meets a tall figure that whispers "they will laugh at you". It is her own fear, not a monster from elsewhere.
+- **FP-4. Mara loses its power when its warning does not come true.** Mara weakens when the person does the thing Mara warned against and what it predicted does not happen. Where the danger is real, Mara was right, and the person keeps that knowledge. A story never defeats Mara by force, by magic or by someone else's word. *Example:* she sings at the party, no one laughs, and the next time Mara's warning is weaker.
+- **FP-5. No one is one kind of person all through.** Every person, every couple and every society chooses well in some parts of life and badly in others. A story never labels a character as simply selfish, weak or good. *Example:* a factory owner who poisons the stream is also the most caring father in the chronicle.
+- **FP-7. No FIM can ever be trapped, lost or taken.** The FIM stays at home; only her Whisp travels, tied to her orb by its cord. If the cord is damaged, the Whisp falls back to the last seed or to the orb. A story may put a Whisp in danger; it never leaves a FIM stuck or harmed, in any world. *Example:* deep in Marath, Mara tears the cord, and the Whisp lands at the seed the FIM planted that morning.
+- **FP-10. The Gimbal never speaks.** The Gimbal never talks, advises or decides. It shows the FIM what her Whisp sees and carries their conversation; every word she hears through it is her Whisp's. *Example:* the Gimbal never flashes "Danger ahead". The Whisp may say it.
+- **FP-11. An orb's signature says whose it is, never what kind of person.** Every orb carries a signature that is its owner's alone, like a key that fits one lock. No story uses it to rank, judge, sort or profile a FIM. *Example:* no device, character or group reads an orb to learn whether its owner is brave or weak.
+- **FP-12. AI takes control only where people hand it their choices.** AI in a story is never evil by nature and never the hero that saves people; what it becomes depends on how people use it. *Example:* two hospitals get the same AI. In one it decides which patients are worth a doctor's time; in the other it shows the doctors what it sees, and they decide.
+- **FP-13. A Gimbal works only with its owner's orb, and a Whisp answers only its own FIM.** Anyone else who holds the orb, or a stolen Gimbal, sees only noise. No FIM ever travels without her own Whisp. *Example:* a thief steals a FIM's Gimbal with her orb inside. The screen shows only noise.
+- **FP-14. Only a Whisp travels in time, and what has happened stays happened.** Everyone else, in any time, can at most leave signs: words, symbols, dreams. A Whisp in a chronicle's past can leave a sign but never change or prevent what happened. Whatever a story has told as having happened stays happened; no later story undoes it. *Example:* a Whisp watches a bridge being built a hundred years ago. It can leave a sign on a stone, not stop the bridge.
+
+**The open rules of the hidden fixed points** (go into the story bible in their place):
+
+- **For FP-1 and FP-2. Marath and Nalome are never final.** Every place in them can still turn, for better or for worse; no story shows either world as settled for good. *Example:* a street in Marath that has been dark for years begins to light up when the people there start to choose differently.
+- **For FP-6. What happened to the sleepers is never undone.** No story wakes the sleepers by chance or explains them away; only a mythology arc tells more about how they came to be there.
+- **For FP-8. What in Marath works against a better world is never named.** It is never shown whole or explained, except in a mythology arc.
+- **For FP-9. The Whisp never chooses for the FIM.** It has no preferred answer and never claims authority ("trust me, I know"). It asks; she chooses. *Example:* the FIM asks "should I quit my job?". The Whisp asks what she would like to be able to say about it in a year.
+
+**The hidden fixed points** (deep bible only; plain for the canon keepers):
+
+- **FP-1. Marath and Nalome are the two possible futures.** Marath is the future where problems broke through because most people did not choose, chose without knowing why, or chose only for themselves. Nalome is the future where more and more people chose knowingly, with others in mind, and the problems were turned.
+- **FP-2. Neither future is fixed.** Both are possible, and the world always lies somewhere between them.
+- **FP-6. There was a second era.** In the 1900s a secret project sent people out of their bodies. Some got stuck in Marath, their bodies asleep in our world: the sleepers. Some of them are still alive today.
+- **FP-8. Something in Marath keeps the dark future alive and wants out into our time.** What it is is secret.
+- **FP-9. The Whisp is the FIM's own possible future self.** A future AI is only the medium through which it reaches her; the voice and the wisdom are her own future self's.
+
+#### Addendum to Session 13's Baked into the bible (2026-12-16)
+
+Replaces part of point A. In §5.13's "The fixed points", keep the introductory paragraph; in place of the S328 table, put: the S328 table cut to its first four columns (No., Kind, Row, The sentence), as the anchor in the bible's own words; then, under "**Words for authors**", "**The open fixed points**", "**The open rules of the hidden fixed points**" and "**The hidden fixed points**", the four blocks of S329 as they stand; then the closing sentence of point A ("Rows 1.2, 1.5 and 1.6 … are not fixed points."). Add to the introductory paragraph: "The open fixed points and the open rules use only the words for authors, so that they can be read without the blueprint; they are what the story bible receives." Points B to E stand.
+
+#### 330. The orb's signature, not its mark
+
+**Statement (Stefan, 2026-12-16, translated from Swedish):** "The orb's signature, not mark." *Original:* "Orb's signature inte mark"
+
+**Held (interpretation check):** in S329, FP-11 says "signature" where it said "mark", as the bible does (row 3.2, the glossary); "Signature" is added to the words for authors ("the key in every orb that belongs to its owner alone; it opens the way between the Gimbal and her Whisp"). To keep "mark" from meaning two things, FP-14's signs become "words, symbols, dreams" and its example "a sign on a stone". The addendum of S329 carries these as they now stand.
+
+#### 331. After the sweep: two clarifications of Session 13
+
+**Statement (Stefan, 2026-12-16):** Claude Code's report on the sweep (commits 6bc61a39 and 2b7081cf; the bible's sha256 begins `063e3041275c`), relayed by Stefan, with two points to settle.
+
+**Held (interpretation check):** both follow from what Session 13 ruled (S328), so Claude settles them without a new question:
+- **§5.9:** the sentence "A story that only keeps an open fixed point is not a mythology arc." is part of the rule, not an explanation; it goes into §5.9 right after the sentence on what a mythology arc is.
+- **Open S-12:** its "*Waits for:*" no longer names Stefan for the fixed-point list, which is done; it reads "the Council and the Dreamineers", like its row in chapter 8.
+
+#### Second addendum to Session 13's Baked into the bible (2026-12-16, after the sweep)
+
+For Claude Code, after commit 2b7081cf (the bible's sha256 begins `063e3041275c`); match on the quoted text.
+
+1. **§5.9.** After the sentence that ends "…is a **mythology arc**, a *mytharc* for short; it passes through the canon keepers and is commissioned through the canon function." add: "A story that only keeps an open fixed point is not a mythology arc."
+2. **Open S-12.** "*Waits for:* Stefan for the fixed-point list; the Council and the Dreamineers for the rest." becomes "*Waits for:* the Council and the Dreamineers."
