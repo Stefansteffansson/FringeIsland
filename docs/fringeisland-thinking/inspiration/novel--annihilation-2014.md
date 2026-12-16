@@ -11,7 +11,7 @@ one_liner: "An expedition journal from inside a sealed coastline that rewrites w
 tags: [zones, mutation, doubles, expedition, cosmic-horror, conditioning, records]
 touches: [mara, transfer, older-mythology, cord, whisp, backdrop, second-era, sleepers, taken]
 roots: []
-related: [film--annihilation-2018, novel--roadside-picnic-1972, film--stalker-1979]
+related: [film--annihilation-2018, novel--roadside-picnic-1972, film--stalker-1979, film--the-endless-2017]
 status: new
 promoted_to: ""
 notes: "First book of the Southern Reach series: Annihilation, Authority and Acceptance (all 2014), then Absolution (2024). Loosely adapted by Alex Garland as the film Annihilation (2018). Not in the research reports or the discovery file."

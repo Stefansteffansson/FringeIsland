@@ -11,7 +11,7 @@ one_liner: "A man buys the memory of being a secret agent and at once seems to b
 tags: [memory, identity, dream-or-waking, amnesia, many-selves, self-deception, adaptation, tyranny]
 touches: [mara, transfer, ordinary-world, ways-of-choosing]
 roots: [story--we-can-remember-it-for-you-wholesale-1966]
-related: [tv--severance-2022, game--planescape-torment-1999, film--westworld-1973, story--we-can-remember-it-for-you-wholesale-1966]
+related: [tv--severance-2022, game--planescape-torment-1999, film--westworld-1973, story--we-can-remember-it-for-you-wholesale-1966, film--dark-city-1998]
 status: new
 promoted_to: ""
 notes: "First release confirmed: 1 June 1990 in the United States and Canada. Rotten Tomatoes' own page shows 81% from 80 reviews; Wikipedia's reception section gives 80%. The page's figure is used."

@@ -11,7 +11,7 @@ one_liner: "A hired killer's last job is to shoot his own older self, sent back 
 tags: [time-travel, loops, many-selves, double, breaking-cycles, future-at-stake, regret, sacrifice, childhood]
 touches: [backdrop, whisp, mara, shadow, dark-future, contact-across-time, fixed-points]
 roots: []
-related: [tv--dark-2017, idea--the-double, idea--bootstrap-paradox, tv--counterpart-2017, film--the-call-2020, tv--signal-2016, film--dont-let-go-2019]
+related: [tv--dark-2017, idea--the-double, idea--bootstrap-paradox, tv--counterpart-2017, film--the-call-2020, tv--signal-2016, film--dont-let-go-2019, film--triangle-2009, film--primer-2004, film--timecrimes-2007, film--predestination-2014]
 status: new
 promoted_to: ""
 notes: "First release confirmed: premiere at the Toronto International Film Festival on 6 September 2012. Named reviews are taken from Wikipedia's reception section. Rotten Tomatoes figures were read from the site's own page (93% from 274 reviews; Wikipedia gives 275). No root is named: Wikipedia lists The Terminator and 12 Monkeys among the influences Johnson named, but these are influences, not the source of the key idea."

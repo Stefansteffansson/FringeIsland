@@ -11,7 +11,7 @@ one_liner: "If the future can reach the past, a thing, a piece of knowledge or a
 tags: [time-travel, loops, future-reaching-back, fate, free-will, contested-science]
 touches: [whisp, backdrop, portals, dark-future, contact-across-time, second-era, fixed-points]
 roots: []
-related: [tv--dark-2017, film--terminator-2-judgment-day-1991, film--looper-2012, film--tenet-2020, film--12-monkeys-1995, idea--grandfather-paradox, film--la-jetee-1962, film--deja-vu-2006, film--the-lake-house-2006, tv--bodies-2023]
+related: [tv--dark-2017, film--terminator-2-judgment-day-1991, film--looper-2012, film--tenet-2020, film--12-monkeys-1995, idea--grandfather-paradox, film--la-jetee-1962, film--deja-vu-2006, film--the-lake-house-2006, tv--bodies-2023, film--triangle-2009, film--primer-2004, film--timecrimes-2007, film--predestination-2014, film--time-lapse-2014]
 status: new
 promoted_to: ""
 notes: "The root of tv--dark-2017 (I0088). Also called the causal loop, the information loop or the ontological paradox. The usual answer, that idea and name come from Heinlein's By His Bootstraps (1941), holds only in part: the Encyclopedia of Science Fiction lists closed-loop stories from 1940 and earlier in 1941, and Wikipedia traces 'bootstrapping' to the old idiom, not to the story's title. Wikipedia dates All You Zombies to 1958, as the Dark entry does; the Encyclopedia of Science Fiction gives its magazine appearance as March 1959. Not in the research reports; the discovery file uses 'bootstrap' once, in an unrelated sense. Year: the earliest closed time loop the SF Encyclopedia gives, a May 1940 Amazing Stories contest (set 2026-12-08)."

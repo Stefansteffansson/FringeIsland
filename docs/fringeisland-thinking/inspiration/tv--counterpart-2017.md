@@ -11,7 +11,7 @@ one_liner: "One guarded door under an office joins our world to a copy that spli
 tags: [overlaid-worlds, double, parallel-lives, borders, thresholds, spies, experiment, identity]
 touches: [shimmer, ordinary-world, near-side, portals, whisp, mara, shadow, older-mythology, dark-future, backdrop, mist, second-era, counterforce, fixed-points]
 roots: []
-related: [novel--the-city-and-the-city-2009, idea--the-double, film--looper-2012]
+related: [novel--the-city-and-the-city-2009, idea--the-double, film--looper-2012, film--coherence-2013]
 status: new
 promoted_to: ""
 notes: "Two seasons, 20 episodes, first shown in December 2017. No root: the series is an original script, and the works critics compare it with (le Carré's spy fiction, Fringe, His Dark Materials) are comparisons, not sources its makers name in the pages read. The series calls a secret agent 'Shadow' and names a real international body and a former real state; none of that is canon, and the canon's Shadow is kept apart here."

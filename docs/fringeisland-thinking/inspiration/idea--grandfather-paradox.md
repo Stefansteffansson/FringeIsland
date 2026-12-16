@@ -11,7 +11,7 @@ one_liner: "If someone could travel into the past and stop their own grandparent
 tags: [time-travel, loops, free-will, fate, choice, the-past, contested-science]
 touches: [backdrop, portals, whisp, dark-future, contact-across-time, fixed-points]
 roots: []
-related: [idea--bootstrap-paradox, film--back-to-the-future-1985, idea--many-worlds-interpretation, film--the-terminator-1984, film--the-call-2020, tv--signal-2016, film--dont-let-go-2019, tv--bodies-2023, idea--counterfactual-history, novel--11-22-63-2011]
+related: [idea--bootstrap-paradox, film--back-to-the-future-1985, idea--many-worlds-interpretation, film--the-terminator-1984, film--the-call-2020, tv--signal-2016, film--dont-let-go-2019, tv--bodies-2023, idea--counterfactual-history, novel--11-22-63-2011, film--primer-2004, film--timecrimes-2007, film--predestination-2014, film--time-lapse-2014]
 status: new
 promoted_to: ""
 notes: "The root of I0134 Back to the Future (1985); agrees with that entry, which cites Wikipedia's Temporal paradox page. Also called the consistency paradox; variants include killing one's younger self and the 'Hitler paradox'. Year: a July 1927 letter in Amazing Stories states the paradox in its shoot-your-younger-self form; the grandfather form follows in January 1928 (Historical Dictionary of Science Fiction; set 2026-12-08). Wikipedia also says that Barjavel's Le Voyageur imprudent (1944; in English Future Times Three, 1958) is the first novel to present it. No page read names who first used the phrase 'grandfather paradox'. Close kin of I0117 (idea--bootstrap-paradox): see the Uniqueness and Relevance sections. Not in the research reports or the discovery file."

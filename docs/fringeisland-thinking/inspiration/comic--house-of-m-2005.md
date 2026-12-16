@@ -11,7 +11,7 @@ one_liner: "A grieving woman who can rewrite reality remakes the whole world so 
 tags: [grief, false-paradise, rewritten-reality, memory, awakening, mental-distress, superheroes, crossover]
 touches: [transfer, nalome, ball, village-tree-drips, becoming-a-fim, ways-of-choosing]
 roots: [comic--avengers-disassembled-2004]
-related: [tv--wandavision-2021, comic--avengers-disassembled-2004]
+related: [tv--wandavision-2021, comic--avengers-disassembled-2004, film--dark-city-1998]
 status: new
 promoted_to: ""
 notes: "An eight-issue limited series, June to November 2005, marketed as a crossover between New Avengers and Astonishing X-Men, with many tie-ins. A follow-up to the Avengers Disassembled storyline (2004), named in roots as the earlier work it continues. Root of WandaVision (I0243): Kevin Feige pitched that series as a blend of Tom King's Vision and House of M. Marvel's Age of Apocalypse (1995-96), an earlier replaced reality, is a precedent named in the text, not a root. Not in the research reports or the discovery file."
