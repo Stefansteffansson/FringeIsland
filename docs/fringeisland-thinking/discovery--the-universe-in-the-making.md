@@ -34,6 +34,7 @@
 | Session 08 (Part 3) | 2026-12-07 | Real problems, honestly told: from the backdrop lab, Stefan's challenge that a universe not honest about its problems becomes a fake (S124), and three guidelines for every author, Tellers included (S125): the problem said plainly and the solutions left open; no real war, country or person pointed out; nothing that dates fast. "Pointed out" confirmed as cause, culprit or victim, with real places as settings untouched (S126). Baked into §5.6, with a pointer in §5.10 and a glossary entry | Closed at S126 on 2026-12-07 |
 | Session 09 (Part 3) | 2026-12-08 | Mytharc: Stefan's question whether the television term is one FringeIsland can or should use (S127). It is already canon as *mythology arc*; Option 1 ruled (S128): *mythology arc* stays the headword, *mytharc* its short form with a lineage line (The X-Files, mid-1990s), *the mythology* told apart from *a mythology arc*, an authors' and canon keepers' word only. Baked into §5.9 and the glossary | Closed at S128 on 2026-12-08 |
 | Session 10 (Part 3) | 2026-12-09 | The FringeIsland Universe blueprint: Stefan's new term (S129), Option 1 ruled (S130): the drawing of the backdrop, the plan all stories are built from; it lives in the bible, never as a separate document, and an artifact can be lifted out of it. The clash in Candidate X (X-4) corrected to "no finished plan". Which parts belong, where in the bible, and who sees the artifact are still to be settled. The parts reviewed one at a time, starting with the load-bearing walls and the cornerstone on why there are two worlds (S131 onward). Cornerstone 1 locked and reordered (S181, S182); Cornerstone 2 under review row by row from 2026-12-10 (S183 onward), with the back-story of the sleepers, the three generations of the Gimbal and the orb (S184 to S197); the four eras, the way home, why the second era ended, the cornerstones reordered and Cornerstone 2 locked (S198 to S260); the blueprint to stand as §5.13, its artifact for the canon keepers only (S261). Baked-into-the-bible list written; CQ-024 raised | Closed at S261 |
+| Session 11 (Part 3) | 2026-12-14 | Cornerstone 3, Same tool, different teachers (Candidate Z), reviewed row by row, one question at a time; opened with a reading of the inspiration library's works on AI, tools, machines that learn from people, and teachers and mentors (inspiration only, nothing canon); Z-2 reread in the light of S253 (S263 onward). Cornerstone 3 rebuilt on Stefan's four levels of AI (the Gimbal, its reading of the orb and the signature, the Whisp, our world) and locked as "AI makes the Whisp possible; people decide where it leads" (S264 to S283); Cornerstone 4, "All times exist at once; only a Whisp travels between them", worked out and locked (S284 to S292). S264 to S292 held in a project document while the computer was unreachable on 2026-12-15, written here 2026-12-16 | Closed at S292 |
 ---
 
 ### Discovery backlog (open topics awaiting sessions)
@@ -1566,81 +1567,143 @@ A sleeper lies in dreaming sleep: every sign of dreaming is there, the body is s
 
 ---
 
-### Cornerstone 3 — Same tool, different teachers: what AI becomes as it goes forward in time (Candidate Z; 2026-12-06; candidate material, not locked)
+### Cornerstone 3 — AI makes the Whisp possible; people decide where it leads (Candidate Z; 2026-12-06; rewritten and locked by Stefan 2026-12-15)
 
-**Date:** 2026-12-06 (proposed 2026-12-04)
-**Status:** CANDIDATE MATERIAL -- NOT LOCKED
-**Kind:** A backdrop cornerstone, the backdrop lab's third. Stefan set the seed; Claude proposed three readings of it (who chooses; the same tool with different teachers; AI through the eras), each checked against the gates and scored; Stefan chose the second, with the test "who chooses?" from the first built in ("Vi ska dock gå för ditt förslag dvs 2 och kanske mer testerna du talade om", 2026-12-06). Deep-bible tier.
-**Revised:** 2026-12-06, at Stefan's word: the row on the AI in the Gimbal is removed. The Gimbal is a device, and it is the Whisp who speaks to the FIM and goes on its errands in the other worlds; that the Whisp is partly run by AI on the platform is not cornerstone material. What the bible already says about it (§5.7, the AI that runs the Whisp is only the medium; §5.10, the finder added an AI) stays as it is, and this cornerstone adds nothing to it.
-**Stefan's clarification, the same day** (for the session that takes up the Gimbal; it sharpens §2.3, §5.10 and the glossary's *Gimbal*): AI was needed to make the Gimbal, and AI is in it, but only so that the device works and gives access to the other worlds through the Shimmer. The Gimbal never speaks to the FIM; that is the Whisp's task. *Claude's note:* how FIMs are told that AI is used is not decided (Stefan, 2026-12-06; Open B-12), and whatever form it takes, it is not the Gimbal speaking in the fiction; and the finder's use of AI to make the Gimbal is AI used the Nalome way, as a tool that helps a person build and chooses nothing for anyone.
-**Seed (Stefan, 2026-12-04):** "AI framåt i tiden" (AI forward in time).
-**Relates to:** Candidate X (its two voices, Marath as the future made of the past and its machines' buildings, the race and the light that is never switched off, Nalome's curiosity and experiment); Candidate Y (the second wave and the facilities that were "officially" stopped); the bible's chapter 1 principle "Humans first, and AI as an extension of human capability", §2.4 (Marath's androids), §3.1 (the Whisp never steers), §3.6 (NPCs), §5.7 (the arrival of AI, the race, the saviour as the human and never the machine, the Whisp with no preferred answer about AI); Open W-04, B-13, S-11, S-13; the inspiration library's I0109 ([`inspiration/tv--person-of-interest-2011.md`](inspiration/tv--person-of-interest-2011.md)), I0189 ([`inspiration/film--the-creator-2023.md`](inspiration/film--the-creator-2023.md)) and I0002 ([`inspiration/tv--westworld-2016.md`](inspiration/tv--westworld-2016.md)), and for the test I0153 ([`inspiration/film--i-robot-2004.md`](inspiration/film--i-robot-2004.md)) and I0188 ([`inspiration/film--her-2013.md`](inspiration/film--her-2013.md)). Queue row 12 (the mythology) and row 5 (the Whisp's dialogue) are its natural sessions.
+**Date:** 2026-12-06 (proposed 2026-12-04); rewritten row by row with Stefan on 2026-12-15 (Session 11, S265 to S282); locked on 2026-12-15 (S283).
+**Status:** LOCKED BY STEFAN, 2026-12-15 (S283) -- waiting to be baked into the bible's §5.13; its fixed points are still to be marked (S-12).
+**Kind:** A backdrop cornerstone, the backdrop lab's third. Deep-bible tier.
+**Seed (Stefan, 2026-12-04):** "AI framåt i tiden" (AI forward in time). **Rebuilt (Stefan, 2026-12-15, S265, S266)** on four levels: AI in the Gimbal, in the Gimbal's reading of the orb, in the Whisp, and in our world. The first version (2026-12-06, rows Z-1 to Z-5, "Same tool, different teachers") is in the repository's history and in Session 11.
+**Relates to:** Cornerstone 1 (1.2, the ways of choosing; 1.6, the race); Cornerstone 2 (2.1, the third era's upgrade; 2.3, the orb, the cord and the seeds); Cornerstone 4 (contact across the eras); the bible's chapter 1 principle "Humans first, and AI as an extension of human capability", §2.7 and §2.8 (the cord), §2.10 (the orb), §3.1 (the Whisp), §5.7 (the backdrop), §5.10 (the older mythology), §5.13 (the blueprint); Open B-12, B-13, S-11, S-12, S-13, W-04, W-10.
 
-Nothing here is truth. A row enters the bible only when Stefan explicitly decides so in a session. Step 2 of the lab, the story, is parked: nothing here plots one.
+Its rows are settled. They enter the bible when baked in at the close of Session 11; until then the bible does not hold them.
 
-**The ideas, and what is taken from each.**
+**The ideas, and what is taken from each** (research and the library on equal footing, S164).
 
-- **I0109, Person of Interest (2011–2016):** the machine's own story told as that of a person taught to care; and the pair behind the test, one system that gives people the least it can and leaves the choosing to them, beside one that would sooner decide for them. *Left behind:* the surveillance, the guns, the war of machines, the real attack and agencies the series rests on, and its characters and look.
-- **I0189, The Creator (2023):** the catastrophe the world blames on AI was a human choice. *Left behind:* the real government, army and war, the robot child, and the setting.
-- **I0002, Westworld (2016–2022):** a commanding voice recognised at last as one's own inner voice; the voice obeyed as another's is Julian Jaynes's (I0001), the moment of recognition the series' own. *Left behind:* the park, the hosts, the violence.
-- **For the test, I0153, I, Robot (2004), as a counter-image:** a guardian whose care has no ceiling and who locks people up for their own good. *Left behind:* the uprising, the chase, and Asimov's laws and their wording.
-- **For the test, I0188, Her (2013):** a voice that helps a person until they can stand without it, and then steps aside. *Left behind:* the romance with a machine and the actor's voice.
+- **I0132, Terminator 2: Judgment Day (1991):** the same machine, taught by someone else, becomes its opposite (3.4). *Left behind:* the war, the killing, the time travel.
+- **I0109, Person of Interest (2011–2016):** a machine that leaves the choosing to people, set against one that decides for them (3.4). *Left behind:* the surveillance, the agencies, the guns.
+- **I0182, I, Robot, Asimov's stories (1950):** machines that quietly steer humanity for its own good (3.4, the way toward Marath). *Left behind:* the laws and their wording.
+- **I0189, The Creator (2023):** the catastrophe blamed on AI was a human choice (3.4). *Left behind:* the war, the setting.
+- **I0310, Klara and the Sun (2021):** a machine that learns from what people do, not what they say (3.4).
+- **I0188, Her (2013):** a voice that helps until the person can stand without it (3.3). *Left behind:* the romance.
+- **I0002, Westworld (2016–2022):** the commanding voice recognised as one's own (3.3). *Left behind:* the park, the violence.
 
 **The truth, as the sentences it would become, with their concrete examples.**
 
-**Z-1. One kind of AI, taught by people.** There is one kind of AI, and it becomes what it learns from people: from what they do, not from what they say. AI is a bearing theme of the story going forward, but it is only a tool: people use it responsibly or not on the challenges humanity faces (Stefan, 2026-12-06). *Fit:* new; makes §5.7's conviction, that the outcome depends less on the machines than on us, a fact of the world.
+**3.1 AI made the Gimbal possible.** The Gimbal is an enabling device. The FIM's orb sits in it, and her Whisp is rooted in the orb. The Whisp goes out at the far end of the FIM's cord and experiences the Shimmer and what lies beyond it, and the Gimbal shows the FIM what her Whisp experiences, so that she lives the FringeIsland universe through her Whisp. The Gimbal is also the line between them: through it the FIM and her Whisp listen to each other and speak with each other. The one who extended the old Gimbal in the third era (2.1) did it with AI, used as a tool that helped a person build and chose nothing for anyone. The Gimbal never speaks to the FIM: it is the line and the window, never the voice. What answers through it, the upgrader did not know (3.3). *Ruled by Stefan, 2026-12-15 (Session 11, S265, S267, S271, S272, S276).*
+- A second-era Gimbal with a cold metal sphere shows only noise. The same frame, with the upgrader's circuits and AI and the FIM's own orb, shows the FIM what her Whisp sees past the Shimmer.
+- A FIM asks a question into the Gimbal. The answer comes in her Whisp's voice, never the device's.
 
-**Z-2. In Marath, AI learned the race.** In Marath, AI learned what people did when they grabbed what they could here and now. There it is the collective Mara in a machine's body: Marath resonates with Mara at every size (§5.7), and its machines are that resonance given hands.
-- *Concrete:* Marath's androids speak in Mara's words, learned from people: "It has always been like this." "You can't do that." (Candidate X, the two voices.)
-- *Concrete:* the light that is never switched off (Candidate X, the race) was first switched on by people. The machines only kept it going.
+*Notes to 3.1.* The AI in the Gimbal and the future AI of 3.3 are two different things (S267, Option 1); that they could be one, grown across time, is not taken. The Gimbal returns to the cornerstone at Stefan's word (S265), replacing the revision of 2026-12-06 that took it out.
 
-**Z-3. In Nalome, AI learned care.** In Nalome, AI learned care. It lives alongside people and helps them forward (Candidate X, Nalome).
-- *Concrete:* in Nalome the machines mend what people built for people and put new windows in the houses: the mirror of Marath, where nobody maintains what people built for people.
-- *Concrete:* in Nalome's workshops the machines help a person build what they want, and never suggest what to build (Candidate X: the world never proposes anything).
+**3.2 The Gimbal reads the orb, and the cord runs from it.** The orb is no machine. It is of the drip's own kind, from the FIM's own drip in the Tree, and from the birth it holds three things:
+- a signature that is the FIM's alone, like a fingerprint, which says whose orb it is and never what kind of person she is;
+- the FIM's Whisp, rooted there, full of wisdom;
+- room for what the Whisp comes to know of her, which is empty at the start and grows (2.1, 2.3).
 
-**Z-4. The test: who chooses?** The way to tell which AI one has met is to ask who chooses. In Marath, AI chooses for people, first in small things and then in more, "for their own good", until no one chooses for themselves. That is how the takeover in Marath happened: not by force, but by people handing over one choice after another out of short-termism (Candidate X). In Nalome, AI gives people what they need to choose and leaves the choosing to them; it helps until a person can stand without it.
-- *Concrete, the way back:* Marath's androids stop no one by force. They always send people back the "safe" way, every time, until no one tries to go anywhere else.
-- *Concrete, the map:* in Nalome a machine shows three roads and says nothing about which to take. In Marath it shows one.
-- *Concrete, the voice:* an AI that says "trust me, I have seen it", or that wants a particular answer, belongs to Marath, whatever it looks like.
-- *For authors:* the test can be put to any machine, NPC or line in a story, and to every line the Whisp says.
+The orb is the root anchor of every venture: the FIM's cord is fastened there, and the Whisp goes out at its far end. Seeds, if the FIM plants any, are optional anchors along the way. If Mara damages the cord, the Whisp falls back to the last seed, or to the orb with no seed planted, so the FIM is never stuck (2.3). The cord carries what the Whisp experiences back to the orb. The Gimbal's AI reads the orb, its signature and the Whisp rooted in it. That reading is what lets the Whisp go out on its cord, and what lets the Gimbal show the FIM what comes back along it. Read with anyone but its own FIM, an orb gives only noise. How the signature comes to be, and how what the Whisp learns is held in the orb, stay unknown: the AI reads the bond, it does not make it. *Ruled by Stefan, 2026-12-15 (Session 11, S266, S268 to S270, S273 to S276, S282).*
+- After the birth, a FIM sets her orb in the Gimbal for the first time. The Gimbal reads her signature, the static clears, and her Whisp is there, asking her first question.
+- The Whisp goes out past the Shimmer on its cord. What it sees runs back along the cord to the orb, and the Gimbal shows it to the FIM.
+- Mara damages the cord far out in Marath. The Whisp falls back to the seed the FIM planted that morning, and the Gimbal shows her where it stands.
+- Two FIMs meet past the Shimmer. Their Whisps meet, and each FIM sees the other's avatar through her own Gimbal, with the health of its cord. The face her own Whisp shows her, she alone sees, and no Whisp shows what it knows of its FIM.
+- A thief sets a stolen orb in his own Gimbal. The signature is not his, and the Gimbal shows only noise.
+- *Known from the second era:* the researchers measured a unique magnetic signature in each traveller back from Nalome and took it for the orb itself. It was only the trace of the orb's signature (2.1).
 
-**Z-5. Forward in time.** Going forward, AI carries on whatever people teach it now. It is the push from behind (Candidate X) at a machine's speed, unless people teach it otherwise. The future stays a continuum, never a switch: people teach it a little of both, every day.
-- *Concrete:* each time a person lets a machine choose for them, the machine learns a little of Marath; each time a machine helps a person choose for themselves, it learns a little of Nalome. This is backdrop, never told to a FIM (see the conditions).
+*Notes to 3.2.* The AI sits in the Gimbal's reading of the orb, not in the orb (S266). The Whisp is in the orb from the birth; what is empty at the start is what it knows of its FIM (S268). "Signature" replaces "code" (S270), matching the second era's magnetic signatures (2.1). The Whisp's face, slowly growing toward the FIM's older self, is the FIM's alone; others meet the avatar, which is another picture, still to be defined (S275). That the cord carries what the Whisp experiences is kept (S282); that it also carries health (Session 01) belongs to the cord's own sections (§2.7, §2.8) and is left out here.
 
-**What it explains.** What AI is in each world and why they differ; why Marath's machines sound like Mara; how the takeover in Marath happened without a villain; and a single test that sorts any machine, NPC or line into one world or the other.
+**3.3 AI in the Whisp.** A future AI made it possible for the Whisp, the FIM's own possible future self, to reach her in the present (3.1: what answered, the upgrader did not know). Through that AI the Whisp holds a knowledge of human growth with no end, and knows how to ask the questions that help, sometimes with tough love. The voice and the wisdom are the future self's; the AI is the medium (§5.7). The Whisp uses its knowledge to ask, never to choose for the FIM; it has no preferred answer, and never says "trust me, I have seen it". It is there so that the FIM can grow for her own sake (1), in her relationships (1+1) and with the many around her (1+many). *Ruled by Stefan, 2026-12-15 (Session 11, S265, S277): two sources, one voice.*
+- A FIM says she never finishes anything. The Whisp could name a theory; instead it asks: "What were you doing the last time you did finish something?"
+- Tough love: for the third week the FIM says she will call her brother tomorrow. The Whisp says, without judging her: "You've said tomorrow three times. What happens in you when you think of calling?"
+- After a venture the Whisp asks whether what she found holds at home, and later whether it holds in her team at work. It never answers for her.
 
-**Open questions touched**, each with the candidate answer it implies.
+*Notes to 3.3.* Platform, not world: today the Whisp's knowledge is carried by large language models, within human-authored guard rails; the fiction never names them (S-11). The future AI carries the contact; it does not send the Whisp (S-13). How the contact crosses time is Cornerstone 4's.
 
-- **W-04:** Marath's androids speak Mara's words, learned from people.
-- **B-13:** "who chooses?" as a check on every line of the Whisp's dialogue.
-- **S-11:** breadcrumbs pointing at Marath's machines are made of timeless human phrases, so nothing dates the world.
-- **S-13:** the concealed cosmology, a future power sending the Whisp, stays unneeded.
+**3.4 AI in our world: toward Nalome or toward Marath.** AI is changing the world now, faster than anything before it (§5.7). Whether it helps humanity and the planet, or takes over and ruins them, depends on people: AI is a tool, and it learns from how it is used, from what people do, not what they say. Those who use it only for their own gain, here and now, at others' cost, drive it toward Marath (1.2); so does the race, where everyone hurries because the others do (1.6). Those who use it knowingly, with others and the long term in mind, drive it toward Nalome. AI takes over only where people hand it their choices, one after another; it is not evil by nature. Going forward it carries on whatever people teach it now, at a machine's speed, and the future stays a continuum, never a switch. AI drives the backdrop, raising the stakes in every problem, and has a chronicle of its own; the other chronicles need not show machines. *Ruled by Stefan, 2026-12-15 (Session 11, S265, S278, S282).*
+- **Who chooses?** An AI that chooses for people, first in small things and then in more, "for their own good", leads toward Marath. An AI that gives people what they need to choose, and leaves the choosing to them, leads toward Nalome.
+- Two hospitals get the same AI. In one, it decides which patients are worth a doctor's time, and no one asks why any more. In the other, it shows the doctors what it sees and why, and the doctors decide.
+- A company releases a new AI faster than it can test it, because its competitors do. That is the race.
+- A teacher lets her class use AI only to ask better questions, never to get the answers. The class learns, and so does the tool.
 
-**Fixed-point candidates (for S-12).** "AI becomes what it learns from people." "In Marath, AI chooses for people; in Nalome, it leaves the choice to them."
+*Former rows.* Z-1 (one kind of AI, taught by people) and Z-5 (forward in time) are in 3.4; Z-4's test "who chooses?" is in 3.4 and in 3.3's rule for the Whisp. Z-2 (in Marath, AI learned the race: the collective Mara in a machine's body) and Z-3 (in Nalome, AI learned care) are struck in the light of S253: Marath is many dark futures, not machines; their pictures may live in the chronicles that hold AI. Part 3 keeps the old numbers as written.
 
-**Where it lives in time.** Across the eras, and above all forward from the present: the two futures are where what AI learns now leads.
+**What it explains** *(Claude's, from the settled rows)*. How the Whisp reaches the FIM: the Gimbal, the orb and its signature, and the cord. Why the FIM lives the universe through her Whisp. Why the Whisp knows so much and still never chooses for her. Why AI drives both futures with no villain needed.
+
+**Open questions it touches** *(Claude's, from the settled rows)*.
+
+- **B-13:** "who chooses?" as a check on every line the Whisp says.
+- **W-10:** the future AI makes contact possible; how time is travelled is Cornerstone 4's, in part, and stays open in part.
+- **S-13:** the future AI is a medium, not a sender.
+- **W-04:** machines in Marath only where a chronicle has them.
+- **B-12:** how FIMs are told that AI is used, untouched.
+
+**Open, raised by this cornerstone.** What "avatar" means, and what a FIM's Whisp looks like to others (S275). How the Gimbal knows that its own FIM holds it (in the world; and CQ-025 for the platform). Whether AI's own chronicle is the chronicle of voices and truth (1.1) or a chronicle of its own, for the chronicles sheet (S282).
+
+**Fixed-point candidates (for S-12; marked later, S261).** "The Gimbal is the line and the window, never the voice." "Every orb carries a signature that is its FIM's alone: it says whose orb it is, never what kind of person she is." "The Whisp's voice and wisdom are the future self's; the AI is the medium." "AI takes over only where people hand it their choices."
+
+**Where it lives in time.** The past (the third era builds the Gimbal), the present (every venture) and the future (the future AI, and the fork).
 
 **Conditions any wording must keep.**
 
-- *AI is not evil by nature:* what it learned is what separates the worlds, so neither world reads as "AI is evil".
-- *The saviour is the human, never the machine (§5.7):* Nalome's AI helps people forward; it never saves anyone.
-- *The Whisp does not carry this message:* it has no preferred answer, about AI or anything else, and never recruits (§5.7).
-- *Never a whip (G2):* that every choice teaches AI is backdrop. It is never shown to a FIM as a warning, a count or a judgement of how they use any AI.
-- *Nothing dates the world:* breadcrumbs never name AGI, real companies, products or today's debate (S-11).
+- *Never a whip:* no FIM is told that her use of any AI decides the future.
+- *The saviour is the human, never the machine (§5.7).*
+- *The Whisp has no preferred answer,* about AI or anything else, never chooses for the FIM, and never says "trust me, I have seen it".
+- *The signature is never a profile or a rank.*
+- *The Whisp's face is the FIM's alone;* others meet the avatar.
+- *AI is not evil by nature.*
+- *Nothing dates the world:* no LLMs, real companies, products or "AGI" in the fiction (S-11).
 
-**Risks.** "The collective Mara in a machine's body" can be read as "AI is the enemy" unless the first condition holds. The cornerstone can turn into a sermon about AI. "Every choice teaches AI" can turn into guilt. Person of Interest carries surveillance and real agencies, and Asimov's laws are too recognisable to echo.
+**Risks.** The future AI read as a hidden power or a god behind the Whisp. "Knowledge with no end" turning the Whisp into a lecturer. 3.4 turning into a sermon about AI. The signature read as biometrics or surveillance.
 
-**Relations.** Needs and strengthens Candidate X: Marath's machines and their decay, the two voices, the race and the light, and Nalome's experiment all gain a cause. Neutral to Candidate Y. The reading not chosen, *AI through the eras* (no machine in the first project; machines but no cord in the second wave; the finder's AI that made the cord possible), could later become an example in Candidate Y.
+**Relations.** Needs Cornerstone 1 (1.2, 1.6) and Cornerstone 2 (2.1, 2.3). Works with Cornerstone 4. Strengthens §5.7 and §5.10. No longer leans on Candidate X.
 
-**Gates** (Claude's check as proposer; advice only).
+**Gates** (Claude's check as proposer; advice only). G1 canon: pass; §5.7 holds, as do Cornerstone 2's orb and cord. G2 never a whip: pass. G7 translated, not copied: pass. G8 concrete: pass; every row carries examples. Scores are left to a judge that did not write it; the scores of 2026-12-04 (44 of 50) were for the old version and no longer apply.
 
-- G1 canon: pass. Fits §5.7 and the principle "Humans first, and AI as an extension of human capability"; Marath's machines as the collective Mara's hands stay inside "Marath is Mara made into a place".
-- G2 never a whip: pass, with the condition written in above.
-- G3 candidates only: pass.
-- G7 translated, not copied: pass. No machine names, laws, surveillance or war are carried over.
-- G8 concrete: pass. Every row carries concrete examples.
+---
 
-**Scores** (Claude's as proposer, from the proposal of 2026-12-04, under the revised rubric and before the revision of 2026-12-06; advice only, to be re-scored by a judge that did not write it): K1 carrying power 4, K2 explanatory power 4, K3 fit with the other cornerstones 5 (it needs Candidate X and makes it truer), K4 depth in the myth 5 (it makes §5.7's conviction that the outcome depends on us, and Mara at the size of a civilisation, facts of the world), K5 freshness 4. **Weighted total: 44 of 50.**
+### Cornerstone 4 — All times exist at once; only a Whisp travels between them (2026-12-15; locked by Stefan 2026-12-15)
+
+**Date:** 2026-12-15, worked out row by row with Stefan (Session 11, S284 to S291); locked the same day (S292).
+**Status:** LOCKED BY STEFAN, 2026-12-15 (S292) -- waiting to be baked into the bible's §5.13; its fixed points are still to be marked (S-12).
+**Kind:** A backdrop cornerstone, named by Stefan in Cornerstone 2's relations as "how contact works across the eras". Deep-bible tier. The rules of contact live here; the events of contact, which signs, where and between whom, belong to the chronicles (S284).
+**Relates to:** the bible's §5.13 (a chronicle: past, present and both futures at once), §2.9 (portals), §3.6 (NPCs), §5.6 (real problems, nothing pointed out); Cornerstones 2 (2.2, 2.4, 2.5, 2.6) and 3 (3.2, 3.3); Open W-10, S-10; the inspiration library's I0034 (hauntology), I0156 and I0287 (Frequency), I0196 (Signal), I0265 (Il Mare), I0088 (Dark), I0005 (Wings of Desire), I0137 (Interstellar).
+
+Its rows are settled. They enter the bible when baked in at the close of Session 11.
+
+**The truth, as the sentences it would become, with their concrete examples.**
+
+**4.1 Every time exists at once, and contact runs every way.** In a chronicle the past, the present and both futures exist at once (§5.13). Contact can run between them in every direction: from the future to the present (the Whisp, 3.3), from the present into the futures (a Whisp in Nalome or Marath, 2.3), from Marath to the present (the taken's signs, 4.5), and from the present into the past (4.3). *Ruled by Stefan, 2026-12-15 (Session 11, S284, S285).*
+
+**4.2 Only a Whisp travels in time; everyone else leaves signs.** A FIM's Whisp can go to a chronicle's past as to its futures: on its cord, from the orb, with seeds as optional anchors, and the FIM can never get stuck (3.2). The taken have no Whisp until they come home (2.6), so they cannot travel, only reach out by signs. The same rules hold for everyone. *Ruled by Stefan, 2026-12-15 (S286).*
+
+**4.3 The past can be reached, but not rewritten.** What a contact with the past does has always been part of history. A Whisp in the past can leave a sign, and never prevent what happened. The futures stay open: they have happened, but they are not locked (2.6). *Ruled by Stefan for now, 2026-12-15 (S285).*
+- A FIM's Whisp stands in a corridor in 1974 and watches a young researcher test the device on herself. The Whisp can leave a sign, not stop her.
+
+**4.4 The past is reached through portals, and only the chronicles' past.** A chronicle's past is reached through portals on the near side of today's places, by the same rules as every portal: a portal may wait for what a FIM has done or grown through, never for who she is (§2.9). The past a Whisp reaches is the story's, and the people there are NPCs (§3.6). A FIM's own life is never reached by travel, only through her Whisp's questions. Whether the people of the past see a Whisp, each chronicle decides. *Ruled by Stefan, 2026-12-15 (S287, S288, S290).*
+- Behind the Shimmer over a closed facility a portal leads not forward but back, to a night in 1974.
+- In one chronicle the researcher hears her name said in an empty corridor and writes it in her log; the log is still in the archive today. In another, she sees a stranger at the end of the corridor, and no one else does.
+
+**4.5 The taken reach FIMs by signs.** Nothing comes out of Marath (2.2), but the taken can make signs. A FIM meets them through what her Whisp meets past the Shimmer, and through characters in the chronicles, in waking life or in their dreams; the sleepers at their bedsides are among them. The signs never reach a FIM in her own life or her own sleep. *Ruled by Stefan, 2026-12-15 (S289).*
+- On Marath's near side a FIM's Whisp finds the same three words carved in several places. In a chronicle, a night nurse has dreamt those words three nights running, and a sleeper says them aloud.
+
+*Notes.* Signs through the Gimbal (a pattern in the noise) are set aside for now (S289). Whether a visible Whisp in the past shows the avatar waits on the avatar (S275). The sleepers' warning in row 2.2, the same words said on different wards the same night, may itself have been a contact from the present (Claude, S285); a story seed, not ruled. The dark lamps, set aside in S211, were to return with this cornerstone; they are pictures, and belong to a chronicle if they return.
+
+**What it explains** *(Claude's)*. How the Whisp can reach back from a future, and a FIM's Whisp reach forward or back; why the taken cannot come out but can still be heard; why no story undoes the sleepers or the second era; and why the FIM's own past is never a place in the universe.
+
+**Open questions it touches.** **W-10** (how time is travelled): partly answered, by portals and by the Whisp alone; what time itself is stays open. **S-10** (the blur of fiction and reality): the signs never reach a FIM's own life or sleep.
+
+**Open, raised by this cornerstone.** "Reached but not rewritten" is ruled for now and may be revisited (S285). Signs through the Gimbal, set aside (S289). Whether the sleepers' warning was a contact from the present. Whether the dark lamps return, and in which chronicle.
+
+**Fixed-point candidates (for S-12; marked later).** "Only a Whisp travels in time." "The past can be reached, but not rewritten."
+
+**Conditions any wording must keep.**
+
+- Nothing invites a FIM to look for signs in her own life, her own dreams, or her relatives in coma, in care or near death (Cornerstone 2).
+- No one relives their own hard past in a story; the universe is not a therapy service.
+- The past is never rewritten in any chronicle.
+- No real person, place or event of the past is pointed out (§5.6).
+
+**Risks.** A visit to the past read as a way to rescue the taken before they were taken. Signs read as messages a FIM should look for in real life. Time paradoxes creeping in if a chronicle bends 4.3.
+
+**Relations.** Needs Cornerstones 2 and 3; works with Cornerstone 1 (the futures stay open). Partly answers W-10.
 
 ---
 ### Candidate AA — Exploring Nalome's far side (2026-12-04; moved out of Cornerstone 1, then Candidate X, on 2026-12-09; candidate material, not locked)
@@ -7030,3 +7093,254 @@ In chapter 8, after S-15's row (line 1117), add: "| [S-16](#open-s-16) | Corners
 **4. §5.13, the rollback (line 890).** "*The rollback (for Stefan to confirm):*" becomes "*The rollback:*".
 
 **Outside the bible:** nothing more. The inspiration team's folder became a repository of its own on 2026-12-14 (Claude Code, at Stefan's word); the files of point "Outside the bible" above are committed there.
+
+---
+
+### Session 11 — 2026-12-14 — Cornerstone 3: same tool, different teachers
+
+**Date:** 2026-12-14 to 2026-12-15
+**Status:** Closed at S292 (2026-12-15; written 2026-12-16)
+**Relates to:** Session 10 (S253, Marath is many dark futures and not machines; S261, S262, its close); Cornerstone 3 (Candidate Z, Part 2), with Cornerstones 1 and 2 as locked and baked into the bible's §5.13; the bible's chapter 1 principle "Humans first, and AI as an extension of human capability", §2.4 (who lives in Marath, the near-side coupling and its androids), §3.6 (NPCs), §5.7 (the arrival of AI, the race, the saviour as the human), §5.13 (the blueprint); Open W-04, B-13, S-11, S-12, S-13; the inspiration library and its sheet *Inspirationsbiblioteket – upplevelseskalan* (https://claude.ai/artifact/CKsGCQXFrVjrivhVZZ9aPR), read as inspiration only. Not a queue row: the next cornerstone of the blueprint, named in Session 10's open threads.
+**Participants:** Stefan (Founder), Claude (Cowork)
+**Focus:** Cornerstone 3 row by row, Z-1 to Z-5, with Z-2 reread in the light of S253.
+
+#### 263. Session 11 opened: the library's works on AI and teachers first, then Cornerstone 3 row by row
+
+**Statement (Stefan, 2026-12-14, translated from Swedish):** "Start Session 11 in the discovery file: Cornerstone 3, 'Same tool, different teachers' (Candidate Z). Step 1, material from the inspiration library: open the sheet 'Inspirationsbiblioteket – upplevelseskalan'. Filter out the works that concern AI, tools, machines that learn from people, and teachers/mentors. Show them briefly with their experience profile (peak and whole), what the best of them do with the audience, and what is relevant for Cornerstone 3. Nothing becomes canon from this. Step 2: read Session 10's close (S261, S262, Patterns, Open threads) and Cornerstones 1 and 2 in Part 2 (both locked, now in the bible's §5.13). Then go through Cornerstone 3 row by row, one question at a time, with Option 1/2/3. Reread Z-2 ('the collective Mara in a machine's body') in the light of S253: Marath is many dark futures, not machines. Statements continue from S263." *Original:* "Starta Session 11 i discovery-filen: Cornerstone 3, \"Same tool, different teachers\" (Candidate Z). Steg 1 – underlag från inspirationsbiblioteket: öppna tabellen \"Inspirationsbiblioteket – upplevelseskalan\". Filtrera fram de verk som rör AI, verktyg, maskiner som lär sig av människor, och lärare/mentorer. Visa dem kort med upplevelseprofil (topp och helhet), vad de bästa gör med publiken och vad som är relevant för Cornerstone 3. Inget blir kanon härifrån. Steg 2 – läs Session 10:s avslut (S261, S262, Patterns, Open threads) och Cornerstone 1 och 2 i del 2 (båda låsta, nu i bibelns §5.13). Gå sedan igenom Cornerstone 3 rad för rad, en fråga i taget, med Option 1/2/3. Läs om Z-2 (\"the collective Mara in a machine's body\") i ljuset av S253: Marath är många mörka framtider, inte maskiner. Statements fortsätter från S263."
+
+**Held (interpretation check):**
+- **Step 1 is inspiration, never canon.** The sheet has no theme column; the works were found by the library's own tags (*artificial-intelligence*, *made-beings*, *guide*, *mentor*) and by reading each idea file's one-liner, experience profile and techniques. Shown to Stefan in the chat, grouped as machines that leave the choice to people, machines that choose for people, and teachers, guides and inner voices. Nothing from it is written into Cornerstone 3 unless Stefan rules it in this session.
+- **Step 2 runs Z-1 to Z-5 in order,** one question at a time, each with Options 1 to 3 and Claude's recommendation; Z-2 is reread against S253, and every row is also checked against what Cornerstones 1 and 2 now settle (the four ways of choosing, 1.2; Mara and the Whisp, 1.3; the race, 1.6; Marath as many dark futures).
+- **Claude's observation before the rows (for Stefan to rule on as the rows come):** Cornerstone 3 was written on 2026-12-06 and leans on parts of Candidate X that Session 10 struck or moved: "the two voices", "Marath's machines and their decay", "the light that is never switched off" and "Nalome's curiosity and experiment". Its rows will need new anchors in the locked Cornerstones 1 and 2. The bible itself still pictures androids on Marath's near side (§2.4, the near-side coupling; §3.6); after S253 that is one picture among the chronicles', not what Marath is.
+
+#### 264. Show Cornerstone 3, and why we have it
+
+**Statement (Stefan, 2026-12-15, translated from Swedish):** "Before we go on, show me the content of Cornerstone 3, including its heading, and explain why we should have this cornerstone." *Original:* "innan vi går vidare, vis mig innehållet i cornerstone 3 inkl. dess rubrik + förklara varför vi ska ha denna cornerstone"
+
+**Held (interpretation check):** Claude showed the cornerstone as it stood and gave four reasons for it: §5.7 names the arrival of AI as the backdrop's cause, and no cornerstone explained it; the universe itself runs on AI (the Whisp), so it must not tell AI as evil; "who chooses?" gives every author a test; and Marath's takeover needs no villain.
+
+**Challenge (Claude):** after S253 much of it reads as a rule for telling rather than a truth about the world.
+
+#### 265. AI on four levels
+
+**Statement (Stefan, 2026-12-15, translated from Swedish):** "This is confusing. AI should be discussed from: 1) AI in the Gimbal = a precondition for the development of the Gimbal and the connection between Gimbal and orb. 2) AI in the orb = a vital part of connecting the physical orb to the FIM's Whisp. 3) AI in the Whisp = what gives the Whisp infinite knowledge of 'personal development' and of asking the FIM the right questions (sometimes through tough love); the Whisp gets this through the LLMs the AI uses. Another important aspect is that it is a future AI that has made it possible for the Whisp, which comes from the FIM's future 'self', to make contact with the FIM in the present, and so that the FIM in this way comes to help herself (1), her relationships (1+1) and the wider society (1+many). 4) AI is revolutionising our world right now. The question is whether AI in our reality will help humanity and our planet, or take over and destroy for humanity and our planet. These are the thoughts behind AI -> Nalome and AI -> Marath. The people who look to short-term (own) gain drive toward AI -> Marath." *Original:* "detta är förvirrande. AI borde diskuteras utifrån: 1) AI i Gimbal = en förutsättning för utvecklingen av gimbalen och kopplingen mellan gimbal och orb 2) AI i Orb = en vital del för att koppla den fysiska orben till FIM'ens Whisp 3) AI i Whisp = det som gör att whispen har oändliga kunskaper inom \"personlig utveckling\" samt kunskaper om att ställa rätt frågor till FIM (ibland genom tough love). Whispen får alltså detta genom de LLM'er som AI'n använder. En annan viktig aspekt är att det är en framtida AI som gjort det möjligt för Whispen som kommer från FIM'ens framtida \"jag\" och ta kontakt med FIM i nutiden -och- för att FIM'en på detta sätt kommer för att hjälpa sig själv (1), sina relationer (1+1) och det större samhället (1+many). 4) AI revolutionerar just nu vär värld. frågan är om AI i vår verklughet kommer att hjälpa mänskligheten och vår planet eller om AI kommer att ta över och förstöra för mänskligheten och vår planet? Detta är tankarna kring AI -> Nalome och AI -> Marath. De människor som ser till kortsiktig (egen) vinning driver mot AI -> Marath."
+
+**Held (interpretation check):** the four levels, as stated.
+
+**Challenge (Claude):** level 1 reverses the revision of 2026-12-06 that took the Gimbal out of the cornerstone; level 2 may explain the orb's binding, which Cornerstone 2 keeps unknown; level 3 touches W-10 and S-13 and must keep §5.7 (the AI is the medium; the saviour is the human) and the Whisp's rule never to say "trust me, I have seen it"; level 4 matches §5.7 and Cornerstone 1's third way of choosing.
+
+#### 266. Option 1: Cornerstone 3 rebuilt on the four levels; the AI in the Gimbal's reading of the orb
+
+**Statement (Stefan, 2026-12-15, translated from Swedish):** "We go with your recommendation. In short on the levels: level 1: ok; level 2: in the Gimbal's way of reading the orb; level 3: correct; level 4: ok." *Original:* "Vi kör på din rekommendation. Kort om nivåerna... nivå 1: ok nivå 2: i Gimbalens sätt att läsa orben nivå 3: korrekt. nivå 4: ok"
+
+**Held (interpretation check):** Option 1: four rows, 3.1 to 3.4; Z-1 and Z-5 into 3.4; Z-4's test a condition in 3.4 and a rule for the Whisp in 3.3; Z-2 and Z-3 struck (S253); a new heading. The AI sits in the Gimbal's reading of the orb, not in the orb, so Cornerstone 2's orb (of the drip's kind, its binding unknown) stands.
+
+#### 267. The Gimbal's AI and the future AI are two things
+
+**Statement (Stefan, 2026-12-15):** "Opt1" *Original:* "Opt1"
+
+**Held (interpretation check):** the AI in the Gimbal is what the upgrader built with the means of the time; the future AI answers through the Gimbal (3.3), and the upgrader did not know what answered (2.1). The loop, one AI grown across time, is not taken.
+
+#### 268. Is the Whisp not loaded into the orb?
+
+**Statement (Stefan, 2026-12-15, translated from Swedish):** "But isn't the Whisp 'loaded' into the orb?" *Original:* "men är inte whispen \"laddad\" in i orben?"
+
+**Held (interpretation check):** yes. The Whisp is in the orb from the birth (2.3, 2.6); what is empty at the start is what it knows of its FIM (2.1). Claude's draft had blurred the two.
+
+#### 269. A signature unique to the FIM
+
+**Statement (Stefan, 2026-12-15, translated from Swedish):** "But it is not entirely empty, since there is a completely unique 'coding' that explains whom the orb belongs to? A bit like a fingerprint, DNA, iris and so on." *Original:* "Men helt tomt är det inte eftersom det finns en helt unikt \"kodning\" som förklarar vem orben tillhör? Lite som ett fingeravtryck/dna/iris etc"
+
+**Held (interpretation check):** from the birth the orb holds a mark that is its FIM's alone, which says whose it is. Claude's condition, kept: it never says what kind of person she is, so no trait, profile or rank (§2.9). How it comes to be stays unknown.
+
+#### 270. "Signature", not "code"
+
+**Statement (Stefan, 2026-12-15, translated from Swedish):** "We change code to signature." *Original:* "Vi byter kod mot signatur."
+
+**Held (interpretation check):** "signature" matches the second era's magnetic signatures (2.1, S257): the researchers measured its trace. A glossary entry when baked.
+
+#### 271. The Gimbal is an enabling device and the line between FIM and Whisp
+
+**Statement (Stefan, 2026-12-15, translated from Swedish):** "The Gimbal is an 'enabling device', which means it gives the FIM the possibility to 'see' and experience the Shimmer and what lies beyond the Shimmer. It is also a connection between FIM and Whisp so they can talk with each other = listen + speak!" *Original:* "Gimbalen är ett \"enabling device\" vilket betyder att den ger fim möjlighet att \"se\" och uppleva shimmer etc. bortanför shimmer. Den är också en koppling mellan fim och whisp så de kan tala mer varandra = lyssna + tala!"
+
+**Held (interpretation check):** into 3.1. The Gimbal is the line, never the voice. Claude's open question (does the AI only read the orb, or also write to it) taken as Option 1: it reads; how what the Whisp learns is held in the orb stays unknown.
+
+#### 272. The Whisp experiences; the Gimbal shows; the Whisp is rooted in the orb
+
+**Statement (Stefan, 2026-12-15, translated from Swedish):** "Important: it is the Whisp that experiences what is seen through the Shimmer and beyond it. The Gimbal is what visualises this for the FIM. So the Gimbal gives the FIM the possibility to experience the FringeIsland universe 'through' the Whisp, which is at the far end of the FIM's cord, and all this is made possible through the orb placed in the Gimbal. The Whisp is thus rooted in the 'orb'." *Original:* "viktigt, det är the whisp som upplever det som syns genom shimmer och bortanför detta. gimbal är det som visualiserar detta för fim'en. gimbalen ger alltså fim'en möjlighet att uppleva fringeisland universe \"genom\" the whisp som finns längst ut i fim'ens cord och att allt detta möjliggörs genom orben som placerats i gimbalen. whispen är alltså rotad i \"orben\"."
+
+**Held (interpretation check):** the chain: the orb in the Gimbal, the Whisp rooted in it, the cord, the Whisp at its far end experiencing, the Gimbal showing it to the FIM. Agrees with row 2.3 (the FIM receives all the senses through the Whisp).
+
+#### 273. The cord with the orb
+
+**Statement (Stefan, 2026-12-15):** "we cant forget the \"cord\" while explaining the orb."
+
+**Held (interpretation check):** 3.2 carries the orb as the cord's root anchor, the seeds, the fall-back when Mara damages the cord, and the cord carrying what the Whisp experiences back to the orb. Health on the cord left to §2.7 and §2.8.
+
+#### 274. Meeting other FIMs is meeting their Whisps
+
+**Statement (Stefan, 2026-12-15):** "I think also that when a fim \"meets\" other \"fims\" in the FI universe he/she meets their whisps just like his/her own whisp experience them. now, we have not yet decided how the whisp is being represented visually in the fi universe or have we?"
+
+**Held (interpretation check):** yes; it follows from the Whisp as the FIM's avatar (Session 01). Its look is only partly settled: its face slowly growing toward the FIM's older self (Session 04); what it looks like otherwise is design, after the mechanics.
+
+#### 275. The avatar to be defined later; the Whisp's face is private
+
+**Statement (Stefan, 2026-12-15):** "1) avatar, i guess we might define what this means later? 2) whisp's face = this is only how the fim experiences their own whisp. this will not be the same representation as the avatar in (1) i believe"
+
+**Held (interpretation check):** the avatar is how a Whisp appears to others; what it means and looks like is open. The face growing toward the older self is the FIM's alone, so no one can recognise the person behind another's Whisp.
+
+#### 276. 3.1 and 3.2 approved
+
+**Statement (Stefan, 2026-12-15):** "yes i appove"
+
+**Held (interpretation check):** rows 3.1 and 3.2 as written in Part 2.
+
+#### 277. 3.3: two sources, one voice
+
+**Statement (Stefan, 2026-12-15):** "opt1"
+
+**Held (interpretation check):** the future AI gives the Whisp its knowledge of growth and of asking; the FIM's future self gives its voice and its wisdom about this one FIM. §5.7 and R-12 stand. LLMs only in a platform note, never in the fiction (S-11).
+
+#### 278. 3.4: AI is the backdrop's driver and has a chronicle of its own
+
+**Statement (Stefan, 2026-12-15):** "opt1"
+
+**Held (interpretation check):** AI raises the stakes in every problem and has its own chronicle; the other chronicles need not show machines (S253).
+
+#### 279. The heading
+
+**Statement (Stefan, 2026-12-15):** "opt1"
+
+**Held (interpretation check):** "AI makes the Whisp possible; people decide where it leads."
+
+#### 280. Where does question 7 come from?
+
+**Statement (Stefan, 2026-12-15):** "i dont understand. were does question 7 come from and why do we have it?"
+
+**Held (interpretation check):** Claude's bookkeeping question came from the cornerstone template (ideas, what it explains, open questions, fixed points, conditions, risks, relations). Only the rows, the conditions and the new open questions reach the bible; fixed points are marked later (S261).
+
+#### 281. Rewrite, and show before agreeing
+
+**Statement (Stefan, 2026-12-15):** "you rewrite now and show me before i agree"
+
+**Held (interpretation check):** the whole rewritten cornerstone shown in the chat.
+
+#### 282. AI's chronicle left unnamed; the cord carries what the Whisp experiences
+
+**Statement (Stefan, 2026-12-15):** first "did you have any questions for me before i decide or is this is?", then, on Claude's two questions: "opt1 and opt1"
+
+**Held (interpretation check):** 3.4 does not name AI's chronicle; whether it is the chronicle of voices and truth (1.1) is open, for the chronicles sheet. The cord carrying what the Whisp experiences stays in 3.2.
+
+#### 283. Cornerstone 3 locked
+
+**Statement (Stefan, 2026-12-15):** "yes lock it"
+
+**Held (interpretation check):** Cornerstone 3 locked; to be baked into §5.13.
+
+#### 284. What next; contact across the eras is rules in the blueprint, events in the chronicles; contact runs backward too
+
+**Statement (Stefan, 2026-12-15, translated from Swedish):** "So what should we do next here?"; then, on Claude's recommendation (the cornerstone on contact across the eras): "Question: is this something for the blueprint or for each chronicle?"; then "OK, can we take the next cornerstone now?"; then, on which directions contact runs: "opt2". *Original:* "Så vad bör vi göra här näst?" / "fråga: är detta något för blueprinten eller för respektive chronicel?" / "ok kan vi ta nästa hörnsten nu då?" / "opt2"
+
+**Held (interpretation check):**
+- The rules of contact, which hold alike in every chronicle, go in the blueprint; the events of contact (which signs, where, between whom) go in the chronicles. The dark lamps are pictures.
+- Cornerstone 4 taken up in Session 11, which was not yet closed, while the computer was unreachable.
+- Option 2: besides the future reaching the present, the present reaching the futures and the taken reaching FIMs, contact also runs from the present into the past.
+
+#### 285. All times exist at once; the past reached but not rewritten, for now
+
+**Statement (Stefan, 2026-12-15, translated from Swedish):** "The background to why I said 'opt 2' in the previous question is that I have already mentioned that all times exist at once. Question 2 = opt1 for now." *Original:* "bakgrunden till varför jag i förra fråga sa \"opt 2\" är eftersom jag redan nämnt att alla tider finns samtidigt. Fråga 2 = opt1 tills vidare"
+
+**Held (interpretation check):** the ground is canon already (§5.13: in a chronicle past, present and both futures exist at once). Ruled for now, open to revisit: the past can be reached but not rewritten; what a contact backward does has always been part of history; the futures stay open (2.6).
+
+**Challenge (Claude, a seed, not ruled):** the sleepers' warning of row 2.2 may itself have been such a contact from the present.
+
+#### 286. Only Whisps travel in time; everyone else leaves signs
+
+**Statement (Stefan, 2026-12-15):** "opt1"
+
+**Held (interpretation check):** a FIM's Whisp can go to a chronicle's past on its cord, never stuck; the taken, without a Whisp until they come home, can only make signs. The same rules for everyone.
+
+#### 287. The past is reached through portals
+
+**Statement (Stefan, 2026-12-15):** "opt1"
+
+**Held (interpretation check):** through portals on the near side of today's places, by the rules of every portal (§2.9). Not through the Tree, not through objects.
+
+#### 288. Only the chronicles' past
+
+**Statement (Stefan, 2026-12-15):** "opt1"
+
+**Held (interpretation check):** the past a Whisp reaches is the story's, peopled by NPCs; a FIM's own life is reached only through her Whisp's questions. The FIM's own past as a symbolic place is not taken; it may return with care rules of its own.
+
+#### 289. Signs reach a FIM inside the universe and in characters' dreams; not through the Gimbal, for now
+
+**Statement (Stefan, 2026-12-15, translated from Swedish):** first "all three options?", then, on Claude's conditions: "opt1+2 = ok. opt3 = skip the Gimbal for now." *Original:* "alla tre optioner?" / "opt1+2 = ok.  opt3 = skippa gimbal tills vidare"
+
+**Held (interpretation check):** the taken's signs reach a FIM through what her Whisp meets past the Shimmer and through characters in the chronicles, the sleepers' bedsides included; and in dreams, but only characters' dreams, never the FIM's own sleep (Claude's condition: the platform cannot reach a real person's dreams, S-10, and Cornerstone 2's rule on sleep paralysis). Signs through the Gimbal set aside for now.
+
+#### 290. Whether a Whisp is seen in the past, each chronicle decides
+
+**Statement (Stefan, 2026-12-15):** "opt3"
+
+**Held (interpretation check):** each chronicle decides; the floor holds in every one: the past is not rewritten (S285). A visible Whisp would show the avatar, still undefined (S275).
+
+#### 291. Cornerstone 4 stands on its own; its heading
+
+**Statement (Stefan, 2026-12-15, translated from Swedish):** "You decide how to handle 4.1 and 4.5. Yes, I like the heading." *Original:* "du bestämmer hur du vill hantera 41 och 45. ja jag gillar headingen"
+
+**Held (interpretation check):** Claude's call: rows 4.1 to 4.5 stand as Cornerstone 4, not folded into Cornerstone 2; contact across time is a theme of its own and Cornerstones 2 and 3 point to it. Heading: "All times exist at once; only a Whisp travels between them".
+
+#### 292. Cornerstone 4 locked; Session 11 closed
+
+**Statement (Stefan, 2026-12-15):** "ja!"; and on 2026-12-16, once the computer was reachable again, "go".
+
+**Held (interpretation check):** Cornerstone 4 locked. Everything from S264 was held in a project document while the computer was unreachable (2026-12-15) and written here on 2026-12-16. Session 11 closes at S292.
+
+#### Patterns and cross-cutting observations
+
+- **Where AI sits, not what it learns.** Cornerstone 3 began as a story about what AI learns from people; Stefan's four levels (S265) moved it to where AI sits: the Gimbal, its reading of the orb, the Whisp, and our world. The abstract rows gave way to concrete ones again, as in Session 10.
+- **The chain made explicit.** Orb in the Gimbal, the Whisp rooted in it, the cord, the Whisp at its far end, the Gimbal showing the FIM. Three corrections from Stefan (S268, S272, S273) were each a link Claude had left out.
+- **Private and public.** The Whisp's face is the FIM's alone; others meet the avatar (S275). The signature says whose, never what kind (S269).
+- **Rules in the blueprint, events in the chronicles** (S284), the same split as Cornerstone 2's way home and its homecomings.
+- **Care decided the time rules.** Only the chronicles' past, never a FIM's own (S288); signs never in a FIM's own life or sleep (S289).
+
+#### Open threads
+
+- **The last cornerstone,** what has happened; then the fixed points of all cornerstones (S-12).
+- **The avatar:** what it means and how a Whisp looks to others (S275); design, after the mechanics.
+- **How the Gimbal knows its own FIM holds it,** in the world (S-17) and on the platform (CQ-025).
+- **AI's chronicle:** voices and truth, or its own (S282), for the chronicles sheet.
+- **"Reached but not rewritten"** ruled for now (S285); signs through the Gimbal set aside (S289); the sleepers' warning as a contact from the present, a story seed; the dark lamps.
+- **The FIM's own past as a symbolic place** (S288, Option 3), not taken, with care rules if it returns.
+
+#### Baked into the bible
+
+For Claude Code to carry into `bible--fringeisland-universe.md`. Line numbers are those of the bible in the worktree on 2026-12-16; match on the quoted text if lines have moved. As for Session 10: leave out every statement number, every italic "*Ruled by …*" sentence, every "*Notes to …*" paragraph and every "*Former rows*" paragraph.
+
+**A. §5.13, Cornerstones 3 and 4.** After Cornerstone 2's "How Cornerstone 2 is told" and before the line "*More cornerstones are to come: …*" (line 893), add under **Cornerstone 3 — AI makes the Whisp possible; people decide where it leads** rows 3.1 to 3.4, and under **Cornerstone 4 — All times exist at once; only a Whisp travels between them** rows 4.1 to 4.5, copied from Part 2 of `discovery--the-universe-in-the-making.md` as they stand on 2026-12-16 (bold heading, text, bulleted examples, row numbers and cross-references). After each, "**How Cornerstone 3 is told**" and "**How Cornerstone 4 is told**", copied from each cornerstone's "Conditions any wording must keep". The line at 893 becomes: "*One more cornerstone is to come: what has happened. Which sentences are fixed points is still to be marked.*"
+
+**B. Two new Open boxes at the end of §5.13**, after S-16 (line 895):
+
+> <a id="open-s-17"></a>**Open S-17 — Cornerstone 3's open parts.** What "avatar" means, and what a FIM's Whisp looks like to others; how the Gimbal knows that its own FIM holds it; whether AI's own chronicle is the chronicle of voices and truth or a chronicle of its own. *Waits for:* Stefan, the chronicles, and design.
+
+> <a id="open-s-18"></a>**Open S-18 — Cornerstone 4's open parts.** Whether the past is only reached and never rewritten, ruled for now; whether signs can come through the Gimbal, set aside; whether the sleepers' warning was itself a contact from the present; whether the dark lamps return, and in which chronicle. *Waits for:* Stefan and the chronicles.
+
+In chapter 8, after S-16's row (line 1120), add "| [S-17](#open-s-17) | Cornerstone 3's open parts | 5. Story | Stefan, the chronicles, and design |" and "| [S-18](#open-s-18) | Cornerstone 4's open parts | 5. Story | Stefan and the chronicles |".
+
+**C. W-10 (line 153).** After "*Waits for:* a discovery session." add: "*Partly answered:* contact across time, by portals and by the Whisp alone, the past reached but not rewritten (§5.13, Cornerstone 4); what time itself is stays open."
+
+**D. B-13 (line 330).** After "*Waits for:* the Whisp's specification." add: "*Partly answered:* whatever the stage model, every line of the dialogue passes the test 'who chooses?' (§5.13, Cornerstone 3)."
+
+**E. §5.10, the reopening (line 735).** "…adding a high-performance battery, a powerful signal processor and an AI, and above all…" becomes "…adding a high-performance battery, a powerful signal processor and an AI that reads the orb's signature, and above all…".
+
+**F. Chapter 9, the glossary.**
+- **Gimbal, the** (line 1297): after "…with an AI added;" insert " the line and the window between a FIM and her Whisp, never the voice: it shows the FIM what her Whisp experiences, and its AI reads the orb;".
+- **Orb, the** (line 1403): after "It opens only to its own FIM," insert " whose signature it holds from the birth,".
+- New entry in its alphabetical place: "**Signature, the** — The mark in every orb that is its FIM's alone, like a fingerprint: it says whose orb it is, never what kind of person she is. The Gimbal's AI reads it; how it comes to be is unknown. The second era's researchers measured only its trace. Deep-bible. §5.13, Cornerstone 3."
+- **Avatar** (line 1159): before "*Image: Jake Sully…*" insert: "To others it is how a FIM's Whisp appears in the universe; what it looks like is open (S-17). It is not the face a FIM's own Whisp shows her, which she alone sees."
+
+**G. Chapter 8:** S-17 and S-18 added (B); no box closed.
+
+**Stays as it is:** §5.7 (the AI is the medium; the saviour is the human); §2.9 (portals, never keyed to traits); §3.6 (NPCs); Cornerstones 1 and 2.
+
+**Outside the bible:** CQ-025 in `questions--ecosystem-open-questions.md` (written in this session).

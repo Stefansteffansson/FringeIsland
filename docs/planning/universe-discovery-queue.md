@@ -23,14 +23,14 @@ Set on 2026-09-27 from the bible's chapter 8 as it stood that day; every box pla
 | 2 | **Fundamentals I — Nalome's near side and the lines** (W-05 opens) | W-06, W-11, W-12, W-13, W-17, W-19, B-16, S-06 | — | Stefan + discovery | — |
 | 3 | **Fundamentals II — Marath, its creatures, the Shadows** | W-03, W-04, B-14, B-15, B-18, B-19 | — | Stefan + discovery | CQ-013 |
 | 4 | **Fundamentals III — portals and the Shimmer** (W-05 closes) | W-14 (cairn portals and roped descent first), W-01 | 2 | Stefan + discovery; W-01's atmosphere half passes to the design-system work | — |
-| 5 | **Whisp I — the dialogue and what it learns** (B-01 opens) | B-02, B-03, B-06, B-12, B-13, B-20, G-06, G-07 | no fundamentals | Stefan + discovery; B-03 needs research and a licensing decision per instrument; B-12 also needs CQ-021's legal reading | CQ-011, CQ-021 (B-12), CQ-022 (B-11's record) |
+| 5 | **Whisp I — the dialogue and what it learns** (B-01 opens) | B-02, B-03, B-06, B-12, B-13 (partly answered by Cornerstone 3: every line passes "who chooses?"), B-20, G-06, G-07 | no fundamentals | Stefan + discovery; B-03 needs research and a licensing decision per instrument; B-12 also needs CQ-021's legal reading | CQ-011, CQ-021 (B-12), CQ-022 (B-11's record) |
 | 6 | **Whisp II — how the Whisp is felt** | B-04, B-05, B-07, B-08, G-01 | 2, 4, 5 | Stefan + discovery; B-08 bounded by the privacy vertical | CQ-012 |
 | 7 | **Whisp III — channel 2 and the end of the road** (B-01 closes) | B-09, B-10, G-02 | 6 | Stefan + discovery | — |
 | 8 | **Narrative I — respawn** | S-02, S-03, S-04, S-05 | 5 | Stefan + discovery | — |
 | 9 | **Wayfinder craft**, carried by the Journey Studio v1 decomposition, not a discovery session | G-04, S-08, R-01, R-06, R-07, R-08 | whenever Eid schedules Journey Studio | Claude Code under `ecosystem-decomposition`; Stefan rules R-01 and R-07; answers go back into the bible | CQ-007 (R-08) |
 | 10 | **Narrative II — seasons, episodes, authors in the story** | S-07, S-09, S-15 | 8 | Stefan + discovery | — |
 | 11 | **Community formation** | G-05, C-01 | 2 | Stefan + discovery; C-01 cannot fully close before there are people | CQ-001, CQ-002, CQ-003 |
-| 12 | **The mythology** | S-12, S-13, W-10 | before outside contributors arrive | Stefan for the fixed points | CQ-018, CQ-019 |
+| 12 | **The mythology** | S-12, S-13, W-10 (partly answered by Cornerstone 4: contact across time; what time itself is stays open), S-16, S-17, S-18 (the open parts of Cornerstones 2 to 4) | before outside contributors arrive | Stefan for the fixed points; S-16 to S-18 also wait on the chronicles, and S-17's avatar on design | CQ-018, CQ-019 |
 | 13 | **Naming** | R-03 first (it sets the style the other names are coined in), then W-08, W-16, R-05 | nothing waits on it | Stefan; each name vetted for newcomer intuition, collisions and its usage footprint | CQ-020 |
 | 14 | **Experience design, in this order** | S-14 (the first hour), then S-11 (the reveal), then C-02 (the founding moment) | 2 to 7 | Stefan + discovery, then specification | CQ-010, CQ-014, CQ-005, CQ-006 |
 | — | **Parked** | G-03 (first real members), R-02 (groups in real use), R-04 (Universeers and a Council), R-09 (World Studio), B-17 (research and build), S-01 (Tellers and Wayfinders), S-10 (the story bible) | their inputs exist | — | CQ-004 (R-04), CQ-013 (B-17) |
