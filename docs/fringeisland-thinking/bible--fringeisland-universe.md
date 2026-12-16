@@ -150,7 +150,7 @@ Time is an axis of the cosmology. Past, present and future may exist at the same
 
 Two things are fixed. The future is a continuum, with the good future and the dark future as its poles and everything in between; no story turns on a single switch between doom and paradise. And the future that reaches back to the FIM through the Whisp is a possible future, not a fixed one: overlay never reads as fate. That reaching back is the first known crossing in time, and it is backdrop: never told in the experience. The two worlds are the future's two poles as places in time, Nalome the good future and Marath the dark, each possible and never fixed; that too is backdrop (§5.7).
 
-> <a id="open-w-10"></a>**Open W-10 — How time is travelled.** What a time portal is, how a FIM crosses to another time, and whether the past is a place. Backdrop-tier. *Waits for:* a discovery session.
+> <a id="open-w-10"></a>**Open W-10 — How time is travelled.** What a time portal is, how a FIM crosses to another time, and whether the past is a place. Backdrop-tier. *Waits for:* a discovery session. *Partly answered:* contact across time, by portals and by the Whisp alone, the past reached but not rewritten (§5.13, Cornerstone 4); what time itself is stays open.
 
 ### 2.7 The Void and the cord
 
@@ -327,7 +327,7 @@ FringeIsland is not a therapy service, and the Whisp is not a clinical tool: a p
 
 > <a id="open-b-12"></a>**Open B-12 — How the AI disclosure is shown, and whether the Whisp says so when asked.** Exactly how the platform shows it, its own line or within the consent step, and whether the Whisp answers truthfully when asked directly whether it is an AI. *Waits for:* Stefan, CQ-021's legal reading, the Whisp's specification.
 
-> <a id="open-b-13"></a>**Open B-13 — The authoring stage model and the Whisp's dialogue.** Whether the human-first rule of authoring, humans first, AI expands, humans have the last say, also describes the FIM's in-world dialogue with their Whisp, or the dialogue is a structure of its own. *Waits for:* the Whisp's specification.
+> <a id="open-b-13"></a>**Open B-13 — The authoring stage model and the Whisp's dialogue.** Whether the human-first rule of authoring, humans first, AI expands, humans have the last say, also describes the FIM's in-world dialogue with their Whisp, or the dialogue is a structure of its own. *Waits for:* the Whisp's specification. *Partly answered:* whatever the stage model, every line of the dialogue passes the test 'who chooses?' (§5.13, Cornerstone 3).
 
 **The avatar.** The Whisp is also how the FIM exists in the Fringe: the Jake-and-Avatar structure. The FIM, body-side in the Ordinary World, is always safe; the Whisp is what ventures out on the cord, what the world can touch, what can suffer, die and respawn. Felt stakes without existential risk: Jake does not want his Avatar hurt, and a FIM does not want their Whisp hurt, because a Whisp filled through years of self-disclosure is the unique, painstakingly made projection of this one person. Caring about it is structural, not sentimental. Two framings, one entity: the inner dialogue and the avatar, both true. The Whisp is not a copy and not a tool; it is the human as that human shows up in the parallel reality.
 
@@ -732,7 +732,7 @@ The universe has a second story, older than the backdrop and deep-bible material
 
 **The second era.** In the 1900s a project with a clear purpose, built on out-of-body experience, found the hidden work. It wanted travellers as spies and agents in our own world. The travellers went out themselves, with no Whisp, no seed and no cord. They travelled at earthly coordinates with an overlay of dreams upon them, which is the Shimmer and the near sides, and they could not be held there: they went on through portals, to Nalome and to Marath, the far sides and the beyond. In Nalome each received their orb, from their own drip, not in the hand but in memory; the researchers tried to load it into metal spheres and always failed. From Nalome a traveller always came home, through the Tree. One who went too far into Marath lost sight of the portal back, or was taken by her own Mara, and stayed: the sleepers, whose bodies still lie in dreaming sleep. The project ended with a warning, a crossing and a closing, and was hidden away. Since then the portals into Marath are closed to all that is not bound to a Whisp and an orb. The whole of it is Cornerstone 2 of the blueprint (§5.13).
 
-**The reopening.** Only lately someone got hold of a hand-held device from one of the hidden facilities: a gimbal holding one of the second era's metal spheres, which never glowed. An orb glows and works in the Gimbal only in the hands of its true owner: anyone can build the instrument, and no one gets through without their own orb, born of their own drip. The finder reverse-engineered the device, adding a high-performance battery, a powerful signal processor and an AI, and above all got right what lets the Whisp go out on a cord: the medium, never the Whisp itself, which is the FIM's own voice and future self (§5.7). The finder did not know what answered when the Whisp came. The finder took off the dead sphere, crossed through the transcendence portal, went through the birth, found their own drip and its glowing orb, and with it in the Gimbal travelled the near and far sides with their Whisp and cord. The Gimbal opened Marath as well as Nalome, and that was never the intention. The finder is unnamed, and is missing today.
+**The reopening.** Only lately someone got hold of a hand-held device from one of the hidden facilities: a gimbal holding one of the second era's metal spheres, which never glowed. An orb glows and works in the Gimbal only in the hands of its true owner: anyone can build the instrument, and no one gets through without their own orb, born of their own drip. The finder reverse-engineered the device, adding a high-performance battery, a powerful signal processor and an AI that reads the orb's signature, and above all got right what lets the Whisp go out on a cord: the medium, never the Whisp itself, which is the FIM's own voice and future self (§5.7). The finder did not know what answered when the Whisp came. The finder took off the dead sphere, crossed through the transcendence portal, went through the birth, found their own drip and its glowing orb, and with it in the Gimbal travelled the near and far sides with their Whisp and cord. The Gimbal opened Marath as well as Nalome, and that was never the intention. The finder is unnamed, and is missing today.
 
 This is lore, not mechanics. Entry today is chosen and seeded, both near sides are seen through the Gimbal, the far sides are crossed by the ball, and the Whisp travels while the body stays. The altered states are not modes of the threshold, and no inner state decides which world receives you. They may return in seasons and episodes as story elements, explorations of why they were once needed and where they came from, which is also the story of what went into the modern Gimbal. Their fixed points and breadcrumbs follow the same rules as the backdrop's.
 
@@ -890,9 +890,76 @@ A sleeper lies in dreaming sleep: every sign of dreaming is there, the body is s
 - *The rollback:* a FIM's Gimbal never runs without the FIM's own orb, so a FIM never travels without a Whisp; only the person who built the prototype could roll it back to a version from before the hard link.
 - *Real programmes:* history and inspiration only; never pointed at or named.
 
-*More cornerstones are to come: same tool, different teachers; contact across the eras; what has happened. Which sentences are fixed points is still to be marked.*
+**Cornerstone 3 — AI makes the Whisp possible; people decide where it leads**
+
+**3.1 AI made the Gimbal possible.** The Gimbal is an enabling device. The FIM's orb sits in it, and her Whisp is rooted in the orb. The Whisp goes out at the far end of the FIM's cord and experiences the Shimmer and what lies beyond it, and the Gimbal shows the FIM what her Whisp experiences, so that she lives the FringeIsland universe through her Whisp. The Gimbal is also the line between them: through it the FIM and her Whisp listen to each other and speak with each other. The one who extended the old Gimbal in the third era (2.1) did it with AI, used as a tool that helped a person build and chose nothing for anyone. The Gimbal never speaks to the FIM: it is the line and the window, never the voice. What answers through it, the upgrader did not know (3.3).
+- A second-era Gimbal with a cold metal sphere shows only noise. The same frame, with the upgrader's circuits and AI and the FIM's own orb, shows the FIM what her Whisp sees past the Shimmer.
+- A FIM asks a question into the Gimbal. The answer comes in her Whisp's voice, never the device's.
+
+**3.2 The Gimbal reads the orb, and the cord runs from it.** The orb is no machine. It is of the drip's own kind, from the FIM's own drip in the Tree, and from the birth it holds three things:
+- a signature that is the FIM's alone, like a fingerprint, which says whose orb it is and never what kind of person she is;
+- the FIM's Whisp, rooted there, full of wisdom;
+- room for what the Whisp comes to know of her, which is empty at the start and grows (2.1, 2.3).
+
+The orb is the root anchor of every venture: the FIM's cord is fastened there, and the Whisp goes out at its far end. Seeds, if the FIM plants any, are optional anchors along the way. If Mara damages the cord, the Whisp falls back to the last seed, or to the orb with no seed planted, so the FIM is never stuck (2.3). The cord carries what the Whisp experiences back to the orb. The Gimbal's AI reads the orb, its signature and the Whisp rooted in it. That reading is what lets the Whisp go out on its cord, and what lets the Gimbal show the FIM what comes back along it. Read with anyone but its own FIM, an orb gives only noise. How the signature comes to be, and how what the Whisp learns is held in the orb, stay unknown: the AI reads the bond, it does not make it.
+- After the birth, a FIM sets her orb in the Gimbal for the first time. The Gimbal reads her signature, the static clears, and her Whisp is there, asking her first question.
+- The Whisp goes out past the Shimmer on its cord. What it sees runs back along the cord to the orb, and the Gimbal shows it to the FIM.
+- Mara damages the cord far out in Marath. The Whisp falls back to the seed the FIM planted that morning, and the Gimbal shows her where it stands.
+- Two FIMs meet past the Shimmer. Their Whisps meet, and each FIM sees the other's avatar through her own Gimbal, with the health of its cord. The face her own Whisp shows her, she alone sees, and no Whisp shows what it knows of its FIM.
+- A thief sets a stolen orb in his own Gimbal. The signature is not his, and the Gimbal shows only noise.
+- *Known from the second era:* the researchers measured a unique magnetic signature in each traveller back from Nalome and took it for the orb itself. It was only the trace of the orb's signature (2.1).
+
+**3.3 AI in the Whisp.** A future AI made it possible for the Whisp, the FIM's own possible future self, to reach her in the present (3.1: what answered, the upgrader did not know). Through that AI the Whisp holds a knowledge of human growth with no end, and knows how to ask the questions that help, sometimes with tough love. The voice and the wisdom are the future self's; the AI is the medium (§5.7). The Whisp uses its knowledge to ask, never to choose for the FIM; it has no preferred answer, and never says "trust me, I have seen it". It is there so that the FIM can grow for her own sake (1), in her relationships (1+1) and with the many around her (1+many).
+- A FIM says she never finishes anything. The Whisp could name a theory; instead it asks: "What were you doing the last time you did finish something?"
+- Tough love: for the third week the FIM says she will call her brother tomorrow. The Whisp says, without judging her: "You've said tomorrow three times. What happens in you when you think of calling?"
+- After a venture the Whisp asks whether what she found holds at home, and later whether it holds in her team at work. It never answers for her.
+
+**3.4 AI in our world: toward Nalome or toward Marath.** AI is changing the world now, faster than anything before it (§5.7). Whether it helps humanity and the planet, or takes over and ruins them, depends on people: AI is a tool, and it learns from how it is used, from what people do, not what they say. Those who use it only for their own gain, here and now, at others' cost, drive it toward Marath (1.2); so does the race, where everyone hurries because the others do (1.6). Those who use it knowingly, with others and the long term in mind, drive it toward Nalome. AI takes over only where people hand it their choices, one after another; it is not evil by nature. Going forward it carries on whatever people teach it now, at a machine's speed, and the future stays a continuum, never a switch. AI drives the backdrop, raising the stakes in every problem, and has a chronicle of its own; the other chronicles need not show machines.
+- **Who chooses?** An AI that chooses for people, first in small things and then in more, "for their own good", leads toward Marath. An AI that gives people what they need to choose, and leaves the choosing to them, leads toward Nalome.
+- Two hospitals get the same AI. In one, it decides which patients are worth a doctor's time, and no one asks why any more. In the other, it shows the doctors what it sees and why, and the doctors decide.
+- A company releases a new AI faster than it can test it, because its competitors do. That is the race.
+- A teacher lets her class use AI only to ask better questions, never to get the answers. The class learns, and so does the tool.
+
+**How Cornerstone 3 is told**
+
+- *Never a whip:* no FIM is told that her use of any AI decides the future.
+- *The saviour is the human, never the machine (§5.7).*
+- *The Whisp has no preferred answer,* about AI or anything else, never chooses for the FIM, and never says "trust me, I have seen it".
+- *The signature is never a profile or a rank.*
+- *The Whisp's face is the FIM's alone;* others meet the avatar.
+- *AI is not evil by nature.*
+- *Nothing dates the world:* no LLMs, real companies, products or "AGI" in the fiction (S-11).
+
+**Cornerstone 4 — All times exist at once; only a Whisp travels between them**
+
+**4.1 Every time exists at once, and contact runs every way.** In a chronicle the past, the present and both futures exist at once (§5.13). Contact can run between them in every direction: from the future to the present (the Whisp, 3.3), from the present into the futures (a Whisp in Nalome or Marath, 2.3), from Marath to the present (the taken's signs, 4.5), and from the present into the past (4.3).
+
+**4.2 Only a Whisp travels in time; everyone else leaves signs.** A FIM's Whisp can go to a chronicle's past as to its futures: on its cord, from the orb, with seeds as optional anchors, and the FIM can never get stuck (3.2). The taken have no Whisp until they come home (2.6), so they cannot travel, only reach out by signs. The same rules hold for everyone.
+
+**4.3 The past can be reached, but not rewritten.** What a contact with the past does has always been part of history. A Whisp in the past can leave a sign, and never prevent what happened. The futures stay open: they have happened, but they are not locked (2.6).
+- A FIM's Whisp stands in a corridor in 1974 and watches a young researcher test the device on herself. The Whisp can leave a sign, not stop her.
+
+**4.4 The past is reached through portals, and only the chronicles' past.** A chronicle's past is reached through portals on the near side of today's places, by the same rules as every portal: a portal may wait for what a FIM has done or grown through, never for who she is (§2.9). The past a Whisp reaches is the story's, and the people there are NPCs (§3.6). A FIM's own life is never reached by travel, only through her Whisp's questions. Whether the people of the past see a Whisp, each chronicle decides.
+- Behind the Shimmer over a closed facility a portal leads not forward but back, to a night in 1974.
+- In one chronicle the researcher hears her name said in an empty corridor and writes it in her log; the log is still in the archive today. In another, she sees a stranger at the end of the corridor, and no one else does.
+
+**4.5 The taken reach FIMs by signs.** Nothing comes out of Marath (2.2), but the taken can make signs. A FIM meets them through what her Whisp meets past the Shimmer, and through characters in the chronicles, in waking life or in their dreams; the sleepers at their bedsides are among them. The signs never reach a FIM in her own life or her own sleep.
+- On Marath's near side a FIM's Whisp finds the same three words carved in several places. In a chronicle, a night nurse has dreamt those words three nights running, and a sleeper says them aloud.
+
+**How Cornerstone 4 is told**
+
+- Nothing invites a FIM to look for signs in her own life, her own dreams, or her relatives in coma, in care or near death (Cornerstone 2).
+- No one relives their own hard past in a story; the universe is not a therapy service.
+- The past is never rewritten in any chronicle.
+- No real person, place or event of the past is pointed out (§5.6).
+
+*One more cornerstone is to come: what has happened. Which sentences are fixed points is still to be marked.*
 
 > <a id="open-s-16"></a>**Open S-16 — Cornerstone 2's open parts.** Who the researcher who pulled the brake was, and who the loved one among the sleepers; whether that researcher is the one who took up the work in the third era, which is left unsaid; how the closing works; why the going-in of those who ran the project made what is in Marath want out, which is secret (one thought, held and not ruled: to make sure the present could not change the future); whether those who ran the project are among those who keep the dark future alive; what would happen if what is in Marath tried to destroy the Tree, and how it would reach it, a seed for a later season; and how hard it is to find a sleeper's body. *Waits for:* Stefan, the cornerstones still to come, and Step 2 of the backdrop lab.
+
+> <a id="open-s-17"></a>**Open S-17 — Cornerstone 3's open parts.** What "avatar" means, and what a FIM's Whisp looks like to others; how the Gimbal knows that its own FIM holds it; whether AI's own chronicle is the chronicle of voices and truth or a chronicle of its own. *Waits for:* Stefan, the chronicles, and design.
+
+> <a id="open-s-18"></a>**Open S-18 — Cornerstone 4's open parts.** Whether the past is only reached and never rewritten, ruled for now; whether signs can come through the Gimbal, set aside; whether the sleepers' warning was itself a contact from the present; whether the dark lamps return, and in which chronicle. *Waits for:* Stefan and the chronicles.
 
 ## 6. Roles and governance
 
@@ -1118,6 +1185,8 @@ Two boxes are umbrellas: W-05, the working detail of both worlds, which blocks t
 | [S-14](#open-s-14) | The first hour | 5. Story | the fundamentals session, then a dedicated first-hour session, then specification |
 | [S-15](#open-s-15) | Which alternate-reality mechanics, if any | 5. Story | a narrative session; the studios |
 | [S-16](#open-s-16) | Cornerstone 2's open parts | 5. Story | Stefan, the cornerstones still to come, and Step 2 |
+| [S-17](#open-s-17) | Cornerstone 3's open parts | 5. Story | Stefan, the chronicles, and design |
+| [S-18](#open-s-18) | Cornerstone 4's open parts | 5. Story | Stefan and the chronicles |
 | [R-01](#open-r-01) | How a FIM acquires a Dreamineer authority | 6. Roles and governance | Stefan, or the session on community formation; practically also for Dreamineers to exist |
 | [R-02](#open-r-02) | The full family of support roles | 6. Roles and governance | groups in real use |
 | [R-03](#open-r-03) | The naming register | 6. Roles and governance | Stefan |
@@ -1130,7 +1199,7 @@ Two boxes are umbrellas: W-05, the working detail of both worlds, which blocks t
 | [C-01](#open-c-01) | Community formation when few are present | 7. Community and the founding moment | a discovery session; people who do not exist yet |
 | [C-02](#open-c-02) | The founding moment's design | 7. Community and the founding moment | the full ecosystem vision, the first hour, the fundamentals, then a dedicated session |
 
-*65 open questions: 14 in the worlds, 18 in the beings, 7 in growth, 15 in story, 9 in roles and governance, 2 in community and the founding moment.*
+*69 open questions: 14 in the worlds, 19 in the beings, 7 in growth, 18 in story, 9 in roles and governance, 2 in community and the founding moment.*
 
 ---
 
@@ -1156,7 +1225,7 @@ When two documents disagree about what a word means, this list wins. Entries are
 
 **Assessment dissolved into dialogue** — Validated instruments are never questionnaires; their structure is kept and their form becomes the Whisp's curious questions, spread over time. Chapter 3.
 
-**Avatar** — The Whisp as how the FIM exists in the Fringe: the FIM stays safe in the Ordinary World, the Whisp ventures out and can suffer, die and respawn. *Image: Jake Sully and his Avatar, James Cameron's* Avatar *(2009).* Chapter 3.
+**Avatar** — The Whisp as how the FIM exists in the Fringe: the FIM stays safe in the Ordinary World, the Whisp ventures out and can suffer, die and respawn. To others it is how a FIM's Whisp appears in the universe; what it looks like is open (S-17). It is not the face a FIM's own Whisp shows her, which she alone sees. *Image: Jake Sully and his Avatar, James Cameron's* Avatar *(2009).* Chapter 3.
 
 **Backdrop, the** — The myth of the universe, never told: the Whisp is the FIM's own future, whole self reaching back; a possible future is at stake; the Whisp's mission is the growth, never the conclusion; the saviour is the human, never the machine. Discovered, kept for a while, not forever. Deep-bible tier. Chapter 5.
 
@@ -1294,7 +1363,7 @@ When two documents disagree about what a word means, this list wins. Entries are
 
 **Gardening, not guarding** — The rule of the tendable world: only the ball is inviolable, everything else is tended and recedes if untended, nothing is permanently destroyed. Chapter 2.
 
-**Gimbal, the** — The instrument that opens the Shimmer: in the fiction a centuries-old device, found in a sealed facility and reverse-engineered by its finder, with an AI added; on the platform the FIM's phone running the app, the senses surface. It shows the static until loaded, then the near sides, the portals and the map; the ball attaches to it and it is locked to its FIM's account at the birth. The Gimbal sees; the ball opens portals; seeds keep you safe. Chapters 2 and 6. *Platform: [ADR-U025](../architecture/decisions/ADR-U025-products-as-equipment-profiles.md).*
+**Gimbal, the** — The instrument that opens the Shimmer: in the fiction a centuries-old device, found in a sealed facility and reverse-engineered by its finder, with an AI added; the line and the window between a FIM and her Whisp, never the voice: it shows the FIM what her Whisp experiences, and its AI reads the orb; on the platform the FIM's phone running the app, the senses surface. It shows the static until loaded, then the near sides, the portals and the map; the ball attaches to it and it is locked to its FIM's account at the birth. The Gimbal sees; the ball opens portals; seeds keep you safe. Chapters 2 and 6. *Platform: [ADR-U025](../architecture/decisions/ADR-U025-products-as-equipment-profiles.md).*
 
 **Gimbal shell, the** — An optional case that gives the phone the look of the centuries-old device, with a mount for a physical ball. Never needed. Chapter 2.
 
@@ -1400,7 +1469,7 @@ When two documents disagree about what a word means, this list wins. Entries are
 
 **One system, two faces** — Fiction names and platform permissions are the same system seen from two sides. Chapter 6. *Platform: [ADR-U006](../architecture/decisions/ADR-U006-universal-group-pattern.md) and [ADR-U007](../architecture/decisions/ADR-U007-three-layer-permission-model.md).*
 
-**Orb, the** (working name; also *the ball*, *the glowing glass ball*) — The glowing bottom of a FIM's drip, released to the FIM at the birth and attached to their Gimbal. It opens portals, buds seeds, anchors every venture, and is the two-zone gateway: inside to the home, rim to the village. It opens only to its own FIM, and every ball glows equal: equal in worth, not the same in person. It glows and works in the Gimbal only in the hands of its true owner, and it does not mature in worth: what the Whisp learns of its FIM is held in it and grows. Never confused with the drip. *Equal in worth, not the same in person: Clyde Kluckhohn and Henry Murray,* Personality in Nature, Society, and Culture *(1948); the [thinkers-behind-the-Whisp report](research--growth--thinkers-and-models-behind-the-whisp.md).* Chapter 2. See *Drip*.
+**Orb, the** (working name; also *the ball*, *the glowing glass ball*) — The glowing bottom of a FIM's drip, released to the FIM at the birth and attached to their Gimbal. It opens portals, buds seeds, anchors every venture, and is the two-zone gateway: inside to the home, rim to the village. It opens only to its own FIM, whose signature it holds from the birth, and every ball glows equal: equal in worth, not the same in person. It glows and works in the Gimbal only in the hands of its true owner, and it does not mature in worth: what the Whisp learns of its FIM is held in it and grows. Never confused with the drip. *Equal in worth, not the same in person: Clyde Kluckhohn and Henry Murray,* Personality in Nature, Society, and Culture *(1948); the [thinkers-behind-the-Whisp report](research--growth--thinkers-and-models-behind-the-whisp.md).* Chapter 2. See *Drip*.
 
 **Order of mind** — A qualitatively different way of making meaning; the platform never labels or measures a FIM's. *Origin: Robert Kegan,* The Evolving Self *(1982),* In Over Our Heads *(1994); the [Kegan report](research--growth--kegan-immunity-to-change.md).* Chapter 4.
 
@@ -1461,6 +1530,8 @@ When two documents disagree about what a word means, this list wins. Entries are
 **Shared Shadow** — The Shadow of a pair's or a community's shared Mara, met by those who share it. Chapter 3.
 
 **Shimmer, the** — The one membrane between the Ordinary World and both worlds; an edge, not a band; opened by the Gimbal. Chapter 2.
+
+**Signature, the** — The mark in every orb that is its FIM's alone, like a fingerprint: it says whose orb it is, never what kind of person she is. The Gimbal's AI reads it; how it comes to be is unknown. The second era's researchers measured only its trace. Deep-bible. §5.13, Cornerstone 3.
 
 **Signature journey / charter trip** — A journey bespoke to this FIM, grown from disclosure, against the same bus for everyone. Chapter 5.
 
