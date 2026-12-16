@@ -1765,7 +1765,7 @@ Its rows are settled. They enter the bible when baked in at the close of Session
 - The secrets of 5.4 are never answered in the blueprint, and no breadcrumb points toward one before its answer is in the breadcrumb register.
 - No story shows a FIM vanishing, or invites a FIM to follow the upgrader (5.5).
 - A FIM's Gimbal never works without her own orb; no version from before the hard link ever left the workshop.
-- "The hard link" is always said with what it is: the tie between an orb and its owner.
+- "The hard link" is always said with what it is, the tie between an orb and its owner, at its first mention in every row, condition and glossary entry; later mentions in the same place need not repeat it.
 - The Whisp's recognition of its FIM is not knowledge about her: it knows her hand, not who she is.
 - The workshop and its town are invented; no real place, person, company or product is pointed out (§5.6).
 - Nothing dates the world (5.2).
@@ -7698,3 +7698,24 @@ For Claude Code to carry into `bible--fringeisland-universe.md`. Line numbers ar
 **Stays as it is:** Cornerstones 1 and 4; row 2.2 (the counterforce); §5.7; §5.8; §5.9.
 
 **Outside the bible:** a backlog row, "The back story written out, on the blueprint", in Part 1 of `discovery--the-universe-in-the-making.md` (written in this session).
+
+#### 322. After the sweep: seven corrections
+
+**Statement (Stefan, 2026-12-16, translated from Swedish), after Claude Code's report on the sweep (commits 3bdeae12 and ae8544ab; the bible's sha256 begins `4ff4363dc1d7`) and Claude's seven proposed corrections:** "Should we ask CC for something?" *Original:* "ska vi be cc om något?"
+
+**Held (interpretation check):** read as the seven corrections accepted, to be carried by Claude Code:
+- Two cross-references made stale by the moves: row 3.3 "(3.1: what answered, the upgrader did not know)" points to 5.3; row 2.7 "A seed is only an anchor for the Whisp's cord (2.3)" points to 3.2.
+- Two "centuries-old" left outside the glossary's Gimbal entry: chapter 2 and the glossary's "Gimbal shell".
+- "The hard link" explained at its first mention in every row, condition and glossary entry, later mentions in the same place excepted (S296 made precise): row 5.6, "How Cornerstone 5 is told", and the glossary's "Upgrader, the". The rule is written into Cornerstone 5's conditions in Part 2.
+
+#### Addendum to Session 12's Baked into the bible (2026-12-16, after the sweep)
+
+For Claude Code, after commit ae8544ab. Line numbers are those of the bible after that commit (its sha256 begins `4ff4363dc1d7`); match on the quoted text.
+
+1. **Row 3.3.** "(3.1: what answered, the upgrader did not know)" becomes "(5.3: what answered, the upgrader did not know)".
+2. **Row 2.7.** "A seed is only an anchor for the Whisp's cord (2.3)" becomes "A seed is only an anchor for the Whisp's cord (3.2)".
+3. **Chapter 2 (line 92).** "In the fiction the Gimbal is a centuries-old instrument" becomes "In the fiction the Gimbal is an instrument whose design is centuries old".
+4. **Glossary, "Gimbal shell, the" (line 1409).** "the look of the centuries-old device" becomes "the look of the old device".
+5. **Row 5.6.** "the hard link made the Gimbal safe for others" becomes "the hard link, which ties each orb to its owner, made the Gimbal safe for others". The second mention, "(the interface, the channel and the hard link)", stays.
+6. **How Cornerstone 5 is told.** "no version from before the hard link ever left the workshop" becomes "no version from before the hard link, which ties each orb to its owner, ever left the workshop"; the condition on the hard link becomes: "*The hard link is always said with what it is,* the tie between an orb and its owner, at its first mention in every row, condition and glossary entry." (In "How Cornerstone 3 is told" likewise, if the condition stands there.)
+7. **Glossary, "Upgrader, the".** "…and the hard link;" becomes "…and the hard link, which ties each orb to its owner;".
