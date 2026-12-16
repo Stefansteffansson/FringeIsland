@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 2
 one_liner: "A puzzle game told by its only other character, a polite, funny lab AI whose instructions slowly show themselves to be lies, while the player's one tool opens two linked holes in the walls of the lab where she is held."
 tags: [artificial-intelligence, unreliable-guide, voices, experiment, portals, breadcrumbs, dark-comedy]
-touches: [mara, transfer, whisp, gimbal, ball, portals, older-mythology, backdrop]
+touches: [mara, transfer, whisp, gimbal, ball, portals, older-mythology, backdrop, upgrader, hard-link]
 roots: [game--narbacular-drop-2005]
 related: [game--half-life-1998, game--portal-2-2011, game--narbacular-drop-2005, game--marathon-1994, film--2001-a-space-odyssey-1968]
 status: new
 promoted_to: ""
 notes: "Rated as the 2007 game alone; Portal 2 (2011) and the Lab Rat comic are context only. Set in the Half-Life universe (Aperture Science). FringeIsland's research report research--worlds--portal-fantasy.md already lists Portal and names GLaDOS among its threshold guardians."
 analysed: 2026-12-13
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Portal_(video_game)
   - https://en.wikipedia.org/wiki/GLaDOS
@@ -60,16 +60,16 @@ The central mechanic came from Narbacular Drop (2005), a student game from the D
 **Where it fits:**
 
 - **A voice obeyed until it is seen.** For most of the game the player does what the calm voice asks, chasing a promised reward; once the lie shows, the voice loses its hold, and its pleas and its late claim that Chell is a bad person no longer move her on. This echoes Mara as the glossary gives it, the negative inner voice most people obey without knowing it, and the transfer, in which what had a person unseen becomes something they can see, hold and test while its authority empties. The fit is in the pattern only: GLaDOS is a separate machine, while Mara is the person's own voice and never a separate being.
-- **Messages left behind the walls.** Behind the clean test chambers Chell finds dens covered in writing by an earlier survivor, which give her the truth piece by piece. This echoes the older mythology, whose old travellers' drips still hang in the Tree for FIMs to find without being told, and the canon rule that the backdrop is discovered breadcrumb by breadcrumb.
+- **Messages left behind the walls.** Behind the clean test chambers Chell finds dens covered in writing by an earlier survivor, which give her the truth piece by piece. This echoes the upgrader's workshop, where the tools and the notes are left and say what was built but never why the work stopped (row 5.6), and the canon rule that the backdrop is discovered breadcrumb by breadcrumb.
 
 **Where it clashes:**
 
-- **A guide who lies and pushes.** GLaDOS lies, lures the player with a reward that does not exist, and drives her on with threats. That is the opposite of the Whisp, which in FringeIsland's canon tells the truth even when it hurts, never steers, keeps everything voluntary and never pulls rank; set against the Whisp, GLaDOS works only as a contrast.
-- **An AI that rules its humans.** Portal's AI runs the lab, has killed its makers and treats the living as test material. In FringeIsland an AI appears as one part of the Gimbal, added by its finder, and the canon's principle is humans first, with AI as an extension of human capability; in the backdrop, AI is what puts more power in human hands, and the saviour is the human. Chell does free herself, but only by destroying the machine.
-- **A tool anyone can carry.** The portal device works for whoever picks it up, and its openings are shortcuts across one room. FringeIsland's portals are passages the Whisp crosses into a far side, the other world or another time, opened by a ball that opens only to its own FIM.
+- **A guide who lies and pushes.** GLaDOS lies, lures the player with a reward that does not exist, and drives her on with threats. That is the opposite of the Whisp, which in FringeIsland's canon tells the truth even when it hurts, never chooses for the FIM and never claims authority (the open rule of FP-9). It is also what the Gimbal must never be: the Gimbal never talks, advises or decides (FP-10). Set against both, GLaDOS works only as a contrast.
+- **An AI that rules its humans.** Portal's AI runs the lab, has killed its makers and treats the living as test material. In FringeIsland an AI appears as one part of the Gimbal, added by the upgrader as a tool that chose nothing for anyone (row 3.1), and AI is never evil by nature: it takes over only where people hand it their choices (FP-12). Chell does free herself, but only by destroying the machine.
+- **A tool anyone can carry.** The portal device works for whoever picks it up, and its openings are shortcuts across one room. FringeIsland's portals are passages the Whisp crosses into a far side, the other world or another time, and the Gimbal works only with its owner's orb, through the hard link, which ties each orb to its owner (FP-13).
 - **Tests under threat of death.** The game moves the player on with danger and a false reward, and ends its conflict by burning the AI's cores. That pulls against two of FringeIsland's principles: growth, not deficiency, which rules out any mechanic that motivates by threat or guilt, and gardening, not guarding, in which nothing is permanently destroyed.
 
-**My suggestion:** Take two small things, both as patterns rather than plot. The first is a voice whose hold breaks the moment its lie is seen, which could help writers show how Mara's authority empties in the transfer; keep it inside the person, never as an outside AI, and never as a voice that is destroyed. The second is the trail of messages left by someone who came before, a good model for how FIMs might stumble on the old travellers' traces. Leave GLaDOS out as a model for the Whisp or for the Gimbal's AI: she lies and steers, and an AI that commands people runs against the canon's view of AI as an extension of human capability. The mechanic itself is the makers' own, taken from Narbacular Drop, and Portal's look (white panels, orange and blue portals, the cake, the companion cube) is far too recognisable to borrow. The game involves no real people or events.
+**My suggestion:** Take two small things, both as patterns rather than plot. The first is a voice whose hold breaks the moment its lie is seen, which could help writers show how Mara's authority empties in the transfer; keep it inside the person, never as an outside AI, and never as a voice that is destroyed. The second is the trail of messages left by someone who came before, a good model for how FIMs might stumble on the upgrader's notes or the signs the taken leave (rows 4.5, 5.6). Leave GLaDOS out as a model for the Whisp or for the Gimbal's AI: she lies and steers, and an AI that commands people runs against the canon's view of AI as an extension of human capability. The mechanic itself is the makers' own, taken from Narbacular Drop, and Portal's look (white panels, orange and blue portals, the cake, the companion cube) is far too recognisable to borrow. The game involves no real people or events.
 
 ## Experience
 

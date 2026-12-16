@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "In a post-plague Britain, a doctor who builds a memorial of bones tames the most feared of the infected with morphine and finds a person still inside, while a boy is held by a cult whose leader obeys a devil he hears in his head."
 tags: [contagion, post-apocalypse, monster-with-a-person-inside, taming, memorial, cult, a-voice-obeyed, sequel]
-touches: [marath, shadow, mara, dark-future, npcs]
+touches: [marath, shadow, mara, dark-future, npcs, taken, fixed-points]
 roots: [film--28-years-later-2025, film--28-days-later-2002]
 related: [film--28-days-later-2002, film--28-years-later-2025]
 status: new
 promoted_to: ""
 notes: "Year 2026 confirmed: UK release 13 January 2026, US 16 January 2026, per Wikipedia. Direct sequel to 28 Years Later (2025) and the fourth film in the series begun by 28 Days Later (2002); both in roots, neither yet in the library. Released under a year ago, so the reception is still forming. The Haitian zombi is not named as a root here: the film's infected are living people with a virus, not the dead raised. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/28_Years_Later:_The_Bone_Temple
   - https://culturecrypt.com/movie-reviews/28-years-later-the-bone-temple-2026
@@ -60,14 +60,14 @@ The idea of a monster with a person still inside, coaxed back by a patient scien
 
 **Where it fits:**
 
-- **Monstrous at first sight, not at last.** Samson is the most feared creature in the land, yet with patience and calm he turns out to be a hurting person who can speak and remember. That echoes Marath, evil at first sight but not at last sight, and the transfer, where what was feared becomes something one can see and hold.
-- **A voice obeyed without question.** Jimmy Crystal hears a devil in his head and does what it tells him, and his followers obey him in turn. That faintly echoes Mara, a negative inner voice obeyed without noticing, though Jimmy's voice is cast as a real outside power.
+- **Monstrous at first sight, not at last.** Samson is the most feared creature in the land, yet with patience and calm he turns out to be a hurting person who can speak and remember. That echoes Marath, evil at first sight but not at last sight, and the transfer, where what was feared becomes something one can see and hold. It faintly echoes rows 2.6–2.7 too, where a FIM stays beside one of the taken, a person still there inside a dark world, until she can face her own Mara; but the taken are never the monster, and Kelson's calm comes from a drug.
+- **A voice obeyed without question.** Jimmy Crystal hears a devil in his head and does what it tells him, and his followers obey him in turn. That faintly echoes Mara, a negative inner voice obeyed without noticing, the way of choosing without knowing why (row 1.2), though Jimmy's voice is cast as a real outside power, which FP-3 forbids.
 
 **Where it clashes:**
 
-- **The human is the thing at risk.** People are infected, tortured and killed throughout, and the threat falls on the human characters themselves. In FringeIsland the human is never the thing at risk, and a story never aims at the FIM's fear for themselves (§5.3).
+- **The human is the thing at risk.** People are infected, tortured and killed throughout, and the threat falls on the human characters themselves. In FringeIsland the human is never the thing at risk, no FIM can be trapped, lost or harmed (FP-7), and a story never aims at the FIM's fear for themselves (§5.3).
 - **Real horror, shown at length.** The film's power rests on graphic gore and a long torture scene. FringeIsland tells harm in story terms and lets emotion sit inside the story without pressure on the person.
-- **Calm bought with dependence.** Samson lets himself be darted and keeps coming back, but what draws him is the morphine: the bond rests on a habit. In FringeIsland everything the Whisp offers is voluntary; a story may drug the Whisp, but nothing in the experience keeps a FIM coming back by dependence.
+- **Calm bought with dependence.** Samson lets himself be darted and keeps coming back, but what draws him is the morphine: the bond rests on a habit. In FringeIsland everything the Whisp offers is voluntary; a story may drug the Whisp, but nothing in the experience keeps a FIM coming back by dependence, and a story never defeats Mara by force, by magic or by something given from outside (FP-4).
 - **The Shadow is someone else.** The infected are other people turned into a threat. In FringeIsland the Shadow is the FIM's own Mara made visible, or a shared Mara's form, met through the Whisp; a horde of former people is not a Shadow, and Marath's other creatures are undescribed.
 
 **My suggestion:** Drop the frame, a gory post-plague horror of infected crowds and a torturing cult, and keep one strand: the most feared creature turning out to be a person in pain, reached by someone who stays calm and keeps coming back. As a comparison, that suits the transfer: the Whisp does not destroy the Shadow, the FIM's own Mara made visible, but stays with it, and what had the FIM unseen becomes something they can see, hold and test while its authority empties. The approach must be by patience and choice, never by a substance or a habit. The scientist who gentles a monster is older than this film; Romero's Day of the Dead (1985) had it first, so the strand belongs to the genre, not to this work. The Bone Temple, the Fingers and the Jimmy Savile styling are too recognisably this film's. Rule 7 applies: the gang's look is modelled on Jimmy Savile, a real television personality found after his death to have abused hundreds of people, so nothing here should borrow it. The film's reception is still forming, and the third film in the planned trilogy may reframe Samson's story.

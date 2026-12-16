@@ -9,14 +9,14 @@ uniqueness: 2
 relevance: 2
 one_liner: "A close screen version of the comic that gives its dream king more choice in his own ending, so that handing his realm to a successor reads as an accepted, hopeful farewell."
 tags: [dreams, dream-realm, personification, graceful-end, adaptation]
-touches: [marath, npcs, rest]
+touches: [marath, npcs, rest, taken, fixed-points]
 roots: [comic--the-sandman-1989]
 related: [comic--the-sandman-1989]
 status: new
 promoted_to: ""
 notes: "Two seasons, 23 episodes: season 1 on 5 August 2022 (with a bonus episode on 19 August), season 2 in two parts in July 2025. Netflix announced in January 2025 that season 2 would be the last. The queue left the hook to the analyst. Only what is new against the comic is rated here; the shared premise is in comic--the-sandman-1989."
 analysed: 2026-12-13
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_Sandman_(TV_series)
   - https://www.avclub.com/the-sandman-review-netflix-tv-neil-gaiman-tom-sturridge-1849368418
@@ -64,14 +64,14 @@ The premise, the characters and most scenes come from Neil Gaiman's comic of 198
 
 **Where it fits:**
 
-- **A nightmare that is not only a nightmare.** The show gives the Corinthian enough screen time that, as The A.V. Club notes, he becomes somewhat understandable, and in the second season he returns working for Dream's side, alongside Johanna Constantine. Marath is evil at first sight but not at last sight; the arc of a dark creature seen more fully over time is a story shape writers could use for Marath's inhabitants, which are NPCs, not anyone's Shadow.
+- **A nightmare that is not only a nightmare.** The show gives the Corinthian enough screen time that, as The A.V. Club notes, he becomes somewhat understandable, and in the second season he returns working for Dream's side, alongside Johanna Constantine. Marath is evil at first sight but not at last sight; the arc of a dark creature seen more fully over time is a story shape writers could use for Marath's inhabitants, which are NPCs, not anyone's Shadow. Marath's own people are now the taken, who are not part of its hostility (row 2.5), and FP-5 rules that no character is simply good or evil.
 - **An end accepted, not won.** In the show Dream chooses his death and passes the Dreaming to Daniel as an act of hope, as Paste reads it. One of the three design principles from the research (the Foundational Mission in research--growth--thinkers-and-models-behind-the-whisp.md) holds that the saga ends in rest and arrival, not triumph; the show's last episode is a model of such an ending in tone.
 
 The rest of what the show offers is the comic's, and is weighed in comic--the-sandman-1989.
 
 **Where it clashes:**
 
-- **A realm owned by a god.** As in the comic, the Dreaming is Dream's kingdom, and its nightmares are his creations. In FringeIsland the worlds resonate with the person's own voices, Nalome with the Whisp and Marath with Mara, and Mara is not a separate being.
+- **A realm owned by a god.** As in the comic, the Dreaming is Dream's kingdom, and its nightmares are his creations. In FringeIsland the worlds resonate with the person's own voices, Nalome with the Whisp and Marath with Mara, the two worlds are the two possible futures (FP-1), and Mara is not a separate being (FP-3).
 - **An ending by death.** The show's arc closes when its hero dies and is replaced. FringeIsland's arc closes in the FIM becoming whole, both voices internalised, with graduation that has no gate; a story may borrow the tone of a graceful end, but not the shape of a self that must die for a better one to rule.
 
 **My suggestion:** Take only the tone of the final episode, as one example of an ending that arrives in rest rather than victory, and the Corinthian's arc as one example of a dark figure who grows more understandable the longer he is seen. Both are story crafts, not canon, and both should be reworked so that nothing of Morpheus, the Endless or the Dreaming is recognisable: these are DC's and Netflix's. For anything deeper, go to the comic's entry, not the show. Caveat: since 2024 Gaiman has faced allegations of sexual misconduct, which he denies; the showrunner was asked about a boycott of the second season over them, and they may follow any public use of the show. The research reports and the discovery file do not mention the series.

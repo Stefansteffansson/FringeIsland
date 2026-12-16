@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "A soldier sent to hold the frontier alone is slowly taken in by the people he was meant to fight, sheds his uniform for a name they give him, and the story is told largely in their own language."
 tags: [outsiders, identity, transformation, colonialism, living-tradition, found-family]
-touches: [transfer, whisp, community, dark-future]
+touches: [transfer, whisp, community, dark-future, fixed-points]
 roots: [novel--dances-with-wolves-1988]
 related: [film--avatar-2009, novel--dances-with-wolves-1988]
 status: new
 promoted_to: ""
 notes: "Wikipedia now styles the title Dances With Wolves."
 analysed: 2026-12-13
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Dances_with_Wolves
   - https://ebsco.com/research-starters/film/dances-wolves-film
@@ -64,8 +64,8 @@ The outsider who goes over to an Indigenous people was not new to the Western, a
 **Where it clashes:**
 
 - **The outsider at the centre.** The story makes one white soldier the hero of another people's world, which critics call the white saviour pattern; the Salisbury University exhibit notes that the band appears unable to protect itself without him. In FringeIsland every ball glows equal, and FIMs are never ranked against each other.
-- **A people already doomed.** The closing title sets a real nation's way of life on a path to defeat, so the warmth of the film sits on a fixed, tragic future. FringeIsland's futures are possible, never fixed.
-- **Enemies drawn as a people.** The Pawnee and the army serve as the film's villains, with evil placed in another group. In the canon Marath is evil at first sight but not at last sight, and what threatens a person is met as their own Mara.
+- **A people already doomed.** The closing title sets a real nation's way of life on a path to defeat, so the warmth of the film sits on a fixed, tragic future. FringeIsland's futures are possible, never fixed, and no story shows a world as settled for good (the open rule of FP-1 and FP-2).
+- **Enemies drawn as a people.** The Pawnee and the army serve as the film's villains, with evil placed in another group. FP-5 rules that no character or people is one kind all through, and the ways of choosing are not kinds of people (row 1.4). In the canon Marath is evil at first sight but not at last sight, and what threatens a person is met as their own Mara.
 
 **My suggestion:** Take the inner arc and leave the frontier. A person who arrives broken, keeps a diary through a slow change, sets down the role that held him and is recognised under a new name could inform the feel of a long FringeIsland story, so long as the change comes from the person and no other people serves as the setting for it. Take it from the film's arc rather than from its Lakota material, and note that Blake's 1988 novel, named in `roots`, is the source of the story. Caveats: the Lakota are a living nation with a living language and sacred traditions, and nothing of their culture, names or ceremonies should be borrowed; Native critics such as Russell Means and many scholars fault the film's accuracy and its outsider-as-saviour shape, while others credit it with better Native roles and the use of Lakota on screen, and Lakota families honoured and adopted Costner and two of his collaborators; both views deserve respect; the film is set in a real war and a real conquest, and FringeIsland's fiction never names a real agency, country or war; and the film opens with a suicide attempt, which any echo must handle with care.
 

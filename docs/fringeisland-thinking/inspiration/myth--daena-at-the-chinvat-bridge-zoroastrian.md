@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 3
 one_liner: "At the bridge of the dead the soul is met by its own inner self in the form of a woman, lovely or hideous according to how it has lived, who tells it: I am you."
 tags: [guide, double, inner-material-made-visible, thresholds, shadow-self, judgement, living-tradition]
-touches: [whisp, shadow, mara, portals, beyond, birth, older-mythology, ball]
+touches: [whisp, shadow, mara, portals, beyond, birth, older-mythology, ball, fixed-points]
 roots: []
 related: [myth--the-fylgja-norse, novel--a-wizard-of-earthsea-1968, myth--myth-of-er, myth--angels-in-islam, novel--a-christmas-carol-1843]
 status: new
 promoted_to: ""
 notes: "Avestan daēnā, Middle Persian dēn; the bridge is Avestan Činvatō pərətu, Middle Persian Činwad puhl. Year: the range scholars now widely give for the composition of the Avesta, whose Gathas mention the bridge and whose younger texts (the Vendidad and the Hadhokht Nask) tell of the maiden; dates for Zoroaster himself are disputed. The earliest firmly dated telling is Kerdir's inscription, second half of the 3rd century CE. Zoroastrianism is a living religion; see the caveat."
 analysed: 2026-12-02
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://www.iranicaonline.org/articles/den/
   - https://www.iranicaonline.org/articles/cinwad-puhl-av/
@@ -67,7 +67,7 @@ The bridge itself is a common motif: Gherardo Gnoli, in the *Encyclopedia of Rel
 
 **Where it fits:**
 
-- **The inner self with a face.** The *daēnā* is not a companion or a guardian: she says she is the person's own inner self. That is close to the Whisp: the human, not a companion, delivered with a face at the birth.
+- **The inner self with a face.** The *daēnā* is not a companion or a guardian: she says she is the person's own inner self. That is close to the Whisp: the human, not a companion, delivered with a face at the birth. The difference the blueprint sharpens: the Whisp is the person's own possible future self (FP-9), while the *daēnā* is the self as it has been lived.
 - **One self, two faces.** The same inner self appears fair or foul. FringeIsland has the Whisp, and Mara taking form as the Shadow, and holds that both voices are the person's own. The myth joins them in a single figure.
 - **A crossing that answers to the one who crosses.** The bridge is wide for one soul and a razor's edge for another. In FringeIsland a portal is crossed only with one's own ball, and Marath's beyond is relative to the FIM.
 - **The likeness travels while the person lives.** In Kerdir's vision his likeness is led across the bridge while he is alive, and Gnoli notes the bridge was also read as the soul's path in ecstatic experience. That is close to the Whisp walking the Fringe while the body stays, and, as a vision reached in an altered state, it belongs with the older mythology only.
@@ -75,7 +75,7 @@ The bridge itself is a common motif: Gherardo Gnoli, in the *Encyclopedia of Rel
 **Where it clashes:**
 
 - **Judgement.** The meeting is a verdict: deeds are weighed and the soul is saved or lost. The Whisp never judges the person, nothing in FringeIsland runs on "you are not good enough", and the worst case is "not yet grown".
-- **The hag as a label.** The foul figure tells the wicked what they are. Where naming what the Whisp sees becomes a label on who the person is has not been settled (Open B-20), and the myth sits on the wrong side of any answer.
+- **The hag as a label.** The foul figure tells the wicked what they are. No story labels a character as simply good or simply bad (FP-5), and where naming what the Whisp sees becomes a label on who the person is has not been settled (Open B-20); the myth sits on the wrong side of both.
 - **After death, and final.** It happens once, when nothing can be changed. FringeIsland's medium is the loop, the human is never the thing at risk, and a future is possible, never fixed.
 - **Fear as motive.** The narrowing bridge and the fall are a warning to the living. Every mechanic that motivates by threat, guilt or comparison is ruled out.
 

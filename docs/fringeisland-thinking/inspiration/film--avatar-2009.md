@@ -9,14 +9,14 @@ uniqueness: 2
 relevance: 4
 one_liner: "A paralysed man lies safe in a pod while his mind lives a second, fuller life in a grown alien body on a moon whose living things share one nervous network, until he chooses that body for good."
 tags: [avatar, borrowed-body, projection, lifeline, other-world, world-mind, nature, colonialism, going-native]
-touches: [whisp, cord, ordinary-world, fringe, respawn, village-tree-drips, lines]
+touches: [whisp, cord, ordinary-world, fringe, respawn, village-tree-drips, lines, hard-link]
 roots: [comic--ghost-in-the-shell-1989, novel--solaris-1961]
 related: [film--ghost-in-the-shell-1995, comic--ghost-in-the-shell-1989, novel--solaris-1961, film--avatar-the-way-of-water-2022, film--avatar-fire-and-ash-2025, tv--alien-earth-2025, comic--saga-of-the-swamp-thing-1984, film--dances-with-wolves-1990]
 status: new
 promoted_to: ""
 notes: "The Universe Bible already uses the film as the image for the Whisp as avatar (§3.1 and the glossary entry 'Avatar'); the discovery file calls it Statement 22."
 analysed: 2026-12-12
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Avatar_(2009_film)
   - https://www.rottentomatoes.com/m/avatar
@@ -68,12 +68,13 @@ Wikipedia's reception section gathers the precedents critics named: Ty Burr of T
 - **A body that stays, a self that goes.** Jake lies in his pod while his mind lives in the avatar on Pandora, fully present there. That is the structure the bible itself uses for the Whisp: in §3.1 it calls it "the Jake-and-Avatar structure", with the FIM body-side in the Ordinary World and the Whisp out in the Fringe on the cord.
 - **Felt stakes without existential risk.** Jake cares what happens to his avatar because it is how he exists in that world. The bible draws the same line: a FIM does not want their Whisp hurt, because it is this one person's projection, and that care is what makes a hurt Whisp and respawn matter.
 - **A world whose living things are linked.** On Pandora all life shares one neural network, and the world can seem to answer. It loosely echoes the village's one Tree, where every FIM's drip hangs and the lines between them run, though Eywa links everything and everyone, while lines are seen only by those who share them.
+- **A body that answers only its own.** Jake can drive the avatar only because it was grown from his twin brother's genes; no one else could take it up. That is a fair picture of the hard link, which ties each orb to its owner: a Gimbal works only with its owner's orb, and in anyone else's hands it shows only noise (FP-13).
 
 **Where it clashes:**
 
 - **Jake stays in the projection.** The film ends with Jake leaving his human body for the avatar. The bible says plainly that the picture stops before this point: Jake goes deeper into the projection, while the FIM absorbs the projection back and in the end is whole.
-- **The body in the pod can be killed.** Quaritch breaks open Jake's link unit and nearly kills his human body. In FringeIsland harm travels the cord toward the Whisp, never back to the FIM, and the human is never the thing at risk.
-- **A second body that is not the self.** The avatar is a grown body, a tool the operator puts on. The bible says the Whisp is not a copy and not a tool, but the human as that human shows up in the Fringe, and is the person's own inner voice, not a vessel.
+- **The body in the pod can be killed.** Quaritch breaks open Jake's link unit and nearly kills his human body. In FringeIsland harm travels the cord toward the Whisp, never back to the FIM, and no FIM can ever be trapped, lost or harmed (FP-7).
+- **A second body that is not the self.** The avatar is a grown body, a tool the operator puts on. The bible says the Whisp is not a copy and not a tool, but the FIM's own possible future self (FP-9), her own voice of wisdom, not a vessel.
 - **A colonial war and an outsider saviour.** The plot runs on a company invading a native world and a newcomer leading the natives, which critics have called a white saviour story. FringeIsland never names a real war, and its worlds are not peoples to be conquered or rescued.
 
 **My suggestion:** The core is already in the canon: the bible takes Jake and his avatar as the image for the Whisp, body-side safety and the cord, and this entry mainly records where that image comes from and where it stops. Keep using it as a picture, with the three adaptations the canon already makes: the body is never in danger, the self that goes out is the person's own voice and not a grown body, and the story ends with the projection drawn back in, not with a move into it. Eywa's living network is a smaller, optional image for how the village Tree joins every drip, if it is kept private along lines rather than total. Leave the colonial war, the white-saviour plot and the Na'vi. Caveats: the film's names, creatures and look are under copyright and instantly recognisable; Na'vi culture borrows from real Indigenous peoples, as Cameron's own naming of Pocahontas shows, so any echo needs care with living traditions; and the film's implied criticism of a real war is not something FringeIsland's fiction may repeat.

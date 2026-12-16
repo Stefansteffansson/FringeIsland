@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 2
 one_liner: "A chip splits one person into two selves who share a body and never meet: one who knows only the office and can never leave it, and one who never has to remember going to work."
 tags: [split-self, memory, identity, thresholds, puzzle-box, wholeness]
-touches: [cord, whisp, mara, transfer, becoming-a-fim, shimmer, dark-future, older-mythology]
+touches: [cord, whisp, mara, transfer, becoming-a-fim, shimmer, dark-future, older-mythology, second-era, sleepers]
 roots: []
 related: [tv--westworld-2016, legend--the-backrooms, novel--hard-boiled-wonderland-1985, idea--split-brain, tv--the-prisoner-1967, film--total-recall-1990]
 status: new
 promoted_to: ""
 notes: "Ongoing: two seasons (2022 and 2025), 19 episodes; renewed for a third season in March 2025. No root: the premise comes from Erickson's own office job. The many named influences (The Backrooms, The Stanley Parable, Eternal Sunshine of the Spotless Mind, Being John Malkovich, Brazil, No Exit and others) supply parts and look, not the key idea. Nearest precedent, not named among the influences: Philip K. Dick's novelette Paycheck (1953), a precedent and not a root."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Severance_(TV_series)
   - https://peabodyawards.com/stories/severance-is-lost-meets-the-office/
@@ -70,12 +70,12 @@ Critics met the first season as something new: it holds 97% on Rotten Tomatoes f
 
 **Where it clashes:**
 
-- **The cord is never severed.** The series is built on a cut. In canon the body stays in the Ordinary World, the Whisp walks on the cord, and the lifeline is never severed; the Whisp is the human, not a second self. Severance is the exact opposite of the mechanism.
+- **The cord is never severed.** The series is built on a cut. In canon the body stays in the Ordinary World, the Whisp walks on the cord, and the lifeline is never severed; the Whisp is the human, not a second self. Severance is the exact opposite of the mechanism, and no FIM can ever be trapped, lost or taken (FP-7).
 - **Consent.** The innie never agreed to exist, and cannot leave. Becoming a FIM is the consent, everything the Whisp offers is voluntary, the FIM can always reel in, and the Whisp never refuses a retreat.
 - **The parts as rivals.** The innie and outie end up with opposed interests, and one can only win at the other's cost. The canon's two voices belong to one person who grows, and nothing is permanently destroyed: gardening, not guarding.
 - **Forgetting as relief.** Mark uses the procedure to avoid his grief. The Whisp practises tough love: it wants its human well, never at the cost of avoiding what holds them back. Rest is legitimate in canon; in my reading, switching oneself off is a different thing from rest.
 
-**My suggestion:** Don't take the frame. A person cut in two by a machine, owned by a company and unable to leave runs against the cord, the consent and the principle that the human is never the thing at risk. Take two strands, and take them from the series itself, since they are its own invention. The first is a warning image for the older mythology or the dark future: what a crossing looks like without a cord, where the one who travels and the one who stays stop being the same person. Canon says the older travellers had no Whisp and no cord; what that did to them is not stated, so this would be new lore and Stefan's call. The second is the smaller, warmer one: the two halves of one person getting messages through to each other for the first time, as when Mark's outie records videos for his innie in the second-season finale. Two parts of one self learning to speak across a wall is close in feeling to the transfer. Caveats: the series is recent, hugely popular and unfinished, and its words ("innie", "outie", "severed", "reintegration") are instantly recognisable, so none of its vocabulary or office imagery should be used.
+**My suggestion:** Don't take the frame. A person cut in two by a machine, owned by a company and unable to leave runs against the cord, the consent and the principle that the human is never the thing at risk. Take two strands, and take them from the series itself, since they are its own invention. The first is a warning image for the second era: what a crossing looks like without a cord. The blueprint now says what it did to the travellers: with no Whisp, no seed and no cord, some lost sight of the way back or were taken by their own Mara, got stuck in Marath, and left bodies in a dreaming sleep (rows 2.1, 2.3). The series' particular picture, the one who travels and the one who stays becoming two people, goes beyond that and would still be new lore and Stefan's call; it must not suggest that Mara is a separate being (FP-3). The second is the smaller, warmer one: the two halves of one person getting messages through to each other for the first time, as when Mark's outie records videos for his innie in the second-season finale. Two parts of one self learning to speak across a wall is close in feeling to the transfer. Caveats: the series is recent, hugely popular and unfinished, and its words ("innie", "outie", "severed", "reintegration") are instantly recognisable, so none of its vocabulary or office imagery should be used.
 
 ## Experience
 

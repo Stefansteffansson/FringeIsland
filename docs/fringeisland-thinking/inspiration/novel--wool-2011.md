@@ -6,17 +6,17 @@ year: 2011
 creator: "Hugh Howey"
 origin: "United States"
 uniqueness: 2
-relevance: 2
+relevance: 3
 one_liner: "The people sent out of the buried city to die always clean its cameras first, because the helmet they wear shows them a living world, and the dead view on the screens inside is the true one."
 tags: [sealed-place, forbidden-zone, a-lie-obeyed, post-apocalypse, unknown-cause, twist, serial-story]
-touches: [older-mythology, backdrop, dark-future, gimbal, shimmer]
+touches: [older-mythology, backdrop, dark-future, gimbal, shimmer, chronicles, second-era, fixed-points]
 roots: []
 related: [tv--silo-2023, tv--fallout-2024, film--a-boy-and-his-dog-1975, story--a-boy-and-his-dog-1969, novel--some-desperate-glory-2023]
 status: new
 promoted_to: ""
 notes: "The root of tv--silo-2023 (I0091). Wool began in 2011 as a self-published short story, now the first of the five parts (Holston, Proper Gauge, Casting Off, The Unraveling, The Stranded) that make up the novel; the slug takes that first year. Wikipedia covers the book on its page for the whole Silo series, which continues in Shift and Dust; this entry keeps to Wool. No single earlier source was found for the key idea, so roots is empty; Wikipedia's 'See also' names Philip K. Dick's The Penultimate Truth (1964) as a novel with a similar theme, recorded here as a forerunner, not a root. The Goodreads figures were read from the data embedded in the page, by an ordinary fetch that returned the page normally. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Silo_(series)
   - https://www.gamesradar.com/wool-by-hugh-howey-review/
@@ -125,22 +125,24 @@ The Silo is a city dug 144 floors down, and the people in it are, as far as they
 
 The buried shelter is an old setting. SFX's review, carried by GamesRadar+, dates the underground-refuge story to the atomic scare of the 1950s and greets Wool as its return in "an unusual form". Wikipedia's page lists three forerunners: Philip K. Dick's novel The Penultimate Truth (1964), for a similar theme, The City of Ember (2003), a children's novel of an underground city, and the film Sexmission (1984), in which rulers below ground fake the view of a ruined surface. What reviewers credit as fresh is less the premise than the turn and the telling: SFX praises the first part's cruel closing twist and a serial that grew part by part from readers' response, and Erik Wecks, in Wired, reported that early in 2012 the self-published author held six of the top ten places on Amazon's science-fiction list. Not everyone was won over, since Publishers Weekly called the print edition "interesting but poorly executed". Readers have stayed with it: Goodreads shows an average of 4.22 from about 300,000 ratings on the day of writing, and the book became a television series in 2023. In short, a known premise with a few fresh parts: the cleaning, and a lie turned round so that the screen is honest and the helmet deceives.
 
-## Relevance to FringeIsland: 2/5
+## Relevance to FringeIsland: 3/5
 
 **Where it fits:**
 
-- **A sealed place whose cause is lost.** Nobody in the Silo knows who built it or why, and no records remain. The older mythology has the same shape: a classified project shut down for a cause no one knows, and a sealed facility left behind.
+- **A people gone underground in a ruined world.** The Silo's people live buried because the world outside has broken. That is almost the blueprint's own example for Marath in a chronicle of the earth and the climate, where heat has destroyed large parts of the earth and people have taken refuge underground, in the mountains or under the sea (row 1.1). The Silo could be a picture of one place on Marath's far side, where a future has come.
+- **A sealed place whose cause is lost.** Nobody in the Silo knows who built it or why, and no records remain. The second era has the same shape: a project shut down suddenly because something terrible happened that no one knows, and facilities hidden away to look like ordinary closures (rows 2.2, 5.8).
 - **A truth found, never told.** Juliette learns what the Silo is by her own steps: a better suit, a picture she sees through, a walk past the cameras. That is how the deep backdrop is meant to be met, breadcrumb by breadcrumb.
-- **A lens between a person and a world.** The helmet lays one world over another and decides what its wearer does next. The Gimbal is also a lens between the Ordinary World and what lies behind the Shimmer, so the visor is a clear picture of what the instrument must never be.
 
 **Where it clashes:**
+
+- **A lens that decides.** The helmet lays one world over another and decides what its wearer does next. The Gimbal is also a lens between the Ordinary World and what lies behind the Shimmer, but it never talks, advises or decides (FP-10), so the visor works only as a picture of what the instrument must never be.
 
 - **Rule by fear and a protecting lie.** The Silo is kept in order by a falsehood and by the sight of people dying outside. In FringeIsland the Whisp tells the truth, even when the truth hurts, and every mechanic that motivates by threat is ruled out.
 - **Wanting is the crime.** To say you want to go out is the one sentence that condemns you. FringeIsland is built on the question "What do I want?", and the research holds that wanting is an engine, not a disease.
 - **The human is the thing at risk.** The cleaning is an execution, and the suits are made to fail. In FringeIsland the human is never the thing at risk: the body stays in the Ordinary World and the Whisp walks on the cord.
-- **A dark future as a fixed fact.** The dead world outside is settled before the story starts and is used to keep people still. In FringeIsland a future is possible, never fixed, and the dark future is a stake, never a whip.
+- **A dark future as a fixed fact.** The dead world outside is settled before the story starts and is used to keep people still. In FringeIsland a future is possible, never fixed: no place in Marath or Nalome is ever final, and every street in them can still turn (the open rule of FP-1 and FP-2), and the dark future is a stake, never a whip.
 
-**My suggestion:** Don't take the frame; take two strands, and treat one of them as a warning. The first is the feel of a sealed place whose makers and purpose are forgotten, where the truth is reached by one person's own steps: good texture for the older mythology and for a backdrop that is discovered, never told. The second is the visor. It is a strong picture of an instrument that shows its wearer a pleasing world so that they will do what its makers want, and so of everything the Gimbal must not be: the Gimbal opens the Shimmer on worlds that are there. Leave the bunker, the cleaning, the suit and the ruling lie, which are a dystopia run on fear and are Howey's property, now widely known through the television series. The later books give the Silo an origin tied to a real country, and FringeIsland's fiction never names a real agency, country or war.
+**My suggestion:** Take the frame only with real adaptation, and three strands, one of them as a warning. The frame, a people buried under a broken world, could serve a chronicle of the earth and the climate as one place in Marath's far side (row 1.1), if it is shown as a place that can still turn, never as settled for good, and without the rule by fear. The second strand is the feel of a sealed place whose makers and purpose are forgotten, where the truth is reached by one person's own steps: good texture for the second era and for a backdrop that is discovered, never told. The third is the visor. It is a strong picture of an instrument that shows its wearer a pleasing world so that they will do what its makers want, and so of everything the Gimbal must not be: the Gimbal opens the Shimmer on worlds that are there. Leave the bunker, the cleaning, the suit and the ruling lie, which are a dystopia run on fear and are Howey's property, now widely known through the television series. The later books give the Silo an origin tied to a real country, and FringeIsland's fiction never names a real agency, country or war.
 
 ## Experience
 

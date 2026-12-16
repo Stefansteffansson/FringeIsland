@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "A fog loosed by a rumoured military project brings monsters from somewhere else to a small town, but the story keeps its eyes on the shoppers trapped in one supermarket, whose fear turns them on each other faster than the creatures can."
 tags: [secret-project, experiment, other-world, siege, trapped, cosmic-horror, fear]
-touches: [older-mythology, mara, shadow, community]
+touches: [older-mythology, mara, shadow, community, second-era, counterforce, fixed-points]
 roots: []
 related: [game--half-life-1998, tv--stranger-things-2016, film--night-of-the-living-dead-1968]
 status: new
 promoted_to: ""
 notes: "A novella, so filed as a story. First published in the anthology Dark Forces (Viking, 1980); revised for King's collection Skeleton Crew (1985). Rated as the novella alone; Frank Darabont's 2007 film and the 2017 Spike series are context only. Valve named it as a source of Half-Life (1998). The title clashes with the canon name 'the Mist' for the anonymous newcomer; see the clashes."
 analysed: 2026-12-13
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_Mist_(novella)
   - https://www.slashfilm.com/1533583/stephen-king-the-mist-real-life-inspiration
@@ -62,18 +62,18 @@ The parts were familiar in 1980: James Herbert's The Fog (1975) had already let 
 
 **Where it fits:**
 
-- **A door opened by a project nobody explains.** The cause of the mist stays a rumour: soldiers who know more than they say, a secret base, a guess that the experiments punched through to another place. This fits the older mythology's classified project, whose first full opening of the door let something through, and whose ending was never recorded; the novella's choice to leave the cause unproven matches FringeIsland's habit of telling the backdrop breadcrumb by breadcrumb, never in full.
+- **A project nobody explains, and something that got through.** The cause of the mist stays a rumour: soldiers who know more than they say, a secret base, a guess that the experiments punched through to another place. Row 2.2 has a nearby shape: the second era's project was shut down suddenly and hidden away as an ordinary closure, after something in Marath tried to come out into our time at the moment the portals were closed. The novella's choice to leave the cause unproven matches how the blueprint keeps that counterforce secret (row 5.4) and how the backdrop is told breadcrumb by breadcrumb, never in full.
 
 The second strand, a trapped group whose shared fear takes a voice and turns on its own, sounds like a shared Shadow, but in the novella that fear is never met, seen or changed, only obeyed or shot; it works only as a contrast, so it sits under clashes.
 
 **Where it clashes:**
 
-- **Shared fear with no way through.** Mrs. Carmody's crowd is a community taken over by its fear, and the story ends that fear with a bullet. In FringeIsland, Mara is the person's own voice, met in Marath through the Whisp as the Shadow and slowly emptied by the transfer, never killed; a shared Shadow is faced, not destroyed.
+- **The thing got out, and is shown.** In the novella the door stays open and monsters fill the town. In the blueprint the portals were closed in time and nothing comes out of Marath (rows 2.2, 4.5), and the open rule of FP-8 says what in Marath works against a better world is never shown whole or explained.
+- **Shared fear with no way through.** Mrs. Carmody's crowd is a community taken over by its fear, and the story ends that fear with a bullet. In FringeIsland, Mara is the person's own voice (FP-3), met in Marath through the Whisp as the Shadow and slowly emptied by the transfer, and a story never defeats it by force (FP-4); a group's Mara is faced, not destroyed.
 - **Horror that aims at the reader's fear.** The novella's whole engine is dread, death in the dark and no promise of safety. FringeIsland's world may contain threat, but the experience never aims at the FIM's fear for themselves (the canon's rule, not the story's).
-- **The name.** "The Mist" is canon's name for the anonymous newcomer, who sees only the near side. Any borrowing that calls up King's fog would muddle that name, and the image of a mist full of monsters sits badly with the canon's newcomer.
-- **Faith as the villain.** The zealot and her call for blood make religious belief the human danger. FringeIsland treats living traditions with respect and does not run on that kind of caricature.
+- **The name, and faith as the villain.** "The Mist" is canon's name for the anonymous newcomer, who sees only the near side; any borrowing that calls up King's fog would muddle that name. The zealot and her call for blood make religious belief the human danger, where FP-5 rules that no character is one kind all through and FringeIsland treats living traditions with respect.
 
-**My suggestion:** Take only the shape of the unexplained cause: a project whispered about, soldiers who avoid questions, and a door no one in the story can prove was opened. That fits the older mythology's lost record, and King's restraint shows how far a backdrop can go on rumour alone. Do not take the fog image or the title, because the canon's Mist already names the newcomer. Do not take the siege or the zealot; the first runs on fear for the reader, the second puts a living faith in the villain's chair. The novella is in copyright and King's Arrowhead Project and Bridgton setting are too well known to echo directly; any secret project in FringeIsland's lore must stay unnamed and unattached to a real military, and the older mythology stays framed as fiction.
+**My suggestion:** Take only the shape of the unexplained cause: a project whispered about, soldiers who avoid questions, and a door no one in the story can prove was opened. That fits the closed facilities of the second era (rows 2.2, 5.8), and King's restraint shows how far a backdrop can go on rumour alone; in FringeIsland, though, the door was shut in time, and what tried to come out stays unnamed and unshown outside a mythology arc (FP-8). Do not take the fog image or the title, because the canon's Mist already names the newcomer. Do not take the siege or the zealot; the first runs on fear for the reader, the second puts a living faith in the villain's chair. The novella is in copyright and King's Arrowhead Project and Bridgton setting are too well known to echo directly; any secret project in FringeIsland's lore must stay unnamed and unattached to a real military ("How Cornerstone 2 is told"), and the older mythology stays framed as fiction.
 
 ## Experience
 

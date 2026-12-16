@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 2
 one_liner: "People are copied in their sleep by drifting seed pods, memories and scars included and feeling left out, and the invaders give up and leave because a handful of humans will not stop resisting."
 tags: [replacement, paranoia, conformity, loss-of-feeling, small-town, invasion, sleep, copies, resistance]
-touches: [dark-future, marath, mara, rest, community, backdrop]
+touches: [dark-future, marath, mara, rest, community, backdrop, ways-of-choosing, counterforce, fixed-points]
 roots: []
 related: [film--invasion-of-the-body-snatchers-1956, film--invasion-of-the-body-snatchers-1978, tv--pluribus-2025]
 status: new
 promoted_to: ""
 notes: "Root of film--invasion-of-the-body-snatchers-1956 (I0113) and film--invasion-of-the-body-snatchers-1978 (I0155). Later editions carry the title Invasion of the Body Snatchers; the Encyclopedia of Science Fiction records a revised text in 1978. First serialised in Collier's: the Encyclopedia of Science Fiction gives 10 to 24 December 1954, Wikipedia gives November to December 1954; both give 1955 for the book. Wikipedia and the review used here call the town Mill Valley, while the 1956 film calls it Santa Mira; which edition uses which name was not checked. No documented source for the key idea was found: the likeness to Heinlein's The Puppet Masters (1951) is a comparison critics make, not a root. Two NPR pieces on the novel could not be fetched and were not used. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_Body_Snatchers
   - https://sf-encyclopedia.com/entry/finney_jack
@@ -58,18 +58,18 @@ The novel joined a family that already existed: the Encyclopedia of Science Fict
 
 **Where it fits:**
 
-- **The humans end it themselves.** No weapon and no rescuer defeats the pods; they leave because people keep resisting. That agrees with the deep backdrop, where the saviour is the human, never the machine.
+- **The humans end it themselves.** No weapon and no rescuer defeats the pods; they leave because people keep resisting. That agrees with the deep backdrop, where the saviour is the human, never the machine, and with row 1.5: those who would grab can steer only because the many let them, and stop when others stop letting them decide.
 - **A life that works and feels nothing.** The copies keep every memory and every habit and lose all feeling, and their world has five years left. That is a usable picture of the dark future as a cold, orderly emptiness, which suits Marath, the hostile and cold world.
 - **The invader holds up a mirror.** A copy argues that people treat their own world as the pods would. It is a small hint of FringeIsland's view that Marath is Mara made into a place, the person's own, though the novel does not follow the thought.
 
 **Where it clashes:**
 
-- **The enemy comes from outside.** The pods are a foreign life form. Mara is the person's own negative inner voice and not a separate being.
+- **The enemy comes from outside, shown whole.** The pods are a foreign life form that replaces people. Mara is the person's own negative inner voice and not a separate being (FP-3). The nearest canon element, what in Marath wants out into our time, is secret and never shown whole or explained outside a mythology arc (the open rule of FP-8).
 - **People are destroyed for good.** A copied person never comes back. In FringeIsland the human is never the thing at risk, and by "gardening, not guarding" nothing is permanently destroyed.
 - **Sleep is the danger.** To rest is to be taken. In FringeIsland rest is legitimate.
 - **It runs on dread.** The reader is meant to fear for people like themselves, in their own beds. A FringeIsland story may put the Whisp in a hard place, but it never aims at the FIM's fear for themselves.
 
-**My suggestion:** Take two strands and leave the frame. The first is the ending, which belongs to the novel alone, since Wikipedia notes that the first three films chose darker ones: a threat that withdraws because people will not give in, with nobody beaten by force. That is close to how FringeIsland wants its dark future met, by humans and without a weapon, and it should be taken from the book. The second is the picture of a life that functions and feels nothing; the library's entry on the 1956 film (I0113) already recommends it for Marath, and a numbness that many share would need Marath to have a collective layer, which is open (Open W-03). Leave the invasion, the replaced people and the fear of sleep. Caveats: the novel is in copyright, and the pods are among the best-known images in science fiction and would be recognised at once; Damon Knight also singled out the final scene of the pods floating away as absurd, so borrow the idea and not the staging. The story is tied in many readers' minds to a period of real political persecution, whatever Finney meant, so its politics should not be borrowed, and FringeIsland's own fiction never names a real agency, country or war.
+**My suggestion:** Take two strands and leave the frame. The first is the ending, which belongs to the novel alone, since Wikipedia notes that the first three films chose darker ones: a threat that withdraws because people will not give in, with nobody beaten by force. That is close to how FringeIsland wants its dark future met, by humans and without a weapon, and it should be taken from the book. The second is the picture of a life that functions and feels nothing; the library's entry on the 1956 film (I0113) already recommends it for Marath, and a numbness that many share fits the blueprint's collective scale, where the ways of choosing and Mara hold for a group or a society (rows 1.2, 1.3). Leave the invasion, the replaced people and the fear of sleep. Caveats: the novel is in copyright, and the pods are among the best-known images in science fiction and would be recognised at once; Damon Knight also singled out the final scene of the pods floating away as absurd, so borrow the idea and not the staging. The story is tied in many readers' minds to a period of real political persecution, whatever Finney meant, so its politics should not be borrowed, and FringeIsland's own fiction never names a real agency, country or war.
 
 ## Experience
 

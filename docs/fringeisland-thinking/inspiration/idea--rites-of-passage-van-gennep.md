@@ -9,14 +9,14 @@ uniqueness: 5
 relevance: 4
 one_liner: "Every change of standing in a life is crossed in the same three steps: a parting from the old, a time on the threshold when a person is neither one thing nor the other, and a welcome into the new."
 tags: [thresholds, initiation, liminality, belonging, story-structure, anthropology, ritual]
-touches: [mist, becoming-a-fim, birth, shimmer, graduation, community, lines, village-tree-drips]
+touches: [mist, becoming-a-fim, birth, shimmer, graduation, community, lines, village-tree-drips, taken]
 roots: []
 related: [idea--heros-journey, legend--the-backrooms]
 status: new
 promoted_to: ""
 notes: "Set out in Les rites de passage (1909; English translation, The Rites of Passage, University of Chicago Press, 1960). Root of idea--heros-journey (I0080): Campbell took his three-part shape from it. The entry also covers Victor Turner's later work on the middle phase (liminality, communitas, the liminoid), since that is how the idea is mostly used today. In the research reports the word 'liminal' appears only at second hand: research--worlds--portal-fantasy.md gives Farah Mendlesohn's liminal mode of fantasy and a glossary line, and the discovery file's candidate D-12 puts a Mist on the threshold. Van Gennep and Turner themselves are not in the reports; this entry adds the three-phase scheme they come from."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Rite_of_passage
   - https://en.wikipedia.org/wiki/Liminality
@@ -61,9 +61,9 @@ The rites are as old as societies, and Wikipedia's article on them notes that va
 
 **Where it fits:**
 
-- **The Mist, the consent and the birth.** FringeIsland already has a passage in three steps. The Mist is the anonymous newcomer who sees only the near side; becoming a FIM is the consent; the birth is the completion, when the drip is born on the Tree, the ball is released and the Whisp is delivered with a face. The canon does not describe these in van Gennep's terms; on my reading the scheme can be held against them, with the Mist as the time on the threshold, the consent as the parting from anonymity, and the birth as the welcome.
+- **The Mist, the consent and the birth.** FringeIsland already has a passage in three steps. The Mist is the anonymous newcomer who sees only the near side; becoming a FIM is the consent; the birth is the completion, when her drip in the Tree, dark all her life, lights, its orb comes loose to her Gimbal and the Whisp is delivered with a face (row 2.8). The taken make a second such passage on the way home: overcoming their Mara, finding their own drip, and the fast rewind into the body (row 2.6). The canon does not describe these in van Gennep's terms; on my reading the scheme can be held against them, with the Mist as the time on the threshold, the consent as the parting from anonymity, and the birth as the welcome.
 - **The threshold as a place.** His middle phase is a time of being neither one thing nor the other. The Shimmer is the one membrane between the Ordinary World and both other worlds, and a candidate in the discovery file (D-12) puts the Mist on the threshold itself.
-- **Equal on the threshold.** Turner's communitas is a fellowship of people who have set rank aside. On the Tree every ball glows equal, and FringeIsland never ranks or counts FIMs against each other.
+- **Equal on the threshold.** Turner's communitas is a fellowship of people who have set rank aside. On the Tree every ball glows equal, every person has a drip so a drip ranks no one (row 2.8), and FringeIsland never ranks or counts FIMs against each other.
 - **Signs of the new tie.** Van Gennep noted that the welcome is marked by cords, knots and rings. The drip on the Tree and the lines drawn between drips do the same work.
 
 **Where it clashes:**

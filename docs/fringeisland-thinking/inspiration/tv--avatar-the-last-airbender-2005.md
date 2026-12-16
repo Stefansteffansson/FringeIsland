@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 3
 one_liner: "A children's cartoon that takes war and genocide seriously, in which a boy who carries the spirit of every past Avatar refuses their counsel to kill, and the banished prince hunting him slowly stops obeying his father's idea of honour."
 tags: [reincarnation, spirit-world, redemption, inner-voice, war, coming-of-age, past-lives]
-touches: [mara, transfer, near-side, fringe]
+touches: [mara, transfer, near-side, fringe, ways-of-choosing, fixed-points]
 roots: []
 related: [novel--some-desperate-glory-2023]
 status: new
 promoted_to: ""
 notes: "Animated series, 61 episodes in three 'books' (Water, Earth, Fire), Nickelodeon, 21 February 2005 to 19 July 2008. Not the James Cameron Avatar films (I0312, I0313, I0316) and not the 2010 live-action film or the 2024 Netflix remake. Root of I0309 (novel--some-desperate-glory-2023): Emily Tesh names Zuko's arc as the origin of Kyr's. The queue hook is right. No root is given: the creators name Chinese art and history, Hinduism, Taoism, Buddhism and yoga as their strongest influences, which are living traditions rather than one earlier work or idea. Not in the research reports or the discovery file."
 analysed: 2026-12-12
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Avatar:_The_Last_Airbender
   - https://en.wikipedia.org/wiki/Zuko
@@ -67,9 +67,9 @@ Many of the parts come from elsewhere: the creators name Chinese art and history
 
 **Where it fits:**
 
-- **Obeying a father's voice.** Zuko chases Aang because his father's idea of honour has become his own, and the series is the slow emptying of that voice's authority while he keeps what he learned. That is close to Mara, the negative inner voice obeyed without noticing, and to the transfer, in which what has had a person unseen becomes something they can see and test.
+- **Obeying a father's voice.** Zuko chases Aang because his father's idea of honour has become his own, and the series is the slow emptying of that voice's authority while he keeps what he learned. That is close to Mara, the inner voice obeyed without noticing, and to row 1.2's choosing without knowing why, where an old rule one follows without knowing it decides; and to the transfer, in which what has had a person unseen becomes something they can see and test. The banished prince who turns is also FP-5 in a single arc: no one is one kind of person all through.
 - **A spirit world laid over this one.** The AV Club's reviewer describes the show's spirit world as "a second layer of reality populated by spirits" that overlaps the natural one. That echoes the Fringe laid over daily life, and the near side seen over the Ordinary World's coordinates.
-- **Counsel from other selves, choice kept.** Aang's own past lives tell him to kill Ozai; he hears them and chooses otherwise. It echoes the principle that the human decides: even counsel from one's own other selves, pressed hard, does not take the choice away.
+- **Counsel from other selves, choice kept.** Aang's own past lives tell him to kill Ozai; he hears them and chooses otherwise. It echoes the principle that the human decides: even counsel from one's own other selves, pressed hard, does not take the choice away. The Whisp, the FIM's own possible future self, goes further and never presses at all: it has no preferred answer (the open rule of FP-9).
 
 **Where it clashes:**
 

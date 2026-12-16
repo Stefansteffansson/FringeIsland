@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 3
 one_liner: "Two strangers are paired on the same wordless road, able only to sing a note and to help, never to hinder, and each learns who the other was only after the end."
 tags: [guide, lost-travellers, way-home, loops, wordless, strangers, pilgrimage]
-touches: [lines, mist, community, respawn, rest, stories-seasons-episodes, privacy]
+touches: [lines, mist, community, respawn, rest, stories-seasons-episodes, privacy, taken]
 roots: []
 related: [game--oneshot-2016, film--wings-of-desire-1987, game--mutazione-2019, idea--heros-journey, game--ico-2001]
 status: new
 promoted_to: ""
 notes: "Released for PlayStation 3 on 13 March 2012; later on PlayStation 4, Windows and iOS. The story arc follows Joseph Campbell's hero's journey; see the suggestion."
 analysed: 2026-12-02
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Journey_(2012_video_game)
   - https://www.eurogamer.net/journey-review
@@ -63,7 +63,7 @@ The road itself is deliberately old: the designers built the story arc on Joseph
 
 **Where it fits:**
 
-- **Help with no ranking.** Players cannot hinder, score against or outrank each other; being near one another simply gives both more strength. FringeIsland never ranks or counts FIMs against each other, and every ball glows equal.
+- **Help with no ranking.** Players cannot hinder, score against or outrank each other; being near one another simply gives both more strength. FringeIsland never ranks or counts FIMs against each other, and every person has a drip in the Tree, so a drip ranks no one (row 2.8). Row 2.7 builds helping the taken the same way: done together, handed on between FIMs, and giving no rank.
 - **Unnamed, then known.** Companions are anonymous on the road and named only at the end. FringeIsland has the Mist, the anonymous newcomer, and holds that things are private by default; the game shows that a bond can form before anything is disclosed.
 - **Told without telling.** Nothing is explained; the story is on the walls and in what the player does. That is "stories first, themes invisible" and "lived experience, not instruction".
 - **An ending that is an arrival, and a loop.** The game ends in light and quiet, not a victory, and then returns the traveller to the start. The research names "rest and arrival, not triumph" as a design principle, the loop is the medium, and the shrines where the traveller rests match rest as a legitimate part of the way.

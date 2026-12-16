@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "First printed in St. Nicholas magazine, January 1886, with five drawings by Howells's 12-year-old daughter Mildred; collected in Christmas Every Day and Other Stories Told for Children (Harper & Brothers, 1892). Wikipedia's article on the 1996 TV film dates the story to 1892, the collection's year. Root of film--groundhog-day-1993 (I0240): the SFE's Groundhog Day entry says Danny Rubin acknowledged it. No earlier root documented: the backfiring wish (Perrault 1697, ATU 750A) is a precedent of the form, not a named source. Public domain; full text on Project Gutenberg. Not named in the research reports or the discovery file."
 analysed: 2026-12-08
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://gutenberg.org/files/22519/22519-h/22519-h.htm
   - https://storyoftheweek.loa.org/2023/12/christmas-every-day.html

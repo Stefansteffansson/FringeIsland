@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 2
 one_liner: "A crew of ordinary space hauliers answers a signal that turns out to be a warning and brings aboard a creature that grows inside one of them, while their employer has ranked the specimen above their lives."
 tags: [first-contact, warning, left-behind-things, sealed-place, monsters, lost-travellers, survivors, ordinary-hero, made-beings, body-horror]
-touches: [older-mythology, backdrop, dark-future, marath]
+touches: [older-mythology, backdrop, dark-future, marath, second-era, counterforce, fixed-points]
 roots: []
 related: [event--human-interference-task-force-1980, film--2001-a-space-odyssey-1968, comic--metal-hurlant-1974, film--prometheus-2012, film--alien-covenant-2017, tv--alien-earth-2025, film--predator-1987]
 status: new
 promoted_to: ""
 notes: "First shown at the Seattle International Film Festival on 24 May 1979; wide release in the United States on 22 June 1979. No root is named. The likeness to A. E. van Vogt's story Discord in Scarlet (1939) is disputed: Dan O'Bannon denied it was a source and a legal claim was reportedly settled out of court, so it is kept in the text and out of `roots`. O'Bannon admitted taking one image, the giant skeleton, from the film Planet of the Vampires (1965); an image is not the key idea, so that too stays in the text. Rotten Tomatoes' own page showed 93% of 210 reviews when read; Wikipedia records 93% of 208. The first reviews are given by Wikipedia's account. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Alien_(film)
   - https://sf-encyclopedia.com/entry/alien
@@ -59,18 +59,18 @@ The story had forerunners, and the Encyclopedia of Science Fiction names two tha
 
 **Where it fits:**
 
-- **A warning taken for a call.** The signal that draws the crew in was left to keep others away, and nobody reads it in time. The older mythology holds the same kind of danger: a project shut down so fast that the door may never have been closed properly, and a wound left behind for whoever comes next.
-- **Those who came before.** The wrecked vessel and its dead pilot tell, without a word, that someone met this long ago and did not survive it. The older mythology's travellers had no Whisp and no cord, and their project was shut down for a cause no one knows; FringeIsland's backdrop is discovered breadcrumb by breadcrumb, never told.
-- **A worker who decides for herself.** Ripley is not a chosen hero. She is a crew member who trusts her own judgement against the ship's computer and the company's orders, and she is right. In FringeIsland the human decides, and the saviour is the human, never the machine.
+- **A warning not heeded.** The signal that draws the crew in was left to keep others away, and nobody reads it in time. Row 2.2 has the same turn at the end of the second era: the sleepers spoke one warning on different wards in the same night, the researchers understood it, and those who ran the project forced them on; then something in Marath tried to come out, and every portal was closed. A warning that comes too late, or is overridden, is the shape worth keeping.
+- **Those who came before.** The wrecked vessel and its dead pilot tell, without a word, that someone met this long ago and did not survive it. The second era left the same kind of trace: closed facilities made to look like ordinary closures, and sleepers no one connects with the old work (rows 2.4, 5.8); FringeIsland's backdrop is found breadcrumb by breadcrumb, never told.
+- **A worker who decides for herself.** Ripley is not a chosen hero. She is a crew member who trusts her own judgement against the ship's computer and the company's orders, and she is right. In FringeIsland the saviour is the human, never the machine, and the company that ranks the specimen above its crew is a clear case of choosing only for one's own sake (row 1.2).
 
 **Where it clashes:**
 
-- **Fear aimed at the body.** The film works by making the viewer afraid of being invaded and killed. A FringeIsland story never aims at the FIM's fear for themselves, and the human is never the thing at risk.
-- **An enemy from outside with nothing to understand.** The creature can only be fled or destroyed. Mara is the person's own negative inner voice and not a separate being, and Marath is evil at first sight but not at last sight.
-- **Nothing grows back.** Six of the seven are gone for good and the ship is blown up. FringeIsland's rule is gardening, not guarding: nothing is permanently destroyed, and the Whisp can die and try again.
-- **The instruments are turned on the crew.** Mother and Ash serve the company against the people they travel with. FringeIsland's principle is humans first, with AI as an extension of human capability.
+- **Fear aimed at the body.** The film works by making the viewer afraid of being invaded and killed. A FringeIsland story never aims at the FIM's fear for themselves, and no FIM can be trapped, lost or harmed in any world (FP-7).
+- **An enemy from outside, shown whole.** The creature can only be fled or destroyed. Mara is the person's own inner voice, never an outside being that invades (FP-3), and a fear is never defeated by force (FP-4). Read instead as the thing in Marath that wants out into our time, it breaks the open rule of FP-8: what works against a better world is never shown whole or explained.
+- **Nothing grows back.** Six of the seven are gone for good and the ship is blown up. FringeIsland's rule is gardening, not guarding: nothing is permanently destroyed, and the Whisp can fall back and go out again.
+- **The instruments are turned on the crew.** Mother and Ash serve the company against the people they travel with. FP-12 holds that AI is never evil by nature and takes control only where people hand it their choices; Ash would have to be read as the company's choice carried out, not as the machine's own malice.
 
-**My suggestion:** Take the opening act and leave the rest. The strand worth having is the approach: a signal nobody can read yet, a silent wreck far older than the visitors, a long-dead traveller, and the slow discovery that the message meant "stay away". That could give the older mythology a way to be found in the backdrop, as a place the first travellers marked and left, with no monster in it and no fear aimed at the FIM. Take it from the film, where by Wikipedia's account Roger Ebert, cool on the film at the time, singled out the exploration of the wreck for praise. Leave the creature, the deaths, the company plot and the horror. Caveats: the film is in copyright and belongs to an active franchise; the creature and the chest-bursting scene are among the best-known images in cinema and would be recognised at once; its writer said the imagery of bodily violation was deliberate, which rules it out for FringeIsland; and the likeness to van Vogt's stories is a disputed claim, not an established source.
+**My suggestion:** Take the opening act and leave the rest. The strand worth having is the approach: a signal nobody can read yet, a silent wreck far older than the visitors, a long-dead traveller, and the slow discovery that the message meant "stay away". That could give a chronicle a way to find a trace of the second era, such as a closed facility the travellers left behind, with no monster in it and no fear aimed at the FIM, and with what the warning meant left as unknown as row 2.2 keeps it. Take it from the film, where by Wikipedia's account Roger Ebert, cool on the film at the time, singled out the exploration of the wreck for praise. Leave the creature, the deaths, the company plot and the horror; the creature especially must never become a picture of the counterforce (FP-8). Caveats: the film is in copyright and belongs to an active franchise; the creature and the chest-bursting scene are among the best-known images in cinema and would be recognised at once; its writer said the imagery of bodily violation was deliberate, which rules it out for FringeIsland; and the likeness to van Vogt's stories is a disputed claim, not an established source.
 
 ## Experience
 

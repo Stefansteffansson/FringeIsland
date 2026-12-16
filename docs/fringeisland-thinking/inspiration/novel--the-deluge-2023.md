@@ -6,17 +6,17 @@ year: "2023"
 creator: "Stephen Markley (Simon & Schuster)"
 origin: "United States"
 uniqueness: 3
-relevance: 2
+relevance: 3
 one_liner: "A nearly 900-page mosaic that follows a scientist, an activist, a saboteur, an addict, an oil-lobby strategist and a modeller through three decades of a climate breakdown still being decided, told in a shifting mix of forms from briefing notes to second-person confession."
 tags: [climate, dark-future, collective-change, politics, ensemble, near-future]
-touches: [dark-future, backdrop, mara, marath, nalome]
+touches: [dark-future, backdrop, mara, marath, nalome, chronicles, ways-of-choosing]
 roots: []
 related: [tv--years-and-years-2019]
 status: new
 promoted_to: ""
 notes: "Markley's second novel, after Ohio (2018). A New York Times Notable Book of 2023. Reviewers set it beside Richard Powers's The Overstory (2018) and Stephen King's The Stand (1978), which the novel itself cites; neither is a documented source of the key idea, so roots is empty. The climate chronicle is cited from the discovery file's Cornerstone 1, row 1.1 (ruled 2026-12-09, locked 2026-12-10), where the climate is Stefan's example; the bible does not hold it yet. Not in the research reports."
 analysed: 2026-12-12
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Stephen_Markley
   - https://locusmag.com/2024/02/ian-mond-reviews-deluge-by-stephen-markley
@@ -55,12 +55,13 @@ The novel runs from 2013 into the decades after, in a United States hit by worse
 
 Ian Mond in Locus compares its method, a few lives crossing as the planet fails, to Richard Powers's The Overstory (2018), and enjoyed its nods to Stephen King's The Stand (1978); a Goodreads reader adds Octavia Butler's climate novels and Alan Moore's Watchmen. Mark Athitakis in The Washington Post granted that the sources show and the cast is drawn to type, but was won over by the convincing detail of its disasters. What critics credited as new is the realism and the form: Hamilton Cain in The New York Times Book Review called its near future "realistic and nuanced" and credited that with lifting it above most recent climate novels, and Mond singled out the experiments in voice, from briefing notes with abstracts to a second-person strand. The complaints are about size and tone: Cain found it baggy and uneven, Mond reports the Los Angeles Times critic tiring of its lecturing over so many pages, and readers on Goodreads warn of coarse, unlikeable characters and a story that is heavily political and often bleak. Readers still rate it highly, at 4.23 from more than 7,000 Goodreads ratings, and The New York Times listed it among the 100 notable books of 2023. A known ensemble-catastrophe shape done with unusual realism and formal play, too recent for any later borrowing to show.
 
-## Relevance to FringeIsland: 2/5
+## Relevance to FringeIsland: 3/5
 
 **Where it fits:**
 
-- **A whole society that knows and does not act.** Athitakis notes that the book places the obstacle in feeling, not in knowledge: in Markley's telling, people do not act until the harm reaches them. The bible holds that Mara scales: the race is a collective immunity to change, and personal growth and the world's future are one mechanism at different sizes. The novel is a long, concrete picture of that collective immunity at work.
-- **A future still being decided.** Markley sets his story inside the slide itself, decade by decade, so the reader watches choices being made while they still matter; Mond finds a thread of hope in that choice. In the backdrop the dark future is a possible future, never a fixed one. The discovery file's Cornerstone 1, row 1.1 (ruled 2026-12-09, locked 2026-12-10, not yet in the bible) makes Marath and Nalome the two futures, and says each chronicle shows them: a chronicle is the history of one real problem with its two outcomes, Marath where it broke through and Nalome where it was turned. Stefan's own example is the climate, with heat ruining much of the earth in Marath and people turning it in time in Nalome; the chronicles themselves still await his ruling.
+- **A whole society that knows and does not act.** Athitakis notes that the book places the obstacle in feeling, not in knowledge: in Markley's telling, people do not act until the harm reaches them. That is row 1.5 almost exactly: to see is not the same as to care, and the one who chooses only for his own sake changes when something happens to him that changes what matters to him. The novel is a long, concrete picture of the ways of choosing at a society's size (row 1.2).
+- **One problem told across time.** Markley sets his story inside the slide itself, decade by decade, so the reader watches choices being made while they still matter; Mond finds a thread of hope in that choice. That is the shape of a chronicle: the story of one problem across time, how it grew, where it stands and the futures it can lead to (§5.13). The bible's own first example is a chronicle of the earth and the climate, with heat destroying large parts of the earth in Marath and people turning it in time in Nalome (row 1.1); both futures stay possible and neither is fixed (FP-2).
+- **Waiting until it reaches you.** A society that acts only when the harm arrives is a society of the many who wait. Row 1.6 holds that a race grows like a snowball as more join it, and that change spreads by itself once enough people do differently.
 
 **Where it clashes:**
 
@@ -68,7 +69,7 @@ Ian Mond in Locus compares its method, a few lives crossing as the planet fails,
 - **Alarm as the lever.** Mond reports that the Los Angeles Times critic read the book as an attempt to jolt its readers awake and found its scolding tiresome over so many pages; Mond disagrees on quality but accepts that waking readers is Markley's aim. In FringeIsland the dark future stays a stake, never a whip, and nothing uses fear or guilt to push a FIM on.
 - **Tied to its decade.** The book is anchored in the politics and events of the 2010s and 2020s. §5.6 asks that nothing that dates fast be used: single events age, problems last.
 
-**My suggestion:** Leave the frame: a realist political epic set in a named country and fixed to recent events pulls against every rule of §5.6. Two strands are worth keeping as backdrop texture. The first is the picture of a whole society that sees the danger and still cannot change, which gives the collective immunity to change in §5.7 a human face. The second is the slow, year-by-year telling of a future that is not yet sealed, useful for the climate chronicle, Stefan's example in Cornerstone 1, row 1.1, of one problem with its two possible futures, told in FringeIsland's own images. Take them from Markley's novel, and the collective-immunity substrate from Kegan and Lahey, as the bible already does. Caveats: the book draws on real politics, real disasters and real suffering, and on eco-sabotage; nothing taken may name a real agency, country, leader or war, or take a side on policy, and the climate itself must be told plainly, as a real problem, never disguised.
+**My suggestion:** Leave the realist political frame: an epic set in a named country and fixed to recent events pulls against every rule of §5.6. Its structure, though, is close to a chronicle, and two strands are worth keeping. The first is the picture of a whole society that sees the danger and still cannot change, which gives rows 1.2 and 1.5 and the collective immunity to change in §5.7 a human face. The second is the slow, year-by-year telling of a future that is not yet sealed, useful for the chronicle of the earth and the climate (row 1.1), told in FringeIsland's own images with both futures shown and neither final. Nothing in it may make the dark future a whip for a FIM. Take them from Markley's novel, and the collective-immunity substrate from Kegan and Lahey, as the bible already does. Caveats: the book draws on real politics, real disasters and real suffering, and on eco-sabotage; nothing taken may name a real agency, country, leader or war, or take a side on policy, and the climate itself must be told plainly, as a real problem, never disguised.
 
 ## Experience
 

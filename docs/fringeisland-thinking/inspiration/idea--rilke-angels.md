@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "Thin entry, written at Stefan's request. Original title of the source: Duineser Elegien. Queued as the root of Wings of Desire; the sources show it is one source among several, not the root."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Duino_Elegies
   - https://harpers.org/2007/10/rilkes-last-encounter-with-an-angel/
@@ -66,7 +66,7 @@ Angels are an old figure in Christianity and Islam, and Rilke said he took his f
 
 **Where it clashes:**
 
-- **Perfection is someone else's.** The angel is a separate, higher being, and wholeness lives with it. In FringeIsland the Whisp is the human, not a companion, and the saviour is the human.
+- **Perfection is someone else's.** The angel is a separate, higher being, and wholeness lives with it. In FringeIsland the Whisp is the human, not a companion: the FIM's own possible future self (FP-9), and the saviour is the human.
 - **People measured and found small.** The angel shows people their limits by contrast. That pulls against "growth, not deficiency", which rules out anything that runs on "you are not good enough".
 - **Beauty that frightens.** The meeting with the angel is terror. Nalome is warm and welcoming, and panic is a fence the Whisp never opens.
 

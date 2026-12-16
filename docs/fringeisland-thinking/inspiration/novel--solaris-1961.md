@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 3
 one_liner: "An alien ocean answers the people studying it by sending each a living copy of someone from their own past, and nobody ever learns why."
 tags: [inner-material-made-visible, the-unknowable, memory, guilt, first-contact, copies]
-touches: [shadow, mara, marath, beyond]
+touches: [shadow, mara, marath, beyond, taken, counterforce, fixed-points]
 roots: []
 related: [novel--roadside-picnic-1972, film--je-taime-je-taime-1968, novel--the-invention-of-morel-1940, novel--hard-boiled-wonderland-1985, novel--aniara-1956, novel--piranesi-2020, tv--3-body-problem-2024, tv--the-expanse-2015, novel--the-three-body-problem-2006, novel--leviathan-wakes-2011, film--2001-a-space-odyssey-1968, film--a-i-artificial-intelligence-2001, film--forbidden-planet-1956, film--avatar-2009]
 status: new
 promoted_to: ""
 notes: ""
 analysed: 2026-12-02
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Solaris_(novel)
   - https://www.goodreads.com/author/show/10991
@@ -65,17 +65,17 @@ The parts have precedents. In Ray Bradbury's story "Mars Is Heaven!" (1948), tel
 
 - **Inner material given a body.** The visitors are made from what each person carries inside, and they are given a living outer form. This echoes the Shadow, which is one FIM's Mara made visible in Marath.
 - **No villain behind the fear.** The ocean looks hostile, but the novel never shows malice in it. Marath is hostile, cold and dystopian, evil at first sight but not at last sight, and Solaris is a full-length study of how that double look can be held.
-- **A mind left unmapped.** Decades of science fail to chart the ocean, and the book lets that stand. This matches the principle "leave something unmapped" and Nalome's beyond, which is kept unmapped on purpose.
+- **A mind left unmapped.** Decades of science fail to chart the ocean, and the book lets that stand. This matches the principle "leave something unmapped" and Nalome's beyond, which is kept unmapped on purpose, and the discipline the blueprint asks of what in Marath wants out into our time: never named, shown whole or explained outside a mythology arc (the open rule of FP-8).
 - **An ending in waiting.** Kelvin does not win or solve anything; he stays and accepts. That is near the research principle that the saga ends in rest and arrival, not triumph (from the Foundational Mission in the thinkers report; the bible does not state it yet).
 
 **Where it clashes:**
 
-- **The source is an other.** The ocean, a being apart from the humans, makes the visitors. Mara is the person's own voice and not a separate being, so the Shadow must come from the FIM, never from a third mind.
+- **The source is an other.** The ocean, a being apart from the humans, makes the visitors. FP-3 holds that Mara is always the person's own voice, never an outside being, so the Shadow must come from the FIM, never from a third mind.
 - **Nobody consents.** The visitors arrive unasked and cannot be sent away. That pulls against "voluntariness sets the ceiling, care sets the floor" and "the human is never the thing at risk".
 - **Guilt with no way through.** Kelvin's meeting with Harey is driven by remorse, and nothing he does can mend it; she is destroyed. In FringeIsland growth sometimes hurts, and grief has its place in a story, but the hurt is never a dead end: what a FIM meets is something to see, hold and test. And by gardening, not guarding, nothing is permanently destroyed.
 - **Alone, with no inner ally.** Each scientist hides with their visitor and nobody is helped. There is no Whisp, no cord and no lines between people.
 
-**My suggestion:** Take several strands, and take them from the novel, not from the films, which Lem said moved away from his theme of the limits of human reason. First, the way a person's inner material takes form as a living figure, with no villain behind it, as a model for the Shadow in Marath. Second, the discipline of never explaining the largest thing, for the beyond. Third, the quiet ending. The frame itself needs real adaptation: in FringeIsland the figure must come from the FIM's own Mara, it is always met through the Whisp and by choice, and it must be something that can be tended. Whether Marath holds beings other than the Shadow is open (Open W-04, "What are Marath's other creatures?"), so the visitors are no model for those until that is settled. The second Harey, a copy who learns what she is, is a cousin of the hosts in `tv--westworld-2016`; made beings are that show's frame and not FringeIsland's. Caveats: the novel is in copyright, and a copy of a dead loved one is closely tied to *Solaris*, so take the principle and not the picture. Harey's death is a suicide; that subject needs care and should not be borrowed. No earlier root idea was found, and the research reports and the discovery file do not mention the novel or Lem.
+**My suggestion:** Take several strands, and take them from the novel, not from the films, which Lem said moved away from his theme of the limits of human reason. First, the way a person's inner material takes form as a living figure, with no villain behind it, as a model for the Shadow in Marath. Second, the discipline of never explaining the largest thing, for the beyond. Third, the quiet ending. The frame itself needs real adaptation: in FringeIsland the figure must come from the FIM's own Mara, it is always met through the Whisp and by choice, and it must be something that can be tended. Marath now has people of its own, the taken, real people's remains in the fiction and NPCs on the platform (row 2.5), and they are no copies conjured from anyone's memory; Marath's other creatures stay open (Open W-04), so the visitors are no model for either. The ocean's unexplained presence may serve as a tone for the counterforce, which is never named or shown whole (FP-8), but not its benign indifference. The second Harey, a copy who learns what she is, is a cousin of the hosts in `tv--westworld-2016`; made beings are that show's frame and not FringeIsland's. Caveats: the novel is in copyright, and a copy of a dead loved one is closely tied to *Solaris*, so take the principle and not the picture. Harey's death is a suicide; that subject needs care and should not be borrowed. No earlier root idea was found, and the research reports and the discovery file do not mention the novel or Lem.
 
 ## Experience
 

@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 2
 one_liner: "A swamp monster who has fought for years to become a man again learns from his own autopsy that he never was one: he is a plant that took on a dead scientist's memories, and one of a long line of guardians of the Green, the realm that joins all plant life."
 tags: [identity, a-lie-obeyed, monsters, tender-monster, forerunner, world-mind, plants, transformation, body-horror]
-touches: [transfer, village-tree-drips, older-mythology]
+touches: [transfer, village-tree-drips, older-mythology, second-era]
 roots: []
 related: [film--avatar-2009]
 status: new
 promoted_to: ""
 notes: "Moore wrote The Saga of the Swamp Thing (vol. 2) #20-64, January 1984 to September 1987; the title became plain Swamp Thing partway through the run. The character was created by Len Wein and Bernie Wrightson (House of Secrets #92, 1971; own series from 1972); the analysis rates Moore's run, whose key ideas (the plant that only believed it was Alec Holland, the Green, the Parliament of Trees) are Moore's own, so roots stays empty. Ursula K. Le Guin's Vaster than Empires and More Slow (1971) is an earlier planet-wide plant mind, a precedent in the text, not a documented source. Not in the research reports or the discovery file."
 analysed: 2026-12-13
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Swamp_Thing_(comic_book)
   - https://en.wikipedia.org/wiki/Swamp_Thing
@@ -63,14 +63,14 @@ The plant monster itself was not new: Len Wein and Bernie Wrightson created the 
 **Where it fits:**
 
 - **A self-image that loses its hold.** The creature keeps all of Holland's memories, but once it learns it never was Holland, the hope of turning back into a man has nothing left to stand on. That is close to the transfer, in which what had a person unseen becomes something they can see, and "its authority empties while the knowledge is kept".
-- **Elders rooted in a tree.** The Parliament of Trees gathers earlier Swamp Things who have settled into the wood as a council. It is an image for the Tree on Nalome's far side, where every FIM's drip hangs, and for the backdrop detail that the old travellers' drips still hang there, for FIMs to find and never told.
+- **Elders rooted in a tree.** The Parliament of Trees gathers earlier Swamp Things who have settled into the wood as a council. It is an image for the Tree in Nalome, which holds a drip for every person, dark and unseen until she reaches it, and where the travellers of the 1900s found their own (row 2.8).
 
 **Where it clashes:**
 
 - **A champion apart from the person.** The Swamp Thing is a separate being chosen to defend the Green. The Whisp is the person's own inner dialogue, the human, not a guardian or another creature.
 - **Made from a death, without asking.** The swamp took Holland's mind as he died and built something new from it; nobody chose this. In FringeIsland the world remembers only those who agree to it: becoming a FIM is the consent.
 
-**My suggestion:** Take two pictures and leave the frame. "The Anatomy Lesson" is a vivid illustration for authors of how a belief about oneself loses its authority while the memories stay, which is the transfer; it should be used as an example, not as content. The Parliament of Trees offers an image of predecessors resting in a tree, which may help authors picture the old travellers' drips in Nalome's Tree, though canon says only that those drips hang there and are found, not that they speak or rule. The Green as one living web is too general to take on its own; Le Guin's forest-mind and Avatar's Eywa (I0312) carry the same picture. The comic offers no truth for the backdrop either: the Green is a power set apart from people, while FringeIsland's worlds turn on each person's own voices. Everything else belongs only to the work: the elementals, the DC heroes and magicians, the horror tours of America and the space arc. Caveats: Swamp Thing, the Green and the Parliament of Trees are DC property and too recognisable to borrow; the run includes a woman deceived by a possessed lover and an alien who mates with the hero against his will, so any echo of its darker issues needs care.
+**My suggestion:** Take two pictures and leave the frame. "The Anatomy Lesson" is a vivid illustration for authors of how a belief about oneself loses its authority while the memories stay, which is the transfer; it should be used as an example, not as content. The Parliament of Trees offers an image of predecessors resting in a tree, which may help authors picture the drips in Nalome's Tree, though canon says only that every person has one, dark until reached, and that a drip ranks no one and where it hangs carries no meaning (row 2.8); drips do not speak or rule, and a council of elders in the Tree would clash with that. The Green as one living web is too general to take on its own; Le Guin's forest-mind and Avatar's Eywa (I0312) carry the same picture. The comic offers no truth for the backdrop either: the Green is a power set apart from people, while FringeIsland's worlds turn on each person's own voices. Everything else belongs only to the work: the elementals, the DC heroes and magicians, the horror tours of America and the space arc. Caveats: Swamp Thing, the Green and the Parliament of Trees are DC property and too recognisable to borrow; the run includes a woman deceived by a possessed lover and an alien who mates with the hero against his will, so any echo of its darker issues needs care.
 
 ## Experience
 

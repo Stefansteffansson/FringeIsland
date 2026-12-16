@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "In a ruined 2024 a boy who lives by appetite and the telepathic, well-read dog who does his thinking are bound by need, and a buried town that preserves a smiling pre-war America wants the boy only for breeding, so the boy chooses the dog over the girl."
 tags: [post-apocalypse, sealed-place, a-lie-obeyed, talking-animal, split-self, frozen-time, satire]
-touches: [whisp, mara, marath]
+touches: [whisp, mara, marath, chronicles, fixed-points]
 roots: []
 related: [film--a-boy-and-his-dog-1975, game--fallout-1997, novel--wool-2011]
 status: new
 promoted_to: ""
 notes: "A novella, filed as a story (the Library has no novella kind). First a shorter story in New Worlds, April 1969 (Encyclopedia of Science Fiction; Wikipedia), expanded to novella length the same year in The Beast That Shouted Love at the Heart of the World (Wikipedia). Won the Nebula Award for Best Novella (1969) and was nominated for the 1970 Hugo. Later stories in the same world: Eggsucker (1977) and Run, Spot, Run (1980), gathered with a 1977 teleplay in Blood's a Rover (2018). The root of I0166 (the 1975 film). Not in the research reports or the discovery file."
 analysed: 2026-12-08
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/A_Boy_and_His_Dog
   - https://www.encyclopedia.com/arts/culture-magazines/boy-and-his-dog
@@ -64,13 +64,13 @@ Its parts had forerunners: Philip K. Dick had already put a deceived population 
 **Where it fits:**
 
 - **Two halves of one person.** In TCM's account Ellison saw Vic and Blood as two sides of his own personality; in my reading, one side is appetite and the other the mind. That faintly echoes a person paired with a wiser inner voice, the Whisp, though Blood steers the boy, which the Whisp never does.
-- **Two frozen worlds.** Francavilla's reading has time stopped both above and below: a wasteland past repair and a buried town keeping a perfect copy of the past, which uses an outsider and has no place for him. That echoes Mara, obeyed without noticing and full of old limits, and Marath, Mara made into a place.
+- **Two frozen worlds.** Francavilla's reading has time stopped both above and below: a wasteland past repair and a buried town keeping a perfect copy of the past, which uses an outsider and has no place for him. That echoes Mara, obeyed without noticing and full of old limits, and Marath, Mara made into a place and the future where today's problems broke through; one chronicle already has people in Marath taking refuge underground (row 1.1).
 
 **Where it clashes:**
 
 - **The treatment of women.** Vic hunts women to rape, the dog helps him, and the story ends with the girl killed as food. Joanna Russ, who loathed the film, judged the story less one-sided, since its narrator is plainly biased and both societies are rotten; even so, the charge of misogyny has followed the work, and Ellison answered that he was a misanthrope, not a misogynist (Kirkus). It pulls against the rule that the human is never the thing at risk, and against care as the floor beneath everything FringeIsland offers.
-- **A guide that serves appetite.** Blood helps the boy get what he wants in exchange for food. The Whisp never steers, has no preferred answer, and wants its human well without avoiding what holds them back.
-- **Ruin without growth.** By Francavilla's reading the world of the story will never be rebuilt; FringeIsland's frame is growth, and the worst case is "not yet grown".
+- **A guide that serves appetite.** Blood helps the boy get what he wants in exchange for food, and does his thinking for him. The Whisp never chooses for the FIM and has no preferred answer (the open rule of FP-9), and wants its human well without avoiding what holds them back.
+- **Ruin without growth.** By Francavilla's reading the world of the story will never be rebuilt; FringeIsland's frame is growth, and Marath and Nalome are never final: every place in them can still turn (the open rule of FP-1 and FP-2).
 
 **My suggestion:** Take nothing of the frame, and at most one strand: the novella's Downunder, a Topeka kept as a mock-innocent copy of a safer past, run by a council that lures an outsider down only to use him (Wikipedia), as a picture of how Mara's old rules can feel like safety from inside. As with the film, that strand is better drawn from works where it stands alone, such as the sealed silos and vaults already in the Library. None of it is a backdrop truth; the reversed partnership and the frozen worlds belong only to the work. The caveat is plain: the story's hero sets out to rape and ends by killing the woman, and its treatment of women is widely criticised; the setting is also a named real country after a nuclear war, which FringeIsland's fiction never names.
 

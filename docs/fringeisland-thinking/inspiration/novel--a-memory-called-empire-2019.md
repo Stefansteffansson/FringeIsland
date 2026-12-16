@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 2
 one_liner: "A small station keeps its skills alive by implanting each office-holder's recorded mind in the next, and its new envoy must carry a predecessor's voice, fifteen years out of date, into an empire whose poetry she loves and which means to swallow her home."
 tags: [memory, identity, inherited-mind, inner-voice, empire, colonialism, space-opera]
-touches: [mara, whisp]
+touches: [mara, whisp, fixed-points]
 roots: []
 related: [novel--a-desolation-called-peace-2021, novel--altered-carbon-2002, novel--ancillary-justice-2013, myth--atiq-name-soul-inuit]
 status: new
 promoted_to: ""
 notes: "First book of the Teixcalaan duology; root of I0308 (novel--a-desolation-called-peace-2021). Arkady Martine is the pen name of the historian AnnaLinden Weller. The queue hook is right. No root is given: in the Strange Horizons interview Martine names Star Wars and Dune as ancestors of the space opera in general, and credits Peter Watts's Blindsight only loosely and from a distance for her thinking on consciousness; neither is named as the source of the imago. The empire draws on her research on Byzantium and Armenia, which is a source of the setting, not of the key idea. Not in the research reports or the discovery file."
 analysed: 2026-12-12
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/A_Memory_Called_Empire
   - https://strangehorizons.com/non-fiction/articles/an-interview-with-arkady-martine/
@@ -63,11 +63,11 @@ Carrying a predecessor's mind is not new in itself: Joel Cunningham at Reactor s
 
 **Where it clashes:**
 
-- **Someone else's mind.** The imago is another person's memories placed in the host. The Whisp is the person's own inner dialogue, not a separate being, and it starts empty of content.
+- **Someone else's mind.** The imago is another person's memories placed in the host. The Whisp is the person's own possible future self (FP-9), not a separate being, and it starts empty of content; Mara too is always the person's own voice, never one placed there by another (FP-3).
 - **Authority from experience.** Yskandr's imago guides by what it has seen. The Whisp borrows no authority from the backstory, never says "trust me, I have seen it", and never steers: the choice stays with the human.
 - **An imperial frame.** The story runs on succession, murder, annexation and riots in an interstellar empire. FringeIsland's worlds are laid over daily life, with no distant capital to travel to, and its hostile world is not a rival power: Marath is Mara made into a place.
 
-**My suggestion:** Take two lessons, not the device. First, the book's picture of a voice absorbed from a stronger culture that a person loves and is harmed by, as material for how Mara can feel like one's own even when what it carries was written in from outside. Second, the failing imago as a story shape: a guide that goes quiet at the worst moment and leaves the person to find their own judgment. The idea of a line of predecessors whose records live on might also colour how FIMs meet the old travellers' drips in the Tree, but the bible says only that those drips still hang there for FIMs to find and are never told, so this is a question, not a fit. Caveats: the imago and Teixcalaan's naming customs are distinctive and recent, and the book is in print with a sequel, so borrow the questions, not the furniture. The empire draws on real history of imperial annexation, which Martine studied, and the book is about colonised peoples; FringeIsland should not borrow that history or name any real empire, country or war.
+**My suggestion:** Take two lessons, not the device. First, the book's picture of a voice absorbed from a stronger culture that a person loves and is harmed by, as material for how Mara can feel like one's own even when what it carries was written in from outside. Second, the failing imago as a story shape: a guide that goes quiet at the worst moment and leaves the person to find their own judgment. The idea of a line of predecessors whose records live on fits less well now: every person has a drip in the Tree, it ranks no one and where it hangs carries no meaning (row 2.8), and a Whisp starts empty, so nothing of an earlier holder is passed on through it. Caveats: the imago and Teixcalaan's naming customs are distinctive and recent, and the book is in print with a sequel, so borrow the questions, not the furniture. The empire draws on real history of imperial annexation, which Martine studied, and the book is about colonised peoples; FringeIsland should not borrow that history or name any real empire, country or war.
 
 ## Experience
 

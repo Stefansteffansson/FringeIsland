@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "Wikipedia now styles the title Dances With Wolves. Wikipedia and the film's article give 1988 for the paperback; Kirkus lists the novel as 1989. The novel's people are the Comanche; the film moved the story to the Lakota. Sequel: The Holy Road (2001)."
 analysed: 2026-12-13
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Dances_With_Wolves_(novel)
   - https://en.wikipedia.org/wiki/Dances_with_Wolves

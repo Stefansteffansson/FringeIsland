@@ -6,17 +6,17 @@ year: 2016
 creator: "Yeon Sang-ho (director); written by Park Joo-suk (RedPeter Film; Next Entertainment World)"
 origin: "South Korea"
 uniqueness: 3
-relevance: 2
+relevance: 3
 one_liner: "A zombie outbreak sealed inside a high-speed train, where a selfish father learns to give himself for others while a frightened executive shows him what he could have become."
 tags: [contagion, zombies, sealed-place, father-and-daughter, selfishness-and-sacrifice, class, double, survivors]
-touches: [shadow, mara, transfer, community, dark-future]
+touches: [shadow, mara, transfer, community, dark-future, ways-of-choosing, fixed-points]
 roots: []
 related: [film--dawn-of-the-dead-2004, tv--kingdom-2019, tv--all-of-us-are-dead-2022]
 status: new
 promoted_to: ""
 notes: "Original title 부산행 (Busanhaeng, 'Busan Bound'). Year 2016 confirmed: Cannes Midnight Screenings premiere 13 May 2016, South Korean release 20 July 2016, per Wikipedia. No root named. Zack Snyder's Dawn of the Dead (2004) is in related, not roots: Yeon Sang-ho told IndieWire it started his interest in zombies, which makes it an influence on the director, not the source of this film's key idea (lead ruling). Followed by the animated prequel Seoul Station (2016) and the sequel Peninsula (2020), which get no entries here. The Haitian zombi is not named as a root: no page read traces this film to it; its line runs through Romero and the fast infected of the 2000s. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Train_to_Busan
   - https://www.theringer.com/movies/2020/11/25/21695379/zombie-movies-television-train-to-busan-peninsula-kingdom
@@ -54,9 +54,11 @@ Seok-woo, a divorced fund manager in Seoul who neglects his young daughter Su-an
 
 The film's running infected were not new: The Ringer's Miles Surrey sets them in the tradition of 28 Days Later (2002) and World War Z (2013), and the director, Yeon Sang-ho, told IndieWire that his interest in zombies began with the American director Zack Snyder's Dawn of the Dead remake (2004). Entertainment Weekly's critic, Clark Collis, wrote that it "borrows heavily from World War Z" but still rated it very highly, according to Wikipedia. What reviewers praised was the use it made of these parts: the sealed train, the bond between father and daughter, and its pointed picture of class and selfishness, which Surrey compares with the Korean director Bong Joon-ho's Snowpiercer and ties to how businesses and the authorities let people down in a 2014 Korean ferry disaster. Critics were almost unanimous, with 95% from 129 reviews on Rotten Tomatoes and a Metacritic score of 73 from 17, and Rotten Tomatoes later ranked it second among the best zombie films ever, according to Wikipedia. Its standing has grown with time: it was the first Korean film of 2016 to pass ten million admissions, it spawned a prequel and a sequel, and by 2020 The Ringer was holding it up, with its sequel and the series Kingdom, as proof that the best zombie stories now came from Korea. Borrowed parts in a combination of its own, which is a 3.
 
-## Relevance to FringeIsland: 2/5
+## Relevance to FringeIsland: 3/5
 
 **Where it fits:**
+
+- **Choosing only for one's own sake, and what changes it.** Seok-woo is a fund manager who knows what he does and does it for himself, at others' cost; he does not change by being told, but because something happens to him: he sees, beside his daughter, what his rule costs the people around him. That is the third way of choosing in row 1.2, and the change row 1.5 gives it: the one who chooses only for himself does not change by seeing, since he already sees, but when something happens that changes what matters to him (the canon's own example is Scrooge).
 
 - **The worst self, made visible.** The executive who sacrifices others to save himself mirrors Seok-woo's own early rule of looking out only for oneself, as The Ringer notes. That echoes the Shadow, Mara made visible: a hero who meets, in another shape, the voice he has been obeying, though here it is another person, not his own.
 - **A limit outgrown.** Seok-woo's belief that one survives by caring only for oneself loses its hold as he sees what it costs. That echoes the transfer, in which what had a person unseen becomes something they can see and test, and its authority empties.
@@ -66,9 +68,10 @@ The film's running infected were not new: The Ringer's Miles Surrey sets them in
 
 - **The human is the thing at risk.** Nearly everyone dies, and the threat falls on the people themselves. In FringeIsland the human is never the thing at risk, and a story never aims at the FIM's fear for themselves (§5.3).
 - **Growth sealed by death.** Seok-woo's change is proved by giving his life. In FringeIsland the Whisp may die and respawn, but the FIM is never lost, and the saga ends in rest and arrival, not triumph (a principle from the research, not yet in the bible), and growth is lived with, not proved by a death.
-- **The monster is other people.** The infected are passengers turned into a horde, and the cowards are other passengers. In FringeIsland the Shadow is a FIM's own Mara, met through the Whisp; another FIM's Shadow shows only along a shared line, as form and force.
+- **The monster is other people.** The infected are passengers turned into a horde, and the cowards are other passengers. In FringeIsland the Shadow is a FIM's own Mara, met through the Whisp (FP-3); another FIM's Shadow shows only along a shared line, as form and force.
+- **A man who is only selfish.** The executive is selfish from first scene to last, a type rather than a person. In FringeIsland no one is one kind of person all through, and a story never labels a character as simply selfish (FP-5, row 1.4); the strand above survives only because Seok-woo is not drawn that way.
 
-**My suggestion:** Drop the frame, a gory outbreak on a doomed train, and keep one strand: a person who meets their own worst rule acted out by someone else, sees what it costs, and lets it go. That is a fine model for a story in Marath, where a FIM's Whisp might meet a figure who lives out the very limit their Mara repeats, and recognise it. The change must come by seeing, not by dying: the growth should be proved by a choice the FIM's Whisp makes and lives with. The train, the outbreak and the self-sacrificing father are too recognisably this film's. The Ringer's Miles Surrey reads the film against a 2014 Korean ferry disaster in which over 300 people, mostly teenagers, died; rule 7 applies, and nothing here should borrow from that real loss.
+**My suggestion:** Drop the frame, a gory outbreak on a doomed train, and keep two strands. The first, new with the blueprint, is Seok-woo's arc as a picture of rows 1.2 and 1.5: a man who chooses only for his own sake, and changes not by seeing but when something happens that changes what matters to him. It is a model for a character in a chronicle, never for a FIM, since the universe never brings a crisis on a FIM to change them (row 1.5), and his change should be shown by how he chooses afterwards, not sealed by his death. The second is a person who meets their own worst rule acted out by someone else, sees what it costs, and lets it go: a model for a story in Marath, where a FIM's Whisp might meet a figure who lives out the very limit their Mara repeats, and recognise it; the figure must stay a person with more than one side (FP-5). The train, the outbreak and the self-sacrificing father are too recognisably this film's. The Ringer's Miles Surrey reads the film against a 2014 Korean ferry disaster in which over 300 people, mostly teenagers, died; rule 7 applies, and nothing here should borrow from that real loss.
 
 ## Experience
 

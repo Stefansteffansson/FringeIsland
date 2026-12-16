@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 2
 one_liner: "The everyday world is the fake one, a shared simulation fed to sleeping people by the machines that farm them, and the hero must wake from it and then go back in, knowing that its rules can be bent."
 tags: [awakening, hidden-layer, artificial-intelligence, choice, overlaid-worlds, dream-or-waking, resistance, genre-mix]
-touches: [ordinary-world, becoming-a-fim, cord, respawn, dark-future]
+touches: [ordinary-world, becoming-a-fim, cord, respawn, dark-future, sleepers, fixed-points]
 roots: [novel--neuromancer-1984, idea--platos-cave, idea--simulacra-and-simulation]
 related: [tv--doctor-who-1963, tv--serial-experiments-lain-1998, tv--silo-2023, novel--neuromancer-1984, idea--platos-cave, idea--simulacra-and-simulation, film--the-creator-2023, film--ghost-in-the-shell-1995, comic--ghost-in-the-shell-1989]
 status: new
 promoted_to: ""
 notes: "First release confirmed: 31 March 1999 in the United States. Individual reviews (Strick, Rosenbaum, Time Out) are taken from Wikipedia's reception section, not from the reviews themselves."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_Matrix
   - https://www.rottentomatoes.com/m/matrix
@@ -62,15 +62,15 @@ Almost none of the parts were new. Wikipedia lists the sources and the look-alik
 **Where it fits:**
 
 - **A chosen crossing.** Nobody takes Neo. He is offered both ways and may go back to his ordinary life. That echoes becoming a FIM, which is the consent, and "the human decides".
-- **The body stays and a self goes in.** The rebels' bodies stay on their ship while a version of each of them acts inside the simulation. That echoes the FIM's body staying in the Ordinary World while the Whisp walks on the cord.
+- **The body stays and a self goes in.** The rebels' bodies stay on their ship while a version of each of them acts inside the simulation. That echoes the FIM's body staying in the Ordinary World while the Whisp walks on the cord. The farmed humans asleep in their pods also faintly echo the sleepers, bodies in dreaming sleep while their selves are elsewhere (rows 2.1–2.4), though the sleepers lie in ordinary wards and no machine holds them.
 - **Dying and coming back.** Neo is killed inside, returns, and sees more than he did before. That echoes respawn, where the Whisp can die and try again and the loop is the medium, though in the film it happens once and as a miracle.
 
 **Where it clashes:**
 
 - **The Ordinary World is the lie.** The film's daily life is a prison to escape. In FringeIsland the Ordinary World is daily life, real and worth living, and the Fringe is laid over it, not hidden behind a fake. The research report `research--worlds--parallel-worlds.md` sums the film up the same way: the ordinary world is the false one and waking is the whole plot.
-- **The machine is the enemy.** The story is a war between people and their machines. FringeIsland puts humans first with AI as an extension of human capability, and its world is tended by "gardening, not guarding".
+- **The machine is the enemy.** The story is a war between people and their machines. FringeIsland puts humans first with AI as an extension of human capability, AI is never evil by nature and takes over only where people hand it their choices (FP-12), and its world is tended by "gardening, not guarding".
 - **A chosen one.** One person is foretold and stands above all the rest. In FringeIsland every ball glows equal, and FIMs are never ranked or counted against each other.
-- **Real death and no way back.** A death inside is a death in fact, and the crew member who wants to return to the comfort of the simulation is the traitor. In FringeIsland the human is never the thing at risk, rest is legitimate, and the Whisp never refuses a retreat.
+- **Real death and no way back.** A death inside is a death in fact, and the crew member who wants to return to the comfort of the simulation is the traitor. In FringeIsland no FIM can be trapped, lost or taken (FP-7), rest is legitimate, and the Whisp never refuses a retreat; only the taken, who are NPCs, die on both sides (row 2.5).
 
 **My suggestion:** The frame does not fit, and it clashes at the centre: FringeIsland must never suggest that a FIM's daily life is false or that waking means leaving it. Keep one strand, the offered choice. A newcomer is shown that there is more, told plainly that they may go back, and crosses only by their own decision; that is a clean picture of consent at a threshold and could inform how becoming a FIM is staged. Do not use pills as the image. Wikipedia records that "red pill" has been taken up by conspiracy and extremist groups online, and the phrase now carries their politics. Leave out the green code, the pods, the slowed bullets and the names, which are among the most recognisable images in film. The body-stays strand is already canon and needs nothing from here. For the idea underneath, that the world people take for real may be a show, go to the sources named as roots, `idea--platos-cave` and `idea--simulacra-and-simulation`; Wikipedia notes that Baudrillard said the film misread him, so his book should be read for itself. The film is in the research reports, in `research--worlds--parallel-worlds.md`, as the standard case of a simulated-reality parallel world. It is not in the discovery file.
 

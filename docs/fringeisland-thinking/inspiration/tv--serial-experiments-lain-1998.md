@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 2
 one_liner: "The network is treated as humanity's shared unconscious given a wire, so the wall between it and waking life can be taken down, and the girl at its centre exists as several selves at once on both sides."
 tags: [unseen-layer, identity, many-voices, made-beings, thresholds, memory, loneliness]
-touches: [shimmer, ordinary-world, fringe, mara, shadow, becoming-a-fim, dark-future]
+touches: [shimmer, ordinary-world, fringe, mara, shadow, becoming-a-fim, dark-future, chronicles, fixed-points]
 roots: [idea--collective-unconscious]
 related: [tv--denno-coil-2007, tv--haibane-renmei-2002, tv--westworld-2016, idea--collective-unconscious, tv--pluribus-2025, tv--black-mirror-2011, film--the-matrix-1999, novel--neuromancer-1984, film--ghost-in-the-shell-1995, comic--ghost-in-the-shell-1989]
 status: new
 promoted_to: ""
 notes: "Thirteen episodes, each called a 'layer'. The story opens with a schoolgirl's suicide; see the caveat."
 analysed: 2026-12-02
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Serial_Experiments_Lain
   - https://sf-encyclopedia.com/entry/serial_experiments_lain
@@ -59,13 +59,13 @@ The parts were to hand in 1998: the Encyclopedia of Science Fiction calls the de
 **Where it fits:**
 
 - **A membrane that matters.** The whole story is about a boundary between daily life and another realm, and what follows when it thins. FringeIsland has the Shimmer, the one membrane between the Ordinary World and the Fringe.
-- **Several selves, one person.** Lain meets a bolder and a crueller Lain who act in her name. FringeIsland holds that the Whisp and Mara are both the person's own voices, and that in Marath Mara takes form as the Shadow.
-- **A warning about the dark pole.** The series shows a connected world that leaves people more alone. As an image for the dark future, a stake and never a whip, it is exact.
+- **Several selves, one person.** Lain meets a bolder and a crueller Lain who act in her name. FringeIsland holds that the Whisp and Mara are both the person's own voices (FP-3), and that in Marath Mara takes form as the Shadow.
+- **A warning about the dark pole.** The series shows a connected world that leaves people more alone. As an image for the dark future, a stake and never a whip, it is exact, and its rumours that no one can trace fit the Marath side of the chronicle of voices and truth, where no one can tell a real voice from a fake one (row 1.1).
 
 **Where it clashes:**
 
 - **Leaving the body.** Characters give up their bodies to live in the network, and the story opens with a death that is presented, at first, as a way through. In FringeIsland a FIM's body always stays in the Ordinary World, the human is never the thing at risk, and nothing asks a FIM to induce an altered state.
-- **The machine as god, the heroine as program.** A man makes himself deity of the network, and Lain turns out to be software. In FringeIsland the saviour is the human, never the machine, and the Whisp is the human.
+- **The machine as god, the heroine as program.** A man makes himself deity of the network, and Lain turns out to be software. In FringeIsland the saviour is the human, never the machine, AI is never a god or a hero and becomes only what people hand it (FP-12), and the Whisp is the human.
 - **Merging is the threat, forgetting is the cure.** The worlds must be kept apart, and peace comes when Lain is erased from memory. The Fringe is laid over daily life on purpose, becoming a FIM is agreeing to be remembered by the world, and the journey ends with the FIM whole.
 - **Illness as spectacle.** Breakdown, dissociation and psychosis drive the plot. FringeIsland is never a therapy service and its stories never aim at a FIM's fear for themselves.
 

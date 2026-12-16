@@ -9,14 +9,14 @@ uniqueness: 5
 relevance: 3
 one_liner: "Sinclair took the ley-hunter's habit of joining old sites on a map, moved it from the countryside into the streets of a city, and turned its hopeful energies dark: a secret geometry of churches charged with the dead."
 tags: [hidden-layer, sacred-geometry, psychogeography, city, invented-lore, ley-lines]
-touches: [ordinary-world, near-side, seeds, marath, older-mythology]
+touches: [ordinary-world, near-side, seeds, marath, older-mythology, second-era, sleepers, fixed-points]
 roots: []
 related: [novel--hawksmoor-1985, idea--ley-lines]
 status: new
 promoted_to: ""
 notes: "The entry is the theory as Iain Sinclair set it out in the opening section of Lud Heat (1975), 'Nicholas Hawksmoor, His Churches'; Lud Heat itself mixes poetry, prose and diary. The theory is a literary invention: there is no evidence that Hawksmoor meant any occult pattern, and Sinclair presents the book's map as made up. Iain Sinclair is a living writer. No root in roots: John Coulthart places Lud Heat beside Watkins's ley lines and Michell's The View Over Atlantis (1969) but says Sinclair was not borrowing directly from them; Coulthart reports that Sinclair, in an interview, mentioned Elizabeth Gordon's Prehistoric London (1914) as an earlier precursor of both his map and Watkins's ley lines; no source says Sinclair drew the pattern from it, so it stays in the text, not in roots. Root of Peter Ackroyd's Hawksmoor (1985), which acknowledges the poem; Ackroyd's entry is being drafted and is not yet in the catalogue, so related stays empty for now. No research report covers Sinclair or Hawksmoor."
 analysed: 2026-12-08
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Hawksmoor_(novel)
   - https://en.wikipedia.org/wiki/Nicholas_Hawksmoor
@@ -66,14 +66,14 @@ Lining up old sites on a map is an old habit: Wikipedia traces it to the Reveren
 
 - **A hidden map on real coordinates.** Sinclair lays a second, unseen map over ordinary streets. The near side is the reach of Nalome and Marath laid over the Ordinary World's coordinates and seen through the Shimmer.
 - **Points that hold the ground around them.** Sinclair's churches charge the streets around them. FringeIsland's seeds are points that do this the other way round: placing one both anchors and grows the world, so a FIM's seeds could in time form a network of their own.
-- **A pattern left by makers long gone.** A design built by someone in the past and found piece by piece by later walkers echoes the older mythology: the old travellers' drips still hang in the Tree for FIMs to find and are never told, and the whole backdrop is discovered breadcrumb by breadcrumb.
+- **A pattern left by makers long gone.** A design built by someone in the past and found piece by piece by later walkers echoes the older mythology: the second era's travellers, their hidden facilities and the sleepers who still lie in invented hospitals are found by signs and never told (rows 2.4, 4.5), and the whole backdrop is discovered breadcrumb by breadcrumb, each one recorded in the breadcrumb register (§5.9).
 
 **Where it clashes:**
 
-- **Evil designed by someone else, set to last.** Sinclair's churches are charged by an outside maker's design, and the charge is set in stone to last for centuries. Marath is a shared place and a manifestation of Mara, the negative inner voice most people obey without knowing it; it is at first sight evil, and that first sight is not the last word. The clash pulls against that canon twice: Marath's darkness is Mara's, not a curse laid down by a maker, and it is not fixed, while Sinclair's darkness is meant to outlast everyone who walks past it.
+- **Evil designed by someone else, set to last.** Sinclair's churches are charged by an outside maker's design, and the charge is set in stone to last for centuries. Marath is the dark future that today's ways of choosing lead toward (row 1.1), and it resonates with Mara, the inner voice most people obey without knowing it; it is at first sight evil, and that first sight is not the last word. The clash pulls against that canon twice: Marath's darkness grows from how people choose, not from a curse laid down by a maker, and no place in it is ever final (the open rule of FP-1 and FP-2), while Sinclair's darkness is meant to outlast everyone who walks past it.
 - **Real places and real dead.** The theory is tied to real churches and real murders. That pulls against how FringeIsland is told: harm is told in story terms, and the older mythology is always framed as fiction, never as a real-world event.
 
-**My suggestion:** Take the gesture, not the story: a city read as a second map of charged points, from Lud Heat itself, not from the Satanist architect of Ackroyd's novel or the ritual killer of From Hell, which are far more recognisable. Turn the polarity: in FringeIsland the charged points would be the FIM's own seeds, and any older pattern a FIM finds would belong to the old travellers, discovered and never explained, with the map left partly unmapped. Draw any such map in FringeIsland's own geography, never over a real city. Caveats: the theory is invention and must never be presented as fact about Hawksmoor, a real architect of whom no such evidence exists; Sinclair is a living writer who presents his map as invention, and the theory should be credited to him in that spirit; the churches are real Christian buildings, and the murders near them had real victims, so neither should be borrowed.
+**My suggestion:** Take the gesture, not the story: a city read as a second map of charged points, from Lud Heat itself, not from the Satanist architect of Ackroyd's novel or the ritual killer of From Hell, which are far more recognisable. Turn the polarity: in FringeIsland the charged points would be the FIM's own seeds, and any older pattern a FIM finds would belong to the second era, planted only through a mythology arc, discovered and never explained, with the map left partly unmapped. Draw any such map in FringeIsland's own geography, never over a real city. Caveats: the theory is invention and must never be presented as fact about Hawksmoor, a real architect of whom no such evidence exists; Sinclair is a living writer who presents his map as invention, and the theory should be credited to him in that spirit; the churches are real Christian buildings, and the murders near them had real victims, so neither should be borrowed.
 
 ## Experience
 

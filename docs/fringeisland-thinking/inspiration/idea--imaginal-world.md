@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 3
 one_liner: "Between the world of the senses and the world of pure thought lies a third world of images that is real, has places and forms, and is perceived by imagination as an organ of knowledge, not by fantasy."
 tags: [in-between-world, imagination, thresholds, no-coordinates, sacred-tradition, contested-scholarship]
-touches: [fringe, far-side, shimmer, older-mythology]
+touches: [fringe, far-side, shimmer, older-mythology, second-era]
 roots: []
 related: [idea--rilke-angels, novel--the-magicians-nephew-1955, myth--angels-in-islam, tv--the-twilight-zone-1959, comic--promethea-1999, idea--hermetic-qabalah]
 status: new
 promoted_to: ""
 notes: "Corbin's term in Latin is mundus imaginalis; the Arabic term he renders is alam al-mithal. The year is that of his essay 'Mundus Imaginalis, or the Imaginary and the Imaginal', which is signed 'March 1964' at its end. The queue hook is right. A parallel only: the Fringe is not this."
 analysed: 2026-12-02
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://www.amiscorbin.com/en/bibliography/mundus-imaginalis-or-the-imaginary-and-the-imaginal/
   - https://plato.stanford.edu/archives/win2018/entries/suhrawardi/
@@ -62,11 +62,11 @@ The world itself is not Corbin's invention, and he says so: he presents it as wh
 - **Real, and not on any map.** The imaginal world has places and forms but no location in ordinary space. The far side of each of FringeIsland's worlds has no earthly coordinates. This is a parallel in shape only.
 - **Not "just imagination".** Corbin's whole effort is to stop his readers hearing "unreal". FringeIsland faces the same risk with the Fringe, and his care over one word shows how much rests on what a world past the edge is called.
 - **A world between.** In Suhrawardi the imaginal world is an isthmus between two others. FringeIsland has the Shimmer, the one membrane between the Ordinary World and both other worlds; the likeness is in having a threshold at all, since the Shimmer is an edge and not a band.
-- **Reached in vision.** In the tradition this world is entered in visionary states. That is nearer to the older mythology, whose travellers reached the worlds through lucid dreaming and out-of-body experience, than to anything a FIM does today.
+- **Reached in vision.** In the tradition this world is entered in visionary states. That is nearer to the older mythology, where the first era held a person at the threshold between waking and sleep and the second era's travellers went out of body (row 5.1, row 2.1), than to anything a FIM does today.
 
 **Where it clashes:**
 
-- **A sacred cosmology.** The imaginal world belongs to an account of God, angels and the soul's life after death. FringeIsland is a philosophical companion and a place to grow, and what is at stake in its backdrop is a possible future, not a hereafter.
+- **A sacred cosmology.** The imaginal world belongs to an account of God, angels and the soul's life after death. FringeIsland is a philosophical companion and a place to grow, and what is at stake in its backdrop is a possible future, not a hereafter: Marath and Nalome are the two futures (row 1.1).
 - **Entry by vision.** The way in is contemplative and visionary. In FringeIsland entry today is not through altered states: a FIM enters by choosing and seeding, through the Gimbal and the ball, and nothing ever asks a FIM to induce an altered state.
 - **A truth to be believed.** Corbin argues that this world truly exists. FringeIsland is an edutainment universe that speaks its own language, with the science beneath it: informed by, never equal to.
 - **The same for every soul.** The imaginal world stands apart from the one who visits it. FringeIsland's worlds are shared too, with one village and one Tree, but they are tied to the person: Nalome resonates with the Whisp, Marath with Mara, and Marath's beyond is relative to the FIM.

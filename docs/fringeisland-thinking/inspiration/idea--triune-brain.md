@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "Year: 1967, the year Koestler's The Ghost in the Machine was published, already drawing on MacLean's model; this is the earliest date at which the model can be shown in print. The sources agree the model predates its name: McGill's Office for Science and Society says MacLean first formulated it in 1959 and named it in the early 1970s, and Wikipedia says the 1960s. The first publication under the name is 'The Triune Brain, Emotion, and Scientific Bias' (1970), which MacLean lists first among his statements of the model in a 1983 Zygon article; a Springer chapter also dates the concept to 1970. Neuroscience treats the model as discredited. No research report covers MacLean or the triune brain."
 analysed: 2026-12-08
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Triune_brain
   - https://www.mcgill.ca/oss/article/critical-thinking-history-general-science/you-do-not-have-lizard-brain

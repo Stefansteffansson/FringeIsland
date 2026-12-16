@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 3
 one_liner: "A young woman sure she is fated to fail is cursed into old age, finds the curse sets her free, and undoes every spell in a wandering castle by working out a secret no one may tell her and finding a gift she never knew she had."
 tags: [fairy-tale, a-lie-obeyed, shape-shifting, home, found-family, portals, wholeness, self-belief]
-touches: [mara, transfer, portals, home, ordinary-world, backdrop]
+touches: [mara, transfer, portals, home, ordinary-world, backdrop, fixed-points]
 roots: []
 related: [film--howls-moving-castle-2004, novel--a-wizard-of-earthsea-1968, tv--over-the-garden-wall-2014]
 status: new
 promoted_to: ""
 notes: "Root of film--howls-moving-castle-2004 (I0149). First published in 1986 by Greenwillow Books of New York; the author was British and Wikipedia gives the United Kingdom as the place of publication. First of three Howl books, with Castle in the Air (1990) and House of Many Ways (2008). The terms of Howl's curse are taken from John Donne's poem 'Song' ('Go and catch a falling star'), a source of one part and not of the key idea, so it is not in roots; the fairy tales the book plays against are models, not roots. The published film entry's shared facts (Sophie, the Witch of the Waste, Calcifer, the heart given to a falling star) agree with the novel; the film's war, the Witch taken into the household and the visit to Howl's boyhood are the film's own. A Fantasy Literature review was refused to an automated fetch and is not used. Goodreads score read on 2026-12-03 from the author page. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Howl%27s_Moving_Castle_(novel)
   - https://reactormag.com/howl-ever-it-moves-you-jones-and-miyazaki-do-the-same-work-with-different-stories/
@@ -70,14 +70,14 @@ Much of the book is knowingly built from older stories: Wikipedia notes that sch
 
 **Where it fits:**
 
-- **A limit obeyed without noticing.** Sophie's real curse comes before the Witch's: she believes, as eldest, that she is bound to fail, and the old body the Witch gives her only makes that belief visible. That is close to Mara, the person's own negative inner voice, full of what experience wrote in as limits; and when she sees the belief for what it is, its authority goes while her knowledge stays, much as in the transfer.
+- **A limit obeyed without noticing.** Sophie's real curse comes before the Witch's: she believes, as eldest, that she is bound to fail, and the old body the Witch gives her only makes that belief visible. That is close to Mara, the person's own negative inner voice, full of what experience wrote in as limits; and when she sees the belief for what it is and acts against it, and the failure it predicted does not come, its authority goes while her knowledge stays, much as in the transfer and in FP-4.
 - **Freer in the shape of one's fear.** As an old woman Sophie stops worrying about others' opinions and starts to act. It echoes the idea that what has had a person unseen can become something they hold and test.
 - **A secret that must be found, not told.** No one may tell Sophie the contract's terms; she has to work them out. That suits a backdrop discovered breadcrumb by breadcrumb, never told.
 - **One door, many places.** The castle door opens on several places, one of them ordinary Wales, where Howl's family know nothing of his other life. It echoes the Ordinary World with the Fringe laid over it, and portals that lead to more than one reach.
 
 **Where it clashes:**
 
-- **The curse comes from a villain.** Sophie's spell is cast by the Witch, an outside enemy. Mara is not a separate being, and in FringeIsland the dark voice is the person's own.
+- **The curse comes from a villain.** Sophie's spell is cast by the Witch, an outside enemy. Mara is never an outside being that invades a person, and in FringeIsland the dark voice is the person's own (FP-3).
 - **The villain is killed.** The Witch and her demon are destroyed at the end. By "gardening, not guarding" nothing is permanently destroyed, and the worst case is "not yet grown".
 - **The body walks through the door.** Howl crosses between Ingary and Wales in the flesh. In FringeIsland a FIM's body always stays in the Ordinary World, and entry is chosen and seeded through the Gimbal and the ball, with the Whisp travelling on the cord.
 

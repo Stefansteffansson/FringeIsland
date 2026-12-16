@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 3
 one_liner: "A proud woman learns that the spirit tormenting her rival is her own, not by being told but by finding the smell of the exorcists' incense on herself when she wakes."
 tags: [living-ghost, unowned-feeling, possession, double, inner-material-made-visible, shame, self-recognition]
-touches: [mara, shadow, transfer, lines]
+touches: [mara, shadow, transfer, lines, fixed-points]
 roots: [legend--ikiryo-japanese]
 related: [legend--ikiryo-japanese, novel--a-wizard-of-earthsea-1968, idea--the-double, idea--dissociation-pierre-janet]
 status: new
 promoted_to: ""
 notes: "Japanese: 六条御息所 (Rokujō no Miyasundokoro); the living-spirit episode is in chapter 9, 'Aoi', and the spirit returns in 'Wakana'. Year: Wikipedia's dates for the tale, in part read at court by 1008 and complete by 1021. The slug's year, 1008, is that of the first dated mention of the tale. The folk belief is held in legend--ikiryo-japanese (I0019), which already tells this episode in brief; this entry covers what the novel does with it. The queue hook says she attacks 'her rivals': the attack on Aoi is certain; Tyler notes that the earlier death of Yūgao is left uncertain by the text, though most readers link it to her. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://press.anu.edu.au/downloads/press/p109191/mobile/ch02s06.html
   - https://press.anu.edu.au/downloads/press/p109191/mobile/ch02s08.html
@@ -64,13 +64,13 @@ The belief itself is not the novel's: spirits that possess and sicken people, li
 **Where it fits:**
 
 - **Finding out for yourself.** Nobody tells Rokujō; she meets a trace she cannot explain away. That is close to how the canon wants hard knowledge to arrive: found, never announced, with the Whisp naming what it sees and the choice left to the human.
-- **Mara made visible, and the owner the last to know.** The spirit is her own jealousy, acting while she looks away, seen by others before she sees it. This is the Shadow as one FIM's Mara made visible, and Mara as a voice obeyed without noticing.
+- **Mara made visible, and the owner the last to know.** The spirit is her own jealousy, acting while she looks away, seen by others before she sees it. This is the Shadow as one FIM's Mara made visible, and Mara as a voice obeyed without noticing; seen from Rokujō's side, it keeps FP-3, since what goes out is her own, not a demon from elsewhere.
 - **It travels along a bond.** The spirit goes only where her tie to Genji leads: to his wife, and later to the women closest to him. The canon lets another's Shadow manifest only along a shared line.
-- **Sent away is not the same as taken back.** She goes to Ise to be purified, the rites drive the spirit from one body to another, and it still returns years later. That is a case for the transfer, in which Mara's authority empties while the knowledge is kept, and for gardening, not guarding.
+- **Sent away is not the same as taken back.** She goes to Ise to be purified, the rites drive the spirit from one body to another, and it still returns years later. That is a case for the transfer, in which Mara's authority empties while the knowledge is kept, and for gardening, not guarding; and a case for FP-4, since rites performed by others never take away what only the person's own testing can weaken.
 
 **Where it clashes:**
 
-- **A death in the everyday world.** Aoi dies. In FringeIsland the human is never the thing at risk, and a Shadow manifests to others only along a shared line, as form and force.
+- **A death in the everyday world, by possession.** Aoi dies, possessed by a spirit not her own. In FringeIsland the human is never the thing at risk, a Shadow manifests to others only along a shared line, as form and force, and Mara is never an outside being that invades a person (FP-3).
 - **Seeing brings only shame.** Rokujō's discovery leaves her disgraced and no freer. The Whisp never judges, and nothing in FringeIsland runs on guilt ("Growth, not deficiency").
 - **Wanting as the danger, and a woman as its bearer.** Her love and pride are what the story fears. The research principle (from the Foundational Mission, not yet in the bible) is that wanting is an engine, not a disease.
 - **A ghost after death.** The spirit goes on after she dies. The Fringe is laid over daily life, and a FIM's body always stays in the Ordinary World.

@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 3
 one_liner: "The player is not the hero but a separate being the hero can talk to, called by their real user name and taken for the world's god, so that caring for the child on screen becomes the whole game."
 tags: [fourth-wall, guide, guardian, unseen-layer, way-home, made-beings, choice]
-touches: [whisp, cord, gimbal, ordinary-world, rest, stories-seasons-episodes, privacy]
+touches: [whisp, cord, gimbal, ordinary-world, rest, stories-seasons-episodes, privacy, taken, contact-across-time, fixed-points]
 roots: []
 related: [game--disco-elysium-2019, film--wings-of-desire-1987, game--journey-2012]
 status: new
 promoted_to: ""
 notes: "First released as a free game in 2014; the full version came out on 8 December 2016, with a further ending, Solstice, added in 2017. A console version, World Machine Edition, followed in 2022."
 analysed: 2026-12-02
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/OneShot
   - https://www.rockpapershotgun.com/oneshot-review
@@ -63,17 +63,18 @@ Games had broken the fourth wall before, and OneShot's makers say so: Eliza Vela
 
 - **One stays, one walks.** The player remains at their own desk while a small figure walks a strange world on their behalf, and the two talk. In FringeIsland the body stays in the Ordinary World while the Whisp walks the Fringe on the cord.
 - **Afraid for the one who walks.** The game's whole pull is the player's worry for Niko, never for themselves. That is close to what a FringeIsland story may do: make a FIM afraid for their Whisp, and never aim at the FIM's fear for themselves.
-- **The world leaks into the everyday device.** Clues appear on the player's own desktop and in their own files. FringeIsland's instrument is the Gimbal, which on the platform is the FIM's phone, and the Fringe is laid over daily life.
-- **The choice is handed over.** Niko asks the player to decide and accepts the answer. The human decides, and the Whisp has no preferred answer. Closing the game to let Niko sleep also treats rest as part of the journey, as FringeIsland does.
+- **A lost one helped home.** Niko is a stranger in a dying world who only wants to go home, and cannot get there alone. That is close to the taken (rows 2.5 to 2.7): people stuck in Marath, who need a FIM to help them home, where who a FIM helps is the FIM's own choice and the help is done together, never assigned.
+- **The choice is handed over.** Niko asks the player to decide and accepts the answer. The human decides, and the Whisp has no preferred answer. Closing the game to let Niko sleep also treats rest as part of the journey, as FringeIsland does; a FIM may choose just to be, and no one who stays home is behind (§5.13).
 
 **Where it clashes:**
 
 - **Niko is someone else.** The child is a separate person with a mother and a home. The Whisp is the human, not a companion, so the bond in FringeIsland is with oneself, which is a different and harder thing to stage.
 - **A god above.** The player is cast as the world's god and Niko as its messiah. In FringeIsland a FIM tends the world by gardening, as one of many in the village; nothing in canon sets the FIM over the world as its god.
 - **A forced sacrifice.** The first ending makes the player give up either the child or the world. FringeIsland's rule is gardening, not guarding: nothing is permanently destroyed, and a story never uses guilt to push the person on. The Solstice chapter, which mends instead of choosing, is the nearer fit.
+- **The world leaks into the everyday device.** Clues appear on the player's own desktop and in their own files. In FringeIsland the signs of the taken never reach a FIM in her own life or her own sleep (row 4.5), nothing invites her to look for signs in her own life (Cornerstone 4), and the Gimbal never speaks or flashes a message of its own (FP-10).
 - **The world is a machine.** Behind everything is a simulation and its absent Author. FringeIsland puts humans first, and its worlds resonate with the person's own Whisp and Mara.
 
-**My suggestion:** Take the relationship and the leak. First, study how the game makes a person care for the one who walks in their place: the walker speaks to them by name, asks what they think, gets tired, and trusts them. FringeIsland needs the same warmth between a FIM and their Whisp, with the difference that the Whisp is the FIM's own self. Second, take the way the world leaks into the device and out of the app's frame: a message found somewhere unexpected on the phone would suit the Gimbal well, if it stays inside what a platform may properly do. Third, prefer the Solstice ending's shape, where what looked hostile is tamed and those lost are restored, over the either-or sacrifice. Take these from the game itself; its debts are to other games' tricks, not their ideas. Caveats: the game is a living commercial work by a small studio, and Niko, the lightbulb sun and the desktop tricks are its signature, so borrow the principles and not the look. Reaching into a person's files without asking would break "private by default" on a real platform; in the game it is a consented trick on one's own computer. The god-and-messiah language may sit badly with religious players. OneShot does not appear in the research reports or the discovery file.
+**My suggestion:** Take the relationship and leave the leak. First, study how the game makes a person care for the one who walks in their place: the walker speaks to them by name, asks what they think, gets tired, and trusts them. FringeIsland needs the same warmth between a FIM and their Whisp, with the difference that the Whisp is the FIM's own self. Second, study how the game makes a person care for a lost stranger who wants to go home; that is the warmth a FIM's help for one of the taken needs (row 2.7), without ever pressing her with guilt. The way the world leaks into the device and out of the app's frame no longer fits: the blueprint keeps every sign inside what a FIM's Whisp meets past the Shimmer and inside the chronicles (row 4.5), and the Gimbal never speaks (FP-10). Third, prefer the Solstice ending's shape, where what looked hostile is tamed and those lost are restored, over the either-or sacrifice. Take these from the game itself; its debts are to other games' tricks, not their ideas. Caveats: the game is a living commercial work by a small studio, and Niko, the lightbulb sun and the desktop tricks are its signature, so borrow the principles and not the look. Reaching into a person's files without asking would break "private by default" on a real platform; in the game it is a consented trick on one's own computer. The god-and-messiah language may sit badly with religious players. OneShot does not appear in the research reports or the discovery file.
 
 ## Experience
 

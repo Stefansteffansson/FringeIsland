@@ -9,14 +9,14 @@ uniqueness: 2
 relevance: 2
 one_liner: "An anthology of short animated films, mostly adapted from science-fiction stories and each made by a different studio, whose machine tales run from robots touring a humanity that ruined itself to an artificial artist whose last work is to become the simple machine he began as."
 tags: [anthology, artificial-intelligence, made-beings, post-apocalypse, future-at-stake, adaptation, cult-following]
-touches: [backdrop, dark-future, rest, stories-seasons-episodes]
+touches: [backdrop, dark-future, rest, stories-seasons-episodes, ways-of-choosing, fixed-points]
 roots: [film--heavy-metal-1981, story--zima-blue-2005]
 related: [tv--black-mirror-2011, tv--the-twilight-zone-1959, tv--westworld-2016, film--2001-a-space-odyssey-1968, film--upgrade-2018, tv--person-of-interest-2011, story--zima-blue-2005, film--heavy-metal-1981, comic--metal-hurlant-1974]
 status: new
 promoted_to: ""
 notes: "Four volumes on Netflix, 15 March 2019 to 15 May 2025, 45 episodes of 6 to 21 minutes. Tim Miller and David Fincher first tried for years to remake the animated film Heavy Metal (1981); the series grew from that, and Rotten Tomatoes' consensus names its influence, so it is given as a root of the format. Sixteen of the eighteen first-volume shorts adapt short stories; the AI episodes named here come from Alastair Reynolds (Zima Blue, 2005; Beyond the Aquila Rift) and John Scalzi (Three Robots, When the Yogurt Took Over, Automated Customer Service). Only Zima Blue is given as a root, since it carries the strand the suggestion keeps. The ratings describe the AI episodes, set against the reception of the series as a whole. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Love,_Death_%26_Robots
   - https://en.wikipedia.org/wiki/List_of_Love,_Death_%26_Robots_episodes
@@ -61,14 +61,14 @@ The format has a named forerunner: the series' creator Tim Miller and its execut
 
 **Where it fits:**
 
-- **Greed as the end of the world.** "Exit Strategies" shows a humanity that had the means to save itself and lost them to greed. That is close to the backdrop's dark future, in which short-term greed lets the race run loose; the episode tells it as satire after the fact, where FringeIsland keeps the dark future a stake, never a whip.
+- **Greed as the end of the world.** "Exit Strategies" shows a humanity that had the means to save itself and lost them to greed. That is close to the backdrop's dark future, in which short-term greed lets the race run loose: choosing only for one's own sake and the race both lead toward Marath (rows 1.2 and 1.6). The episode tells it as satire after the fact, a final ruin, where FringeIsland keeps the dark future a stake, never a whip, and never settled for good (the open rule of FP-1 and FP-2).
 - **Arriving back at the beginning.** Zima strips away everything added to him and returns to the small machine he first was, as his finest work. That echoes the principle from the research that the saga ends in rest and arrival, not triumph, and rest as legitimate.
 - **Short tales, one universe of ideas.** Each episode stands alone and leaves its world unexplained. That loosely echoes stories, seasons and episodes that a backdrop sits behind without ever being told.
 
 **Where it clashes:**
 
-- **The machine that rules for us.** In "When the Yogurt Took Over" a superior intelligence decides better than people and takes power. FringeIsland holds that the saviour is the human, never the machine, and that the human decides.
-- **Machines as menace.** Several AI episodes are about helpers that turn and hunt their owners. FringeIsland treats AI as an extension of human capability, and the human is never the thing at risk.
+- **The machine that rules for us.** In "When the Yogurt Took Over" a superior intelligence decides better than people and takes power. FringeIsland holds that the saviour is the human, never the machine, and that the human decides; AI in a story is never the hero that saves people (FP-12).
+- **Machines as menace.** Several AI episodes are about helpers that turn and hunt their owners. FringeIsland treats AI as a tool whose course depends on people, never evil by nature, taking over only where people hand it their choices (FP-12), and the human is never the thing at risk.
 - **Gore and titillation.** The series is known for graphic violence and sex, which reviewers criticised. FringeIsland is an edutainment universe built on growth, not deficiency, and its stories never aim at the FIM's fear for themselves.
 
 **My suggestion:** Take two small things and leave the series. The first is the image in "Zima Blue" of a being whose last and best act is to put down everything added to him and arrive back at his simple beginning; for that, go to Alastair Reynolds's story of 2005 rather than the episode, and use it as a picture of arrival and rest, not of becoming less. The second is the reminder in "Exit Strategies" that the dark future can be told as greed rather than as a machine uprising, which is how the backdrop already tells it, though the episode's mocking tone is the opposite of a stake that never pushes. Leave the format, the menace and the gore. The episodes adapt living authors' stories, and the characters and designs belong to them and the rights holders.

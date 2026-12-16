@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 3
 one_liner: "One photograph of an empty yellow room and one anonymous paragraph became an endless world behind reality that thousands of strangers keep building, with no owner and no agreed canon."
 tags: [liminal-space, crowd-authorship, hidden-layer, internet-legend, no-canon]
-touches: [authoring, shimmer, fringe, beyond, npcs, cord, older-mythology]
+touches: [authoring, shimmer, fringe, beyond, npcs, cord, older-mythology, second-era, fixed-points]
 roots: []
 related: [game--yume-nikki-2004, tv--severance-2022, tv--the-twilight-zone-1959, idea--rites-of-passage-van-gennep, legend--montauk-project-american]
 status: new
 promoted_to: ""
 notes: "The scout's hook said a photo of an empty office: the photo, traced in 2024, shows the upper floor of a former furniture store in Wisconsin under renovation in 2002. The world began with a second poster's short reply to it, not with the photo alone. Not roots, by the sources: the SCP Foundation (an earlier shared-fiction project whose wiki method the Backrooms wikis copy), Slender Man (an earlier legend grown from single images), the video-game term 'noclip', and the liminal-space aesthetic, which some sources say the Backrooms started rather than drew on."
 analysed: 2026-12-02
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_Backrooms
   - https://abcnews.com/US/backrooms-horror-storytelling-online/story?id=92623707
@@ -61,17 +61,17 @@ Shared online horror was not new: ABC News sets the Backrooms in a genre of coll
 
 - **A layer behind the everyday.** The Backrooms lie just behind ordinary reality and look like somewhere you have almost been. The Fringe lies behind the Shimmer, laid over daily life. The legend shows how strongly people respond to a hidden layer made of familiar things.
 - **A world many hands build.** Thousands of contributors extend it level by level. FringeIsland's worlds are authored too, by its Dreamineers, and whether one author can make a whole coherent world or worlds are made together is open (Open R-09).
-- **What happens with no canon keeper.** With no owner, the community cannot tell a true addition from a joke and has split over it. That is a live case for a question the bible leaves open, who holds the mythology after the founder (Open S-12).
+- **What happens with no canon keeper.** With no owner, the community cannot tell a true addition from a joke and has split over it. That is a live case for what §5.9 now answers in part: canon keepers hold the deep bible, authors receive the story bible and the open fixed points, and every planted hint goes in the breadcrumb register; who holds the mythology after the founder is still open (Open S-12).
 - **Deeper levels, less known.** The levels go on from the familiar to the strange. FringeIsland's worlds have a near side, a far side and a beyond, and Nalome's beyond is kept unmapped on purpose.
 
 **Where it clashes:**
 
-- **You fall in and cannot get out.** Entry is an accident and the visitor is trapped. In FringeIsland entry is chosen, the body stays in the Ordinary World, the Whisp walks on the cord, and the FIM can always reel in.
+- **You fall in and cannot get out.** Entry is an accident and the visitor is trapped. In FringeIsland entry is chosen, the body stays in the Ordinary World, the Whisp walks on the cord, and the FIM can never be trapped, lost or taken (FP-7). Only the second era's travellers, who went out of body with no Whisp, no seed and no cord, could get stuck, and only in Marath (rows 2.1, 2.3).
 - **The person is the prey.** The stories run on a visitor hunted through empty rooms. The human is never the thing at risk, and a story never aims at the FIM's fear for themselves.
 - **Empty on purpose.** The place means nothing and holds nothing to tend. Nalome is warm and flourishing, even Marath is evil at first sight but not at last sight, and the way of working is gardening, not guarding.
 - **No single truth.** The Backrooms have no agreed version. FringeIsland keeps one bible as the single truth about its universe.
 
-**My suggestion:** Take the lesson about authorship and leave the place. The Backrooms are a seven-year experiment in what a shared world does when nobody keeps its canon: it grows fast, it stays alive, and it cannot agree with itself. That is direct evidence for the open questions on shared authoring and on who holds the mythology (Open R-09, Open S-12). A second, smaller thing to take is the appeal of the almost-familiar room, for how the near sides are dressed; how the near side looks in detail is open (Open W-05). The accidental fall with no way back fits only the older mythology, whose travellers had no Whisp and no cord, and should never be a FIM's experience. Do not use the name, the yellow rooms, the levels or the entities: they are known everywhere, and although no one owns the legend, particular wikis, the web series and the film have their own authors and rights. The original thread sits on an anonymous board with much ugly material around it, so cite the journalism and not the board. The building in the photograph is a real shop with real owners, who should be left out.
+**My suggestion:** Take the lesson about authorship and leave the place. The Backrooms are a seven-year experiment in what a shared world does when nobody keeps its canon: it grows fast, it stays alive, and it cannot agree with itself. That is direct evidence for the open questions on shared authoring and on who holds the mythology (Open R-09, Open S-12). A second, smaller thing to take is the appeal of the almost-familiar room, for how the near sides are dressed; how the near side looks in detail is open (Open W-05). The fall with no way back fits only the second era, whose travellers had no Whisp and no cord and got stuck in Marath, though they were pushed, not lost by accident (row 2.1); it should never be a FIM's experience (FP-7). The fixed points and the story bible (§5.9) are the canon's answer to the Backrooms' lack of one truth. Do not use the name, the yellow rooms, the levels or the entities: they are known everywhere, and although no one owns the legend, particular wikis, the web series and the film have their own authors and rights. The original thread sits on an anonymous board with much ugly material around it, so cite the journalism and not the board. The building in the photograph is a real shop with real owners, who should be left out.
 
 ## Experience
 

@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 2
 one_liner: "In Haitian belief the dead person raised by a sorcerer is feared not for what it does but for what it has become: a worker with no will and no memory, who is freed if it tastes salt and remembers who it was."
 tags: [zombies, slavery-and-freedom, memory, obedience, death-and-return, folk-belief, living-tradition, sacred-tradition]
-touches: [mara, transfer]
+touches: [mara, transfer, fixed-points]
 roots: []
 related: [film--night-of-the-living-dead-1968]
 status: new
 promoted_to: ""
 notes: "Haitian Creole: zonbi; French: zombi. Year: the earliest written use of the word found, Le Zombi du Grand Pérou (1697), a French novel set in Guadeloupe that already uses it, dated by the title of Leibacher-Ouvrard's peer-reviewed article on it; no source read says outright that it is the first use. That is the French Caribbean, not yet Saint-Domingue (later Haiti), and the belief itself is oral and older. Moreau de Saint-Méry's account of colonial Saint-Domingue (1790s) was found only in secondary summaries that could not be fetched, so it is not used. Named in film--night-of-the-living-dead-1968 (I0212) as the source of the word only: Romero called his dead ghouls. A living tradition tied to a living religion and to the history of slavery: drawn here from scholarly and encyclopedic summaries, not from the tradition's own practitioners. Two scholarly pages refused the fetch (an NPR feature and a Heidelberg University Press chapter, one by an anti-bot check) and were not worked round; a UCLan PDF came back unreadable and is not used. Not in the research reports or the discovery file."
 analysed: 2026-12-08
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Zombie
   - https://theconversation.com/pride-prejudice-and-the-mutation-of-zombies-from-caribbean-slaves-to-flesh-eaters-54996
@@ -63,8 +63,8 @@ Raised dead and spirits bound to a master are told in many places, and the zombi
 
 **Where it clashes:**
 
-- **Someone else does it to you.** The zombi is made by a sorcerer, an outside agent of harm. In FringeIsland Mara is not a separate being, and nothing outside the person writes their limits in this way.
-- **The human is the thing at risk.** The zombi is a person whose body and will are taken. In FringeIsland the human is never the thing at risk; only the Whisp walks the world and can be hurt.
+- **Someone else does it to you.** The zombi is made by a sorcerer, an outside agent of harm. FP-3 holds that Mara is always the person's own voice, never an outside being that invades a person, and nothing outside the person writes their limits in this way.
+- **The human is the thing at risk.** The zombi is a person whose body and will are taken. In FringeIsland no FIM can be trapped, lost or taken (FP-7); only the Whisp walks the world and can be hurt.
 - **Fear of an enslaved afterlife.** The belief draws its force from the memory of slavery, a real and vast harm. Growth, not deficiency, rules out motivating anyone by threat, and FringeIsland tells harm in story terms only, without pointing at real history.
 
 **My suggestion:** Do not take the frame, and do not take the figure: the zombi belongs to a living tradition held by Haitians, alongside a living religion, and it carries the memory of slavery, so it is not raw material for FringeIsland's fiction. What may be learned from it, at the level of a principle rather than a borrowing, is the shape of the salt: obedience that lasts only while something is not remembered, and ends when it is seen. That shape is already in the canon as the transfer, so the zombi adds understanding, not a new element. Nothing here should become a backdrop truth; every strand belongs to the tradition. Caveats: this account rests on outside scholarship and encyclopedias; no Haitian scholar or practitioner was read directly, so it should be checked against Haitian voices before any use. This is a living and sacred context, and the zombi first reached outsiders through occupation-era books and films made by foreigners; the bokor is not the religion, and the religion should never be cast as the villain. Draw only from scholarship, never use the names (zombi, bokor, salt as a cure), and never set anything in Haiti or name any real country, agency or war. The modern undead of `film--night-of-the-living-dead-1968` took only the word.

@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "Japanese: 蟲師. A loyal adaptation of Yuki Urushibara's manga (1999-2008), given here as the root, `comic--mushishi-1999`. Uniqueness re-rated on 2026-12-03 from 2 to 4, under the rule that an adaptation is rated as a work in its own right. The scout's hook said the healer never fights the creatures: he does drive them off or remove them when he must, but he does not treat them as enemies. A second series followed in 2014."
 analysed: 2026-12-02
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Mushishi
   - https://www.animenewsnetwork.com/review/mushishi/dvd-1

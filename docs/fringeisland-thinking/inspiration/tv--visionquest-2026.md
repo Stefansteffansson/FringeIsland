@@ -9,14 +9,14 @@ uniqueness: 2
 relevance: 2
 one_liner: "A rebuilt machine hero shares the inside of his own mind with the older AIs he was made from, his villainous creator among them, and must accept memories that feel like someone else's before he can call them, and his son, his own."
 tags: [artificial-intelligence, made-beings, identity, memory, many-voices, inner-voice, adaptation]
-touches: [whisp, mara, shadow, transfer, backdrop]
+touches: [whisp, mara, shadow, transfer, backdrop, fixed-points]
 roots: [tv--wandavision-2021, comic--vision-2015, idea--ship-of-theseus]
 related: [tv--westworld-2016, film--upgrade-2018, film--a-i-artificial-intelligence-2001, novel--the-adventures-of-pinocchio-1883, tv--black-mirror-2011, tv--person-of-interest-2011, tv--wandavision-2021, idea--ship-of-theseus, comic--vision-2015]
 status: new
 promoted_to: ""
 notes: "Eight episodes on Disney+, 13 October to 10 November 2026; part of the Marvel Cinematic Universe and a sequel to WandaVision (2021). Very recent: the reception is still forming, and the ratings rest on the first weeks of reviews. Matalas names two scenes as the start, Vision's last talk with Ultron in Avengers: Age of Ultron (2015) and the Ship of Theseus talk in WandaVision; Tom King's Vision comic (2015-2016) is named among the inspirations. The title reuses a West Coast Avengers comic storyline of 1988-1989, but Wikipedia does not say the series adapts it, so it is not given as a root. Paul Bettany calls the series a mash-up of Pinocchio and Frankenstein; that is a description, not a stated source. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/VisionQuest
   - https://thestreamable.com/review-roundup-visionquest-disney-plus
@@ -63,8 +63,8 @@ The central question is very old: a made being who wants to know whether he is a
 
 **Where it clashes:**
 
-- **The voices are other beings.** Every voice in the Mindspace is a separate AI, with its own maker and history. In FringeIsland the Whisp is the human, not a companion, and Mara is not a separate being.
-- **The machine is the hero.** The series asks the viewer to love a machine as a person and follows its rescue of a child. In FringeIsland the saviour is the human's own future self, never the machine, and the AI that runs the Whisp is only the medium.
+- **The voices are other beings.** Every voice in the Mindspace is a separate AI, with its own maker and history. In FringeIsland the Whisp is the human, not a companion, and Mara is not a separate being (FP-3).
+- **The machine is the hero.** The series asks the viewer to love a machine as a person and follows its rescue of a child. In FringeIsland the saviour is the human's own future self, never the machine, and the AI that runs the Whisp is only the medium (FP-9); AI in a story is never the hero that saves people (FP-12).
 - **Franchise and violence.** The story runs on a superhero franchise's bounties, killers and fights. In FringeIsland the human is never the thing at risk, and the way of working is gardening, not guarding.
 
 **My suggestion:** Take one picture and leave the rest. The picture is the Mindspace as an inner house where a person's voices have faces and can be met, one of them a voice that waits for the moment it is handed the wheel; that could inform how a story shows the Whisp meeting the Shadow, as long as every voice stays the FIM's own and never a separate being. The other strand, knowledge that becomes one's own only once it is accepted, is a story beat that fits the transfer loosely; the series did not invent it, and FringeIsland already has its own substrate for it. Leave the frame of a machine hero and his AI makers, which pulls straight against the rule that the saviour is the human. The reception is still forming, and the characters, the look and the Mindspace as Marvel draws it belong to the rights holders.

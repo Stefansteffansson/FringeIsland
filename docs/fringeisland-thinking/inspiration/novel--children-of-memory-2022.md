@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "Explorers who visit a failing human colony find a girl who remembers the colony's past as if she had lived it more than once, while two talking crows, each holding half of one mind, insist that neither they nor the humans are really self-aware."
 tags: [made-beings, layered-reality, loops, memory, fear-of-outsiders, consciousness]
-touches: [whisp, mara, shadow, community, nalome, marath]
+touches: [whisp, mara, shadow, community, nalome, marath, fixed-points]
 roots: [novel--children-of-time-2015, novel--children-of-ruin-2019]
 related: [idea--bicameral-mind, idea--turing-test, novel--eversion-2022, novel--children-of-time-2015, novel--children-of-ruin-2019]
 status: new
 promoted_to: ""
 notes: "Third novel of the Children of Time series, after Children of Time (2015, Arthur C. Clarke Award) and Children of Ruin (2019, BSFA Award); Children of Strife followed in 2026. This entry rates the third novel on its own reviews, as the prompt asks for a sequel; the series won the 2023 Hugo Award for Best Series. Kara.Reviews links the crows' split mind to the bicameral mind, which the library holds. Not in the research reports or the discovery file."
 analysed: 2026-12-12
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Children_of_Memory_(novel)
   - https://en.wikipedia.org/wiki/Children_of_Time_(novel)
@@ -61,12 +61,12 @@ The book builds on its own series: Children of Time (2015) won the Arthur C. Cla
 **Where it fits:**
 
 - **A mind made of two voices.** Gothi and Gethli think only by talking to each other, one holding what is known and the other making something new of it. In FringeIsland the Whisp and Mara are the person's own two inner voices, and in the end both are internalised and the FIM is whole; the crows are separate beings, not one person's voices, but they are a lively picture of thinking as a dialogue inside one mind, and the library's entry on the bicameral mind is the older source for that line.
-- **A community turned against outsiders.** As Imir's harvests fail, the colonists grow fearful and xenophobic, and the visitors are killed for not belonging. Canon allows a shared Shadow of a pair or a community; the colony is a vivid story image of how a shared fear can take a whole place, though who may face a shared Shadow and what its members see of it is still open (Open B-15).
+- **A community turned against outsiders.** As Imir's harvests fail, the colonists grow fearful and xenophobic, and the visitors are killed for not belonging. Canon allows a shared Shadow of a pair or a community, and the blueprint gives Mara a group's size ("That's not how we do things here", row 1.3); the colony is a vivid story image of how a shared fear can take a whole place, though who may face a shared Shadow and what its members see of it is still open (Open B-15).
 
 **Where it clashes:**
 
-- **A world that is only a copy.** The colony turns out to be an engine's replay of something that never quite happened. Nalome and Marath are real worlds laid over daily life, not simulations, so the novel's central reveal pulls against the canon's worlds.
-- **Made minds as the rescuers.** The crew who solve Imir's mystery are uplifted animals, a machine copy of a long-dead scientist and an alien being wearing human memories. FringeIsland puts humans first, with AI as an extension of human capability, and in the backdrop the saviour is the human, never the machine.
+- **A world that is only a copy.** The colony turns out to be an engine's replay of something that never quite happened. Nalome and Marath are real worlds laid over daily life, not simulations, so the novel's central reveal pulls against the canon's worlds. A past replayed and lived more than once also runs against FP-14: what has happened stays happened.
+- **Made minds as the rescuers.** The crew who solve Imir's mystery are uplifted animals, a machine copy of a long-dead scientist and an alien being wearing human memories. FringeIsland puts humans first, with AI as an extension of human capability, and in the backdrop the saviour is the human, never the machine (FP-12: AI is never the hero that saves people).
 
 **My suggestion:** Leave the frame: a far-future crew of made minds visiting a simulated colony pulls against real worlds and a human saviour. Two strands are worth keeping, both for storytelling and neither as a backdrop truth. The first is the image of a mind that works only as a conversation between two parts, which writers giving voice to a FIM's inner dialogue might study for rhythm, taking the idea from the bicameral-mind entry rather than from the crows. The second is a community whose shared fear of outsiders grows as its harvests fail, a usable picture for a shared Shadow, with Open B-15 left open. Take both from Tchaikovsky's novel, and the series background from Children of Time. Caveats: the colony's lynchings should not be lifted as they are, and the novel is recent and part of a popular series, so its characters and world should not be borrowed recognisably.
 

@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "Spellings and terms differ by region (atiq, ateq; atitsiak for 'namesake' in Labrador). A living Inuit tradition that colonial administration damaged; see the caveat. No year can be sourced: no source dates the first written record of the name-soul, and any such record would be by outsiders, not the age of the tradition (2026-12-08)."
 analysed: 2026-12-02
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://www.cbc.ca/1.5748892
   - https://www.cbc.ca/1.5747040
@@ -72,7 +72,7 @@ Naming a child after a dead relative is a common custom, and the closest neighbo
 
 **Where it clashes:**
 
-- **The self arrives from someone else.** The child's character and standing come with the name. In FringeIsland the Whisp is the human, it starts empty of content, and "Who am I?" is the person's own question to answer.
+- **The self arrives from someone else.** The child's character and standing come with the name. In FringeIsland the Whisp starts empty of the FIM and comes to know her through questions, the orb's signature says whose it is and never what kind of person (FP-11), and "Who am I?" is the person's own question to answer.
 - **Living up to a name.** A speaker quoted by CBC says a person can feel they are not living up to their name. Nothing in FringeIsland runs on "you are not good enough", and its principle is "Growth, not deficiency".
 - **Souls and return.** The idea rests on beliefs about death and the return of the dead. The canon background says nothing of an afterlife, and FringeIsland is never a therapy service, though the tradition's use in grief is real.
 - **A people's own inheritance.** This is a living practice that belongs to Inuit. It is not story material in the way an old book is.

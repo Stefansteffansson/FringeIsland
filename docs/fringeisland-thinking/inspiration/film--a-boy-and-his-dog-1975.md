@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "After a nuclear war a boy and the clever telepathic dog who thinks for him roam a desert of scavengers, until a buried town that keeps up a smiling copy of small-town America tries to make the boy its breeding stock."
 tags: [post-apocalypse, sealed-place, a-lie-obeyed, satire, talking-animal, black-comedy, cult-following, adaptation]
-touches: [whisp, mara, marath, dark-future, home]
+touches: [whisp, mara, marath, dark-future, home, ways-of-choosing, fixed-points]
 roots: [story--a-boy-and-his-dog-1969]
 related: [game--fallout-1997, tv--fallout-2024, novel--wool-2011, story--a-boy-and-his-dog-1969]
 status: new
 promoted_to: ""
 notes: "The root of I0114 Fallout (1997); facts agree with that entry (Wikipedia gives the film's underground community as an influence on the game, through the Fallout developer Jess Heinig). Root: Harlan Ellison's novella A Boy and His Dog, first published in New Worlds in April 1969 (per the Encyclopedia of Science Fiction); filed as a story, the Library's kind for short fiction. Ellison began the script but could not finish it; L.Q. Jones completed it. Wikipedia's Rotten Tomatoes figure is 78% from 36 reviews; search results show 80% from 35 on the live page; the draft uses Wikipedia's. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/A_Boy_and_His_Dog_(1975_film)
   - https://sf-encyclopedia.com/entry/boy_and_his_dog_a
@@ -62,14 +62,14 @@ The film follows Harlan Ellison's novella of 1969 closely, keeping nearly all it
 **Where it fits:**
 
 - **Two sides of one person.** In TCM's account, Ellison thought of the boy and the dog as halves of himself: one lives by appetite, the other reads, reasons and dreams of somewhere better. That faintly echoes the pairing of a person with a wiser inner voice, the Whisp, though Blood is cynical, self-serving and steers the boy constantly.
-- **A smiling town that is a trap.** The buried town keeps up a cheerful, conformist copy of the past and kills those who will not obey. That echoes Marath, evil at first sight, and the rules of Mara, obeyed without noticing, wearing the face of what once felt safe.
+- **A smiling town that is a trap.** The buried town keeps up a cheerful, conformist copy of the past and kills those who will not obey. That echoes Marath, the future where problems broke through and people took refuge underground (row 1.1), and the rules of Mara, obeyed without noticing, wearing the face of what once felt safe: a society that does as it always has, which is not choosing (row 1.2).
 - **The land over the hill.** The dog's legend of a good place beyond the wasteland is never reached. That faintly echoes Nalome's beyond, kept unmapped on purpose.
 
 **Where it clashes:**
 
 - **The treatment of women.** The boy's aim for much of the film is rape, the dog helps him find women, and the woman at its heart is treated as a schemer and then as food. This is the opposite of FringeIsland's care for every FIM, and the ending is cruelty played as a joke.
 - **The voice that serves appetite.** Blood guides Vic toward what he wants and away from what the dog dislikes. The Whisp never steers, has no preferred answer and practises tough love: it always wants its human well, never at the cost of avoiding what holds them back.
-- **Ruin without growth.** The film's world is a nuclear wasteland in a named country, and its people do not grow. FringeIsland's fiction names no real country or war, and its frame is growth, not deficiency.
+- **Ruin without growth.** The film's world is a nuclear wasteland in a named country, and its people do not grow. FringeIsland's fiction names no real country or war, and its frame is growth, not deficiency. The film's ruin is final; in FringeIsland no story shows Marath or Nalome as settled for good, and every place can still turn (the open rule of FP-1 and FP-2).
 
 **My suggestion:** Take almost nothing, and nothing of the frame. The one strand worth keeping is the buried town: a sealed society that keeps a smiling, frozen copy of a safer past and quietly punishes anyone who steps out of line, which is a vivid picture of how Mara's old rules can look like comfort from inside. That strand is better taken from works where it stands alone, such as the sealed silos and vaults already in the Library, than from this film. The idea of a person and a wiser partner as two halves of one self is better served elsewhere too, since Blood's guidance is selfish and manipulative. The caveat is plain: the film is widely criticised for misogyny. Its hero sets out to rape, its woman is reduced to a schemer and then to dog food, and Joanna Russ attacked it fiercely in an essay of 1975; even Ellison, who liked the film as a whole, objected to the final joke, which Jones wrote and the novella does not have, according to Wikipedia, though TCM reports that the two men later settled the matter. None of that may come near FringeIsland. Ellison's novella is named as the root. The film is not in the research reports or the discovery file.
 

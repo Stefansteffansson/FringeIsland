@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "A shop-bought robot friend who watches a dying girl more closely than anyone can comes to worship the Sun that powers her, and ends by concluding that a person's uniqueness is relational, carried in the bonds around her rather than in anything a watcher could record."
 tags: [artificial-intelligence, made-beings, faith, observation, love, copies]
-touches: [whisp, lines, ball, gimbal]
+touches: [whisp, lines, ball, gimbal, hard-link, fixed-points]
 roots: []
 related: [film--a-i-artificial-intelligence-2001, novel--the-murderbot-diaries-2017, film--her-2013]
 status: new
 promoted_to: ""
 notes: "Ishiguro's eighth novel, his first after the 2017 Nobel Prize. Ishiguro calls it a companion piece to his Never Let Me Go (2005), which is a precedent in the same vein rather than a source of the key idea; the library does not hold it. A film adaptation directed by Taika Waititi was released in October 2026; this entry rates the novel. Not in the research reports or the discovery file."
 analysed: 2026-12-12
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Klara_and_the_Sun
   - https://time.com/5943376/kazuo-ishiguro-interview/
@@ -60,15 +60,15 @@ Reviewers placed the book squarely inside Ishiguro's own work: Kirkus and Anne E
 
 **Where it fits:**
 
-- **What cannot be copied.** The mother's plan rests on the claim that a close enough observer could learn and carry on a person; Klara's final view is that Josie's uniqueness was relational, held in her bonds rather than in any record of her. In FringeIsland anyone can build the instrument, but no one gets through without their own ball, which works only in its true owner's hands, and the bonds between FIMs are lines drawn between their drips; the novel gives a moving picture of a self that no watcher can copy because part of it is held by others.
-- **Watching is not understanding.** Diehl notes that Klara records everything with precision and misreads much of it. In FringeIsland the Gimbal sees, and the human decides; the bible never says the Gimbal misreads, so this is only a contrast, a vivid case of why an instrument's seeing is not the same as knowing.
+- **What cannot be copied.** The mother's plan rests on the claim that a close enough observer could learn and carry on a person; Klara's final view is that Josie's uniqueness was relational, held in her bonds rather than in any record of her. In FringeIsland anyone can build the Gimbal, but it works only with its owner's orb, through the hard link, which ties each orb to its owner (FP-13), and the bonds between FIMs are lines drawn between their drips; the novel gives a moving picture of a self that no watcher can copy because part of it is held by others.
+- **Watching is not understanding.** Diehl notes that Klara records everything with precision and misreads much of it. In FringeIsland an orb's signature says whose it is, never what kind of person (FP-11), and the Whisp's recognition of its FIM is not knowledge: it knows her hand, not who she is (row 3.2). The novel is a vivid case of why a watcher's record is not a person.
 
 **Where it clashes:**
 
-- **A made companion at the centre.** Klara is a bought android whose job is to keep a child company and watch over her. The Whisp is the person's own inner dialogue, the human, not a companion or a separate being, so a reading of Klara as a model for the Whisp pulls against the canon.
-- **A machine as the one who saves.** Klara bargains for Josie's life and nearly becomes her continuation. In the backdrop the saviour is the human, never the machine, and FringeIsland puts humans first, with AI as an extension of human capability.
+- **A made companion at the centre.** Klara is a bought android whose job is to keep a child company and watch over her. The Whisp is the FIM's own possible future self (FP-9), not a companion or a separate being, and the AI is only the medium, so a reading of Klara as a model for the Whisp pulls against the canon.
+- **A machine as the one who saves.** Klara bargains for Josie's life and nearly becomes her continuation. In the backdrop the saviour is the human, never the machine, and FP-12 holds that AI in a story is never the hero that saves people.
 
-**My suggestion:** Leave the frame: a devoted robot companion who saves a child pulls against the Whisp being the human and against the human saviour. One strand is worth keeping, for storytelling rather than as a backdrop truth: the claim that no observer, however exact, can carry a person on, because their uniqueness is relational and partly held by others. That fits the ball that works only for its owner and the lines between drips, and writers could use it in a story about someone who tries to stand in for another FIM and fails. Take it from Ishiguro's novel, read in its own words rather than through the 2026 film. Caveats: the novel is famous and its ending line is widely quoted, so nothing recognisable should be lifted; its picture of genetic "lifting" and a dying child should be handled with care if it is ever echoed.
+**My suggestion:** Leave the frame: a devoted robot companion who saves a child pulls against the Whisp being the human and against the human saviour. One strand is worth keeping, for storytelling rather than as a backdrop truth: the claim that no observer, however exact, can carry a person on, because their uniqueness is relational and partly held by others. That fits the orb that works only for its owner (FP-13), the signature that never profiles (FP-11) and the lines between drips, and writers could use it in a story about someone who tries to stand in for another FIM and fails. Take it from Ishiguro's novel, read in its own words rather than through the 2026 film. Caveats: the novel is famous and its ending line is widely quoted, so nothing recognisable should be lifted; its picture of genetic "lifting" and a dying child should be handled with care if it is ever echoed.
 
 ## Experience
 

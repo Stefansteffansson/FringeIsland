@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "Premiered at the Sitges Film Festival on 6 October 2009; released in Canada on 4 June 2010 and in France on 30 June 2010. Rated on its own reviews. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Splice_(film)
   - https://www.inverse.com/entertainment/splice-15-year-anniversary

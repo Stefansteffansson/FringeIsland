@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "The invaders have already won and they are kind: nearly all of humanity is one contented mind that waits on the few people left outside it, and the heroine fights to give the world its unhappiness back."
 tags: [hive-mind, happiness, consent, loneliness, grief, first-contact, choice]
-touches: [nalome, whisp, becoming-a-fim, community, lines, privacy, dark-future]
+touches: [nalome, whisp, becoming-a-fim, community, lines, privacy, dark-future, ways-of-choosing]
 roots: [film--invasion-of-the-body-snatchers-1956]
 related: [tv--serial-experiments-lain-1998, film--upstream-color-2013, film--invasion-of-the-body-snatchers-1956, game--fallout-1997, film--invasion-of-the-body-snatchers-1978, novel--the-body-snatchers-1955, film--colony-2026, novel--a-desolation-called-peace-2021, novel--children-of-ruin-2019]
 status: new
 promoted_to: ""
 notes: "One season so far (nine episodes, from 7 November 2025); Apple gave it a two-season order. Root: Gilligan names the 1956 film Invasion of the Body Snatchers as his model for the assimilated humans, together with The Twilight Zone (Q092 in this batch), which gives tone more than premise. The 1956 film was adapted from Jack Finney's novel The Body Snatchers (serialised in Collier's in 1954, in book form 1955), which is the film's own root (it would be novel--the-body-snatchers-1955) and is recorded here only; the film stays the root of this entry because it is the model Gilligan names. Critics read the series as an allegory of AI; Gilligan says the story was conceived more than eight years before and was not written about AI."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Pluribus_(TV_series)
   - https://www.gamesradar.com/entertainment/sci-fi-shows/pluribus-season-1-review/
@@ -59,7 +59,7 @@ The premise is old: Gilligan took the assimilated humans from Invasion of the Bo
 
 **Where it fits:**
 
-- **Warmth that steers is not care.** The Others are endlessly kind and have one fixed answer for everybody. That is a sharp picture of what the Whisp must never be: it never steers, it has no preferred answer, and the choice stays with the human.
+- **Warmth that steers is not care.** The Others are endlessly kind and have one fixed answer for everybody. That is a sharp picture of what the Whisp must never be: it never steers, it has no preferred answer, and the choice stays with the human (the open rule of FP-9). It is also row 3.4's warning: what chooses for people "for their own good" leads toward Marath, and a world where no one chooses any more is row 1.2's first way, not choosing, made total.
 - **Happiness is not the goal.** Carol defends her right to stay unhappy and herself. Canon says Nalome is not a comfort zone, that growth is often a delight and sometimes hurts, and, from the research, that wanting is an engine, not a disease. A world with nothing left to want is the thing the series fears.
 - **Consent as the whole question.** One of the immune joins by her own choice; Carol is to be joined without it. Canon makes becoming a FIM the consent, and holds that voluntariness sets the ceiling.
 

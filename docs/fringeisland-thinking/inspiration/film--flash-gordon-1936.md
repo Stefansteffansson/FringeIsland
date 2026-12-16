@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 2
 one_liner: "Space adventure moves from the comic page to the screen as a weekly chapter play: an athletic Earthman lands on a wandering planet ruled by a tyrant emperor and turns the peoples he oppresses, one by one, from enemies into allies, ending each chapter on a cliffhanger."
 tags: [space-opera, serial, cliffhanger, empire, tyranny, alliance, world-approaching, adaptation, pulp]
-touches: [marath, dark-future, stories-seasons-episodes, community, shadow, ordinary-world]
+touches: [marath, dark-future, stories-seasons-episodes, community, shadow, ordinary-world, ways-of-choosing, counterforce, fixed-points]
 roots: [comic--flash-gordon-1934]
 related: [tv--star-trek-1966, comic--flash-gordon-1934]
 status: new
 promoted_to: ""
 notes: "Three Universal serials starring Buster Crabbe: Flash Gordon (1936, 13 chapters), Flash Gordon's Trip to Mars (1938, 15 chapters) and Flash Gordon Conquers the Universe (1940, 12 chapters); the entry centres on the 1936 serial, the first and best regarded. All three were later cut into features and retitled for television (Rocket Ship, Space Soldiers and others). Adapted from Alex Raymond's comic strip (1934), named in roots; the strip's own opening was adapted from Philip Wylie's novel When Worlds Collide (1933). Named as a source of Star Wars (1977): Lucas could not get the Flash Gordon film rights, and Wikipedia calls that film's rebels against an empire, wipes and crawl ostensibly derived from Flash Gordon. No mention in the research reports or the discovery file."
 analysed: 2026-12-08
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Flash_Gordon_(serial)
   - https://en.wikipedia.org/wiki/Flash_Gordon
@@ -62,17 +62,17 @@ The story is borrowed and the borrowing is known: Alex Raymond drew the comic st
 
 **Where it fits:**
 
-- **Enemies at first sight, allies at last.** Thun, Vultan and even Aura begin as Flash's enemies and end on his side once a shared tyrant is seen. That gives a small picture of a world evil at first sight but not at last sight, the way canon describes Marath, though in the serial the turning happens to Ming's subjects, never to Ming.
-- **Peoples joined against one hold.** Each kingdom of Mongo is kept apart by fear of Ming, and their freedom comes when they act together. That suits a community that acts as one more than a single hero.
+- **Enemies at first sight, allies at last.** Thun, Vultan and even Aura begin as Flash's enemies and end on his side once a shared tyrant is seen. That gives a small picture of a dark world in which every place can still turn (the open rule of FP-1 and FP-2), though in the serial the turning happens to Ming's subjects, never to Ming.
+- **Peoples joined against one hold.** Each kingdom of Mongo is kept apart by fear of Ming, and their freedom comes when they act together. That suits a community that acts as one more than a single hero, and row 1.5's point that the few can steer only because the many let them.
 
 **Where it clashes:**
 
 - **Doom and the hook.** The plot runs on the Earth's coming destruction, and each chapter ends on a cliffhanger made to bring the audience back next week. In FringeIsland the dark future is a stake, never a whip; the universe is built to graduate, not to retain, and a story never uses fear to push the FIM on (§5.3). The episode structure could serve stories, seasons and episodes, but not the hook's purpose.
 - **The body goes.** Flash and his friends fly to Mongo in a rocket and face death in person. In FringeIsland a FIM's body always stays in the Ordinary World and only the Whisp crosses, on the cord.
-- **A villain with no other side.** Ming is wicked from first to last and simply vanishes; nothing in him can be seen, held and tested. Marath is Mara made into a place, and Mara is the person's own voice, not a tyrant to be beaten.
+- **A villain with no other side.** Ming is wicked from first to last and simply vanishes; nothing in him can be seen, held and tested. Mara is the person's own voice, not a tyrant to be beaten (FP-3), and no story labels a character as simply evil (FP-5). What in Marath works against a better world is never named, shown whole or explained outside a mythology arc (the open rule of FP-8), and a dark emperor steering a world toward ours would show it whole.
 - **The caricature.** The serial presents Ming as an anti-Asian racial caricature, and nothing borrowed from it may carry that. Wikipedia's account notes that a later comic made him less of an Asian stereotype.
 
-**My suggestion:** Leave the frame (the rocket, the emperor, the arena, the doomed Earth); it belongs to the serials and to pulp of its time. Two strands might be weighed for the backdrop, both as proposals since canon doesn't state them. One is the image of a dark world drawing closer to ours while someone is steering it: as a picture of the dark future it would have to stay a stake that can be turned, never a countdown, and canon doesn't say whether Marath moves at all. The other is the alliance of peoples who were kept apart. A shared Shadow is a community's own shared Mara made visible and met through the Whisp, never an outside tyrant. So the alliance can only picture people facing together something that is theirs together, and who may face a shared Shadow is still open (Open B-15). The chapter form is at most a craft note for authoring, without the cliffhanger's pull to come back, and it is not a backdrop truth. Take the world-approaching image from its documented source, *When Worlds Collide*, if it is wanted at all. The serial presents Ming as an anti-Asian racial caricature, and nothing borrowed from it may carry that caricature in look, name or manner; the first serial is still under copyright, though the third is in the public domain.
+**My suggestion:** Leave the frame (the rocket, the emperor, the arena, the doomed Earth); it belongs to the serials and to pulp of its time. Two strands might be weighed for the backdrop, both as proposals since canon doesn't state them. One is the image of a dark world drawing closer to ours while someone is steering it: as a picture of the dark future it would have to stay a stake that can be turned, never a countdown. Marath is a possible future, not a planet that moves, and the something in Marath that wants out into our time is secret and never shown whole (FP-8), so the steering hand could only ever be hinted. The other is the alliance of peoples who were kept apart. A shared Shadow is a community's own shared Mara made visible and met through the Whisp, never an outside tyrant. So the alliance can only picture people facing together something that is theirs together, and who may face a shared Shadow is still open (Open B-15). The chapter form is at most a craft note for authoring, without the cliffhanger's pull to come back, and it is not a backdrop truth. Take the world-approaching image from its documented source, *When Worlds Collide*, if it is wanted at all. The serial presents Ming as an anti-Asian racial caricature, and nothing borrowed from it may carry that caricature in look, name or manner; the first serial is still under copyright, though the third is in the public domain.
 
 ## Experience
 

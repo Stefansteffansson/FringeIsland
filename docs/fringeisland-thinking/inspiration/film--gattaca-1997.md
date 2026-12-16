@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "A caste system built not on what people do but on what their genes forecast at birth, beaten by a man who lives inside another man's identity and scrubs away his own body every morning so the forecast cannot find him."
 tags: [genetic-caste, prediction, borrowed-identity, discrimination, surveillance, limits]
-touches: [mara, whisp, transfer, privacy, gimbal]
+touches: [mara, whisp, transfer, privacy, gimbal, fixed-points]
 roots: [novel--brave-new-world-1932]
 related: [novel--brave-new-world-1932, tv--3-percent-2016]
 status: new
 promoted_to: ""
 notes: "Released in the United States on 24 October 1997; Stefan's list gave 1998, the year of a later local release. Rated on its own reviews. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Gattaca
   - https://www.thecrimson.com/article/1997/10/24/gattaca-paints-sobering-visually-stylish-picture/
@@ -60,12 +60,12 @@ The society of made classes is older than the film: Aldous Huxley's novel Brave 
 **Where it fits:**
 
 - **A forecast written in as a limit.** Vincent is told what he cannot be before he has tried anything, and the label rules his life until he defies it. That is close to Mara as the bible draws it: the person's own negative voice, full of what experience wrote in as limits, and the transfer is the moment such a rule becomes something a person can see and test.
-- **The test that categorises.** The film's whole machinery is an instrument that says who a person is. The bible rules the opposite for FringeIsland: "Who am I?" is answered with tools that illuminate, never tests that categorise (§4.2), and an instrument never says who a person alone is (§4.4). Gattaca is a clear picture of what the Gimbal and the Whisp must never become, and it bears on Open B-20, where naming ends and labelling begins.
+- **The test that categorises.** The film's whole machinery is an instrument that says who a person is. The bible rules the opposite for FringeIsland: "Who am I?" is answered with tools that illuminate, never tests that categorise (§4.2), and an instrument never says who a person alone is (§4.4). The blueprint makes it a fixed point: an orb's signature says whose orb it is, never what kind of person she is, and no story uses it to rank, judge, sort or profile a FIM (FP-11). Gattaca is a clear picture of what the Gimbal and the Whisp must never become, and it bears on Open B-20, where naming ends and labelling begins.
 - **The body as a leak.** Every hair and flake of skin betrays Vincent to a society that reads them. It is a vivid foil for FringeIsland's privacy rule: what is intimate is private by default and seen only along the bond that can help it.
 
 **Where it clashes:**
 
-- **A world that ranks people.** The frame is a society sorting people against each other by predicted worth. FringeIsland never ranks or counts FIMs against each other, and every ball glows equal.
+- **A world that ranks people.** The frame is a society sorting people against each other by predicted worth. FringeIsland never ranks or counts FIMs against each other, every ball glows equal, and every person has a drip in the Tree, so a drip ranks no one (row 2.8). Reading a signature for worth breaks FP-11, and sorting people by kind breaks FP-5.
 - **Winning by deception and will.** Vincent succeeds by fraud and sheer effort, and the film's victory is a triumph over the system. In FringeIsland the Whisp tells the truth, and the research's design principles prefer rest and arrival to triumph.
 - **Despair as the gifted man's end.** Jerome, built to be the best, is crushed by falling short, and the film ends with his death by his own hand. FringeIsland runs on growth, not deficiency, and never on "you are not good enough"; a fall short there is only "not yet grown".
 

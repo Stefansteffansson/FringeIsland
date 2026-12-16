@@ -6,17 +6,17 @@ year: 2011
 creator: "Charlie Brooker (Channel 4, 2011-2014; Netflix from 2016)"
 origin: "United Kingdom"
 uniqueness: 3
-relevance: 2
+relevance: 3
 one_liner: "Each stand-alone story takes the present day, adds one invented device that pushes a habit we already have a little further, and follows the people it traps."
 tags: [anthology, cautionary-tale, near-future, screens, satire, ranking]
-touches: [gimbal, ordinary-world, near-side, far-side, stories-seasons-episodes, privacy, dark-future]
+touches: [gimbal, ordinary-world, near-side, far-side, stories-seasons-episodes, privacy, dark-future, chronicles, ways-of-choosing]
 roots: [tv--the-twilight-zone-1959]
 related: [tv--mushishi-2005, tv--denno-coil-2007, tv--serial-experiments-lain-1998, tv--person-of-interest-2011, film--ex-machina-2014, film--her-2013, tv--murderbot-2025, tv--visionquest-2026, tv--humans-2015, tv--love-death-and-robots-2019, tv--dead-set-2008, tv--years-and-years-2019]
 status: new
 promoted_to: ""
 notes: "Seven series, 33 episodes and one interactive film (Bandersnatch) on the day of writing; renewed for an eighth series in January 2026. An anthology, so the entry rates the series' shared idea, not single episodes; two episodes (Nosedive and San Junipero, both 2016) are used as examples. The Twilight Zone (1959-1964) is given as the root because Wikipedia ranks it first among the series' models."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Black_Mirror
   - https://en.wikipedia.org/wiki/Nosedive_(Black_Mirror)
@@ -56,22 +56,22 @@ Black Mirror is an anthology: no story or character carries over from one episod
 
 The form is borrowed, and the series says so: Wikipedia reports that Brooker modelled it on The Twilight Zone (1959-1964) and Tales of the Unexpected, and ranks the first of these above its other models. What is credited as its own is the narrow focus, a run of near-future tales that each turn on one technology; Wikipedia quotes the critic Adrian Martin's summary that ordinary feelings and wants meet "a technological system that invariably spins out of control and into catastrophe", and Drew Grant of InsideHook argues that the likeness to the older show is only skin-deep, because Serling's tales taught right from wrong while Brooker's draw no such line and lay the blame on people, not machines. Its influence is real: Wikipedia says the series is credited, with American Horror Story (2011), with bringing the anthology form back into use, and that commentators often call Brooker prescient. The freshness did not hold evenly: Wikipedia gives Rotten Tomatoes ratings of 98%, 87%, 86% and 85% for the first four series, 66% for the fifth and 78% and 89% for the sixth and seventh. Devindra Hardawar of Engadget headed his review of the fifth series with the words "nothing left to say" and argued that its early accuracy had undone it: the world had caught up with its warnings, so they now read as plain fact. The episode critics rated highest, San Junipero, was praised for the very thing the series seldom does, an uplifting tone. In short, an old form given a sharp new subject, widely copied, whose method became a formula.
 
-## Relevance to FringeIsland: 2/5
+## Relevance to FringeIsland: 3/5
 
 **Where it fits:**
 
 - **The instrument is the phone.** The black mirror is the screen in every hand, and on the platform the Gimbal is the FIM's phone. The series is the fullest list there is of what such an instrument must never become.
-- **One change laid over daily life.** Each story keeps the ordinary world and adds a single new thing. That is the scale of the near side, laid over the Ordinary World's coordinates, and the stand-alone episode is a usable model for stories told in seasons and episodes.
-- **A town with no place on the map.** San Junipero is a town people visit in a chosen form while the body stays elsewhere. That is near to Nalome's far side, which has no earthly coordinates and is reached by the Whisp while the body stays; critics liked this warm episode best.
-- **A warning FringeIsland already heeds.** Nosedive shows a life ruled by scores that others give. FringeIsland never ranks or counts FIMs against each other, and every ball glows equal.
+- **Today's habit, one step further.** Each story keeps the ordinary world and adds a single new thing that pushes a habit we already have a little further. That is close to how the blueprint builds the dark future: on Marath's near side, signs of that future show over today's places, and a chronicle follows one problem from today toward the future where it broke through (row 1.1). Row 3.4's two hospitals and its AI that chooses for people "first in small things and then in more" are Black Mirror's own method, pointed both ways.
+- **A town with no place on the map.** San Junipero is a town people visit in a chosen form while the body stays elsewhere, the series' one warm future. That is near to Nalome, the good future, reached by the Whisp while the body stays; critics liked this warm episode best.
+- **A warning FringeIsland already heeds.** Nosedive shows a life ruled by scores that others give. FringeIsland never ranks or counts FIMs against each other, every ball glows equal, and no reading of a person ranks or profiles her (FP-11).
 
 **Where it clashes:**
 
-- **People are trapped and punished.** The usual episode closes a trap on someone and shows their weakness destroying them. FringeIsland is built on growth, not deficiency, never tells a person they are lacking, and holds that nothing is permanently destroyed.
-- **The device brings out the worst.** Technology here amplifies what is bad in its users. FringeIsland puts humans first, with AI as an extension of human capability, and its instrument opens a world to tend.
+- **People are trapped and punished, for good.** The usual episode closes a trap on someone and shows their weakness destroying them, and the dark world it shows is final. FringeIsland is built on growth, not deficiency, never tells a person they are lacking, and holds that no place in Marath is ever final (the open rule of FP-1 and FP-2).
+- **Only one pole.** Technology here amplifies what is bad in its users, and the series almost never shows the other way. The blueprint agrees that what a tool becomes depends on people (FP-12), but every chronicle holds both futures, Marath if the problem breaks through and Nalome if it is turned; and its instrument, the Gimbal, never speaks or decides (FP-10).
 - **The viewer is the target.** The stories are meant to make the audience uneasy about their own screens and habits. A FringeIsland story may put the Whisp in a hard place, but it never aims at the FIM's fear for themselves and never uses fear or guilt to push them on.
 
-**My suggestion:** Use the series as a checklist of what to avoid, and take almost nothing into the fiction. Its real value for FringeIsland is practical: any plan for the Gimbal, for sharing along lines or for anything a FIM can count can be held up against these episodes and asked whether it would fit in one. Nosedive is the clearest test for the rule that FIMs are never ranked or counted against each other. From San Junipero take one modest lesson, that the audience answered most warmly to a made place that was kind; leave its content alone, since a home for the dead is nothing the bible describes. The single-case episode is worth keeping as a form, though the library's entry on Mushishi shows the same form without the cruelty. Leave the frame, the twist endings and the tone: they clash with the core, and the name and episodes are Brooker's and Netflix's and very well known. One episode is often compared to a real state's rating scheme; FringeIsland's fiction never names a real agency, country or war.
+**My suggestion:** Take the method and leave the tone. The method, today's world plus one habit pushed a step further, is a working way to draw a chronicle's Marath side and the signs of it over today's places (row 1.1); paired always with the Nalome side of the same problem, it stops being a sermon and becomes a choice, which is what the chronicles are for. Nothing should date the world: no real companies, products or "AGI" (the conditions of Cornerstone 3). The series is also a checklist of what to avoid. Its practical value is that any plan for the Gimbal, for sharing along lines or for anything a FIM can count can be held up against these episodes and asked whether it would fit in one. Nosedive is the clearest test for the rule that FIMs are never ranked or counted against each other. From San Junipero take one modest lesson, that the audience answered most warmly to a made place that was kind; leave its content alone, since a home for the dead is nothing the bible describes. The single-case episode is worth keeping as a form, though the library's entry on Mushishi shows the same form without the cruelty. Leave the traps, the twist endings and the tone: they clash with the core, and the name and episodes are Brooker's and Netflix's and very well known. One episode is often compared to a real state's rating scheme; FringeIsland's fiction never names a real agency, country or war.
 
 ## Experience
 

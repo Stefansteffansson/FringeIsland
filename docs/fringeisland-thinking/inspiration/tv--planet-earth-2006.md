@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 2
 one_liner: "A landmark nature series shows a parasitic fungus growing out of the insects it has taken over, and hands storytellers a real organism that steers a living body against its own interest."
 tags: [nature-documentary, fungus, parasite, host-manipulation, contagion, real-science]
-touches: [mara, transfer, marath, nalome, npcs]
+touches: [mara, transfer, marath, nalome, npcs, fixed-points]
 roots: []
 related: [game--the-last-of-us-2013, tv--the-last-of-us-2023]
 status: new
 promoted_to: ""
 notes: "A real nature documentary in 11 episodes, BBC One, 5 March to 10 December 2006. The entry rates the idea its Cordyceps sequence gave to fiction, not the series as fiction. The sequence is in episode 8, Jungles (19 November 2006); it is the documented source of the infected in The Last of Us (I0246) and, through the game, of the HBO series (I0215). The behaviour described in The idea is that of the best-studied species, Ophiocordyceps unilateralis, the zombie-ant fungus, from its own scientific record; no source read says which species the sequence filmed, so the text does not claim it."
 analysed: 2026-12-08
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Planet_Earth_(2006_TV_series)
   - https://en.wikipedia.org/wiki/Ophiocordyceps_unilateralis
@@ -67,7 +67,7 @@ Here uniqueness means how distinctive the phenomenon is, and how much of the ide
 
 **Where it clashes:**
 
-- **The steering comes from outside.** The fungus is an invading organism. Mara is not a separate being; it is the person's own voice, full of what experience wrote in as limits, so a parasite turns it into an enemy from elsewhere, which canon avoids.
+- **The steering comes from outside.** The fungus is an invading organism. Mara is not a separate being; it is the person's own voice, full of what experience wrote in as limits, so a parasite turns it into an enemy from elsewhere, which FP-3 rules out: Mara is never an outside being that invades a person.
 - **The host always dies.** The fungus's cycle ends in the ant's death and its body used up. The transfer runs the other way: what has had a person unseen becomes something they can see, hold and test, its authority empties while the knowledge is kept, and the person ends whole.
 
 **My suggestion:** Take one image, and only as story material: a body that keeps moving under a pull it does not see, as an emblem of how Mara works before it is noticed, used with the clear caveat that Mara is the person's own voice and not a parasite. It could also give the look of a creature or a growth in Marath, which is evil at first sight but not at last sight, if Stefan wants one; that would be a new proposal. No backdrop truth comes from it. Take it from the science and the documentary, not from The Last of Us, whose fungal infected are very recognisable. Describe the science accurately: the real fungus is tuned to particular ants, and in species it does not normally infect it kills without steering behaviour; the jump to humans is fiction. Planet Earth is a real documentary, and its footage belongs to the BBC and its partners.

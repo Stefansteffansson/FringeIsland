@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 3
 one_liner: "A gene bank cut off by war took back the spare seeds it had stored in an Arctic vault, grew them in new fields, rebuilt its collection and sent fresh seed back to the vault."
 tags: [seeds, backup, regrowth, safekeeping, war, loss-and-return, stewardship]
-touches: [seeds, ball, nalome, dark-future]
+touches: [seeds, ball, nalome, dark-future, hard-link]
 roots: []
 related: []
 status: new
 promoted_to: ""
 notes: "Queue hook corrected in two places. The vault was never sealed: it takes deposits regularly, and 2015 was its first withdrawal, not its first opening. The return was partial and took years: there were three withdrawals (2015, 2017, 2019), and regrown seed was re-deposited from 2017."
 analysed: 2026-12-02
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Svalbard_Global_Seed_Vault
   - https://www.seedvault.no/2017/10/27/icarda-seeds-safe-back-in-lebanon-and-morocco/
@@ -60,7 +60,7 @@ What is documented is plain and comes from the vault's own keepers: the dates, t
 
 - **Seeds that protect and grow.** The stored seed first saved a collection and then, sown, multiplied into new gene banks. In the canon, placing a seed both protects (anchors) and grows the world.
 - **Not destroyed, not yet grown.** The gene bank near Aleppo was out of reach, but what it held was regrown elsewhere. That is "gardening, not guarding" as an event: nothing is permanently destroyed, and the worst case is "not yet grown".
-- **Only the owner can open it.** Each depositor owns its boxes and no one else may withdraw them. The ball opens only to its own FIM and works only in its true owner's hands, and seeds are budded from that ball.
+- **Only the owner can open it.** Each depositor owns its boxes and no one else may withdraw them. The orb is born of the FIM's own drip and works only in its owner's hands, through the hard link, which ties each orb to its owner (row 5.3, FP-13); the second era's attempt to store orbs in metal spheres always failed (row 2.1), a contrast to a vault that keeps what others own.
 - **Giving back.** ICARDA returned fresh seed to the vault once its fields had borne. That suits a universe in which tending is the work and a wound in Nalome can be tended.
 
 **Where it clashes:**

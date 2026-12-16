@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "The emperor of the galaxy is one man kept alive as three clones of different ages, child, ruler and elder, who govern side by side and never change, while a mathematician plants a colony to outlast the fall he has calculated."
 tags: [future-reaching-back, prediction, fate, copies, deep-time, empire, adaptation]
-touches: [seeds, dark-future, backdrop, whisp, mara]
+touches: [seeds, dark-future, backdrop, whisp, mara, ways-of-choosing, fixed-points]
 roots: [novel--foundation-1951]
 related: [event--wipp-nuclear-waste-markers-1991, event--british-premonitions-bureau-1967, idea--hauntology, novel--foundation-1951, film--dune-2021]
 status: new
 promoted_to: ""
 notes: "Three seasons so far (from 24 September 2021, July 2023 and July 2025); renewed for a fourth in September 2025. The root is Asimov's Foundation, a cycle of stories published in Astounding Science Fiction from May 1942 and collected as a book in 1951; the slug takes the book's year. Psychohistory, the predicted fall and the colony on Terminus belong to the root. Re-rated on 2026-12-03 under the rule that an adaptation is rated as a work in its own right: uniqueness moved from 2 to 3, on the reception of the series itself. Asimov's own model was the fall of the Roman Empire as told by Edward Gibbon (1776-89), a source of the root, not of this entry. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Foundation_(TV_series)
   - https://en.wikipedia.org/wiki/Foundation_(Asimov_novel)
@@ -73,9 +73,9 @@ Reviewers treat the series as a famous story rebuilt for present-day television:
 
 **Where it clashes:**
 
-- **The future as calculation.** Psychohistory treats what is coming as something that can be worked out in advance. In canon a future is possible, never fixed.
-- **The individual does not count.** Asimov's forecast works only for masses, and a single person changes nothing. FringeIsland rests on the opposite: the human decides, and the saviour is the human.
-- **A plan with secrets.** Seldon keeps parts of his design hidden from his own followers, a second, secret Foundation among them. The Whisp never steers, tells the truth, and leaves the choice with the human.
+- **The future as calculation.** Psychohistory treats what is coming as something that can be worked out in advance. In canon a future is possible, never fixed (FP-2). Asimov's attention to how masses move is near row 1.6, where a change spreads by itself once enough people join, but there the threshold is passed by people's choosing, never forecast.
+- **The individual does not count.** Asimov's forecast works only for masses, and a single person changes nothing. FringeIsland rests on the opposite: the human decides, and the saviour is the human; row 1.5 holds that one person's way of choosing matters, and the many matter because each of them can begin to choose.
+- **A plan with secrets.** Seldon keeps parts of his design hidden from his own followers, a second, secret Foundation among them. The Whisp never steers, tells the truth, and leaves the choice with the human (the open rule of FP-9).
 - **Empire and war as the stage.** The story is told through rulers, armies and the fate of worlds. FringeIsland's stories are about one person's growth, and harm is told in story terms.
 
 **My suggestion:** Don't take the frame; a forecast that leaves no room for one person's choice runs against the core. Two strands are worth keeping. From the series itself, the three ages of one self in one room: as a picture for the personal reveal (Open S-11), it shows by contrast what a future self must be to count as the Whisp, namely whole, truthful and with no preferred answer, where the Cleons are copies meant never to change. From the root, Asimov's book, the thought that a dark stretch cannot always be prevented but can be shortened by what is planted now, which sits well with seeds and with gardening, not guarding. Caveats: both the book and the series are widely known and the cloned emperors are the show's signature, so the image should inform and not be copied; and psychohistory is fiction, with no standing as science.

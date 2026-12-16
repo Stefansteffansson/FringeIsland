@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 3
 one_liner: "A man from a ruined future is sent into the past because one image from his childhood holds him together, and the image turns out to be his own death, watched by the boy he was."
 tags: [time-travel, loops, future-reaching-back, memory, experiment, secret-project, fate, post-apocalypse]
-touches: [older-mythology, backdrop, dark-future, whisp, portals, cord]
+touches: [older-mythology, backdrop, dark-future, whisp, portals, cord, second-era, sleepers, contact-across-time, fixed-points]
 roots: []
 related: [film--12-monkeys-1995, idea--bootstrap-paradox, film--je-taime-je-taime-1968, film--the-terminator-1984, film--deja-vu-2006, film--the-lake-house-2006]
 status: new
 promoted_to: ""
 notes: "The root of I0144 12 Monkeys (1995), which credits it in its opening titles; facts agree with that entry. Made in 1962; the Encyclopedia of Science Fiction notes festival screenings and prizes (the Prix Jean Vigo, 1963) before a nominal release in April 1964; some Criterion pages give 1963. About 28 to 29 minutes, almost wholly still photographs with one brief moving shot; Marker called it a photo-novel. No root named: the closed time loop is older than the film (the library's idea--bootstrap-paradox traces loop stories to 1940-41), but no page read says Marker drew on any of them; the Vertigo quotation is homage, not source. The Criterion essay by Jonathan Romney was found in search but not used. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/La_Jet%C3%A9e
   - https://sf-encyclopedia.com/entry/jetee_la
@@ -58,18 +58,18 @@ Closed time loops were not new in 1962: the library's entry on the bootstrap par
 
 **Where it fits:**
 
-- **An experiment that sent people where they should not go.** Underground, scientists push prisoners through time, and few can bear it. That echoes the older mythology in outline: a classified project of centuries ago, reaching the worlds (not other times) through lucid dreaming and out-of-body experience, whose travellers had no Whisp and no cord, some of whom, the bible's rumours say, disappeared or lost their minds, and which was shut down for a cause no one knows.
-- **A future reaching back.** The future's people send the means to rebuild, and the whole plot is a ruined future reaching into the past. That echoes the deep backdrop, where a possible future is at stake and the Whisp is the person's own future self reaching back.
+- **An experiment that sent people where they should not go.** Underground, scientists push prisoners through time, and few can bear it. That echoes the second era closely (rows 2.1 and 2.2): a project in the 1900s sent travellers out of body, with no Whisp, no seed and no cord, pushed them through the portals they feared into Marath, the dark future as a place in time, and some got stuck there as the sleepers (FP-6); some went by choice, some were deceived and some could not choose at all.
+- **A future reaching back.** The future's people send the means to rebuild, and the whole plot is a ruined future reaching into the past. That echoes the deep backdrop, where a possible future is at stake and the Whisp is the person's own possible future self reaching back (FP-9), and Cornerstone 4, where contact runs from the future to the present (row 4.1).
 - **The image one has always carried.** A picture a boy has kept all his life turns out, late, to show his own later self. That is a strong model for the personal reveal, the moment a FIM finds out that the Whisp is their own future self, whose design is open (Open S-11).
 - **An inner image as the way through.** Only a man anchored by one vivid memory can survive the passage. That faintly echoes the ball, which opens portals only for its own FIM, though in FringeIsland the key is the FIM's own ball, not a memory.
 
 **Where it clashes:**
 
-- **The loop is closed.** The man's death was always going to happen, and he cannot escape it. In FringeIsland a future is possible, never fixed, and portals to another time leave how time is travelled open (Open W-10).
-- **The traveller dies, and is used.** The prisoner is taken, used and killed. FringeIsland's human is never the thing at risk, and its Whisp walks on a cord that is never severed.
+- **The future is closed, and a man travels in time.** The man's death was always going to happen, which agrees with FP-14 (what has happened stays happened); but the film's ruined future is final, while in FringeIsland a future is possible, never fixed (FP-2 and its open rule), and the man goes into the past in person, while only a Whisp travels in time and everyone else leaves signs (FP-14).
+- **The traveller dies, and is used.** The prisoner is taken, used and killed. No FIM can be trapped, lost or taken (FP-7), and its Whisp walks on a cord that is never severed; only the travellers of the second era were used so, and they are characters, not FIMs.
 - **Entry through the mind under force.** The time travel works by forcing a captive through a passage that few minds can bear. Entry today is not through altered states; such methods belong to the older mythology only, and nothing ever asks a FIM to induce one.
 
-**My suggestion:** Drop the closed loop and take two things. The first is a way of telling the older mythology: in fragments, as the film itself is told in stills, with a voice that knows more than it shows. The bible already has fragments of that project's research surviving and rumours that some of its travellers disappeared or broke; the film suggests how such rumours might be shown, but anything beyond what the bible says is open (Open S-13), and the old project did not send anyone to another time. That fits a backdrop found breadcrumb by breadcrumb and a project whose door may never have been closed. The second, and the stronger, is the childhood image that one day reveals the person's own later self; it is the purest model in the library for the personal reveal, and it should be taken from this film, the root of 12 Monkeys. Turn it from death to recognition: what the FIM finally sees in the picture they have carried is the self they are growing into. The film is set in Paris after a third world war; FringeIsland's own fiction never names a real agency, country or war, and it always frames the older mythology as fiction, never as a real event. The pier, the stills and the shooting are too recognisably Marker's to copy. The film is not in the research reports or the discovery file.
+**My suggestion:** Drop the closed loop and take two things. The first is a way of telling the second era: in fragments, as the film itself is told in stills, with a voice that knows more than it shows. The blueprint now holds that project's outline (Cornerstone 2): travellers pushed out of body through portals they feared, some stuck as the sleepers, the project shut down and hidden. The film's underground experimenters and the captive few can bear are close to it, and its telling suits a mythology arc found breadcrumb by breadcrumb; but the second era sent no one into the past, and its travellers went out of body, not in person. The second, and the stronger, is the childhood image that one day reveals the person's own later self; it is the purest model in the library for the personal reveal, and it should be taken from this film, the root of 12 Monkeys. Turn it from death to recognition: what the FIM finally sees in the picture they have carried is the self they are growing into. The film is set in Paris after a third world war; FringeIsland's own fiction never names a real agency, country or war, and it always frames the older mythology as fiction, never as a real event. The pier, the stills and the shooting are too recognisably Marker's to copy. The film is not in the research reports or the discovery file.
 
 ## Experience
 

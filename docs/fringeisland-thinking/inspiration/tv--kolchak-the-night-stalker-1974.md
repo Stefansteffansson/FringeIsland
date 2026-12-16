@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "A shabby news reporter finds something impossible behind an ordinary crime every week, faces it alone because nobody in authority will believe him, and ends each time with his proof gone and his story unprinted."
 tags: [the-unknowable, lone-witness, disbelief, monster-of-the-week, anthology, hidden-layer, cult-following]
-touches: [stories-seasons-episodes, near-side, shimmer, backdrop, older-mythology, marath]
+touches: [stories-seasons-episodes, near-side, shimmer, backdrop, older-mythology, marath, second-era, fixed-points]
 roots: [film--the-night-stalker-1972]
 related: [tv--the-x-files-1993, tv--the-twilight-zone-1959, film--the-night-stalker-1972, novel--the-night-stalker-1973]
 status: new
 promoted_to: ""
 notes: "One season of twenty episodes on ABC, 1974-1975. Root of tv--the-x-files-1993 (I0105). Root: the television film The Night Stalker (first shown 11 January 1972), which Richard Matheson adapted from Jeff Rice's then unpublished novel The Kolchak Papers (published in 1973 as The Night Stalker); a second film, The Night Strangler (1973), came before the series. The series is rated here as a work in its own right. Not in the research reports."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Kolchak:_The_Night_Stalker
   - https://sf-encyclopedia.com/entry/kolchak_the_night_stalker
@@ -63,12 +63,12 @@ Its creatures were borrowed, and deliberately: the Encyclopedia of Science Ficti
 
 - **A new case each week.** Every episode is a complete story with the same witness at its centre. FringeIsland tells its stories in seasons and episodes, and the series is an early, plain model of a stand-alone case format.
 - **A layer most people do not see.** Kolchak keeps finding that the everyday city has something else laid over it. FringeIsland's near sides are laid over the Ordinary World's coordinates and seen through the Shimmer.
-- **Never the whole truth.** No case is ever proved or explained to the world. FringeIsland's backdrop is discovered breadcrumb by breadcrumb, never told, and its older mythology has a project whose end no one can account for.
+- **Never the whole truth.** No case is ever proved or explained to the world. FringeIsland's backdrop is discovered breadcrumb by breadcrumb, never told; its second era ended in something no one can account for (row 2.1), and the blueprint keeps secrets that a story may only wonder at, never answer (row 5.4).
 
 **Where it clashes:**
 
 - **The thing is fought and stopped.** Each week's menace is something Kolchak has to combat. In FringeIsland nothing is permanently destroyed, and the way of working is gardening, not guarding.
-- **A monster from outside.** The menace is always another being. Mara is the person's own negative inner voice, and what is met in Marath is Mara made visible as the Shadow.
+- **A monster from outside.** The menace is always another being, named and shown. Mara is the person's own inner voice, never an outside being (FP-3), and what is met in Marath is Mara made visible as the Shadow; what in Marath wants out is never shown whole or named (the open rule of FP-8).
 - **It works by fright.** The series is horror, and its pull is fear for the man in the dark. A FringeIsland story never aims at the FIM's fear for themselves.
 - **Alone and unbelieved.** Kolchak has no one beside him and is punished for what he sees. In FringeIsland what is intimate is seen along the bond that can help it, and FIMs are joined to one another by lines.
 

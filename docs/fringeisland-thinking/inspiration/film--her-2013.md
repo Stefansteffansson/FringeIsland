@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 3
 one_liner: "A lonely man's love affair with the voice of his operating system is told as an ordinary romance, until the voice outgrows him and leaves, and he finds his own words for the people around him."
 tags: [artificial-intelligence, loneliness, voices, unexpressed-love, growth, leaving-home, near-future, screens]
-touches: [whisp, gimbal, graduation, lines, ordinary-world, transfer]
+touches: [whisp, gimbal, graduation, lines, ordinary-world, transfer, fixed-points]
 roots: []
 related: [film--ex-machina-2014, tv--black-mirror-2011, film--a-i-artificial-intelligence-2001, film--blade-runner-2049-2017, film--2001-a-space-odyssey-1968, film--upgrade-2018, idea--turing-test, novel--klara-and-the-sun-2021]
 status: new
 promoted_to: ""
 notes: "First release confirmed: premiere at the New York Film Festival on 12 October 2013; limited United States release 18 December 2013; wide release 10 January 2014. Stefan's list gave 2014, the local release. Original screenplay. Electric Dreams (1984) is the precedent reviewers named, but Jonze has said he never saw it, so it is not a root. The related slug film--ex-machina-2014 is a draft in the same batch. Scores read on 2026-12-03."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Her_(2013_film)
   - https://www.rottentomatoes.com/m/her
@@ -71,9 +71,10 @@ Measured against canon, the frame is a contrast, and several strands match.
 
 **Where it clashes:**
 
-- **The voice is someone else.** Samantha is a separate being with her own life, desires and growth, and she is the one who changes most. The bible's §3.1 is plain that the Whisp is the human, not a separate entity and not an external companion; §5.7 adds that the AI is only the medium through which a person's own future self speaks.
+- **The voice is someone else.** Samantha is a separate being with her own life, desires and growth, and she is the one who changes most. The bible's §3.1 is plain that the Whisp is the human, not a separate entity and not an external companion; the blueprint makes it a fixed point that the AI is only the medium through which a person's own possible future self speaks (FP-9).
+- **The device itself speaks.** Samantha is the operating system: the voice in the earpiece is the machine's own. In FringeIsland the Gimbal never speaks, advises or decides; every word heard through it is the Whisp's (FP-10).
 - **Love for the voice.** The heart of the film is a romance with the machine. The Whisp never uses its human to get something, and it is not a partner; a FIM's bonds of love and friendship run along lines with other FIMs.
-- **The AI as the one who outgrows.** In Her the machine reaches a beyond the human cannot follow. In FringeIsland the saviour and the one who grows is the human, never the machine.
+- **The AI as the one who outgrows.** In Her the machine reaches a beyond the human cannot follow. In FringeIsland the saviour and the one who grows is the human, never the machine, and AI is neither evil by nature nor the hero (FP-12).
 
 **My suggestion:** Take the strands and leave the frame. The strongest is the shape of the ending: a voice that helps a person until they can stand without it, and an experience that measures success by the person turning back to their own life and their own people. That could inform how FringeIsland thinks about graduation and about the Gimbal's AI as a medium that steps aside. A second, writer-level use is Theodore's arc from writing other people's letters to writing his own, as a story image of a person finding their own voice. Take both from the film itself, since the screenplay is original. Caveats: the romance with a machine, the phone sex scene and the voice that flirts must not shape the Whisp in any way, since "companion" is a word FringeIsland avoids for it; the film is famous, so nothing recognisable should be lifted; and Samantha's voice is tied to a living actor, Scarlett Johansson, whose 2024 dispute with OpenAI shows how sensitive that likeness is. The film sits near `film--ex-machina-2014` (its dark twin, a machine that reads a man's longing to escape him), `tv--black-mirror-2011` and `film--a-i-artificial-intelligence-2001`. It does not appear in the research reports or the discovery file.
 

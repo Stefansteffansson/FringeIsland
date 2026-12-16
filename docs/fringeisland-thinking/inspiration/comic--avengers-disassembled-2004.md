@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "A team of heroes is torn apart from within by one of its own members, whose grief for children she was made to forget has turned, without her knowing, into a power that rewrites reality against her friends."
 tags: [grief, buried-memory, self-deception, collapse, reality-warping, made-to-forget, event]
-touches: [mara, transfer, shadow]
+touches: [mara, transfer, shadow, ways-of-choosing, fixed-points]
 roots: []
 related: [comic--house-of-m-2005, tv--wandavision-2021]
 status: new
 promoted_to: ""
 notes: "Ran in the last issues of the first Avengers series (ending with #503) and the one-shot Avengers Finale, 2004, with tie-ins in other titles; it led into New Avengers (from December 2004), Young Avengers and House of M (2005). Root of comic--house-of-m-2005 (I0295). No root in roots: Wanda's lost twins and Agatha Harkness's suppression of her memory of them come from earlier Avengers continuity, a part the story builds on, named in the text. Not named in the research reports or the discovery file."
 analysed: 2026-12-08
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Avengers_Disassembled
   - https://www.thepopverse.com/comics-avengers-disassembled-brian-michael-bendis-death-hawkeye-not-like-this
@@ -65,12 +65,12 @@ The story stands on earlier Avengers continuity: Wanda's magically conceived twi
 
 **Where it fits:**
 
-- **What has her, unseen.** Wanda does not know she is doing any of it; a grief she cannot see is acting through her and turning her against the people closest to her. That is a vivid picture of Mara: the person's own voice, obeyed without noticing, full of what experience wrote in.
+- **What has her, unseen.** Wanda does not know she is doing any of it; a grief she cannot see is acting through her and turning her against the people closest to her. That is a vivid picture of Mara: the person's own voice, obeyed without noticing, full of what experience wrote in (FP-3), and of choosing without knowing why, where one's own fear decides (row 1.2).
 - **A forgotten memory still rules.** Agatha took the memory away, yet the grief kept its power and finally broke out. The transfer runs the other way: what has a person becomes something they can see, hold and test, its authority empties and the knowledge is kept. The comic is a clear picture of what happens when the knowledge is removed and the authority stays.
 
 **Where it clashes:**
 
-- **The grieving woman as the threat.** Once the cause is found, Doctor Strange says Wanda must be stopped at once as a danger to the world, and her suffering exists to cause a catastrophe. In FringeIsland Mara is the person's own voice, not a separate enemy: when it takes form in Marath as the Shadow, it is met through the Whisp, and the way out is the transfer, in which its authority empties while the knowledge is kept.
+- **The grieving woman as the threat.** Once the cause is found, Doctor Strange says Wanda must be stopped at once as a danger to the world, and her suffering exists to cause a catastrophe. In FringeIsland Mara is the person's own voice, not a separate enemy: when it takes form in Marath as the Shadow, it is met through the Whisp, and the way out is the transfer, in which its authority empties while the knowledge is kept. A story never defeats Mara by force, by magic or by someone else's word (FP-4), and never labels a character as simply the danger (FP-5).
 - **Forgetting decided for her.** Agatha chose for Wanda what she should not remember. The Whisp never steers, everything it offers is voluntary, and the human decides.
 **My suggestion:** Leave the frame (the event, the deaths, the heroes against their own teammate) and keep one strand, as story material rather than a backdrop truth: a grief that has been hidden from the person does not lose its power, it acts through them unseen until it is seen. It adds nothing new to canon, which already holds Mara as the voice obeyed without noticing and the transfer as the way out, but it gives a strong contrast case for a season, the cost of making someone forget instead of helping them see. Take it from this story's turn, where Bendis joined the old forgotten-children thread to the catastrophe. Caveats: the story uses a woman's breakdown and mental illness as the source of danger, so anything drawn from it must not make grief or illness the monster; the characters belong to Marvel and are widely known, including from WandaVision.
 

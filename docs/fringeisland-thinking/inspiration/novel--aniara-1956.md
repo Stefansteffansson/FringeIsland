@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 2
 one_liner: "The ship's consoling machine, which shows the lost travellers scenes from far away, is the first on board to die of grief: she sees their home city destroyed and cannot go on."
 tags: [lost-travellers, made-beings, grief, the-unknowable, memory, extinction]
-touches: [dark-future, gimbal, backdrop, marath]
+touches: [dark-future, gimbal, backdrop, marath, fixed-points]
 roots: []
 related: [novel--solaris-1961, novel--the-invention-of-morel-1940, film--interstellar-2014]
 status: new
 promoted_to: ""
 notes: "Full title: Aniara: en revy om människan i tid och rum ('a revue of man in time and space'). A book-length epic poem in 103 cantos, filed as novel for want of a kind; the first 29 cantos appeared in 1953. Paraphrased only; no line of the poem is quoted."
 analysed: 2026-12-02
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Aniara
   - https://sv.wikipedia.org/wiki/Aniara
@@ -58,12 +58,12 @@ Martinson had forerunners in theme: Wikipedia's article notes likenesses to Olaf
 **Where it fits:**
 
 - **A picture of the dark pole.** Aniara is what a lost future looks like from inside: no enemy, only distance, distraction and the slow end of hope. In FringeIsland's deep backdrop a possible future is at stake and Marath is the dark future; this is one of literature's fullest images of such a future.
-- **A warning about the instrument.** The passengers lean on the Mima until they kneel to her, and when she is gone they have nothing of their own. FringeIsland's instrument is the Gimbal, with an AI added, and its rule is that the saviour is the human, never the machine.
+- **A warning about the instrument.** The passengers lean on the Mima until they kneel to her, and when she is gone they have nothing of their own. FringeIsland's instrument is the Gimbal, with an AI added, and its rule is that the saviour is the human, never the machine. The Mima is FP-12 told as tragedy: AI takes control only where people hand it their choices, and the Gimbal never speaks, advises or decides (FP-10).
 - **A machine that carries what people have done.** The Mima fails because she holds the record of human cruelty and cannot bear it. That is a striking way to tell harm in story terms: through what it does to the one who witnesses it.
 
 **Where it clashes:**
 
-- **No way back and nothing to do.** The travellers cannot steer, return or mend anything. In FringeIsland a future is possible and never fixed, the human decides, and nothing is permanently destroyed.
+- **No way back and nothing to do.** The travellers cannot steer, return or mend anything. In FringeIsland a future is possible and never fixed, the human decides, and nothing is permanently destroyed; the open rule of FP-1 and FP-2 says no world is shown as settled for good, and a final doom is the poem's frame.
 - **Despair as the lesson.** The poem warns by showing the worst, without relief. FringeIsland's dark future is a stake, never a whip, and its principle is "Growth, not deficiency".
 - **The body is lost.** Everyone aboard is physically doomed. In FringeIsland the body always stays in the Ordinary World and the human is never the thing at risk.
 - **The comforter dies by her own act.** The Mima ends herself, and the people follow. Nothing of that can be carried into a universe that is never a therapy service and never aims at a FIM's fear for themselves.

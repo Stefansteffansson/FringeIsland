@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 3
 one_liner: "Homer's heroes have no single inner self that decides, so their sudden impulses, follies and bursts of strength are told as the work of gods and daemons."
 tags: [inner-voice, gods, consciousness, self, agency, contested-science]
-touches: [mara, shadow, transfer, whisp]
+touches: [mara, shadow, transfer, whisp, fixed-points]
 roots: []
 related: [idea--bicameral-mind, tv--westworld-2016]
 status: new
 promoted_to: ""
 notes: "Original title of Snell's book: Die Entdeckung des Geistes (Hamburg, 1946). The English translation, The Discovery of the Mind, followed in 1953. Dodds's The Greeks and the Irrational appeared in 1951."
 analysed: 2026-12-02
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://de.wikipedia.org/wiki/Bruno_Snell
   - https://www.cambridge.org/core/journals/classical-review/article/greece-and-europe-bruno-snell-die-entdeckung-des-geistes-studien-zur-entstehung-des-europaischen-denkens-bei-den-griechen-pp-264-hamburg-claassen-und-goverts-1946-cloth-and-boards/98D0077CBBF2047D251B2F4A976B4B61
@@ -68,8 +68,8 @@ The idea grew from word studies that Snell and other German scholars began in th
 
 **Where it fits:**
 
-- **An inner force taken for an outside power.** In Dodds's reading a hero's folly is not his own doing but the work of a daemonic agency that clouds him for a while. That is close to Mara: the person's own negative inner voice, obeyed without noticing, and not a separate being.
-- **The inner given a face.** Homer tells an impulse as a god who steps into the scene. In Marath, Mara takes form as the Shadow, one FIM's Mara made visible. The poems show how a private push can be staged as a figure one can meet.
+- **An inner force taken for an outside power.** In Dodds's reading a hero's folly is not his own doing but the work of a daemonic agency that clouds him for a while. That is close to Mara: the person's own negative inner voice, obeyed without noticing, and never an outside being (FP-3).
+- **The inner given a face.** Homer tells an impulse as a god who steps into the scene. In Marath, Mara takes form as the Shadow, one FIM's Mara made visible, and FP-3 allows exactly this: a story may give Mara a shape met as a figure, as long as what the figure says is the person's own fear. The poems show how a private push can be staged as a figure one can meet.
 - **Finding the source inside.** Snell's larger story is a slow discovery that the mind is one's own. That echoes the transfer: what has had a person unseen becomes something they can see, hold and test, and its authority empties while the knowledge is kept.
 - **Still answerable.** Agamemnon blames Zeus and *ate*, yet makes amends all the same. The choice and its cost stay with the human, which sits well with "the human decides".
 

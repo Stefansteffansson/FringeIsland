@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "A plague of the living dead whose source, found only at the journey's end, turns out to be famine itself, joined to court intrigue in Joseon."
 tags: [zombies, hunger, tyranny, monsters, plague]
-touches: [marath, nalome]
+touches: [marath, nalome, fixed-points]
 roots: []
 related: [tv--kingdom-2019]
 status: new
 promoted_to: ""
 notes: "Korean title 신의나라:버닝헬 (as Wikipedia gives it); Japanese edition Kami no Kuni (Shogakukan, 2015); English edition VIZ Media, 2020, with the bonus story Burning Hell."
 analysed: 2026-12-08
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Kingdom_(South_Korean_TV_series)
   - https://en.wikipedia.org/wiki/Yang_Kyung-il
@@ -62,14 +62,14 @@ The flesh-eating dead were long familiar by 2014: Wikipedia's zombie article rat
 
 **Where it fits:**
 
-- **Monsters made by need.** The comic's own idea is that its dead are what a long famine made of ordinary people. That brushes Marath, evil at first sight but not at last sight; the further step, that some of Marath's menace might be rooted in want, is a proposal, not canon.
+- **Monsters made by need.** The comic's own idea is that its dead are what a long famine made of ordinary people. That brushes Marath, evil at first sight but not at last sight, and Marath as the future where today's problems have broken through in full (row 1.1); the further step, that some of Marath's menace might be rooted in want, is a proposal, not canon.
 - **A cause found at the centre.** The plague is suffered in the villages but explained only at the end of the road, at the stronghold. The shape brushes the bible's rule that every wound in Nalome has a cause in Marath, though in the comic both ends sit in one world.
 
 **Where it clashes:**
 
 - **Death that stays.** The plague's victims are lost for good and the dead remain monsters; FringeIsland holds gardening, not guarding, so nothing in the world is permanently destroyed, and a Whisp that dies comes back by respawn.
 - **A real kingdom in crisis.** The story is set in historical Joseon amid war and famine; FringeIsland's own fiction never names a real country or war.
-- **Plain villains.** The court and its assassins are schemers with no other side, unlike Marath, whose evil does not hold at last sight.
+- **Plain villains.** The court and its assassins are schemers with no other side, unlike Marath, whose evil does not hold at last sight. A FringeIsland story never labels a character as simply selfish or good (FP-5), and even those who choose only for their own sake can turn (row 1.2).
 
 **My suggestion:** Take one strand: a menace that turns out, when its cause is found, to be hunger rather than wickedness. That root is the comic's own idea; canon holds only that Marath is evil at first sight but not at last sight, so as a backdrop truth it would be a proposal: that some of Marath's dangers, traced to their cause, are made of want. Everything else belongs to the work alone: the zombies, the court intrigue, the hunted prince and the bonus story. The hunger theme is carried more fully by Kim Eun-hee's series Kingdom, already in the library, so read that entry first. Caveats: the comic draws on real Joseon history, war and famine, which cost real lives, and its cannibalism and gore are graphic; its look is too recognisable to borrow, and the bonus story pits criminals of two real nations against each other.
 

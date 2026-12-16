@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 3
 one_liner: "A king lives sixty years as another man while his body sits entranced before his court, and when he rides out afterwards he finds the place and the people of that life, who remember him."
 tags: [dreams, double, the-unknowable, thresholds, memory, lost-travellers, living-tradition]
-touches: [older-mythology, cord, whisp, ordinary-world, backdrop]
+touches: [older-mythology, cord, whisp, ordinary-world, backdrop, second-era, sleepers]
 roots: []
 related: [film--je-taime-je-taime-1968, novel--hard-boiled-wonderland-1985, legend--peach-blossom-spring-chinese, film--inception-2010, idea--lucid-dreaming]
 status: new
 promoted_to: ""
 notes: "Told in the third book of the Yoga Vasistha (III.103-122 in Chapple's numbering). Year: the range scholars give for the text, from Chapple's 'sixth or seventh century' to the fourteenth; Slaje dates its core, the Mokṣopāya, to 10th-century Kashmir. A sacred text of a living tradition, paraphrased only; see the caveat, including on caste."
 analysed: 2026-12-02
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://read.tarkajournal.com/p/worlds-of-dream-in-the-yogavasistha
   - https://mossdreams.blogspot.com/2019/06/initiation-inside-dream-state-story.html?m=0
@@ -60,8 +60,8 @@ A lifetime lived inside a moment is a motif told in more than one tradition: the
 **Where it fits:**
 
 - **The body stays, a life happens elsewhere.** Lavana never leaves his throne, yet he comes back with years behind him. In FringeIsland the Whisp walks the Fringe while the body stays in the Ordinary World.
-- **A traveller with no cord.** He is sent without warning, forgets who he is, and cannot return by his own will. That matches the older mythology, whose travellers went through altered states and had no Whisp and no cord, and it shows what the cord is for.
-- **The other place is real.** The story's shock is that the world of the vision exists and remembers him. FringeIsland's worlds are likewise more than a private fancy: Nalome can be tended and wounded, and every wound in it has a cause in Marath.
+- **A traveller with no cord.** He is sent without warning, forgets who he is, and cannot return by his own will. That matches the second era, whose travellers went out of body with no Whisp, no seed and no cord, and nothing marked the way back to their bodies (row 2.1); those who lost the way in Marath became the sleepers (row 2.3). It shows what the cord is for.
+- **The other place is real.** The story's shock is that the world of the vision exists and remembers him. FringeIsland's worlds are likewise more than a private fancy: Marath and Nalome are the two futures, places in time (row 1.1), and the taken there remember their lives and their names (row 2.5).
 - **Found by going to look.** Nobody explains the vision to Lavana; he rides out and finds the traces. The backdrop is discovered breadcrumb by breadcrumb, never told.
 
 **Where it clashes:**

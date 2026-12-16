@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 2
 one_liner: "A young man's wish comes true and his painted portrait takes on every year and every cruelty of his life while his own face stays young and unmarked, until he turns a knife on the picture and dies as what it showed."
 tags: [double, split-self, ageing, beauty-standards, hidden-self, cautionary-tale]
-touches: [shadow, mara, transfer]
+touches: [shadow, mara, transfer, fixed-points]
 roots: []
 related: [film--the-substance-2024, idea--the-double]
 status: new
 promoted_to: ""
 notes: "Queued as a root of I0221 The Substance (2024); the lead ruled it a precedent, not a root, because critics only compare the two. No documented single source for the key idea: Wilde's own preface calls the notion old, and the sources read name Goethe's Faust, Poe's The Oval Portrait and Balzac's La Peau de chagrin among its influences, so these go in the text, not in roots. Not named in the research reports or the discovery file. No Goodreads figure: the only one found was on a cached list page, not the book's page."
 analysed: 2026-12-08
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_Picture_of_Dorian_Gray
   - https://www.ebsco.com/research-starters/literature-and-writing/picture-dorian-gray-oscar-wilde
@@ -64,7 +64,7 @@ Wilde himself said in the book's preface that the notion was "old in the history
 **Where it clashes:**
 
 - **A ledger of sins.** The portrait marks each wrong as a stain, a moral judgement made visible. In FringeIsland the Whisp never judges the person, though it names what it sees, and Mara holds limits that experience wrote in, not a tally of guilt.
-- **Facing it alone, with a knife.** Dorian meets his hidden self by himself and tries to destroy it, and the blow kills him. The Shadow is always met through the Whisp, never by the FIM directly, and the aim is to internalise Mara, not to cut it out; gardening, not guarding means nothing is permanently destroyed.
+- **Facing it alone, with a knife.** Dorian meets his hidden self by himself and tries to destroy it, and the blow kills him. The Shadow is always met through the Whisp, never by the FIM directly, and the aim is to internalise Mara, not to cut it out; a story never defeats Mara by force (FP-4), and gardening, not guarding means nothing is permanently destroyed.
 - **The surface preserved.** The wish keeps the surface young by sending the cost elsewhere. FringeIsland's growth runs the other way: the person grows by meeting what has them, not by escaping its marks.
 
 **My suggestion:** Take one image, from the novel itself, and as a story strand rather than a backdrop truth: a hidden likeness of the self, kept somewhere else, that shows what the everyday face does not. It could inform how a Shadow appears in Marath, met through the Whisp, and the novel's tragedy can serve as the counter-example of a person who sees the likeness and refuses to look again. The backdrop truth it echoes, that a person's inner state takes form in another world while the body stays as it is, is already canon in Marath and the Shadow; the novel adds nothing to it. Everything else belongs only to the work: the wish for eternal youth, Lord Henry's tempting, the murders and the death by the knife. The device is famous, so any echo must not look like a magic portrait. Care is needed: the book holds a suicide and a murder, and Wilde, a real person, was imprisoned for homosexuality in 1895, and the book came up at his trials; treat that history with respect and keep it out of FringeIsland's fiction.

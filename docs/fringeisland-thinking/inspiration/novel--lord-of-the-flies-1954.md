@@ -9,14 +9,14 @@ uniqueness: 5
 relevance: 2
 one_liner: "Golding turned the Victorian desert-island adventure inside out: boys left without adults do not build a little Britain but slide into fear and killing, and the beast they hunt turns out to be themselves."
 tags: [survivors, coming-of-age, enemy-within, shadow-self, monsters, cautionary-tale, moral-tale]
-touches: [shadow, mara, marath, transfer, community]
+touches: [shadow, mara, marath, transfer, community, fixed-points]
 roots: [novel--the-coral-island-1857]
 related: [tv--the-society-2019, tv--daybreak-2019, novel--the-coral-island-1857]
 status: new
 promoted_to: ""
 notes: ""
 analysed: 2026-12-13
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Lord_of_the_Flies
   - https://william-golding.co.uk/lord-flies-coral-island
@@ -59,12 +59,12 @@ Stranded boys were a Victorian staple, and Golding wrote against the best-known 
 
 **Where it fits:**
 
-- **The beast is inside.** The terror the boys hunt in the jungle turns out, in Simon's meeting with the pig's head, to be their own. That is close in shape to the Shadow, which in FringeIsland is a person's own Mara made visible in Marath and met through the Whisp. Golding's beast, though, is savagery present from birth, while Mara is limits that experience wrote in, which the transfer can empty of their authority.
+- **The beast is inside.** The terror the boys hunt in the jungle turns out, in Simon's meeting with the pig's head, to be their own. That is close in shape to the Shadow, which in FringeIsland is a person's own Mara made visible in Marath and met through the Whisp: never an outside being, always the person's own fear speaking (FP-3). Golding's beast, though, is savagery present from birth, while Mara is limits that experience wrote in, which the transfer can empty of their authority.
 - **A shared fear given a form.** The young boys' dread becomes one monster held in common, and Jack rules through it. That echoes the canon's shared Shadow of a community, which those who share it see as form and force; whether Marath has a collective layer is still open (Open W-03).
 
 **Where it clashes:**
 
-- **Darkness as human nature.** The novel's answer is that the evil was in the boys all along, and Bregman traces that answer to the dark opinion Golding held of himself. FringeIsland runs on Growth, not deficiency, and its Marath is evil at first sight but not at last sight.
+- **Darkness as human nature.** The novel's answer is that the evil was in the boys all along, and Bregman traces that answer to the dark opinion Golding held of himself. FringeIsland runs on Growth, not deficiency, holds that no one is one kind of person all through (FP-5), and its Marath is evil at first sight but not at last sight.
 - **An ending in grief, not growth.** No one on the island comes to see and hold what had them; the boys are simply stopped by an adult from the war outside, and Ralph weeps. In FringeIsland the way through is the transfer, chosen by the human, and the research's design principles have the saga end in rest and arrival.
 
 **My suggestion:** Take one image from Golding himself: the creature everyone fears, which turns out to be made of the fearers. It could help shape how a community first meets a shared Shadow in Marath, as a beast the group has fed together, so long as the story keeps the canon's difference that Mara is learned, not innate, and can be outgrown. The Coral Island is named in `roots`, since Golding answered it openly in the text and in his own account of the book. Caveats: the novel is still in copyright and so recognisable that any island of children will be read as Golding's; its view of human nature is contested, as Bregman's case shows; and the 'Ata castaways are real Tongan men with their own story, which should not be borrowed as a plot.

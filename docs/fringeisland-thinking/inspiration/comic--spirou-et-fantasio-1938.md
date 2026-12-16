@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "A rival to Tintin that Franquin filled with inventions of his own, above all a bungling genius whose radio waves turn people into obedient followers who never notice the switch, and who is later won back as a friend."
 tags: [adventure, humour, mind-control, inventor, mad-scientist, villain-redeemed, creatures]
-touches: [mara]
+touches: [mara, ways-of-choosing, fixed-points]
 roots: []
 related: [comic--the-adventures-of-tintin-1929, event--project-mkultra-1953]
 status: new
 promoted_to: ""
 notes: "French title Spirou et Fantasio; also called Spirou. First appeared 21 April 1938 in the first issue of Le Journal de Spirou (Dupuis); still running. Rated as a whole series, with focus on Franquin's era: the Count of Champignac (from Il y a un sorcier à Champignac, 1951), the Marsupilami (from Spirou et les héritiers, 1952), and the Zorglub diptych Z comme Zorglub (1961) and L'ombre du Z (1962), serialised from 1959. Not in the research reports or the discovery file. No documented source of the key idea; mind control by hypnosis or rays is a long-standing trope (Trilby, 1894; The Manchurian Candidate, 1959), a precedent only."
 analysed: 2026-12-13
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Spirou_%26_Fantasio
   - https://en.wikipedia.org/wiki/Zorglub
@@ -68,14 +68,14 @@ The series began as a direct answer to the success of Hergé's Tintin, as the No
 
 **Where it fits:**
 
-- **Obeyed without noticing.** The zorglonde's victims act on orders they never knew they received: Fantasio leaves the house in a daze and only comes round in a strange car, and Spirou carries the villain's message home. That is close to how the bible describes Mara, a voice obeyed without noticing; the zorglhommes' language, ordinary speech turned backwards, is a striking picture of one's own words turned against one.
+- **Obeyed without noticing.** The zorglonde's victims act on orders they never knew they received: Fantasio leaves the house in a daze and only comes round in a strange car, and Spirou carries the villain's message home. That is close to how the bible describes Mara, a voice obeyed without noticing, and to the second way of choosing, choosing without knowing why (row 1.2); the zorglhommes' language, ordinary speech turned backwards, is a striking picture of one's own words turned against one.
 
 There is no second strand: Zorglub's later change of heart comes from a drug and his shame over a failed stunt, not from anything that maps onto FringeIsland, and the Count and the Marsupilami are adventure-comic furniture.
 
 **Where it clashes:**
 
-- **The voice comes from outside.** The zorglonde is a machine run by someone else, and its victims are robbed of free will by a rival. Mara is the person's own negative inner voice, not a separate being, and in FringeIsland the human decides.
-- **Freed by a gadget.** Fantasio resists with the Count's shield, and Zorglub only sees his wrongs under a drug. In FringeIsland Mara's authority empties through the transfer, the person's own growth, not through a device or a dose.
+- **The voice comes from outside.** The zorglonde is a machine run by someone else, and its victims are robbed of free will by a rival. Mara is the person's own inner voice, never an outside being that invades a person (FP-3), and in FringeIsland the human decides.
+- **Freed by a gadget.** Fantasio resists with the Count's shield, and Zorglub only sees his wrongs under a drug. In FringeIsland Mara loses its power when the person tests its warning and it does not come true, never by force, magic or someone else's word (FP-4); its authority empties through the transfer, the person's own growth, not through a device or a dose.
 
 **My suggestion:** Take the Zorglub image, not the frame: people who act on an order they cannot see, and a hidden language that is only one's own speech reversed, are vivid pictures for how Mara works unnoticed. Turn the source inward before using it, since in FringeIsland no villain sends the wave; the voice is the person's own. The Count of Champignac and the Marsupilami are charming but do not map onto any FringeIsland element. Spirou and Zorglub belong to Dupuis, while Franquin kept the rights to the Marsupilami, and the zorglonde and the backwards speech are recognisable, so borrow the idea, not the names or the device. Mind control also has a real history with victims (see the library's entry on Project MKUltra), so the image should stay a metaphor for an inner voice and never point at real people.
 

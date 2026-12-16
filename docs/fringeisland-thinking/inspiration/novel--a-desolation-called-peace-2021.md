@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "An envoy who carries two copies of her dead predecessor's mind in an implant is sent to talk with a group mind that thinks only a singing 'we' can be a person, and that sees single humans as 'clever meat'."
 tags: [first-contact, language, hive-mind, personhood, memory, identity, empire, space-opera]
-touches: [marath, mara, whisp, older-mythology]
+touches: [marath, mara, whisp, older-mythology, fixed-points]
 roots: [novel--a-memory-called-empire-2019, novel--foreigner-1994]
 related: [novel--ancillary-justice-2013, tv--pluribus-2025, novel--a-memory-called-empire-2019]
 status: new
 promoted_to: ""
 notes: "Second book of the Teixcalaan duology. Rated as the book itself, on its own reviews; the first book, A Memory Called Empire (2019), which introduced the imago, is named in roots."
 analysed: 2026-12-12
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/A_Desolation_Called_Peace
   - https://en.wikipedia.org/wiki/A_Memory_Called_Empire
@@ -63,13 +63,13 @@ Alien hive societies go back at least to H. G. Wells's The First Men in the Moon
 
 - **Hostile at first sight, not at last.** The aliens arrive as a massacre and a sickening noise, and only patient listening shows a mind with reasons of its own. That echoes Marath, hostile and at first sight evil, though that first sight is not the last word.
 - **Something in you that is not yet you.** Mahit lives with two versions of another person's memories pressing on her own, and her slow, painful work of folding them in is a picture of how hard it is to hold an inner voice up and see it. As an image only, it can help show the transfer, where what has had a person becomes something they can see and test.
-- **Predecessors' memories handed down.** Lsel carries the memories of earlier office holders from person to person in lines of implants. That loosely echoes the old travellers' drips that still hang in the Tree for FIMs to find, never told.
+- **Predecessors' memories handed down.** Lsel carries the memories of earlier office holders from person to person in lines of implants. That loosely echoes the drips in the Tree, one for every person, which the travellers of the 1900s found and whose orbs they carried in memory (row 2.8).
 
 **Where it clashes:**
 
 - **Another person's mind inside you.** The imago is someone else, a dead predecessor, living in Mahit's head. That pulls against the Whisp, which is the human's own voice and not a companion, and against Mara, which is the person's own voice and not a separate being.
-- **An outside enemy, not an inner one.** The threat is a separate alien people from beyond the border, met by fleets and diplomats. Marath is not an outside power: it is Mara made into a place, the person's own negative inner voice given form, so the book's enemy cannot stand in for it without losing what Marath is.
-- **A group mind that denies individual persons.** The aliens' "we" erases the single person. FringeIsland keeps each FIM's ball inviolable and every ball glowing equal; whether Marath has a collective layer at all is still open (Open W-03).
+- **An outside enemy, not an inner one.** The threat is a separate alien people from beyond the border, met by fleets and diplomats. Marath is not an outside power: it is the dark future, where today's problems broke through because of how people choose (FP-1), and it resonates with Mara at every size, so the book's enemy cannot stand in for it without losing what Marath is.
+- **A group mind that denies individual persons.** The aliens' "we" erases the single person. FringeIsland keeps each FIM's orb her own, with a signature that is hers alone (FP-11), and every ball glowing equal; whether Marath has a collective layer at all is still open (Open W-03).
 
 **My suggestion:** Take one image and one stance, and leave the frame. The image is the envoy who must slowly fold inherited voices into her own self without being taken over by them, which storytellers can use, reworked, to show how hard it is to see an inner voice and take back its authority; it should stay a picture, since in FringeIsland both voices are the person's own, never another's. The stance is the book's way of meeting a hostile mind: listen until its reasons show, rather than strike first, which suits stories set in Marath. Leave the empire, the war, the group mind and the imago as a device. Caveats: the Teixcalaan names, the imago and the singing aliens are recognisable and under copyright, and the imago is better studied in A Memory Called Empire, where it was introduced.
 

@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 3
 one_liner: "A zombie apocalypse breaks out around a man so stuck in his routine that he fails to notice it, and the end of the world becomes the push he needed to grow up, told as a romantic comedy in which the living matter more than the dead."
 tags: [zombies, comedy, routine, growing-up, friendship, satire]
-touches: [mara, shadow, lines, transfer, ordinary-world, whisp]
+touches: [mara, shadow, lines, transfer, ordinary-world, whisp, ways-of-choosing]
 roots: [film--dawn-of-the-dead-1978, film--night-of-the-living-dead-1968]
 related: [film--night-of-the-living-dead-1968, film--dawn-of-the-dead-1978]
 status: new
 promoted_to: ""
 notes: "Premiered in London on 29 March 2004; released in Britain on 9 April and in the United States on 24 September 2004. The first film of Wright and Pegg's Three Flavours Cornetto trilogy, followed by Hot Fuzz (2007) and The World's End (2013). Grew out of a zombie episode of their sitcom Spaced (1999-2001). Romero's Dead films are its declared model, named as roots. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Shaun_of_the_Dead
   - https://en.wikipedia.org/wiki/Zombie_comedy
@@ -57,7 +57,7 @@ Comedy with zombies was not new: Wikipedia's history of the form runs from King 
 
 **Where it fits:**
 
-- **Living on autopilot.** The famous joke is that Shaun walks to the shop through the start of the apocalypse without noticing, as numb as the dead. It is a light-handed picture of Mara as the bible gives it: a voice obeyed without noticing, which needs to be discovered to be seen, not to be obeyed.
+- **Living on autopilot.** The famous joke is that Shaun walks to the shop through the start of the apocalypse without noticing, as numb as the dead. It is a light-handed picture of the first way of choosing in row 1.2, not choosing: he does as he always has, and circumstances decide the rest. The routine is Mara's (row 1.3), a voice obeyed without noticing, which needs to be seen, not obeyed. When Shaun at last acts for the people he loves, he moves to choosing knowingly, with others in mind.
 - **Crisis as the push to grow.** Everyone has told Shaun to grow up and sort himself out, and it never worked; what changes him is acting for the people he loves when it matters. That matches lived experience over instruction, and growth that comes from a step taken, not a lecture received.
 - **The pair's shared rut.** Shaun and Ed's life at the pub is a comfortable rule they share and that holds them both back. That is close to the bible's shared Mara, a hidden rule a pair shares, which takes form in Marath as their shared Shadow; who may face one and what its members see of it is open (Open B-15).
 - **Keeping, not destroying.** At the end Ed is not killed off but kept, changed and still a friend. It is a playful echo of the bible's terminus for Mara: integration, not destruction, the content owned and the rule gone.
@@ -65,7 +65,7 @@ Comedy with zombies was not new: Wikipedia's history of the form runs from King 
 **Where it clashes:**
 
 - **The human is the thing at risk.** People are bitten, turn and are killed, Shaun's family among them. In FringeIsland the human is never the thing at risk; only the Whisp walks the world and can be hurt.
-- **The monster is other people.** The dead are neighbours and strangers, fought off with whatever comes to hand, records included. Mara is the person's own voice, met as their Shadow through the Whisp, never a crowd of others.
+- **The monster is other people.** The dead are neighbours and strangers, fought off with whatever comes to hand, records included. Mara is always the person's own voice, met as their Shadow through the Whisp, never an outside being or a crowd of others (FP-3).
 - **Being told to fix yourself.** The film's starting point is a man everyone thinks is lacking. FringeIsland's principle is growth, not deficiency, and a story never tells the FIM they are lacking.
 
 **My suggestion:** Take the frame's spirit rather than its monsters: a comedy in which a world-shaking danger is the backdrop and the real story is one person waking up from autopilot and acting for those they love. That fits FringeIsland's stories, where the danger is the Whisp's and the growth is the FIM's, and it shows how warmth and humour can carry a hard theme without pressure. Two pictures are worth keeping: the hero walking unaware through a changed world, as an image of Mara obeyed unseen, and the friend kept in the shed, as an image of something owned rather than destroyed. Take them from this film, which is their source. Leave the bites, the killing and the premise that the hero must be told to fix himself, which must be turned from a verdict on the hero into a choice he makes. Caveats: the film is in copyright and its look, cast and lines are very recognisable; it was made in the shadow of the British foot-and-mouth outbreak of 2001, which its director cites, a real animal epidemic in which herds were culled and burned; and FringeIsland's own fiction never names a real agency, country or war.

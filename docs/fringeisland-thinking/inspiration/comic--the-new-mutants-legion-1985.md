@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 3
 one_liner: "A boy's shattered mind becomes a city the heroes must walk through, where each of his personalities holds a different power and the figure blamed for the ruin turns out to have been mending it."
 tags: [divided-self, many-selves, enemy-within, hidden-adversary, mental-illness, memory, misreading]
-touches: [marath, mara, shadow, transfer]
+touches: [marath, mara, shadow, transfer, taken, fixed-points]
 roots: []
 related: [tv--legion-2017, comic--doom-patrol-1989, idea--dissociation-pierre-janet]
 status: new
 promoted_to: ""
 notes: "The Legion arc of The New Mutants (vol. 1): #25 (March 1985, Legion named in Moira MacTaggert's notes), #26 (April, first full appearance), #27 'Into the Abyss' (May) and #28 'Soulwar' (June). The analysis rates the arc and the character, not the whole series. The Shadow King's possession of David, which the FX series uses, belongs to later comics (by the Muir Island Saga), not to this arc. No documented source for the key idea was found, so roots is empty; Sybil (1973) is a precedent, not a named source."
 analysed: 2026-12-13
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Legion_(Marvel_Comics)
   - https://uncannyxmen.net/node/12508
@@ -66,12 +66,12 @@ The premise came out of a vogue: Flora Rheta Schreiber's Sybil (1973) and its 19
 **Where it fits:**
 
 - **A mind you can walk through.** David's inner life is drawn as ground: a ruined city built from the two places of his trauma, a mountain that grows taller each time the climbers look up, and a dome where the true self is held. Marath is Mara made into a place, and the Whisp walks there while the body stays in the Ordinary World; the arc is a worked example of a history of harm laid out as terrain.
-- **The feared figure, seen again.** The heroes arrive sure that Karami is the monster, and find inside the dome that he had been trying to repair David. The bible says Marath is "at first sight hostile, deceiving and evil", with Mara made into a place underneath; the arc models that second look, where what was taken for pure evil turns out to be something that can be understood and worked with.
+- **The feared figure, seen again.** The heroes arrive sure that Karami is the monster, and find inside the dome that he had been trying to repair David. The bible says Marath is "at first sight hostile, deceiving and evil", with Mara made into a place underneath, and in Marath a Whisp meets one of the taken whose own Mara is made visible in a form that fits the place, understood only by doing and looking back (rows 2.6, 2.7); the arc models that second look, where what was taken for pure evil turns out to be something that can be understood and worked with.
 - **Defences that were mostly illusion.** When Xavier and Dani test the foe, they find most of his defences were illusory, and the way into the dome opens. That is the shape of the transfer: what has had a person unseen becomes something they can see, hold and test, and its authority empties.
 
 **Where it clashes:**
 
-- **Many persons, not one person's voices.** David's personalities are separate people with names and powers, and one is a stranger's absorbed mind. Mara is the person's own voice and is not a separate being, and the Whisp is the human, not a companion.
+- **Many persons, not one person's voices.** David's personalities are separate people with names and powers, and one is a stranger's absorbed mind. FP-3 holds that Mara is always the person's own voice, never an outside being that invades a person, and the Whisp is the FIM's own possible future self (FP-9), not a companion. A mind absorbed from a stranger is the outside invader FP-3 rules out.
 - **Strangers inside a mind.** Xavier and a group of teenagers walk straight into David's psyche and see everything in it. In FringeIsland another FIM's Shadow manifests only along a shared line, and then only as form and force, never as content; strangers see no Shadow (§4.10), and the Shadow is always met through the Whisp.
 - **A real war and a stereotype.** The villain is an Arab terrorist, the inner city borrows war-torn Beirut, and the comic blurs several real diagnoses. FringeIsland's fiction never names a real war, and it tells real problems accurately and never in a stigmatising way, by the rules in §5.6.
 

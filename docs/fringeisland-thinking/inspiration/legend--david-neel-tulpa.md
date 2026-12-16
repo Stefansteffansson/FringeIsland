@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "A traveller says she thought a monk into being by concentration until others saw him too, that he slipped from her control, and that unmaking him took her six months."
 tags: [thought-form, made-by-mind, concentration, seen-by-others, loss-of-control, sacred-tradition, contested-source]
-touches: [shadow, mara, whisp, lines]
+touches: [shadow, mara, whisp, lines, fixed-points]
 roots: []
 related: [event--philip-experiment-1972, legend--ikiryo-japanese, comic--promethea-1999]
 status: new
 promoted_to: ""
 notes: "From her book Mystiques et Magiciens du Tibet (1929; in English as With Mystics and Magicians in Tibet, later Magic and Mystery in Tibet). Her own text was not read for this entry, only reports of it. On the queue's question: the reports read agree that the figure escaped her control and had to be dissolved; one calls it increasingly sinister; none says it attacked or harmed anyone, and she herself allowed it may have been her own hallucination."
 analysed: 2026-12-02
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Tulpa
   - https://daily.jstor.org/where-tulpas-come-from/
@@ -59,7 +59,7 @@ The parts were in circulation before she wrote. The scholars Natasha Mikles and 
 
 **Where it fits:**
 
-- **One's own mind given a form.** The monk is the maker's own thought, met as a figure. In the canon Mara, the person's own negative inner voice, is met in Marath as a form, the Shadow. The likeness ends there: Mara is not made on purpose.
+- **One's own mind given a form.** The monk is the maker's own thought, met as a figure. In the canon Mara, the person's own negative inner voice, is met in Marath as a form, the Shadow. FP-3 allows exactly this much: a story may give Mara a shape, but what the figure says is the person's own fear. The likeness ends there: Mara is not made on purpose.
 - **Seen by others.** Her companions are said to have seen the monk. The glossary says a Shadow manifests to others only along a shared line, as form and force, so the canon already has its own, narrower rule for this.
 - **Hard to undo.** Dissolving the figure took far longer than making it. That is a fair picture of how long an old inner voice keeps its hold, which the transfer addresses.
 
@@ -67,7 +67,7 @@ The parts were in circulation before she wrote. The scholars Natasha Mikles and 
 
 - **A separate being.** The tulpa is a second person who walks beside its maker and gains a will of its own. The Whisp is the human, not a companion, and Mara is not a separate being.
 - **Made by a technique.** The figure is produced by long concentration and rites. Nothing in FringeIsland asks a FIM to induce an altered state, and entry is by choosing and seeding, through the Gimbal and the ball.
-- **Ended by destroying it.** The story closes when the figure is dissolved. In the transfer Mara's authority empties while the knowledge is kept, and the rule is gardening, not guarding: nothing is permanently destroyed.
+- **Ended by destroying it.** The story closes when the figure is dissolved by long effort of will. Mara loses its power when its warning is tested and does not come true, never by force or technique (FP-4). In the transfer Mara's authority empties while the knowledge is kept, and the rule is gardening, not guarding: nothing is permanently destroyed.
 - **A claim about the paranormal.** The tale asks to be believed as an event. FringeIsland speaks its own language with the science beneath it: informed by, never equal to.
 
 **My suggestion:** Take nothing from the frame and one thought from the story: what a mind has made and fed for a long time does not vanish when its maker decides it should. That is true of Mara, and writers may find the six months useful as a measure of patience. Do not use the word tulpa, the monk, or any idea of making a companion by concentration; that last is close to the "imaginary friend" practice of today's tulpamancers and far from the Whisp. Caveats: this is one traveller's report, unverified, and her own doubt about it should be kept with it. It borrows a term from Tibetan Buddhism, a living tradition in which the word has a different and sacred sense; the scholars cited here hold that her use owes much to Theosophy, so the story should never be presented as Tibetan teaching. The popular version in which the creature turns on its maker goes beyond what the reports read for this entry say. Her book itself was not read, so details here rest on summaries that differ in emphasis. It relates to `event--philip-experiment-1972`, where a group set out to produce a figure they had invented, and to `legend--ikiryo-japanese`, where part of a living person acts apart from them. The research reports and the discovery file do not mention it.

@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "Full title The Coral Island: A Tale of the Pacific Ocean. On sale from early December 1857; the first edition is dated 1858."
 analysed: 2026-12-13
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_Coral_Island
   - https://william-golding.co.uk/lord-flies-coral-island

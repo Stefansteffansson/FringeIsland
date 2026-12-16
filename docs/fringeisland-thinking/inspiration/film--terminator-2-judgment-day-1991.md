@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 3
 one_liner: "The killing machine of the first film comes back as a boy's protector, is taught by him not to kill, and helps mother and son go after the cause of the dark future instead of only running from it."
 tags: [time-travel, future-at-stake, future-reaching-back, artificial-intelligence, made-beings, father-and-son, sacrifice, breaking-cycles, tender-monster]
-touches: [backdrop, dark-future, marath, finder, gimbal, graduation]
+touches: [backdrop, dark-future, marath, upgrader, gimbal, graduation, ways-of-choosing, contact-across-time, fixed-points]
 roots: [film--the-terminator-1984]
 related: [idea--bootstrap-paradox, tv--person-of-interest-2011, tv--dark-2017, film--the-terminator-1984, film--the-creator-2023]
 status: new
 promoted_to: ""
 notes: "First release confirmed: 3 July 1991 in the United States. Named reviews are taken from Wikipedia's reception section. Rotten Tomatoes figures were read from the site's own page. Uniqueness is rated on this film's own reception, under the rule for sequels (Stefan, 2026-12-03); it was 2 under the earlier reading."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Terminator_2:_Judgment_Day
   - https://www.rottentomatoes.com/m/terminator_2_judgment_day
@@ -58,19 +58,19 @@ This is a sequel to The Terminator (1984), the root entry `film--the-terminator-
 
 **Where it fits:**
 
-- **A dark future that need not happen.** Where the first film closes its loop, this one has its people try to stop the war from ever starting. That matches the deep backdrop: a future is possible, never fixed, and the dark future is one pole, not a fate.
-- **Evil at first sight, not at last sight.** The figure the audience learned to fear returns as the one who keeps faith. That echoes Marath, which is evil at first sight but not at last sight.
+- **A dark future that need not happen.** Where the first film closes its loop, this one has its people act on the cause so that the war never starts. That matches row 1.1 and the open rule of FP-1 and FP-2: Marath is a possible future, never a fixed one, and the present can still turn it.
+- **AI that takes over because people handed it the choices.** Skynet rises because a company races to build it and a state hands it the defence of the country. That is FP-12 almost word for word, AI taking control only where people hand it their choices, and the race of row 1.6 and row 3.4, where a company releases faster than it can test because its competitors do.
 - **Fear makes a person less than herself.** Sarah's knowledge of the coming disaster has made her cold and violent, and she stops short only when she sees what she is about to do. The film shows what a dark future does when it works as a whip, which is why FringeIsland treats it as a stake only.
-- **Found remains, reverse-engineered.** The engineer builds on the remains of a device from another time without knowing what it will become. That echoes the finder, who reverse-engineered an old gimbal device and reopened the way.
+- **Found remains, reverse-engineered.** The engineer builds on the remains of a device from another time without knowing what it will become. That echoes the upgrader of row 5.3, who took an old hand-held gimbal from the closed facilities, built on it, and did not know what answered when the channel opened.
 
 **Where it clashes:**
 
-- **A machine saves the child.** The guardian fights, protects and at last sacrifices itself. In FringeIsland the saviour is the human, never the machine, and AI is an extension of human capability.
-- **A companion at the side.** The guardian is a separate being that obeys the boy. The Whisp is the human, not a companion, and it never steers.
+- **Travellers change the past.** Machines and a soldier are sent back in time to stop or to cause what happened. FP-14 rules that only a Whisp travels in time and that a contact with the past can leave a sign and never prevent what happened (rows 4.2, 4.3). The turn of the plot has to be told from the present acting on its own future, never from the future reaching back to undo.
+- **A machine saves the child.** The guardian fights, protects and at last sacrifices itself. FP-12 rules that AI in a story is never the hero that saves people, and the saviour is the human, never the machine.
+- **A companion at the side.** The guardian is a separate being that obeys the boy. The Whisp is the human's own possible future self, not a companion, and it never chooses for the FIM (the open rule of FP-9).
 - **Peace by gunfire.** The story argues for life through chases, shooting and a last destruction in molten steel, a contradiction its own reviewers noticed. By "gardening, not guarding" nothing is permanently destroyed.
-- **The child is the thing at risk.** The film's tension is the danger to John. In FringeIsland the human is never the thing at risk.
 
-**My suggestion:** Drop the frame of hunters and guardians and keep three strands. The first is the open future: the turn from surviving a fixed doom to acting on its cause is the same turn the backdrop makes, and the pair of films shows the difference clearly. The second is the hardened parent: a person who lives in fear of the dark future becomes like the thing she fears, and softens when she chooses not to destroy. That is a usable picture of why FringeIsland never uses the dark future as pressure. The third is the engineer who builds on something found, which sits beside the finder in the older mythology; the older mythology's open parts are still to be settled (Open S-13), so treat this as an echo only. The guardian that leaves when its work is done resembles a platform built to graduate, but it is a machine companion, and the strand should not be taken in that form. Leave out the machines, the names and the famous lines. The film is not in the research reports or the discovery file. `film--the-terminator-1984` is named as the root, and `idea--bootstrap-paradox`, which the library holds, covers the loop both films touch.
+**My suggestion:** Drop the frame of hunters and guardians sent through time and keep three strands. The first is the open future: the turn from surviving a fixed doom to acting on its cause is the same turn the blueprint makes, told from the present (row 1.1). The second is how Skynet comes about, people and companies handing a machine their choices in a race, a clear picture of FP-12 and of a chronicle of AI (row 3.4), as long as the machine is never evil by nature. The third is the engineer who builds on something found, which sits beside the upgrader (row 5.3); who the upgrader is stays a secret of the blueprint (row 5.4), so treat this as an echo only. The hardened parent is a usable picture of why FringeIsland never uses the dark future as pressure. Leave out the machines, the time travel, the names and the famous lines. The film is not in the research reports or the discovery file. `film--the-terminator-1984` is named as the root, and `idea--bootstrap-paradox`, which the library holds, covers the loop both films touch.
 
 ## Experience
 

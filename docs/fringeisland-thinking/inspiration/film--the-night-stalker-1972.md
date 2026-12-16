@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "A vampire is tracked through a modern city as a matter of logic, by a reporter whom no one believes, and once he has killed it the city's officials erase the truth and run him out of town."
 tags: [lone-witness, disbelief, hidden-layer, conspiracy, detective, monsters, city, adaptation]
-touches: [ordinary-world, near-side, shimmer, older-mythology, backdrop]
+touches: [ordinary-world, near-side, shimmer, older-mythology, backdrop, second-era]
 roots: [novel--the-night-stalker-1973]
 related: [tv--kolchak-the-night-stalker-1974, tv--the-x-files-1993, film--invasion-of-the-body-snatchers-1956, novel--the-night-stalker-1973]
 status: new
 promoted_to: ""
 notes: "A television film, first shown on ABC on 11 January 1972; some listings give 1971, the year of production, but the broadcast date is consistent. The root of I0124 (Kolchak: The Night Stalker); facts agree with that entry. Root: Jeff Rice's novel, unpublished when the film was made (as The Kolchak Papers) and published in 1973 as The Night Stalker, per Wikipedia; the slug uses the published title and year. Followed by The Night Strangler (1973), the series (1974-1975) and a short-lived remake series, Night Stalker (2005). Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_Night_Stalker_(1972_film)
   - https://moriareviews.com/horror/night-stalker-tv-movie-1972.htm
@@ -58,7 +58,7 @@ The film arrived in a wave rather than ahead of one: Moria's reviewer traces the
 **Where it fits:**
 
 - **A hidden reality laid over a real city.** The vampire lives inside the ordinary life of a busy modern city, unseen until one man starts looking. That faintly echoes the near side, laid over the Ordinary World's coordinates and seen only through the Shimmer.
-- **The record that vanishes.** By the end every body is cremated, every witness has left or gone silent, and only a reporter's tape remains. That echoes the older mythology, a project shut down so fast that what is left is found breadcrumb by breadcrumb, never told.
+- **The record that vanishes.** By the end every body is cremated, every witness has left or gone silent, and only a reporter's tape remains. That echoes the second era: a project shut down suddenly, hidden away and made to look like an ordinary closure, so that the world of the stories knows nothing of it (rows 2.2, 5.8), and what is left is found breadcrumb by breadcrumb, never told. A log still lying in an archive is one of the blueprint's own pictures (row 4.4).
 - **One honest witness.** Kolchak keeps telling what he saw when everyone around him wants it buried. That echoes the backdrop's discovery as something found and pieced together by the person, not handed down.
 
 **Where it clashes:**
@@ -67,7 +67,7 @@ The film arrived in a wave rather than ahead of one: Moria's reviewer traces the
 - **Fear and a hunt.** The film works by making the viewer afraid of a killer among real people. In FringeIsland the world contains threat but the experience does not, and the human is never the thing at risk.
 - **A real city and a real agency.** The story is set in Las Vegas, and the hero's friend is an agent of the FBI. FringeIsland's fiction never names a real agency or country.
 
-**My suggestion:** Drop the frame, a vampire hunt in a real city, and keep one strand for the older mythology: a true event that was covered up so thoroughly that only one man's recording is left, and that recording is how the story is told. That suits a backdrop discovered breadcrumb by breadcrumb, and the tape-recorded account is a device a story season could use, as long as no real agency, place or war is named. Leave the monster, the stake and the threat behind. The rumpled reporter in the straw hat, the vampire Skorzeny and the Las Vegas setting are too recognisably this film's. The victims are almost all young women, used as the plot's opening corpses, and the girlfriend is forced out of town as an "undesirable element", a remnant, per Wikipedia, of a script that made her a sex worker; none of that should be carried over. The root is Jeff Rice's novel. The film is not in the research reports or the discovery file.
+**My suggestion:** Drop the frame, a vampire hunt in a real city, and keep one strand for the second era (Cornerstone 2): a true event that was covered up so thoroughly that only one man's recording is left, and that recording is how the story is told. That suits a backdrop discovered breadcrumb by breadcrumb, and the tape-recorded account is a device a story season could use, as long as no real agency, place or war is named. Leave the monster, the stake and the threat behind. The rumpled reporter in the straw hat, the vampire Skorzeny and the Las Vegas setting are too recognisably this film's. The victims are almost all young women, used as the plot's opening corpses, and the girlfriend is forced out of town as an "undesirable element", a remnant, per Wikipedia, of a script that made her a sex worker; none of that should be carried over. The root is Jeff Rice's novel. The film is not in the research reports or the discovery file.
 
 ## Experience
 

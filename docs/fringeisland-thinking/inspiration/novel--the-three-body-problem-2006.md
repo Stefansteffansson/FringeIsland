@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 2
 one_liner: "A scientist who has lost faith in humanity answers a warning from another world by inviting it to come, and the invaders, 450 years away, send ahead protons turned into machines that stop Earth's science from advancing."
 tags: [first-contact, deep-time, despair, secret-society, hidden-game, future-at-stake, hard-science]
-touches: [dark-future, backdrop, gimbal, becoming-a-fim, mara]
+touches: [dark-future, backdrop, gimbal, becoming-a-fim, mara, ways-of-choosing, counterforce, fixed-points]
 roots: []
 related: [tv--3-body-problem-2024, novel--roadside-picnic-1972, novel--solaris-1961, novel--children-of-time-2015]
 status: new
 promoted_to: ""
 notes: "The root of tv--3-body-problem-2024 (I0084). Original title 三体 (Sān tǐ). Serialised in Science Fiction World in 2006 and published as a book in 2008; the slug and the year field take 2006, the first year. It is the first novel of the trilogy Remembrance of Earth's Past; this entry keeps to the first volume. The story opens on real political violence in a real country; see the caveat. No single earlier source was found for the key idea, so roots is empty. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_Three-Body_Problem_(novel)
   - https://www.kirkusreviews.com/book-reviews/cixin-liu/the-three-body-problem/
@@ -61,13 +61,13 @@ Meeting another world, and being invaded by it, is one of science fiction's olde
 
 **Where it fits:**
 
-- **The belief that we cannot save ourselves.** Ye Wenjie's act grows from one settled conviction, that humanity is past mending on its own. That is close to Mara, a voice full of what experience wrote in as limits and obeyed without noticing, and the story's whole dark future follows from it.
+- **The belief that we cannot save ourselves.** Ye Wenjie's act grows from one settled conviction, that humanity is past mending on its own. That is close to Mara, a voice full of what experience wrote in as limits and obeyed without noticing, and the story's whole dark future follows from it. In the blueprint's terms she chooses without knowing why, her own fear and grief deciding (row 1.2), and the few can steer only because the many let them (row 1.5).
 - **A future the present must answer for.** The fleet will arrive long after everyone alive is dead, and the book asks what people owe to a time they will not see. FringeIsland's deep backdrop also puts a possible future at stake, with a dark future as one pole.
 - **A game that is a doorway.** The game looks like play and is a way into a hidden matter; the movement uses it to find recruits and to win sympathy. That echoes the Gimbal and becoming a FIM, where entertainment is the surface and a newcomer steps through by choice.
 
 **Where it clashes:**
 
-- **The trouble comes from outside.** The invaders are another species with a fleet. Marath is Mara made into a place, and Mara is the person's own voice, not a separate being.
+- **The trouble comes from outside.** The invaders are another species with a fleet. Marath is the dark future that people's own choosing makes (FP-1), and Mara is the person's own voice, not a separate being (FP-3). Read as the thing in Marath that wants out into our time, the fleet would also break the open rule of FP-8, since that is never shown whole or named.
 - **The threat is a whip.** Science is broken on purpose so that people will despair, and some do. In FringeIsland the dark future is a stake, never a whip, and every mechanic that motivates by threat is ruled out.
 - **The human is the thing at risk.** Scientists die, and the species faces its end. In FringeIsland the human is never the thing at risk; the world contains threat and the experience does not.
 - **The game recruits for a hidden cause.** Players are chosen for a movement they have not been told about. FringeIsland keeps its scaffolding out of sight, but everything it offers is voluntary and the human decides.

@@ -9,14 +9,14 @@ uniqueness: 5
 relevance: 2
 one_liner: "Beings from an older, dying planet, who may be what our own evolution leads to, overrun the heart of the greatest empire of its day and are undone not by human courage but by the germs of the world they came to take."
 tags: [invasion, first-contact, collapse, future-at-stake, survival, forerunner, cautionary-tale]
-touches: [marath, dark-future, older-mythology, backdrop]
+touches: [marath, dark-future, older-mythology, backdrop, counterforce, second-era]
 roots: []
 related: [novel--the-day-of-the-triffids-1951, game--half-life-2-2004]
 status: new
 promoted_to: ""
 notes: "Serialised in Pearson's Magazine from April to December 1897; book edition 1898 (Heinemann). The year follows the serial, as the queue row and slug do. Root of novel--the-day-of-the-triffids-1951 (I0275): Wyndham often acknowledged its influence. No root in roots: Wells said the invaders came from his brother's remark about beings from another planet dropping from the sky, which is not a work; invasion literature (The Battle of Dorking, 1871) is the source of a form and is named in the text. The library holds no adaptation yet (radio 1938, films 1953 and 2005). Not named in the research reports or the discovery file."
 analysed: 2026-12-08
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_War_of_the_Worlds
   - https://sf-encyclopedia.com/entry/wells_h_g
@@ -56,16 +56,16 @@ Wells did not invent the invasion story: George Chesney's The Battle of Dorking 
 
 **Where it fits:**
 
-- **The invader as our own future.** Wikipedia notes that the narrator cites an 1893 article, probably Wells's own "The Man of the Year Million", in which human brains outgrow bodies until machines must do the work, and Wells's son Anthony West traced the novel's seed to the fear that humanity might become something "inhuman, unsympathetic, and overwhelmingly powerful". That makes the Martians a possible end of our own road, which echoes the backdrop's dark future and Marath as one pole of a continuum of futures.
-- **Something came through.** A door is opened and something hostile pours through it. That echoes the older mythology, where something came through when the door was first fully opened, whether it was Nalome answering or something of Marath noticing the door; canon leaves which it was unknown.
+- **The invader as our own future.** Wikipedia notes that the narrator cites an 1893 article, probably Wells's own "The Man of the Year Million", in which human brains outgrow bodies until machines must do the work, and Wells's son Anthony West traced the novel's seed to the fear that humanity might become something "inhuman, unsympathetic, and overwhelmingly powerful". That makes the Martians a possible end of our own road, which echoes row 1.1: Marath is the future where today's problems have broken through in full, and something in Marath, which keeps that dark future alive, wants out into our time (row 2.2, FP-8).
+- **Something tries to come through.** A door is opened and something hostile pours through it. In the blueprint, when those who ran the second era went into Marath, something inside Marath tried in that same moment to come out into our time, and every portal to Marath was closed before it could (row 2.2).
 
 **Where it clashes:**
 
 - **Nobody saves the world.** The Martians die of germs, not human courage or skill, and the people in the book mostly flee, hide or break down. The backdrop's possible future rests on the human as saviour, never the machine; here the saviour is neither.
-- **A war of bodies.** The Martians come in body, and humans are hunted and eaten. In FringeIsland the body always stays in the Ordinary World and only the Whisp crosses, so the novel is a contrast, not a model.
-- **An enemy with no second look.** The Martians stay monsters to the end: the story is a struggle for survival that ends in their extermination, and nobody comes to understand them. Marath is evil at first sight but not at last sight, so a world met only as an enemy to be wiped out pulls against it.
+- **A war of bodies, shown whole.** The Martians come in body, are seen and described in full, and humans are hunted and eaten. In FringeIsland the body always stays in the Ordinary World and only the Whisp crosses; nothing comes out of Marath (row 4.5), and what wants out is never named, shown whole or explained except in a mythology arc (FP-8's open rule). The invasion is the core of the novel's frame, which is why this stays a 2.
+- **An enemy with no second look.** The Martians stay monsters to the end: the story is a struggle for survival that ends in their extermination, and nobody comes to understand them. Marath is evil at first sight but not at last sight, every place in it can still turn (the open rule of FP-1 and FP-2), and it has people of its own, the taken, who are not part of its hostility (row 2.5), so a world met only as an enemy to be wiped out pulls against it.
 
-**My suggestion:** Drop the frame and keep one strand, taken from the novel itself: the invader who turns out to be a picture of where our own path may lead. As a proposal, that could be a backdrop truth: the dark future does not arrive from elsewhere, it is our own trajectory met from outside, which fits canon's view that personal growth and the world's future are one mechanism at different sizes. Canon does not say that anything of the dark future comes into the present, so any such crossing would be new and needs Stefan's ruling. The tripods, the heat-ray, the red weed and the death by germs belong only to the work; they are among the best-known images in science fiction. Caveats: the novel is set in real places in England and reads as a comment on real empires, and FringeIsland's fiction never names a real country or war; it is graphically violent.
+**My suggestion:** Drop the frame and keep one strand, taken from the novel itself: the invader who turns out to be a picture of where our own path may lead. The blueprint now holds that truth: Marath is the dark future, our own trajectory if the problems break through (row 1.1), and something in it wants out into our time (FP-8). It also rules that nothing has come out (rows 2.2, 4.5) and that what wants out is a secret (row 5.4), so the novel may lend only the unease of a future that presses toward the present, never an arrival, and any story that touches it is a mythology arc. The tripods, the heat-ray, the red weed and the death by germs belong only to the work; they are among the best-known images in science fiction. Caveats: the novel is set in real places in England and reads as a comment on real empires, and FringeIsland's fiction never names a real country or war; it is graphically violent.
 
 ## Experience
 

@@ -6,17 +6,17 @@ year: 1971
 creator: "Robert Wise (director and producer); screenplay by Nelson Gidding; Universal Pictures"
 origin: "United States"
 uniqueness: 4
-relevance: 3
+relevance: 4
 one_liner: "A microbe from space wipes out a desert town, and the whole fight against it is laboratory procedure, carried out by a handful of scientists sealed underground for a government that turns out to want such organisms as weapons, beside a bomb that could make the danger worse."
 tags: [contagion, secret-project, hard-science, containment, biological-weapons]
-touches: [older-mythology, finder, gimbal, marath, stories-seasons-episodes]
+touches: [older-mythology, upgrader, gimbal, marath, stories-seasons-episodes, second-era, counterforce]
 roots: [novel--the-andromeda-strain-1969]
 related: [film--westworld-1973, film--jurassic-park-1993, novel--the-andromeda-strain-1969, novel--jurassic-park-1990]
 status: new
 promoted_to: ""
 notes: "Released in the United States on 12 March 1971. Adapts Michael Crichton's novel The Andromeda Strain (1969); rated on the film's own reviews. A 2008 television miniseries adapts the same novel. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_Andromeda_Strain_(film)
   - https://www.inverse.com/entertainment/the-andromeda-strain-55-year-anniversary
@@ -56,23 +56,22 @@ A government satellite falls near Piedmont, a small town in New Mexico, and near
 
 Life from space had come back to Earth on screen before: in the British film The Quatermass Xperiment (1955), a crashed rocket's last crewman is slowly becoming an alien organism that could swallow the world. What reviewers single out as new in Robert Wise's film is its method; Don Kaye, writing for Inverse in 2026, admires that the alien threat is fought by lab work alone, without the hardware and combat of the usual invasion film, and the genre site Moria finds it one of the rare science-fiction films that shows the plodding routine of real lab work, with screens and mechanical arms more prominent than the people. Tyler Sage, in a 2021 retrospective for Ultimate Classic Rock, argues that the story put a fresh fear into popular culture, that an infection rather than aliens or the bomb could finish humanity, and the microbiologist Abigail Salyers credited it with making ordinary people worry about contamination from space. Critics at the time were divided: Roger Greenspun of The New York Times panned it, the critic John Simon granted it was well crafted but said it left no lasting mark, and today it sits at 60 on Metacritic and at 68% on Rotten Tomatoes from 44 reviews, where the consensus still credits its "striking intelligence". By Sage's own account it has not aged well: he finds the pace sluggish for any era and thinks the split-screen shots and the effects now look quaint. It follows Michael Crichton's novel of 1969 closely, and Kaye notes that Wise kept the book's documentary feel, opening on a disclaimer that presents the story as true and giving the first half to quarantine routines. A clearly fresh template for the scientific outbreak thriller, with one clear precedent and a reception that stays mixed on pace, it earns a 4 rather than a 5.
 
-## Relevance to FringeIsland: 3/5
+## Relevance to FringeIsland: 4/5
 
 **Where it fits:**
 
-- **The sealed facility.** Wildfire is a secret laboratory buried underground and built to hold what comes from outside. The older mythology (bible §5.10) has a classified project, smaller facilities sealed for centuries, and a finder who took the old gimbal device from one of them; those facilities ran centuries ago and worked through lucid dreaming and out-of-body travel, so only Wildfire's routine, sealing and secrecy carry over, not its 1960s technology or its microbiology.
-- **Research with a war aim, found out late.** The government wanted organisms like Andromeda for weapons, and the film reveals it only near the end. The first opening in §5.10 was also a project that sought to go behind enemy lines; a hidden military purpose that surfaces late suits a breadcrumb, never a told fact.
-- **Something came through a door the project opened.** Andromeda arrives because the programme itself reached outward. In §5.10, when the door was first fully opened "something came through", and one reading is that something of Marath noticed the door; the shutdown left that door perhaps never properly closed. The film's closing warning that the next organism may not be beaten has the same unease.
-- **A safeguard that nearly destroys.** The bomb meant to make Wildfire safe would have fed the organism. Why the old programme went dark is unknown (Open S-13 leaves its fixed points open), and its own safeguards failing is one story a season or episode could explore.
+- **The secret facility of a project with a purpose.** Wildfire is a secret laboratory buried underground, run for a purpose its own staff learn late. The second era is the same frame: in the 1900s a project with a clear purpose, travellers as spies and agents, ran in hidden facilities, and its true aims changed as it went (rows 2.1, 5.1). Wildfire's routine, sealing and secrecy carry over; its microbiology does not, since the second era sent travellers out of body.
+- **Research with a war aim, found out late.** The government wanted organisms like Andromeda for weapons, and the film reveals it only near the end. Those who ran the second era chose only for their own sake, here and now, at others' cost (row 2.1); a hidden purpose that surfaces late suits a breadcrumb, never a told fact.
+- **Something came through because the project reached out.** Andromeda arrives because the programme itself reached outward. In row 2.2, precisely because those who ran the project went into Marath, something inside Marath decided to come out into our time, and it is still there (row 5.7, FP-8). The film's closing warning that the next organism may not be beaten has the same unease.
+- **A safeguard pulled at the last moment.** The film turns on a self-destruct and the scientists' race to stop or time it. In row 2.2 one of the last researchers pulled the emergency brake and closed every portal to Marath, shutting a loved one in; a safeguard decided in a single night, at a cost, is the film's climax turned inward.
 
 **Where it clashes:**
 
+- **The counterforce shown whole.** The film studies its organism under the microscope and explains it. What in Marath wants out is never named, shown whole or explained, except in a mythology arc (FP-8's open rule).
 - **The human at risk.** A microbe kills a whole town, and the stakes are the death of all life. FringeIsland's principle is that the human is never the thing at risk: the world contains threat, the experience does not, and harm is told in story terms.
 - **Guarding, not gardening.** Wildfire's whole logic is walls, sterilisation and a bomb that destroys everything inside. FringeIsland grows by gardening, not guarding, and nothing is permanently destroyed; the worst case is "not yet grown".
 - **Real institutions named.** The film frames the story as testimony to a United States Senate committee and uses a real Air Force base. FringeIsland's fiction never names a real agency, country or war.
-- **Procedure over people.** Moria observes that the people are left without much personality on purpose, and that the machinery carries the film. FringeIsland puts humans first, and its saviour is the human, never the machine.
-
-**My suggestion:** Take the film's atmosphere, not its plot, for the older mythology: the routine, sealing and secrecy of a facility while it still ran, a purpose hidden from those who worked there, and the dread that what the project reached for had reached back. The old project's facilities ran centuries ago and reached the worlds through lucid dreaming and out-of-body travel (§5.10), so leave Wildfire's 1960s technology and its microbiology behind. Take it from the film, whose realism reviewers credit; Crichton's novel carries the same premise. Do not fix what came through as an organism or a contagion: §5.10 keeps it unknown, and Open S-13 still has to decide which of the older mythology's facts are fixed points. Caveats: the story draws on real Cold War biological weapons research and real fears of epidemics, so treat that history with care (rule 7), never model the old project on a real programme, and name no real agency or country. Leave out the "odd-man hypothesis", which Sage points out rests on the dated idea that only single men stay calm in a crisis. The film is under copyright, and its satellite, Wildfire and blood-crystal death are too recognisable to borrow as they are.
+**My suggestion:** Take the film's frame for the second era of Cornerstone 2, adapted: a secret facility of a project with a purpose hidden from those who worked there, the dread that what the project reached for had reached back, and a safeguard decided in one night. The second era ran in the 1900s and sent travellers out of body (row 2.1), so leave Wildfire's microbiology behind; its procedural, documentary tone could suit a mythology arc set in a facility, or the closed archive of today (row 5.3). Take it from the film, whose realism reviewers credit; Crichton's novel carries the same premise. Do not fix what came through as an organism or a contagion, or as anything at all: what wants out is a secret of the blueprint (row 5.4), never shown whole (FP-8's open rule), and any story that touches it is a mythology arc through the canon keepers. Caveats: the story draws on real Cold War biological weapons research and real fears of epidemics, so treat that history with care (rule 7), never model the old project on a real programme, and name no real agency or country. Leave out the "odd-man hypothesis", which Sage points out rests on the dated idea that only single men stay calm in a crisis. The film is under copyright, and its satellite, Wildfire and blood-crystal death are too recognisable to borrow as they are.
 
 ## Experience
 

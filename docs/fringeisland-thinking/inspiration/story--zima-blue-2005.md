@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "Root of I0194 Love, Death & Robots (2019), whose episode of the same name (Robert Valley, Passion Animation Studios, 15 March 2019) adapts it; the episode renames the narrator Claire Markham. In the story the narrator is the journalist Carrie Clay, who also narrates The Real Story (2002), the collection's opening story. The plot details in The idea are confirmed only through the episode's synopsis, which follows the same arc; no full synopsis of the printed story was found. Hook confirmed. No Goodreads figure for the single story. Not in the research reports or the discovery file."
 analysed: 2026-12-08
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Zima_Blue_and_Other_Stories
   - https://strangehorizons.com/non-fiction/reviews/galactic-north-and-zima-blue-and-other-stories-by-alastair-reynolds/

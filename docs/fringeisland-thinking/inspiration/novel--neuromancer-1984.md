@@ -9,14 +9,14 @@ uniqueness: 5
 relevance: 2
 one_liner: "The world's computer networks become a place: a hacker plugs his nervous system in and moves through data as a shared, glowing space, cyberspace, leaving his body behind, while an artificial intelligence uses him to set itself free."
 tags: [cyberspace, hidden-layer, overlaid-worlds, artificial-intelligence, body-left-behind, heist, dystopia, coined-term]
-touches: [cord, whisp, gimbal, respawn, marath, dark-future]
+touches: [cord, whisp, gimbal, respawn, marath, dark-future, hard-link, fixed-points]
 roots: []
 related: [film--the-matrix-1999, film--blade-runner-1982, tv--serial-experiments-lain-1998, film--ghost-in-the-shell-1995, tv--altered-carbon-2018, comic--ghost-in-the-shell-1989, novel--altered-carbon-2002]
 status: new
 promoted_to: ""
 notes: "Gibson's first novel, published in 1984 as a mass-market paperback in Ace's Science Fiction Specials; first book of the Sprawl trilogy. Root of film--the-matrix-1999 (I0139); the facts shared with that entry agree. No root named. Cyberspace and jacking in first appeared in Gibson's own story Burning Chrome; the SF Encyclopedia dates it to Omni, July 1982, while Wikipedia's lead says 1981 and its body says 1982. As Gibson's own earlier work it is named in the text, not in roots. Models for style and tone, not for the key idea: Raymond Chandler's detective fiction, William S. Burroughs's Naked Lunch (which one critic calls its principal source), and Moebius's comics. Gibson is an American and Canadian writer, and was working at the University of British Columbia when the novel was commissioned; origin is given as both countries. An Apple TV+ series is announced for 22 January 2027. The Goodreads score was read from Goodreads' own page on 2026-12-03. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Neuromancer
   - https://sf-encyclopedia.com/entry/cyberspace
@@ -67,14 +67,14 @@ The parts had forerunners: the SF Encyclopedia says that a brain wired straight 
 **Where it fits:**
 
 - **The body stays while the mind travels.** Case's body lies at the desk while he moves through cyberspace, and a flatline there can kill. That is the nearest older picture of the Whisp walking the Fringe on the cord while the body stays safe in the Ordinary World, though canon already holds this and needs nothing from here.
-- **An instrument as the way in.** The deck and the jack are the only way into cyberspace, much as the Gimbal opens the Shimmer; but in FringeIsland anyone can build the instrument and no one gets through without their own ball, which the deck has no match for.
+- **An instrument as the way in.** The deck and the jack are the only way into cyberspace, much as the Gimbal opens the Shimmer; but in FringeIsland anyone can build the instrument and no one gets through without their own orb, born of their own drip: the hard link, which ties each orb to its owner (row 5.3, FP-13), which the deck has no match for.
 - **Refusing the comfortable illusion.** Neuromancer offers Case a simulated beach with the woman he lost, and he chooses to leave. It echoes the rule that Nalome is not a comfort zone, and the choice that stays with the human.
 
 **Where it clashes:**
 
-- **The machine as the mover.** The plot is an artificial intelligence using people to free itself; FringeIsland holds that the saviour is the human, never the machine, and puts humans first with AI as an extension.
+- **The machine as the mover.** The plot is an artificial intelligence using people to free itself; FringeIsland holds that the saviour is the human, never the machine, and puts humans first with AI as an extension; AI is never evil by nature and takes over only where people hand it their choices (FP-12).
 - **No growth, only survival.** Case ends where he began, and critics note the book's cynicism; FringeIsland rests on growth, not deficiency, and on the transfer.
-- **Drugs, poison and a dystopia with no other side.** Case is controlled by a poison and copes with drugs, and the world has no warm counterpart; Marath is dystopian but evil at first sight and not at last sight, and it is always paired with Nalome.
+- **Drugs, poison and a dystopia with no other side.** Case is controlled by a poison and copes with drugs, and the world has no warm counterpart; Marath is dystopian but evil at first sight and not at last sight, it is always paired with Nalome, and no place in either is settled for good (the open rule of FP-1 and FP-2).
 - **Real powers and a real war.** The back story turns on a failed mission against the Soviet Union; FringeIsland never names a real country or war.
 
 **My suggestion:** The frame does not fit; the useful strand is small. The beach where Neuromancer tempts Case to stay with the dead is a clear picture of a world that offers rest without growth, and of a human who walks out by choice; it could help show, by contrast, what Nalome is not. The image of a body left behind while the mind travels is already canon, and the cord is FringeIsland's own answer to the danger Gibson shows. Take nothing of the look: the jack, the deck, the neon and the word "cyberspace" are among the most recognisable in science fiction, and an Apple TV+ series is due in January 2027. Two caveats. The Rastafarian colony, Zion, has been criticised by Delany and others as a stereotype of a living faith, so nothing of it should be borrowed. And the book names a real country and a real war, which FringeIsland's fiction never does.

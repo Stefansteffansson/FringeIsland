@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 3
 one_liner: "Between all the worlds lies a quiet wood that is no world itself, where every pool is a way into one, nothing ever happens, and a visitor soon feels they have always been there."
 tags: [other-world, thresholds, in-between-world, forgetting, portals, true-desire, experiment]
-touches: [portals, ball, cord, rest, nalome, older-mythology, far-side]
+touches: [portals, ball, cord, rest, nalome, older-mythology, far-side, second-era, hard-link, fixed-points]
 roots: []
 related: [novel--piranesi-2020, idea--imaginal-world, legend--peach-blossom-spring-chinese, novel--the-chronicles-of-narnia-1950, film--the-lion-the-witch-and-the-wardrobe-2005]
 status: new
 promoted_to: ""
 notes: "Sixth of the seven Chronicles of Narnia to be published (2 May 1955, The Bodley Head), first in the story's own order. Root of novel--piranesi-2020. The queue hook is close; one correction: by the summaries read, visitors to the wood grow drowsy and feel they have always been there, and it takes them a while to recall their lives, but no one in the book loses their identity for good. The wood's name comes from William Morris's The Wood Beyond the World (1894); Wikipedia's Narnia page adds that its function stems from Morris's The Well at the World's End, and that some scholars point to Dante or Algernon Blackwood. These are sources of parts, and none is given as a root. FringeIsland has touched the book already: research--worlds--parallel-worlds.md and research--worlds--portal-fantasy.md both name it, and the second names the wood as a model for later hub worlds."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_Magician%27s_Nephew
   - https://en.wikipedia.org/wiki/Narnia
@@ -68,18 +68,18 @@ Much of the book is openly borrowed: Mari Ness, rereading it for Reactor, says i
 **Where it fits:**
 
 - **A way through that needs a key.** The pools are passages into other worlds, and they do nothing without the right ring. That echoes the portals, which the ball opens, and the rule that anyone can build the instrument but no one gets through without the key.
-- **Making sure of the way back.** Polly will not explore any other world until they have tested that they can get home. That is the cord, the lifeline that is never severed, and the rule that a FIM can always reel in.
+- **Making sure of the way back.** Polly will not explore any other world until they have tested that they can get home. That is the cord, the lifeline that is never severed, and the rule that a FIM can never get stuck (FP-7); the second era's travellers, who had nothing to mark the way back, show what happens without it (row 2.3).
 - **Rest that can hold you.** The wood is a place where nothing ever happens, and it is lovely, and it makes a visitor forget why they came. This speaks to both halves of the canon: "Rest is legitimate", and Nalome is not a comfort zone.
-- **The one who sends others first.** Uncle Andrew will not go himself; he sends guinea pigs and then children. That is a small, sharp picture for the older mythology, whose project sent travellers out with no Whisp and no cord.
+- **The one who sends others first.** Uncle Andrew will not go himself; he sends guinea pigs and then children. That is a small, sharp picture for the second era, whose project pushed travellers out with no Whisp and no cord, run by people who chose only for their own sake (row 2.1), until those same people went in themselves (row 2.2).
 
 **Where it clashes:**
 
 - **Worlds somewhere else.** The wood leads away from London to separate worlds. The Fringe is laid over daily life, and a FIM's body always stays in the Ordinary World.
-- **A key that works for anyone.** Any hand that touches a ring is taken. The ball opens only to its own FIM and works only in its true owner's hands.
-- **A divine author and a pure enemy.** Narnia is made and ruled by Aslan, and Jadis is evil all through. In FringeIsland the saviour is the human, Mara is the person's own voice, and Marath is evil at first sight but not at last sight.
+- **A key that works for anyone.** Any hand that touches a ring is taken. The orb opens only to its own FIM and works only in its true owner's hands: the hard link, which ties each orb to its owner (FP-13).
+- **A divine author and a pure enemy.** Narnia is made and ruled by Aslan, and Jadis is evil all through. In FringeIsland the saviour is the human, Mara is the person's own voice (FP-3), no one is one kind of person all through (FP-5), and Marath is evil at first sight but not at last sight.
 - **Children put at risk.** The story starts with a child sent into the unknown against her will. In FringeIsland everything is voluntary, and the human is never the thing at risk.
 
-**My suggestion:** Take the wood and leave the rest; because the frame of the book, a Christian story of creation and temptation reached by travel to other worlds, is dropped, the relevance is 3 and not 4. The entry on *Piranesi* (`novel--piranesi-2020`) already holds what Clarke took from here: a between-place that makes a newcomer forget. This entry adds what Lewis's wood has and her House does not. First, the hub: one quiet place that is no world, from which every world is reached, each by its own pool. Second, the discipline of the way back, tested before anything else is tried. Third, a place whose effect depends on who enters it: restful to the children, unbearable to the tyrant. Fourth, the experimenter who risks others, for the older mythology. These could inform how portals and the far sides are imagined, but the Shimmer is an edge and not a place to linger in, so a FringeIsland "wood" would need a home of its own; whether the canon has such a place is not settled, and time portals are open (Open W-10). Caveats: the Narnia books are in copyright in most countries and are being filmed, and the wood with its pools and coloured rings is among the most recognisable images in children's fantasy; Grossman's publisher would not let him use it. Borrow the structure, never the picture. The book is a Christian allegory by design; FringeIsland should not carry its theology in by accident. The research reports already name the book (`research--worlds--parallel-worlds.md`, `research--worlds--portal-fantasy.md`), the second as the model for later hub worlds.
+**My suggestion:** Take the wood and leave the rest; because the frame of the book, a Christian story of creation and temptation reached by travel to other worlds, is dropped, the relevance is 3 and not 4. The entry on *Piranesi* (`novel--piranesi-2020`) already holds what Clarke took from here: a between-place that makes a newcomer forget. This entry adds what Lewis's wood has and her House does not. First, the hub: one quiet place that is no world, from which every world is reached, each by its own pool. Second, the discipline of the way back, tested before anything else is tried. Third, a place whose effect depends on who enters it: restful to the children, unbearable to the tyrant. Fourth, the experimenter who risks others, for the second era (rows 2.1 and 2.2). These could inform how portals and the far sides are imagined, but the Shimmer is an edge and not a place to linger in, so a FringeIsland "wood" would need a home of its own; whether the canon has such a place is not settled, and portals into a chronicle's past follow Cornerstone 4 (row 4.4). Caveats: the Narnia books are in copyright in most countries and are being filmed, and the wood with its pools and coloured rings is among the most recognisable images in children's fantasy; Grossman's publisher would not let him use it. Borrow the structure, never the picture. The book is a Christian allegory by design; FringeIsland should not carry its theology in by accident. The research reports already name the book (`research--worlds--parallel-worlds.md`, `research--worlds--portal-fantasy.md`), the second as the model for later hub worlds.
 
 ## Experience
 

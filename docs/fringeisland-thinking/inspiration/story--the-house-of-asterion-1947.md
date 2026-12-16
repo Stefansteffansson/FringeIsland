@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 3
 one_liner: "The old tale of the hero and the monster is told by the monster, who thinks his maze is simply his house and the whole world, and who waits for his killer as a redeemer."
 tags: [labyrinth, tender-monster, solitude, myth-retold, late-reveal, double]
-touches: [marath, shadow, mara, zones, npcs, backdrop]
+touches: [marath, shadow, mara, zones, npcs, backdrop, taken]
 roots: [myth--the-minotaur-greek]
 related: [novel--piranesi-2020, story--tlon-uqbar-orbis-tertius-1940, film--tale-of-tales-1979, myth--the-minotaur-greek]
 status: new
 promoted_to: ""
 notes: "Original title: La casa de Asterión. First printed in the May-June 1947 issue of Los Anales de Buenos Aires; collected in El Aleph (1949). English translations by James Irby and Donald Yates (Labyrinths, 1962) and by Norman Thomas di Giovanni with Borges (1970). Root of novel--piranesi-2020, whose `roots` field names it as novel--the-house-of-asterion-1947 from before the kind 'story' existed. The queue hook is right; one point to add: the epigraph gives the answer away at the start to any reader who knows the Minotaur's other name. Paraphrased only; no line of the story is quoted. Not in the research reports."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_House_of_Asterion
   - https://en.wikipedia.org/wiki/The_Minotaur_(painting)
@@ -62,13 +62,13 @@ The tale itself is the Greek myth of Theseus and the Minotaur, and the monster's
 **Where it fits:**
 
 - **The monster from inside.** Seen from the street Asterion is a terror; heard in his own voice he is lonely, proud and hopeful. Marath is hostile and cold, evil at first sight but not at last sight. The story is the shortest lesson the library holds in how that second sight is given: nothing about the creature changes, only where the reader stands.
-- **A house with no locked doors.** Nothing keeps Asterion in but one bad day outside and his own account of who he is; a scholar, Natacha Ramírez Tamayo, reads him as a captive inside himself more than inside the house. Mara is the person's own negative inner voice, obeyed without noticing, full of what experience wrote in as limits, and growth is felt as zones that begin with comfort.
+- **A house with no locked doors.** Nothing keeps Asterion in but one bad day outside and his own account of who he is; a scholar, Natacha Ramírez Tamayo, reads him as a captive inside himself more than inside the house. Mara is the person's own negative inner voice, obeyed without noticing, full of what experience wrote in as limits, and growth is felt as zones that begin with comfort. The taken are held the same way: in Marath nothing holds them but their own Mara, and the door opens when they overcome it by choosing themselves to go (rows 2.3, 2.6).
 - **Told from the start, known at the end.** The answer is in the epigraph and in clue after clue, yet most readers know it only at the last line. The personal reveal is gated by growth and never announced, and the backdrop is discovered breadcrumb by breadcrumb. How the reveal is designed is open (Open S-11); this story is a small working model of clues that are honest and still not heard too early.
 
 **Where it clashes:**
 
 - **Death as the way out.** Asterion longs to be killed and takes his killer for a redeemer. In FringeIsland nothing is permanently destroyed, the worst case is "not yet grown", and a story never tells the FIM they are lacking.
-- **The rescuer comes from outside.** He waits for someone else to end it. In FringeIsland the saviour is the human, and the choice stays with the human.
+- **The rescuer comes from outside.** He waits for someone else to end it. In FringeIsland the saviour is the human, and the choice stays with the human; Mara is never defeated by someone else's word (FP-4), and even the taken, who need a FIM beside them, come home only by their own choice (row 2.6).
 - **No one answers him.** His only company is a second self he invents for a game, and nothing he tells himself is ever tested. The Whisp is the person's own inner dialogue oriented toward growth and compassion, and it tells the truth, even when the truth hurts.
 - **Real victims.** He kills the men sent to him and calls it a kindness. In FringeIsland the human is never the thing at risk, and harm is told in story terms.
 

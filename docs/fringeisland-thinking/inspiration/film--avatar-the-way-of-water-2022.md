@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "Second film of the Avatar series. Rated on its own reviews; only what is new against Avatar (2009) is weighed for relevance."
 analysed: 2026-12-12
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Avatar:_The_Way_of_Water
   - https://www.rottentomatoes.com/m/avatar_the_way_of_water
@@ -57,7 +57,7 @@ The film inherits its world, its link between minds and bodies, and its company-
 
 **Where it fits:**
 
-- **A tree where the dead are met.** Through the Metkayina's Spirit Tree, Kiri meets her dead mother and the family relive their memories of their dead son. That loosely echoes the village's one Tree on Nalome's far side, where the old travellers' drips still hang, for FIMs to find and never told.
+- **A tree where the dead are met.** Through the Metkayina's Spirit Tree, Kiri meets her dead mother and the family relive their memories of their dead son. That loosely echoes the Tree in Nalome, which holds a drip for every person, dark until she reaches it (row 2.8); the travellers of the 1900s found their own drips there and carried their orbs only in memory (row 2.1). The likeness stops at a tree that holds people: the Tree is no place of the dead.
 
 The film's other new elements, the recombinant copies, Kiri's trance and the renewed war, all clash, as listed below.
 
@@ -67,7 +67,7 @@ The film's other new elements, the recombinant copies, Kiri's trance and the ren
 - **A trance that can kill.** Kiri meets her mother by linking with the tree and nearly drowns in a seizure. In FringeIsland, entry today is never through an altered state, which belongs to the older mythology only, and nothing ever asks a FIM to induce one.
 - **The same colonial war, now aimed at a family.** The plot is again an invading company against natives, now with children taken hostage and killed. That frame clashes as it did in Avatar, and it adds nothing to the avatar structure the bible already takes from the first film.
 
-**My suggestion:** Take little beyond what the first film gave. The Spirit Tree as a place where the dead can be met again in memory is a small image that storytellers could set beside the village Tree and the old travellers' drips, as long as nothing in it suggests a FIM can talk with the dead, which the bible does not say. Leave the recombinants, whose copied self runs against the Whisp, Kiri's seizure trance, and the war. Caveats: the Toronto Star reported that some Indigenous people in Canada disliked the film, so any echo of its native peoples needs care with living traditions; and the names, creatures and look are under copyright.
+**My suggestion:** Take little beyond what the first film gave. The Spirit Tree as a place where the dead can be met again in memory is a small image that storytellers could set beside the Tree and its drips (row 2.8), as long as nothing in it suggests a FIM can talk with the dead, which the bible does not say; a sleeper who dies in the Ordinary World ceases in Marath too (row 2.4), and why the Tree is there is left unmapped. Leave the recombinants, whose copied self runs against the Whisp, Kiri's seizure trance, and the war. Caveats: the Toronto Star reported that some Indigenous people in Canada disliked the film, so any echo of its native peoples needs care with living traditions; and the names, creatures and look are under copyright.
 
 ## Experience
 

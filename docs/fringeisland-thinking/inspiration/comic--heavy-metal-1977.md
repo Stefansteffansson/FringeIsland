@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "A comics magazine, not a single work. First issue April 1977 (Wikipedia, SFE); Nicolas Labarre's article dates it to March 1977. Monthly to December 1985, then quarterly, then bimonthly from 1989 (SFE). Métal hurlant was founded in December 1974 by Moebius, Philippe Druillet, Jean-Pierre Dionnet and Bernard Farkas, first issue early 1975, closed July 1987. The 1981 animated film Heavy Metal is drawn from this magazine."
 analysed: 2026-12-08
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Heavy_Metal_(magazine)
   - https://en.wikipedia.org/wiki/M%C3%A9tal_hurlant

@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 3
 one_liner: "A half-hour film is built the way memory works, by association and not by story, and the wolf a lullaby warns children about turns out to be the one who rocks the cradle."
 tags: [memory, lullaby, childhood, no-plot, tender-monster]
-touches: [marath, shadow, backdrop, home, stories-seasons-episodes]
+touches: [marath, shadow, backdrop, home, stories-seasons-episodes, contact-across-time]
 roots: [legend--little-grey-wolf-lullaby-russian]
 related: [film--stalker-1979, story--the-house-of-asterion-1947, legend--little-grey-wolf-lullaby-russian]
 status: new
 promoted_to: ""
 notes: "Russian: Сказка сказок (Skazka skazok); a 29-minute animated film. The scout's hook made the wolf 'the keeper of the past'; the sources show a watcher who lives on at the abandoned house and ends by tending a baby, and 'keeper of the past' is an interpretation, not a description. The root is a traditional lullaby, given the kind 'legend' for want of a kind for songs."
 analysed: 2026-12-02
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Tale_of_Tales_(1979_film)
   - https://www.theguardian.com/film/2005/apr/16/fiction.asbyatt
@@ -67,7 +67,7 @@ Its sources are named. Wikipedia says many of its situations, and the wolf himse
 
 **Where it clashes:**
 
-- **It looks back.** The film is made of the past and of loss. FringeIsland's backdrop runs the other way: the Whisp is the person's own future, whole self reaching back, and a possible future is at stake.
+- **It looks back.** The film is made of the past and of loss, one person's own remembered past. FringeIsland's backdrop runs the other way: the Whisp is the person's own future, whole self reaching back, and a possible future is at stake. A chronicle has a past a Whisp can visit, but a FIM's own life is never reached by travel, and no one relives their own hard past in a story (row 4.4, How Cornerstone 4 is told).
 - **Nobody chooses and nobody changes.** The film watches. FringeIsland starts from three questions a person asks and from the rule that the human decides.
 - **A real war.** Its grief is the grief of a named country in a named war. FringeIsland's fiction never names a real country or war.
 

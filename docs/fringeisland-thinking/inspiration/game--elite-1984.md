@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: ""
 analysed: 2026-12-08
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Elite_(video_game)
   - https://www.filfre.net/?p=1226
@@ -60,7 +60,7 @@ Elite had precedents in its parts: the text game *Star Trader* (1974) had alread
 **Where it fits:**
 
 - **No one sets the goal.** Elite gives no mission to finish and lets each player choose what kind of life to lead. That sits close to "the human decides" and to the Whisp, which never steers and has no preferred answer, and to "Wanting is an engine, not a disease", a principle the research's Foundational Mission states and the bible does not yet.
-- **A world grown from a seed.** Elite's whole galaxy unfolds from a few numbers run through a fixed formula, so each planet is unique yet always the same on return. FringeIsland's seeds are a different thing (budded from the ball, placed to anchor and grow the world), but the image of a small kernel that holds a whole place is a rhyme worth knowing.
+- **A world grown from a seed.** Elite's whole galaxy unfolds from a few numbers run through a fixed formula, so each planet is unique yet always the same on return. FringeIsland's seeds are a different thing (anchors a FIM may plant along the way, where the Whisp falls back if Mara damages the cord, row 3.2), but the image of a small kernel that holds a whole place is a rhyme worth knowing.
 - **Restraint keeps the world believable.** Acornsoft's David Johnson-Davies talked the authors down from trillions of galaxies to eight, because, as Maher tells it, so many galaxies would have let players see the formula behind the stars and stop believing in the place. That chimes with "Leave something unmapped" and with the beyond, which Nalome keeps unmapped on purpose: less, chosen with care, reads as more real.
 
 **Where it clashes:**
@@ -69,7 +69,7 @@ Elite had precedents in its parts: the text game *Star Trader* (1974) had alread
 - **A lone pilot among strangers.** Elite is single-player, and every other ship is a trader, a pirate or the police. FringeIsland's far side holds one village and one Tree, with FIMs joined by lines, and the human is never the thing at risk.
 - **No inner side.** Elite has no voice, no growth of the person and no second world; it offers nothing on the Whisp, Mara, Nalome or Marath.
 
-**My suggestion:** For the backdrop lab, Elite offers no backdrop truth; almost everything in it belongs only to its play (trading, bounties, piracy, ship upgrades, the combat rank, the Thargoid aliens and the novella *The Dark Wheel* that came in the box). Its own idea, as distinct from what I0230 credits to EVE Online, is the open career for one player in a world with no ending, not a shared world or a player-made history; EVE took Elite's mining, trading and fighting and put thousands of players into one universe. Two small things are worth keeping as design notes rather than truths. The first is Johnson-Davies's restraint: a world feels real when its makers choose its size with care instead of letting a formula run, which supports keeping the beyond unmapped. The second is the seed image, a whole place folded into a few numbers and always the same on return; it could colour how seeds are described, but the canon already defines seeds as anchoring and growing the world, so keep it an image and do not let it redefine them. If the open-career frame is ever wanted, look to *Traveller*, which Maher names as Elite's source for trading and ship-building, though Braben has played that debt down and the source shares Elite's money-and-combat frame. Caveats: the Elite name, Lave, Cobra and Thargoid belong to a series still running (*Elite Dangerous*, 2014) and are too recognisable to borrow.
+**My suggestion:** For the backdrop lab, Elite offers no backdrop truth; almost everything in it belongs only to its play (trading, bounties, piracy, ship upgrades, the combat rank, the Thargoid aliens and the novella *The Dark Wheel* that came in the box). Its own idea, as distinct from what I0230 credits to EVE Online, is the open career for one player in a world with no ending, not a shared world or a player-made history; EVE took Elite's mining, trading and fighting and put thousands of players into one universe. Two small things are worth keeping as design notes rather than truths. The first is Johnson-Davies's restraint: a world feels real when its makers choose its size with care instead of letting a formula run, which supports keeping the beyond unmapped. The second is the seed image, a whole place folded into a few numbers and always the same on return; it could colour how seeds are described, but the blueprint already defines seeds as optional anchors for the Whisp's cord (row 3.2), so keep it an image and do not let it redefine them. If the open-career frame is ever wanted, look to *Traveller*, which Maher names as Elite's source for trading and ship-building, though Braben has played that debt down and the source shares Elite's money-and-combat frame. Caveats: the Elite name, Lave, Cobra and Thargoid belong to a series still running (*Elite Dangerous*, 2014) and are too recognisable to borrow.
 
 ## Experience
 

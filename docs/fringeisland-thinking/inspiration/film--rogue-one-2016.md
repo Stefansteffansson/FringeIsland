@@ -9,14 +9,14 @@ uniqueness: 2
 relevance: 2
 one_liner: "The maker forced to build a world-killing weapon hides its undoing inside it, and a band of nobodies gives their lives to carry that secret out of the archive to the people who can use it."
 tags: [resistance, war, sacrifice, ordinary-hero, hidden-message, sabotage, prequel]
-touches: [older-mythology, backdrop, gimbal, marath, respawn]
+touches: [older-mythology, backdrop, gimbal, marath, respawn, second-era, sleepers, upgrader, counterforce]
 roots: [film--star-wars-1977]
 related: [tv--andor-2022, film--star-wars-1977]
 status: new
 promoted_to: ""
 notes: "Full title: Rogue One: A Star Wars Story. Set just before Star Wars (1977), whose opening crawl it grew out of; that film is named in roots. Andor (2022-2025, I0085) is its prequel. The Second World War mission films critics compare it with (The Guns of Navarone, The Dirty Dozen) are sources of form, not roots."
 analysed: 2026-12-08
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Rogue_One
   - https://www.rollingstone.com/movies/movie-reviews/rogue-one-review-the-force-is-definitely-with-this-amazing-star-wars-spinoff-107607/
@@ -67,18 +67,18 @@ The premise is borrowed on purpose: Empire's James Dyer calls John Knoll's pitch
 
 **Where it fits:**
 
-- **A maker's hidden undoing.** Galen cannot stop the weapon, so he builds the way to end it into the weapon itself and sends out a message saying so. The older mythology holds a partial echo: a classified project opened a door to Marath and was shut down, for a cause no one knows, so fast that the knowledge of how to close the door was lost; yet somewhere in the surviving fragments lies the record of the first crossing into Marath and of why the programme went dark, not yet found. A proposal, not canon: one old researcher hid the way to close the door inside an old gimbal, like the one the finder reverse-engineered, or in the fragments. The device in detail and which old facts are fixed points are open (Open S-13).
-- **A record carried out of the archive.** The plans exist only in a guarded store and must be found, carried and handed on before anyone can use them. That matches a backdrop discovered breadcrumb by breadcrumb, never told: the truth is there, and someone has to go and get it.
-- **Those who went did not come back.** The team crosses into enemy ground with nothing to bring them home, and none return. That echoes part of the older mythology: its travellers went out without a Whisp or a cord, and while most came back with their ball, some disappeared and those who found Marath did not come back.
+- **A maker's hidden undoing.** Galen cannot stop the weapon, so he builds the way to end it into the weapon itself and sends out a message saying so. The second era holds a partial echo: those who ran the project forced the researchers to go on after the sleepers' warning, and "someone" among the last researchers pulled the emergency brake that closed every portal to Marath, in spite of a loved one among the sleepers (row 2.2). Who that researcher was is open (Open S-16); the film offers a picture of a maker who could not refuse the work and acted against it from inside.
+- **A record carried out of the archive.** The plans exist only in a hidden store and must be found, carried and handed on before anyone can use them. That echoes the upgrader, who took the research and an old gimbal from the second era's hidden facilities (row 5.3), and the drawings and software that later reached the public, how being left to the back story (row 5.6).
+- **Those who went did not come back.** The team crosses into enemy ground with nothing to bring them home, and none return. That echoes the second era: its travellers went out without a Whisp or a cord, those who went into Nalome always came home through the Tree, and some who crossed into Marath got stuck there, the sleepers (rows 2.1, 2.3).
 
 **Where it clashes:**
 
-- **Death is final.** The film's weight rests on deaths that cannot be undone. In FringeIsland a Whisp that dies tries again (respawn: the loop is the medium), so this ending cannot carry over to anyone travelling today.
-- **A weapon that ends worlds.** The Death Star exists to destroy planets. FringeIsland's world runs on gardening, not guarding: nothing is permanently destroyed, and the worst case is "not yet grown".
-- **The enemy is outside.** The Empire is a regime with armies. Marath is Mara made into a place, and Mara is the person's own voice, so the struggle there is not a war against a regime. Canon does leave room for something beyond the single person: what came through the old door is unknown, and whether Marath has a collective layer is open (Open W-03).
+- **Death is final.** The film's weight rests on deaths that cannot be undone. In FringeIsland a Whisp that dies tries again (respawn: the loop is the medium), and no FIM can ever be trapped, lost or taken (FP-7), so this ending cannot carry over to anyone travelling today; deaths among the taken are told with care, never as a spectacle (row 2.5).
+- **A weapon that ends worlds.** The Death Star exists to destroy planets. FringeIsland's world runs on gardening, not guarding: nothing in the world is guarded, and the answer to any threat to the Tree is that it is tended and grows (row 2.2).
+- **The enemy is outside.** The Empire is a regime with armies. Marath is Mara made into a place, Mara is the person's own voice (FP-3), and Marath is the dark future where today's problems broke through, so the struggle there is not a war against a regime. The blueprint does hold a counterforce, something in Marath that wants out into our time, but it is never named or shown whole (the open rule of FP-8), so a visible imperial enemy cannot stand for it.
 - **Victory through sacrifice.** The heroes win by dying for a victory others will see. The research behind FringeIsland holds that the saga ends in rest and arrival, not triumph.
 
-**My suggestion:** Take one strand and leave the frame: the maker who could not refuse the work and hid its undoing inside it, with a record left for whoever comes later. It could become a backdrop proposal for the older mythology, a researcher who knew the door was dangerous and left the way to close it in an old gimbal or in the fragments, for a FIM to find one breadcrumb at a time; whether it holds is Stefan's call under Open S-13. The hidden flaw and the deliberate message are the film's own additions, so take them from Rogue One, not from the 1977 film or the war films. Everything else belongs only to the work: the war, the Empire, the planet-killing weapon and the heroes' deaths. The names, places and look are Lucasfilm's and Disney's and among the most recognisable in the world. Keep any borrowing in story terms; FringeIsland's fiction never names a real agency, country or war, and the Second World War models stay out of it.
+**My suggestion:** Take one strand and leave the frame: the maker who could not refuse the work and hid its undoing inside it, with a record left for whoever comes later. The portals are already closed in canon (row 2.2), so the strand no longer offers a way to close a door; it offers a picture for the researcher who pulled the emergency brake and for what the last researchers left behind, an offer to Open S-16 and to the back story, never planted as a breadcrumb before its answer is in the breadcrumb register (§5.9). The hidden flaw and the deliberate message are the film's own additions, so take them from Rogue One, not from the 1977 film or the war films. Everything else belongs only to the work: the war, the Empire, the planet-killing weapon and the heroes' deaths. The names, places and look are Lucasfilm's and Disney's and among the most recognisable in the world. Keep any borrowing in story terms; FringeIsland's fiction never names a real agency, country or war, and the Second World War models stay out of it.
 
 ## Experience
 

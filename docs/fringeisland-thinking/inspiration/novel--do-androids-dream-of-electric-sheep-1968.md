@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "The root of film--blade-runner-1982 (I0127). Rated on the novel's own reception, not the film's. Mercerism first appeared in Dick's 1964 story 'The Little Black Box', and Gregg Rickman reads the novel as a sequel to Dick's earlier android novel We Can Build You; both are Dick's own earlier work, so they are named in the text, not in roots. Wikipedia names Theodore Sturgeon's More Than Human as an influence on Dick, not as the source of the key idea. Britannica, Nature and the Galvan essay on depauw.edu refused or failed an automated fetch and are not used. The bible already has androids guarding a road on Marath's near side (the near-side coupling); the novel is not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Do_Androids_Dream_of_Electric_Sheep%3F
   - https://www.ebsco.com/research-starters/literature-and-writing/do-androids-dream-electric-sheep-philip-k-dick
@@ -99,8 +99,8 @@ Made people who pass for human were not new in 1968, and Dick had used them befo
 **Where it clashes:**
 
 - **Hunting made beings.** The frame is a bounty hunter killing androids for money. FringeIsland's growth runs on choice, not killing, the human is never the thing at risk, and its NPCs are authored composites, not beings to be hunted.
-- **Feeling by machine.** The mood organ dials up the day's emotion and the empathy box hands people a shared feeling. In FringeIsland the Whisp is the person's own inner dialogue, the saviour is the human, never the machine, and nothing does a FIM's growing for them.
-- **A guide who steers.** In the empathy box Mercer tells Deckard to go and do his task even though he knows it is wrong. The Whisp never steers: it has no preferred answer, and the choice stays with the human.
+- **Feeling by machine.** The mood organ dials up the day's emotion and the empathy box hands people a shared feeling. In FringeIsland the Whisp is the FIM's own possible future self, the saviour is the human, never the machine, and nothing does a FIM's growing for them; the Gimbal is the line and the window, never the voice, and never decides anything for her (FP-10).
+- **A guide who steers.** In the empathy box Mercer tells Deckard to go and do his task even though he knows it is wrong. The Whisp never steers: it has no preferred answer, never claims authority, and the choice stays with the human (FP-9's open rule).
 - **Worth measured by possessions.** Status hangs on owning a real animal, and the poor are shamed by their fakes. FringeIsland rules out motivation by comparison and never ranks or counts FIMs against each other.
 
 **My suggestion:** Leave the frame and the made beings, and take at most two strands, from the novel itself. The first is atmospheric: the bible's androids on Marath's near side already share this book's grey air, and the novel shows how such a world feels from inside, though what those androids are in canon is not stated. The second is Mercer's one useful sentence, the companion who cannot save you but stays so you are not alone; it is a sharp foil for the Whisp, which also cannot do the work for a FIM, but which never tells a FIM what to do and never sends them against their conscience. Caveats: the novel and the Blade Runner films are among the best-known works in science fiction and the franchise is active, so the names, the empathy test, the electric animals and the empathy box should not be borrowed; and a religion revealed as fraud is close enough to real faiths that any echo needs care.

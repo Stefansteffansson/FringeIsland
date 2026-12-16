@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "A pandemic apocalypse told as a gentle fairy tale, in which a deer-antlered boy's kindness turns the people who hunt his kind, and the narrator turns out to be the boy himself, grown old."
 tags: [hybrids, pandemic, fairy-tale, protector, journey, coming-of-age]
-touches: [whisp, mara, transfer, backdrop, dark-future]
+touches: [whisp, mara, transfer, backdrop, dark-future, fixed-points]
 roots: [comic--sweet-tooth-2009]
 related: [game--the-last-of-us-2013, tv--the-last-of-us-2023, idea--heros-journey]
 status: new
 promoted_to: ""
 notes: "Three seasons of eight episodes (2021, 2023, 2024). Jeff Lemire's comic (DC Comics, Vertigo, 2009-2013) is far darker; the rating rests on the series' own reviews."
 analysed: 2026-12-13
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Sweet_Tooth_(TV_series)
   - https://www.rottentomatoes.com/tv/sweet_tooth
@@ -65,12 +65,12 @@ The core pairing of a hardened adult guarding a child across a ruined country ha
 
 **Where it fits:**
 
-- **The teller is the hero's older self.** The narrator who frames every episode is revealed at the very end as Gus grown old, looking back on the boy he was. That echoes the deep backdrop, where the Whisp is a FIM's own future, whole self, and the personal reveal is the moment a FIM discovers it. The series' old Gus only tells the story after the fact and never reaches back into it, whereas in canon the reaching back is real; the echo is the late discovery that the guiding voice was one's own.
+- **The teller is the hero's older self.** The narrator who frames every episode is revealed at the very end as Gus grown old, looking back on the boy he was. That echoes the deep backdrop, where the Whisp is a FIM's own possible future self (FP-9), and the personal reveal is the moment a FIM discovers it. The series' old Gus only tells the story after the fact and never reaches back into it, whereas in canon the reaching back is real; the echo is the late discovery that the guiding voice was one's own.
 - **The fence a loving father built.** Gus's father raised him on warnings about the world past the fence, limits drawn from real fear and meant to protect; growing up means testing them. That echoes Mara as FringeIsland describes it: the person's own voice, full of what experience wrote in as limits, obeyed without noticing until the person can see and test it (the transfer). In the series the voice belongs to another person, so the echo is of the shape, not the canon element.
 
 **Where it clashes:**
 
-- **A world that ends by plague.** The frame is a real-feeling pandemic, children hunted, caged and experimented on, and a final claim that humanity itself is the disease. In FringeIsland the dark future is possible, never fixed, and is found breadcrumb by breadcrumb; the series starts after the collapse and shows it in full.
+- **A world that ends by plague.** The frame is a real-feeling pandemic, children hunted, caged and experimented on, and a final claim that humanity itself is the disease. In FringeIsland the dark future is possible, never fixed, and no place in Marath or Nalome is ever shown as settled for good (the open rule of FP-1 and FP-2); it is found breadcrumb by breadcrumb, while the series starts after the collapse and shows it in full. The claim that humanity itself is the disease labels a whole people by kind (FP-5).
 - **One child's body as the world's key.** The plot hangs on Gus: adults hunt him because his body may hold the cure, his origin is tied to a scientist's act in a cave, and in the end it is his hand that burns the tree and heals everyone. In FringeIsland the world's future and each person's own growth are one mechanism (the transfer); no single special child or found substance fixes the world for everyone else.
 
 **My suggestion:** Take the narrator reveal, from the series itself, as one more precedent for how a late discovery of a guiding voice can land: warm, unannounced, and only at the end of a long road. Its limit is that old Gus only remembers; the canon's Whisp reaches back, so use it for the feel of the reveal (Open S-11), not for the mechanism. The father's fence is a gentle image of protective limits that a FIM grows past, which fits the canon's picture of Mara as limits that experience wrote in, rather than a cruel inner critic. Leave the plague, the hybrids and the lab-and-cave origin behind. The series came out while the COVID-19 pandemic was still on everyone's mind, and it touches eugenics and experiments on children; any echo in FringeIsland should keep well clear of real pandemics and their victims.

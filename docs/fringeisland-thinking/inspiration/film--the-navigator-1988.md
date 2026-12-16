@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 3
 one_liner: "Medieval villagers tunnel out of the plague year into a modern city and never learn it is the future: they take its motorway and submarine for the wonders and monsters of any great town."
 tags: [time-crossing, visions, pilgrimage, seeing-anew, community]
-touches: [portals, ordinary-world, near-side, community, dark-future, backdrop, older-mythology]
+touches: [portals, ordinary-world, near-side, community, dark-future, backdrop, older-mythology, contact-across-time, chronicles, taken, fixed-points]
 roots: []
 related: [film--stalker-1979, tv--doctor-who-1963]
 status: new
 promoted_to: ""
 notes: "Also released as The Navigator: An Odyssey Across Time. The scout's hook said the villagers are led through a tunnel into a modern city; the film's ending presents the journey as the boy's vision, so whether anyone crossed time is left in doubt. The village is in Cumbria, England; the city is in New Zealand."
 analysed: 2026-12-02
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_Navigator:_A_Medieval_Odyssey
   - https://www.rottentomatoes.com/m/the_navigator_1988
@@ -58,19 +58,18 @@ The film arrived in a crowd: the reviewer at Moria places it in the cycle of tim
 
 **Where it fits:**
 
-- **A passage to another time.** The tunnel is a passage out of one time into another, opened by a quest and not by a machine. The bible's glossary says portals may lead to another time and that past, present and future may lie overlaid; how time is travelled, and whether the past is a place, are open (Open W-10). The film is one worked picture for that open point.
+- **A passage to another time.** The tunnel is a passage out of one time into another, opened by a quest and not by a machine. In the blueprint every time in a chronicle exists at once, and a chronicle's past is reached through portals on the near side of today's places (rows 4.1, 4.4). The film is one worked picture of such a portal, seen from the other side.
+- **People who carry another time in them.** The pilgrims read everything in the new time in their own terms and never learn where they are. That is close to the taken, who look as they did when they vanished and carry the time in them, and to the woman who asks a FIM what year it is and does not believe the answer (rows 2.5, 5.2).
 - **The everyday world seen as strange.** Ward said he wanted modern life to look fresh, as if seen for the first time. The near sides of Nalome and Marath are laid over the Ordinary World's coordinates, so a FIM looks at a known street and sees more. The pilgrims do the same in reverse, and the film shows how much a second way of seeing can change an ordinary place.
-- **The seer stays, the vision travels.** If the ending is taken at its word, Griffin never leaves the village and still makes the journey. That echoes a FIM whose body stays in the Ordinary World while the Whisp walks.
-- **A small community decides for itself.** The village acts together against something far larger, a theme Ward himself drew out. It suits the community strand, and a possible future that is at stake.
+- **The seer stays, the vision travels.** If the ending is taken at its word, Griffin never leaves the village and still makes the journey. That echoes a FIM whose body stays in the Ordinary World while the Whisp walks, and the rule that only a Whisp travels in time (FP-14).
 
 **Where it clashes:**
 
-- **Visions as the way in.** Griffin's second sight is the door. In FringeIsland entry today is by choosing and seeding, through the Gimbal and the ball; altered states belong to the older mythology only.
-- **A future that is fixed.** What Griffin foresees comes true. FringeIsland's future is possible, never fixed, and overlay never reads as fate.
-- **Fear drives the quest.** The pilgrims go because the plague is coming. The dark future is a stake, never a whip, and nothing in FringeIsland motivates by threat.
-- **Rescue asked from above.** The cross is an offering for God's protection. In FringeIsland the saviour is the human.
+- **Visions as the way in, and people who travel in time.** Griffin's second sight is the door, and taken at face value the pilgrims cross into another time in their own bodies. In FringeIsland entry today is by choosing and seeding, through the Gimbal and the orb; altered states belong to the first and second eras only (row 5.1). Only a Whisp travels in time; everyone else leaves signs (FP-14), so the crossing works only in the reading where the vision travels and the seer stays.
+- **A future that is fixed.** What Griffin foresees comes true. FringeIsland's futures are possible, never fixed (FP-2), and overlay never reads as fate.
+- **Fear drives the quest, and rescue is asked from above.** The pilgrims go because the plague is coming, and the cross is an offering for God's protection. The dark future is a stake, never a whip, nothing in FringeIsland motivates by threat, and the saviour is the human.
 
-**My suggestion:** Take the way of seeing: travellers who cross into another time and read everything there in their own terms, never knowing where they are. It is a strong pattern for a story in which a Whisp, or people of the older mythology, meet a time that is not theirs, and it keeps the crossing itself unexplained. The bible fixes that portals to another time exist among those a FIM may cross; how time is travelled, and whether the past is a place, are open (Open W-10), and this is backdrop-tier, so offer it to that discovery session and build nothing on it yet. Take the doubt in the ending too: a journey that may have been a vision fits a universe where the body stays. Do not take the fixed prophecy. The film is a protected work, and its images, the copper cross, the spire, the submarine, are its own. It sets a real historical catastrophe, the Black Death, in a real country; FringeIsland's fiction names no real country or war, and a plague story needs care with anyone who has lived through an epidemic. The idea is Ward's own, with no older source to credit.
+**My suggestion:** Take the way of seeing: travellers who cross into another time and read everything there in their own terms, never knowing where they are. It is a strong pattern for a story in which a Whisp reaches a chronicle's past through a portal (row 4.4), or in which one of the taken meets a time that is not hers (row 2.5), and it keeps the crossing itself unexplained. Keep it inside Cornerstone 4: only a Whisp travels, the people of the past are NPCs who may at most see a sign, and nothing in the past is rewritten (FP-14). Take the doubt in the ending too: a journey that may have been a vision fits a universe where the body stays. Do not take the fixed prophecy. The film is a protected work, and its images, the copper cross, the spire, the submarine, are its own. It sets a real historical catastrophe, the Black Death, in a real country; FringeIsland's fiction names no real country or war, and a plague story needs care with anyone who has lived through an epidemic. The idea is Ward's own, with no older source to credit.
 
 ## Experience
 

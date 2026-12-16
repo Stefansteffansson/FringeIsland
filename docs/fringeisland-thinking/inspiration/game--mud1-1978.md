@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "Original title MUD (Multi-User Dungeon); MUD1 is the later name that sets it apart from MUD2 and from the genre."
 analysed: 2026-12-08
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/MUD1
   - https://en.wikipedia.org/wiki/Multi-user_dungeon

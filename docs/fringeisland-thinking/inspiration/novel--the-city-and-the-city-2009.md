@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "The queue hook is right. One point to add: nothing magical divides the cities; the split is held by the citizens' own trained habit and by a feared authority."
 analysed: 2026-12-02
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_City_%26_the_City
   - https://www.theguardian.com/books/2009/may/30/china-mieville-fiction
@@ -66,8 +66,8 @@ Reviewers say the idea has forerunners: Kirkus notes that Jack Vance sketched so
 
 **Where it clashes:**
 
-- **Seeing is the crime.** The novel's whole order rests on forbidding sight, and it is held up by fear of Breach. In FringeIsland seeing is what is offered, everything the Whisp offers is voluntary, and every mechanic that motivates by threat is ruled out.
-- **The other place is other people.** Ul Qoma is a rival state with its own police and politics. Nalome and Marath are tied to the person: Nalome resonates with the Whisp and Marath with Mara.
+- **Seeing is the crime.** The novel's whole order rests on forbidding sight, and it is held up by fear of Breach. In FringeIsland seeing is what is offered, everything the Whisp offers is voluntary, and every mechanic that motivates by threat is ruled out; nothing in the world is guarded and no one keeps watch (row 2.2).
+- **The other place is other people.** Ul Qoma is a rival state with its own police and politics. Nalome and Marath are tied to the person and to how people choose: Nalome resonates with the Whisp and Marath with Mara, and they are the two possible futures, not rival powers (row 1.1).
 - **The body crosses.** Borlú walks through the border hall in person, and breachers vanish. A FIM's body always stays in the Ordinary World, and the human is never the thing at risk.
 - **Real borders close behind it.** The setting is placed among named countries, and readers tie it to real divided cities. FringeIsland's fiction never names a real agency, country or war.
 

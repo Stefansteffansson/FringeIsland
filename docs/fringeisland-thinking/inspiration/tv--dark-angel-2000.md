@@ -6,17 +6,17 @@ year: "2000-2002"
 creator: "James Cameron and Charles H. Eglee (Cameron/Eglee Productions with 20th Century Fox Television, for Fox)"
 origin: "United States"
 uniqueness: 2
-relevance: 2
+relevance: 3
 one_liner: "A girl engineered as a soldier escapes a secret programme as a child and, grown up in a country that has lost its computers, hides in plain sight while searching for her scattered brothers and sisters."
 tags: [genetic-engineering, super-soldier, escape, found-family, siblings, dystopia, cyberpunk, strong-heroine]
-touches: [lines, older-mythology, whisp]
+touches: [lines, older-mythology, whisp, second-era, taken]
 roots: []
 related: []
 status: new
 promoted_to: ""
 notes: "Two seasons, 43 episodes (3 October 2000 to 3 May 2002), cancelled after the move to Friday nights. Continued in tie-in novels and a video game. Cameron named the manga Battle Angel Alita as an influence; it is an influence on tone and heroine rather than the source of the key idea, so it is not listed as a root."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Dark_Angel_(American_TV_series)
   - https://www.rottentomatoes.com/tv/dark_angel/s01
@@ -54,20 +54,21 @@ Manticore is a secret government facility where children are engineered from bir
 
 Critics placed it among older works from the start: Caryn James of The New York Times saw pieces of Blade Runner, Xena: Warrior Princess and The X-Files in it, though she judged that it came out with "a dynamic identity of its own", while Joyce Millman of Salon found it thin on imagination next to James Cameron's own Aliens and The Terminator. Cameron, the co-creator, has named the manga Battle Angel Alita as an influence, and Max is one more of his hard-fighting heroines after Sarah Connor and Ellen Ripley; scholars cited by Wikipedia count the series among the many shows of its time built around a woman who fights, with Buffy the Vampire Slayer and La Femme Nikita, and Lorna Jowett read Max as a modern version of Frankenstein's creature. Rotten Tomatoes rates the first season 65% from 23 reviews, and its summary finds the show polished but rather predictable; Cynthia Fuchs of PopMatters liked it but did not see Cameron making groundbreaking art with it. The first season drew about 10.4 million viewers an episode, but the second fell to about 6 million after a move to Friday nights, Randy Dankievitch of TVOvermind found its new plotlines foolish, and the series was cancelled. Its afterlife is mostly Jessica Alba's breakthrough as Max and some reused footage in the film Hitman (2007), not a premise later works took up. A familiar heroine-on-the-run frame with a few fresh touches of setting, well received at first but not lasting.
 
-## Relevance to FringeIsland: 2/5
+## Relevance to FringeIsland: 3/5
 
 **Where it fits:**
 
-- **Finding the scattered siblings.** Max's lasting drive is to find the children she escaped with and restore the bonds between them. The canon's lines are bonds between FIMs, seen only by those who share them; the search for people one already belongs to is a warm image for them.
-- **A secret programme closed in a hurry.** When Manticore is exposed, its masters burn the facility and the beings it made are loose in the city. The older mythology has a classified project shut down so fast that the door may never have been closed properly, leaving a wound. The aftermath image echoes that wound; the cause in the series (exposure) must not stand in for the canon's, which no one knows.
+- **A secret programme that makes people into agents.** Manticore exists to turn people into operatives for missions its masters choose. The second era's project wanted the same: travellers as spies and agents, to influence events far beyond their own horizon, run by people who chose only for their own sake (row 2.1). Some of its travellers went by choice, some were deceived and some could not choose at all.
+- **Finding the scattered siblings.** Max's lasting drive is to find the children she escaped with and restore the bonds between them. The canon's lines are bonds between FIMs, seen only by those who share them; and the taken, alone or in groups, search for the way home together (row 2.5). The search for people one already belongs to is a warm image for both.
+- **A secret programme closed in a hurry.** When Manticore is exposed, its masters burn the facility. The second era was shut down suddenly and without explanation and made to look like an ordinary closure (row 2.2). The aftermath image echoes that; but in the blueprint nothing spilled out, since the portals were closed in time and nothing comes out of Marath (row 4.5), and the cause in the series (exposure) must not stand in for the canon's.
 
 **Where it clashes:**
 
 - **Engineered children as weapons.** The frame is a military breeding programme for child soldiers. In canon the human is never the thing at risk, and nothing runs on "you are not good enough".
-- **Born superior.** Max and her kind are built to outdo ordinary people, and a cult breeds its own rival race. FringeIsland never ranks or counts FIMs against each other, and every ball glows equal.
+- **Born superior.** Max and her kind are built to outdo ordinary people, and a cult breeds its own rival race. FringeIsland never ranks or counts FIMs against each other, every ball glows equal, and no character or people is labelled by kind (FP-5).
 - **A named country and government.** The series is set in a collapsed United States and blames a government facility. FringeIsland's fiction never names a real agency, country or war.
 
-**My suggestion:** Don't take the frame: a government breeding programme for child soldiers, in a named country after a terrorist attack, clashes with the canon in several places. Two small images could help, taken from the series itself. The first is the search for scattered siblings who escaped together, as a feeling for lines that were always there and must be found. The second is the hastily burned facility whose makings spill out afterwards, as one picture of what a project closed in a rush can leave behind; canon keeps the cause of the older project's shutdown unknown, so any use should show only the aftermath. Caveats: the series' imagery (the Manticore barcodes, Eyes Only, the transgenics) is recognisable, and its child-soldier premise needs care, since real children have been used as soldiers.
+**My suggestion:** Don't take the frame: a government breeding programme for child soldiers, in a named country after a terrorist attack, clashes with the canon in several places. Three strands could help, taken from the series itself. The first is the programme that wants its people as agents, a picture of the second era's purpose (row 2.1), told without breeding and without children. The second is the search for scattered siblings who escaped together, as a feeling for lines that were always there and must be found, and for the taken searching together in Marath (row 2.5). The third is the hastily burned facility, as one picture of a project closed in a rush and hidden (row 2.2); show only the aftermath, with nothing loose in the world, since nothing came out of Marath (row 4.5). Caveats: the series' imagery (the Manticore barcodes, Eyes Only, the transgenics) is recognisable, and its child-soldier premise needs care, since real children have been used as soldiers.
 
 ## Experience
 

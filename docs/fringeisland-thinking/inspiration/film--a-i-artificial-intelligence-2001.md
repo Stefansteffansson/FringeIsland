@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "A robot child built to love one person for ever is abandoned by her, and goes on wanting her for two thousand years because he believes he must become real to be loved."
 tags: [made-beings, artificial-intelligence, fairy-tale, childhood, true-desire, loneliness, deep-time, adaptation]
-touches: [mara, transfer, rest, dark-future, backdrop, whisp]
+touches: [mara, transfer, rest, dark-future, backdrop, whisp, fixed-points]
 roots: [story--supertoys-last-all-summer-long-1969, novel--the-adventures-of-pinocchio-1883]
 related: [tv--westworld-2016, film--westworld-1973, novel--solaris-1961, story--supertoys-last-all-summer-long-1969, novel--the-adventures-of-pinocchio-1883, film--ex-machina-2014, film--her-2013, film--the-creator-2023, tv--visionquest-2026, tv--humans-2015, novel--klara-and-the-sun-2021, tv--alien-earth-2025]
 status: new
 promoted_to: ""
 notes: "First release confirmed: 29 June 2001 (United States). Source verified: Brian Aldiss's short story Supertoys Last All Summer Long (Harper's Bazaar, December 1969), which Wikipedia says underlies the first act, with parts of two later Supertoys stories; Carlo Collodi's The Adventures of Pinocchio (book form 1883) is the second root, given to the writers by Kubrick as the model. Scores read on 2026-12-03."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/A.I._Artificial_Intelligence
   - https://en.wikipedia.org/wiki/Supertoys_Last_All_Summer_Long
@@ -68,7 +68,7 @@ The film has two named sources: Brian Aldiss's short story "Supertoys Last All S
 **Where it clashes:**
 
 - **The belief is never emptied.** David gets his wish without ever seeing that the belief behind it was false. In FringeIsland the transfer empties Mara's authority, and the rule is "Growth, not deficiency": nothing runs on "you are not good enough".
-- **A machine made to love.** The centre of the story is a product built to be a companion, and by the end only machines remain to care for him. In FringeIsland the Whisp is the human, not a companion, the saviour is the human, never the machine, and AI is an extension of human capability.
+- **A machine made to love.** The centre of the story is a product built to be a companion, and by the end only machines remain to care for him. In FringeIsland the Whisp is the human, not a companion, the saviour is the human, never the machine, and AI is never evil by nature and never the hero that saves people (FP-12). The future in which only machines remain is also a final one, and neither future is ever fixed (the open rule of FP-1 and FP-2).
 - **The answer comes from outside.** Others grant David's wish for him, and only for a day. In FringeIsland the human decides, and what is gained is the person's own.
 - **Cruelty to a child.** The story includes abandonment, a fair where mechas are destroyed before a crowd, and David's attempt to end his life. A FringeIsland story may put a Whisp in a hard place, but it never tells the FIM they are lacking, and it never aims at the FIM's fear for themselves.
 

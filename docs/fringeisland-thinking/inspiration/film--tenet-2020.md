@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 3
 one_liner: "Time travel is not a jump but a reversal: people and things can be turned to run backwards through the same hours everyone else is living forwards, and the agent sent to stop a war with the future learns that his own later self set the whole operation up."
 tags: [time-travel, loops, future-reaching-back, future-at-stake, fate, free-will, spies, puzzle-box, secret-society, late-reveal]
-touches: [backdrop, whisp, dark-future, lines, portals]
+touches: [backdrop, whisp, dark-future, lines, portals, counterforce, contact-across-time, fixed-points]
 roots: [idea--bootstrap-paradox]
 related: [tv--dark-2017]
 status: new
 promoted_to: ""
 notes: "First release confirmed: 26 August 2020 in the United Kingdom. Named reviews are taken from Wikipedia's reception section. Rotten Tomatoes figures were read from the site's own page."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Tenet_(film)
   - https://www.rottentomatoes.com/m/tenet
@@ -59,19 +59,20 @@ The frame is a spy film of a well-known kind, and Jessica Kiang in The New York 
 
 **Where it fits:**
 
-- **The unseen future self.** The hand guiding the whole operation belongs to the Protagonist at a later age, and the younger man never once meets him. That echoes the deep backdrop, where the Whisp is the person's own future self reaching back.
+- **The unseen future self.** The hand guiding the whole operation belongs to the Protagonist at a later age, and the younger man never once meets him. That echoes the deep backdrop, where the Whisp is the person's own future self reaching back (FP-9).
 - **A reveal that is earned, not told.** Nobody announces who founded Tenet; the Protagonist works it out at the end from small signs, such as a trinket on a bag. That echoes the personal reveal, gated by growth and never announced, and a backdrop found breadcrumb by breadcrumb.
 - **A bond known from the other end.** Neil has been the Protagonist's friend for years that the Protagonist has not yet lived. That echoes the lines between FIMs, and the Whisp as the person's own future, whole self reaching back.
-- **The future as a stake.** People of a damaged future turn on their own past. That echoes the dark future as one pole of what is possible; whether a hostile future power has any place beside the backdrop is open (Open S-13).
+- **A future that wants into the present.** People of a damaged future turn on their own past, and they are never seen. That is close to the counterforce: something in Marath, the dark future, that wants out into our time, which no story shows whole or names (row 2.2, FP-8 and its open rule).
 
 **Where it clashes:**
 
-- **What happened, happened.** The film's world looks fixed: its loops cause themselves, and its people repeat a saying that the past cannot be changed. In FringeIsland a future is possible, never fixed, and the human decides.
+- **Anyone can go back.** Agents, soldiers and objects are turned to run backwards through time. In FringeIsland only a Whisp travels in time; everyone else leaves signs (FP-14). The film's other half agrees with the canon: its people repeat that the past cannot be changed, which is row 4.3, where a contact with the past has always been part of history.
+- **A loop that closes by itself.** The film's loops cause themselves, so its futures look as fixed as its past. In FringeIsland the past stays happened, but the futures are not locked, the time loop does not close by itself, and the human decides (FP-2, row 4.3).
 - **Ignorance as policy.** The organisation runs on keeping its own agents in the dark. The Whisp tells the truth, even when the truth hurts.
 - **Cold by design.** Reviewers who admired the puzzle still found little human feeling in it. FringeIsland puts stories first, and its principle is "Lived experience, not instruction".
 - **A world of killing.** The story is settled by gun battles, torture and killing. The film also names a real agency and real countries, which FringeIsland's own fiction never does.
 
-**My suggestion:** Drop the frame, the spy war and the reversed bullets, and keep the turn. A person is helped throughout by an organisation and a friend, and learns only at the end that his own later self stood behind both. That is the backdrop's shape in another costume, and two details could inform the design of the personal reveal, which is open (Open S-11): the clue is a small object seen twice, and the truth is worked out by the person, never spoken to him. Neil is also worth a look as a picture of how it feels to be known by someone who has already shared the years ahead. Change one thing above all: the film's future self manages and withholds, while the Whisp never steers and tells the truth. The closed loop has to go as well; how time is travelled is open (Open W-10). For the loop as an idea, see `idea--bootstrap-paradox`, which the library holds. The inversion effect, the turnstiles and the palindrome names are too recognisably this film's. The film is not in the research reports or the discovery file.
+**My suggestion:** Drop the frame, the spy war and the reversed bullets, and keep the turn. A person is helped throughout by an organisation and a friend, and learns only at the end that his own later self stood behind both. That is the backdrop's shape in another costume, and two details could inform the design of the personal reveal, which is open (Open S-11): the clue is a small object seen twice, and the truth is worked out by the person, never spoken to him. Neil is also worth a look as a picture of how it feels to be known by someone who has already shared the years ahead. Change one thing above all: the film's future self manages and withholds, while the Whisp never steers, tells the truth and never claims authority (the open rule of FP-9). The closed loop has to go as well, and so does travel back by anyone but a Whisp (FP-14); what can stay is the film's rule that the past is not changed. The unseen enemy in the future is a fair picture of how the counterforce may be hinted, never shown (FP-8), and a story that hints it is a mythology arc. For the loop as an idea, see `idea--bootstrap-paradox`, which the library holds. The inversion effect, the turnstiles and the palindrome names are too recognisably this film's. The film is not in the research reports or the discovery file.
 
 ## Experience
 

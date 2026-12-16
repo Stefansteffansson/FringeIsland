@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "Released in the United States on 19 March 2004; Zack Snyder's first feature film. A remake of George A. Romero's Dawn of the Dead (1978), named as the root and not in the library. Rated on its own reviews. Three actors from the 1978 film appear in small parts. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Dawn_of_the_Dead_(2004_film)
   - https://www.rottentomatoes.com/m/dawn_of_the_dead

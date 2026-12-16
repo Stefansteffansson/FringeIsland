@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 2
 one_liner: "What players enjoy in a shared world can be mapped on two axes, acting or interacting and the world or other players, giving four kinds of player whose balance decides the health of the whole world."
 tags: [player-motivation, game-design, typology, shared-world, contested-science]
-touches: [stories-seasons-episodes, community, whisp]
+touches: [stories-seasons-episodes, community, whisp, ways-of-choosing, fixed-points]
 roots: []
 related: [game--mud1-1978]
 status: new
 promoted_to: ""
 notes: "Published in 1996 as 'Hearts, Clubs, Diamonds, Spades: Players Who Suit MUDs', on Bartle's own site. Named in the MUD1 entry (game--mud1-1978) as a separate idea worth its own entry. No root: by Bartle's account the types grew out of a debate among MUD's experienced players in 1989-90, which is the idea's origin, not an earlier documented source. Not in the research reports or the discovery file."
 analysed: 2026-12-08
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://mud.co.uk/richard/hcds.htm
   - https://en.wikipedia.org/wiki/Bartle_taxonomy_of_player_types
@@ -76,11 +76,11 @@ By Bartle's own account the four kinds were not invented at a desk: MUD's most e
 **Where it fits:**
 
 - **People come for different things.** Bartle's core point, that one shared world must serve people who want goals, discovery, company or influence, is a usable lens for stories, seasons and episodes: one season could hold something to master, something left to explore and something to share with others.
-- **No one is only one thing.** Bartle notes that players drift between the four with their mood, and Yee found the motives coexist in each person. That suits a FIM who is never a single kind, and the explorer's hunger fits the principle "Leave something unmapped".
+- **No one is only one thing.** Bartle notes that players drift between the four with their mood, and Yee found the motives coexist in each person. That suits a FIM who is never a single kind, and FP-5: no one always chooses in the same way, and the ways of choosing are not kinds of people (row 1.4); and the explorer's hunger fits the principle "Leave something unmapped".
 
 **Where it clashes:**
 
-- **A label on the person.** Calling a FIM an achiever or an explorer names who they are, not what they did. Where the Whisp's naming becomes a label on who the person is has not been settled (Open B-20), and the Whisp never judges.
+- **A label on the person.** Calling a FIM an achiever or an explorer names who they are, not what they did. Where the Whisp's naming becomes a label on who the person is has not been settled (Open B-20), and the Whisp never judges. The blueprint rules against a type as a verdict: a story never labels a character as one kind (FP-5), and no one reads a FIM's signature to sort or profile her (FP-11).
 - **A type built on harming others.** The killer is defined by causing other players distress. In FringeIsland the human is never the thing at risk: the world contains threat, the experience does not.
 - **Balance to keep players.** The paper manages a population so that it stays healthy and keeps playing. FringeIsland is built to graduate, not to retain.
 

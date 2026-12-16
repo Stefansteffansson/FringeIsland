@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 2
 one_liner: "A blood-sucking insect sealed in amber becomes a time capsule: the dinosaur blood in its gut might one day give up enough DNA, patched from living animals, to bring the dinosaur back."
 tags: [de-extinction, cloning, sealed-place, left-behind-things, deep-time, hard-science, forerunner]
-touches: [older-mythology, backdrop, finder, village-tree-drips]
+touches: [older-mythology, backdrop, upgrader, village-tree-drips, second-era]
 roots: []
 related: [novel--jurassic-park-1990, film--jurassic-park-1993]
 status: new
 promoted_to: ""
 notes: "A science essay, not fiction (ISFDB files it as an essay; the lead set kind idea on 2026-12-08). The Jurassic Park novel's entry (I0268) lists it in roots as story--dinosaur-capsule-1985 and calls it a story."
 analysed: 2026-12-08
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://iknowdino.com/procompsognathus-episode-185/
   - https://www.isfdb.org/cgi-bin/title.cgi?1300192=
@@ -68,8 +68,8 @@ The essay was not alone. The science historian Elizabeth Jones traces ancient-DN
 
 **Where it fits:**
 
-- **A record sealed and waiting.** The amber keeps a trace of a lost world intact and unread until someone has the tools to open it. That echoes the older mythology, where the record of why the old project went dark lies somewhere in the fragments, not yet found (bible §5.10), and the old travellers' drips still hang in the Tree for FIMs to find.
-- **A relic made to work again.** Reading a dead creature's code with tools its own age never had resembles the finder, who took an old traveller's gimbal and reverse-engineered it into the Gimbal, adding what the old project never had.
+- **A record sealed and waiting.** The amber keeps a trace of a lost world intact and unread until someone has the tools to open it. That echoes the second era: the project was hidden away and made to look like an ordinary closure, its rooms are behind doors marked as closed archives, and the upgrader's notes are still in the workshop (rows 2.2, 5.3, 5.6).
+- **A relic made to work again.** Reading a dead creature's code with tools its own age never had resembles the upgrader, who took an old hand-held gimbal from the second era's hidden facilities and added a battery, a signal processor and an AI that the old project never had (row 5.3).
 - **The gaps are filled from the present.** Missing code is patched from living animals, so what comes back is never quite what was lost. As a proposal, that could be a backdrop truth about the fragments: whatever FIMs rebuild from the old project is partly their own time's reading of it.
 
 **Where it clashes:**
@@ -78,7 +78,7 @@ The essay was not alone. The science historian Elizabeth Jones traces ancient-DN
 - **Resurrection, not growth.** The essay's aim is to undo an extinction. In FringeIsland nothing is permanently destroyed in the first place (gardening, not guarding), and the worst case is "not yet grown", so there is nothing to clone back.
 - **Real science, now doubted.** The mechanism is offered as real science. Later work cast doubt on it: Poinar's team reported DNA from a weevil in amber in 1993, but a London team using strict checks found none in 1997, and the Swedish-born scientist Tomas Lindahl argued that DNA cannot last that long. FringeIsland's rule is "informed by, never equal to": the universe speaks its own language and any science sits beneath it, so a mechanism that claims to be real, and turned out doubtful, cannot be carried over as it stands.
 
-**My suggestion:** Drop the frame and keep one strand: a sealed capsule that holds an old record intact until someone can read it, and that is read partly through the reader's own time. That strand could serve the backdrop, as a proposal, for how FIMs come on the fragments of the old project and the record of why it went dark; the rest (insects, dinosaurs, cloning) belongs only to the essay and to Jurassic Park. Take the strand from the essay itself rather than from the novel, which made it one of the most recognisable images in popular culture. Caveats: the science of DNA surviving in amber for millions of years was later cast in doubt; who first had the idea is disputed between Poinar and Pellegrino, and both are living people, so FringeIsland should credit neither with more than the sources say; the SFE notes that a later nonfiction book by Pellegrino drew controversy over the reliability of its sources, a further reason to keep to what others document; and the essay itself is hard to find, so its content here rests on a secondary account.
+**My suggestion:** Drop the frame and keep one strand: a sealed capsule that holds an old record intact until someone can read it, and that is read partly through the reader's own time. That strand could serve a chronicle, as a proposal, for how characters come on the hidden records of the second era; why it ended is known only in part (row 2.2), and anything found must be a breadcrumb recorded in the breadcrumb register (§5.9); the rest (insects, dinosaurs, cloning) belongs only to the essay and to Jurassic Park. Take the strand from the essay itself rather than from the novel, which made it one of the most recognisable images in popular culture. Caveats: the science of DNA surviving in amber for millions of years was later cast in doubt; who first had the idea is disputed between Poinar and Pellegrino, and both are living people, so FringeIsland should credit neither with more than the sources say; the SFE notes that a later nonfiction book by Pellegrino drew controversy over the reliability of its sources, a further reason to keep to what others document; and the essay itself is hard to find, so its content here rests on a secondary account.
 
 ## Experience
 

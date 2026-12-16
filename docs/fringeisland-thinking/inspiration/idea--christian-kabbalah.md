@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "Year: 1486, when Pico della Mirandola published the 900 theses that put Kabbalah before Latin Europe; earlier Christian interest among Spanish conversos (late thirteenth century to 1492) is named as a precursor. The entry is about the Christian reading only. Its source, Jewish Kabbalah, is a living Jewish tradition that took shape in Provence and Spain in the twelfth and thirteenth centuries; it is not described or rated here. No root slug is given: the only documented source is Jewish Kabbalah itself."
 analysed: 2026-12-13
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Christian_Kabbalah
   - https://plato.stanford.edu/entries/pico-della-mirandola/

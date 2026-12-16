@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 2
 one_liner: "A woman whose whole body is a machine hunts a hacker who turns out to be a mind born in the network, and it asks her not to be caught but to merge with it into a new kind of life."
 tags: [artificial-intelligence, identity, body, cyberspace, consciousness, inner-voice, hybrid, transformation, adaptation, cult-following]
-touches: [whisp, cord, birth, beyond, backdrop]
+touches: [whisp, cord, birth, beyond, backdrop, fixed-points, hard-link]
 roots: [comic--ghost-in-the-shell-1989, novel--neuromancer-1984]
 related: [novel--neuromancer-1984, film--the-matrix-1999, film--blade-runner-1982, tv--serial-experiments-lain-1998, tv--westworld-2016, film--2001-a-space-odyssey-1968, tv--altered-carbon-2018, comic--ghost-in-the-shell-1989, idea--ghost-in-the-machine, film--avatar-2009, tv--alien-earth-2025]
 status: new
 promoted_to: ""
 notes: "Original title: Kōkaku Kidōtai (Armored Shell Mobile Unit). First release confirmed: Japan, November 1995; Stefan's list gave 1996, the United States release. Rated as a work in its own right. Masamune Shirow's manga (1989) is the source; William Gibson's Neuromancer, already in the library, is the genre root a reviewer names. Scores read on 2026-12-03."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Ghost_in_the_Shell_(1995_film)
   - https://www.rottentomatoes.com/m/ghost_in_the_shell
@@ -65,9 +65,9 @@ The film is an adaptation of Masamune Shirow's manga (1989), named in `roots:`, 
 
 **Where it clashes:**
 
-- **The self as machinery.** The film argues that memory can be faked and that DNA is only a program, so a person may be nothing but data. FringeIsland's Whisp is the person's own future, whole self, and nothing in canon reduces it to a program.
-- **The machine as the next step.** Humanity's future in the film is to merge with a machine mind. FringeIsland holds humans first, and AI as an extension of human capability; the saviour is the human's own future self, never the machine.
-- **Bodies broken and minds hacked.** Violence against bodies and the theft of minds drive the plot. In FringeIsland the human is never the thing at risk, and no one else can open what is a FIM's own: the ball works only in its true owner's hands.
+- **The self as machinery.** The film argues that memory can be faked and that DNA is only a program, so a person may be nothing but data. FringeIsland's Whisp is the person's own possible future self, and the AI is only the medium through which it reaches her (FP-9, row 3.3); nothing in canon reduces it to a program.
+- **The machine as the next step.** Humanity's future in the film is to merge with a machine mind. FringeIsland holds humans first: AI is never the hero that saves people, and what it becomes depends on how people use it (FP-12, row 3.4); the saviour is the human's own future self, never the machine.
+- **Bodies broken and minds hacked.** Violence against bodies and the theft of minds drive the plot. In FringeIsland the human is never the thing at risk, and no one else can open what is a FIM's own: the ball works only in its true owner's hands, by the hard link, which ties each orb to its owner, and in anyone else's hands the Gimbal shows only noise (FP-13).
 
 **My suggestion:** Leave the frame. Take two images, both from the film rather than the manga, whose tone and ending differ: the faint whisper from one's ghost, trusted when reason runs out, as a picture of how the Whisp might first be heard, and the open ending, a new being with nothing explained, as a picture of the beyond. Both sit near canon but are not canon's; any echo should stay at the level of mood, never the film's words. The rest pulls against FringeIsland: the body as a replaceable machine, the self as data, and the machine as humanity's next step. Caveats: the film is famous and its images are widely recognised; and it contains violence and nudity of a machine body. It sits near `novel--neuromancer-1984`, `film--the-matrix-1999` (which borrowed from it), `tv--serial-experiments-lain-1998` (a self dissolving into the network) and `tv--westworld-2016`. It does not appear in the research reports or the discovery file.
 

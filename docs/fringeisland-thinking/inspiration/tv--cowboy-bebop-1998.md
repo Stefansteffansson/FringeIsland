@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "An animated series: kind tv, not comic. 26 episodes; a cut run of 12 on TV Tokyo from 3 April to 26 June 1998, then the full run on Wowow from October 1998 to April 1999. No root: the director's named model, the first Lupin the 3rd television series (1971), shaped the cast and tone but is not a key idea the series borrows, so it is recorded here and not in roots. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Cowboy_Bebop
   - https://sf-encyclopedia.com/entry/cowboy_bebop

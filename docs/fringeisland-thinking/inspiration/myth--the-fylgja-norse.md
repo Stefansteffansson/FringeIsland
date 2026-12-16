@@ -9,14 +9,14 @@ uniqueness: 2
 relevance: 3
 one_liner: "A person's follower is bound to them from birth, takes a shape that fits their nature, and is seen by others in dreams."
 tags: [double, following-spirit, dreams, fate, guardian]
-touches: [whisp, cord, respawn, birth, older-mythology, dark-future]
+touches: [whisp, cord, respawn, birth, older-mythology, dark-future, village-tree-drips, second-era, sleepers, fixed-points]
 roots: []
 related: [idea--the-double, myth--daena-at-the-chinvat-bridge-zoroastrian, legend--ikiryo-japanese, myth--three-souls-nahua, myth--ori-and-chosen-destiny-yoruba, myth--atiq-name-soul-inuit, myth--saiva-sami, myth--myth-of-er, myth--the-mare-nordic]
 status: new
 promoted_to: ""
 notes: "Old Norse fylgja, plural fylgjur. Earliest attestation not confirmed by the analyst's searches; the queue row says 13th century."
 analysed: 2026-12-02
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Fylgja
   - https://norse-mythology.org/concepts/the-parts-of-the-self/
@@ -66,17 +66,17 @@ The personal double or attendant spirit is told across northern Europe and beyon
 
 - **One's own, not a visitor.** The animal follower is the person's other self, there from birth and gone at death. That is near the Whisp, which is the human and not a companion, and near the cord, the lifeline that is never severed.
 - **A shape that shows the person.** The follower's form fits its owner. That echoes the Whisp's face, which the bible says slowly becomes the FIM's own older self as the Whisp fills.
-- **Tied to a birth.** The word also means afterbirth, so the follower arrives with the child. In the canon the Whisp is delivered with a face at the birth, though there the birth is the completion of the founding questions, not the start of a life.
-- **Seen in sleep.** Followers are met in dreams. That suits the older mythology, whose travellers reached the worlds through lucid dreaming but had no Whisp and no cord, and only that: entry today is not through altered states.
+- **Tied to a birth.** The word also means afterbirth, so the follower arrives with the child. In the canon the Whisp is delivered with a face at the birth, though there the birth is the completion of the founding questions, not the start of a life. Closer still is row 2.8: every person has a drip in the Tree all her life, dark and unseen until she reaches it.
+- **Seen in sleep.** Followers are met in dreams. That suits the older mythology: its first opening was a dream scientist's work with lucid dreaming and sleep paralysis, and the second era's travellers went out of body with no Whisp, no seed and no cord (rows 2.1, 5.1); and only that: entry today is not through altered states.
 
 **Where it clashes:**
 
 - **Omen, not counsel.** In the sagas the follower mostly foretells, and seeing one's own can mean death is close. The Whisp is an inner dialogue oriented toward growth and compassion, and the dark future is a stake, never a whip.
-- **Fate is fixed.** The follower is bound to a person's fate or fortune. In the canon a future is possible, never fixed, and the human decides.
-- **If it dies, you die.** One account says the owner dies when the follower does. The Whisp can be hurt, die and respawn while the body stays safe, and the human is never the thing at risk.
+- **Fate is fixed.** The follower is bound to a person's fate or fortune. In the canon a future is possible, never fixed (FP-2), and the human decides.
+- **If it dies, you die.** One account says the owner dies when the follower does. The Whisp can be hurt, die and respawn while the body stays safe, and no FIM can be trapped, lost or harmed (FP-7).
 - **Inherited with the family.** The woman follower can guard a whole family line. In FringeIsland every ball glows equal, and the Whisp starts empty of content and fills from the person's own growth.
 
-**My suggestion:** Take the image, not the system: a follower that is one's own from the start, wears a shape that tells the truth about its owner, and is first glimpsed by others in sleep. The best home for it is the older mythology, as a piece of folklore about followers glimpsed in dreams. It must not read as an early Whisp: the bible fixes that the old travellers had no Whisp and no cord, only their own inner voice and Mara. What else the older mythology holds is open (Open S-13). The discovery file already lists Fylgja as a name candidate for the Whisp (`discovery--the-universe-in-the-making.md`, line 557) and notes there that the saga follower is more omen than counsel; this analysis agrees, and the death-omen and fixed-fate sides are reasons not to use the name itself. The fylgja belongs to a wider family, the double in its many forms (the fetch, the vardøger and their kin), which has its own entry, `idea--the-double`; that entry is the family the fylgja belongs to, not its root. Show care: the sagas are Iceland's literary heritage, and the fylgja belongs to the lore that modern Heathenry draws on, a living religion with no single authority and varied practice, so borrow the shape of the idea without claiming to speak for the tradition or retelling it as FringeIsland's own invention. Popular "spirit animal" readings flatten it and are best avoided. It relates to `idea--bicameral-mind` and `tv--westworld-2016` in one way only: each has an inner presence that seems to stand outside the person and proves to be their own.
+**My suggestion:** Take the image, not the system: a follower that is one's own from the start, wears a shape that tells the truth about its owner, and is first glimpsed by others in sleep. The best home for it is the older mythology, as a piece of folklore about followers glimpsed in dreams. It must not read as an early Whisp: the blueprint fixes that the second era's travellers had no Whisp, no seed and no cord, only their own inner voice and Mara (row 2.1). Followers glimpsed in sleep could also sit beside the sleepers' bedsides in a chronicle, where a few act out their dreams (row 2.4), as long as nothing invites a FIM to look for signs in her own dreams or relatives ("How Cornerstone 4 is told"). What else the older mythology holds is partly open (Open S-13). The discovery file already lists Fylgja as a name candidate for the Whisp (`discovery--the-universe-in-the-making.md`, line 557) and notes there that the saga follower is more omen than counsel; this analysis agrees, and the death-omen and fixed-fate sides are reasons not to use the name itself. The fylgja belongs to a wider family, the double in its many forms (the fetch, the vardøger and their kin), which has its own entry, `idea--the-double`; that entry is the family the fylgja belongs to, not its root. Show care: the sagas are Iceland's literary heritage, and the fylgja belongs to the lore that modern Heathenry draws on, a living religion with no single authority and varied practice, so borrow the shape of the idea without claiming to speak for the tradition or retelling it as FringeIsland's own invention. Popular "spirit animal" readings flatten it and are best avoided. It relates to `idea--bicameral-mind` and `tv--westworld-2016` in one way only: each has an inner presence that seems to stand outside the person and proves to be their own.
 
 ## Experience
 

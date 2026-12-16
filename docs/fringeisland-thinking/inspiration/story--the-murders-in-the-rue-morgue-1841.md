@@ -9,14 +9,14 @@ uniqueness: 5
 relevance: 2
 one_liner: "A reclusive amateur, reading the papers with a friend, solves a double murder in a room locked from inside by noticing what every witness overlooked, that no two of them agreed on the language of the second voice because it was not human speech at all."
 tags: [detective, sealed-place, breadcrumbs, hidden-knowledge, the-unknowable, voices]
-touches: [backdrop, older-mythology, whisp]
+touches: [backdrop, older-mythology, whisp, sleepers, contact-across-time]
 roots: []
 related: [novel--a-study-in-scarlet-1887, film--sherlock-holmes-2009]
 status: new
 promoted_to: ""
 notes: "The root of I0175 A Study in Scarlet (1887): Dupin is the prototype for Holmes, and the novel has Watson compare the two. No root named for this story: Wikipedia lists forerunners (Voltaire's Zadig, 1748; E. T. A. Hoffmann's Das Fräulein von Scuderi, 1819; the 1828 Vidocq tales that may have given Dupin his name) and the orangutan shown in Philadelphia in 1839 as a likely spark for the twist, but none is documented as the source of the reasoning detective himself. Dupin returns in 'The Mystery of Marie Rogêt' and 'The Purloined Letter'. Not named in the research reports or the discovery file."
 analysed: 2026-12-08
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_Murders_in_the_Rue_Morgue
   - https://daily.jstor.org/the-murders-in-the-rue-morgue-edgar-allan-poe-annotated/
@@ -67,16 +67,16 @@ Puzzle-solvers came before Dupin: Wikipedia names Voltaire's Zadig (1748) and E.
 **Where it fits:**
 
 - **Truth from small traces.** Dupin builds the answer from things others saw and dismissed, a tuft of hair, a lightning rod and the witnesses' quarrel about a language. That suits the deep backdrop, which is discovered breadcrumb by breadcrumb, never told.
-- **A voice nobody can place.** Every witness heard the second voice and each put it down to a language he did not know. That echoes the older mythology, where something came through the door when it was first opened fully and what it was is unknown.
-- **Seeing a train of thought.** Dupin follows his friend's silent thinking from small signs and names it back to him. That faintly echoes the Whisp, which names what it sees, though the Whisp is the person's own inner dialogue, not a clever friend outside.
+- **A voice nobody can place.** Every witness heard the second voice and each put it down to a language he did not know. That now has a close echo in the blueprint's signs: a night nurse hears a sleeper say a few words, clearly, in a language the nurse does not know (row 2.4), and on one night the sleepers on different wards said the same words in their sleep (row 2.2); the taken reach FIMs only by such signs (row 4.5).
+- **Seeing a train of thought.** Dupin follows his friend's silent thinking from small signs and names it back to him. That faintly echoes the Whisp, which names what it sees, though the Whisp is the FIM's own possible future self, not a clever friend outside, and it helps her see why she chooses as she does without naming the answer for her (row 1.3).
 
 **Where it clashes:**
 
 - **The answer is handed down.** The genius solves the case and explains it to an admiring friend and to the reader. FringeIsland values lived experience over instruction, and a backdrop told by a master would break the rule that it is discovered, never told.
-- **Everything solved.** The tale ends with the mystery closed and its cause explained. That pulls against the principle to leave something unmapped, and the older mythology keeps its central unknowns open on purpose.
+- **Everything solved.** The tale ends with the mystery closed and its cause explained. That pulls against the principle to leave something unmapped, and the blueprint keeps three secrets that no story answers until the canon keepers set them in the breadcrumb register (row 5.4).
 - **Gore as the hook.** The story opens on two women savagely killed and leans on their mutilated bodies. The world may contain threat, but harm in FringeIsland is told in story terms and the experience aims at no one's fear for themselves.
 
-**My suggestion:** A Study in Scarlet took Dupin and added Joseph Bell's habit of reading a stranger's life from small signs and a second story set decades earlier; the tale's own idea, before any of that, is the impossible crime solved by attention: a sealed room and a clue that lies in what witnesses disagree about. Drop the frame of murder and genius detective. For the backdrop lab, one strand could serve as a backdrop truth: that the true record of what came through the door may survive only as testimony that does not agree, each witness hearing something they could not name. Whether anything of that kind is fixed is open (Open S-13 asks which facts are fixed points), so it is a suggestion for the session, not canon. A second strand belongs to stories, not the backdrop: clues a FIM can piece together for themselves, with no Dupin to do it for them. Everything else belongs only to the work: Paris, the orangutan and the sailor, the razor and the chimney. Its violence against the two women is graphic and should not be echoed.
+**My suggestion:** A Study in Scarlet took Dupin and added Joseph Bell's habit of reading a stranger's life from small signs and a second story set decades earlier; the tale's own idea, before any of that, is the impossible crime solved by attention: a sealed room and a clue that lies in what witnesses disagree about. Drop the frame of murder and genius detective. One strand now meets the blueprint: witnesses who each hear words they cannot place, which is how the sleepers' signs reach the Ordinary World (rows 2.4, 4.5). It could shape how a chronicle shows such a sign heard by several people who disagree about it, as a breadcrumb recorded in the breadcrumb register (§5.9), never as an answer to a secret of row 5.4. A second strand belongs to stories, not the backdrop: clues a FIM can piece together for themselves, with no Dupin to do it for them. Everything else belongs only to the work: Paris, the orangutan and the sailor, the razor and the chimney. Its violence against the two women is graphic and should not be echoed.
 
 ## Experience
 

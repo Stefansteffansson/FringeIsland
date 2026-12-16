@@ -9,14 +9,14 @@ uniqueness: 2
 relevance: 2
 one_liner: "A detective who trusts only evidence faces a man who seems to rise from the dead and kill by magic, and every wonder turns out to be chemistry, machinery and stagecraft."
 tags: [detective, secret-society, hidden-knowledge, breadcrumbs, adaptation, steampunk, staged-magic]
-touches: [backdrop, older-mythology, gimbal, finder, whisp]
+touches: [backdrop, older-mythology, gimbal, upgrader, whisp, second-era]
 roots: [novel--a-study-in-scarlet-1887]
 related: [novel--a-study-in-scarlet-1887]
 status: new
 promoted_to: ""
 notes: "Guy Ritchie's film, released on 25 December 2009 in the United States and a day later in the United Kingdom. Root: the film is credited as based on Arthur Conan Doyle's Sherlock Holmes and Dr Watson, who first appeared in A Study in Scarlet (1887); that novel is named as the root for the character and is not in the library. The film adapts no single Doyle story. Its debunked-magic plot is, by Wikipedia's account, a nod to The Hound of the Baskervilles; a nod is not a documented source, so it is kept in the text and out of `roots`. Stefan listed the film under steampunk and retrofuturism; none of the reviews read uses that word, and the film's machinery is modest (a chemical device with a radio trigger). Rotten Tomatoes' own page showed 69% of 245 reviews when read; Wikipedia records 70% of 248. The Guardian and RogerEbert.com reviews could not be fetched. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Sherlock_Holmes_(2009_film)
   - https://www.rottentomatoes.com/m/sherlock_holmes_2009
@@ -63,17 +63,17 @@ The film is credited as based on Arthur Conan Doyle's Holmes and Watson, who fir
 **Where it fits:**
 
 - **Found, not told.** Holmes is given no account of the plot; he builds it from clues on a body, in a dead man's laboratory and on a suspect's clothes. FringeIsland's backdrop is discovered breadcrumb by breadcrumb, never told.
-- **A hidden order and its device.** The Temple of the Four Orders is a closed circle with old rituals, and its power rests on a machine built by one inventor, a part of which is carried off for later use. That is near the shape of the older mythology, a classified project of centuries ago, and of the Gimbal, a device later found and reverse-engineered by its finder.
+- **A hidden order and its device.** The Temple of the Four Orders is a closed circle with old rituals, and its power rests on a machine built by one inventor, a part of which is carried off for later use. That is near the shape of the second era, a project of the 1900s run by people who chose only for their own sake (row 2.1), and of the old gimbal the upgrader later took from its hidden facilities and rebuilt (row 5.3).
 - **Wonder with a working underneath.** The film lets the audience live the marvel first and shows the mechanism only at the end. FringeIsland keeps its scaffolding invisible and lets the science sit beneath the story: informed by, never equal to.
 
 **Where it clashes:**
 
 - **Nothing is behind the curtain.** The film's whole point is that the other world is a fraud. In FringeIsland the Shimmer does open onto the Fringe, so a story that ends by explaining the wonder away pulls against the frame.
-- **Truth as a weapon.** Holmes reads people at a glance and tells them what they are, often to win or to wound. The Whisp tells the truth and names what it sees, but it never judges the person, and where naming becomes a label is open (Open B-20).
-- **An outside villain, beaten by force.** Blackwood is a separate enemy and ends hanging from a bridge after a fight. In FringeIsland Mara is the person's own negative inner voice and not a separate being, and the rule is gardening, not guarding.
+- **Truth as a weapon.** Holmes reads people at a glance and tells them what they are, often to win or to wound. The Whisp tells the truth and names what it sees, but it never judges the person, and no story labels a character as simply one kind (FP-5); where naming becomes a label is open (Open B-20).
+- **An outside villain, beaten by force.** Blackwood is a separate enemy and ends hanging from a bridge after a fight. In FringeIsland Mara is the person's own inner voice and not a separate being (FP-3), it is never defeated by force (FP-4), and the rule is gardening, not guarding.
 - **The genius does the work.** Watson and the audience watch Holmes solve it. FringeIsland's principle is lived experience, not instruction, and the human decides.
 
-**My suggestion:** Take two strands and leave the frame. One is the method: a truth that nobody states and that is put together from small, physical traces, which is how FringeIsland's backdrop is meant to be found. The other is the closed order whose rituals hide a working device, as colour for the older mythology and for what the finder came upon. Take both from Doyle's stories, where the method began, and not from the film, which adds pace, fists and a likeable pairing. Leave the debunking, the villain and the fights. Caveats: Holmes is one of the most recognisable characters in fiction, so anything that looks like him will be read as him; the film is in copyright, and the standing of Doyle's stories should be checked before anything is borrowed from them; the film names a real city, parliament and empire and, by Wikipedia's account, models Blackwood partly on the later reputation of a real occultist, and FringeIsland's own fiction never names a real agency, country or war.
+**My suggestion:** Take two strands and leave the frame. One is the method: a truth that nobody states and that is put together from small, physical traces, which is how FringeIsland's backdrop is meant to be found. The other is the closed order whose rituals hide a working device, as colour for the second era and for what the upgrader came upon; who the upgrader is stays a secret of the blueprint (row 5.4). Take both from Doyle's stories, where the method began, and not from the film, which adds pace, fists and a likeable pairing. Leave the debunking, the villain and the fights. Caveats: Holmes is one of the most recognisable characters in fiction, so anything that looks like him will be read as him; the film is in copyright, and the standing of Doyle's stories should be checked before anything is borrowed from them; the film names a real city, parliament and empire and, by Wikipedia's account, models Blackwood partly on the later reputation of a real occultist, and FringeIsland's own fiction never names a real agency, country or war.
 
 ## Experience
 

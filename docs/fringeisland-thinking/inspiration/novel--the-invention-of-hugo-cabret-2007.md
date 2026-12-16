@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 3
 one_liner: "Told half in sequences of drawings like a silent film, the story of an orphan who mends a broken writing machine in search of a message from his dead father and finds instead the buried past of a forgotten film pioneer."
 tags: [left-behind-things, finder, childhood, grief, memory, lost-archive, found-family, clockwork, real-person, word-and-picture]
-touches: [gimbal, finder, ball, older-mythology, backdrop, transfer]
+touches: [gimbal, upgrader, ball, older-mythology, backdrop, transfer, hard-link, fixed-points]
 roots: []
 related: [film--hugo-2011]
 status: new
 promoted_to: ""
 notes: "Told largely in pictures (284 drawings across 533 pages); filed as a novel on the lead's ruling. Published by Scholastic Press on 30 January 2007. Root of film--hugo-2011 (I0150); the shared facts agree with the published film entry. Georges Méliès (1861-1938) and his wife Jehanne d'Alcy were real people; the book keeps the true outline of his decline and his years at a toy stand in the Gare Montparnasse but invents Isabelle, Hugo and the manner of his return to honour, which in life began in the same years he worked the stand, through a journalist's interview in 1924, a magazine that found him at the station in 1926, and a 1929 gala. Selznick's documented sources are that real history, Gaby Wood's book Edison's Eve and the fire-damaged Maillardet automaton at the Franklin Institute; they are recorded here rather than in roots, as history and models; the lead may judge whether the real Méliès story should be queued as an event. Goodreads score read on 2026-12-03 from the book's page. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_Invention_of_Hugo_Cabret
   - https://en.wikipedia.org/wiki/Georges_M%C3%A9li%C3%A8s
@@ -56,17 +56,17 @@ Much of the story is borrowed from life: Wikipedia's page on Méliès records th
 
 **Where it fits:**
 
-- **An old machine pulled from ruins and rebuilt.** Hugo restores the burnt automaton from his father's notebook, part by stolen part. It echoes the Gimbal, a centuries-old device found in a sealed facility and reverse-engineered by its finder, and could colour the finder's story.
+- **An old machine rebuilt from a notebook.** Hugo restores the burnt automaton from his father's notebook, part by stolen part. It echoes the upgrader, who took an old hand-held gimbal from the second era's hidden facilities and rebuilt it, and the workshop left behind, where a notebook in a careful hand explains how the channel is unlocked and nowhere says who wrote it (rows 5.3, 5.6). It could colour the upgrader's story and the FIM who builds a Gimbal from the drawings at her kitchen table.
 - **A buried past made visible.** Méliès has hidden his life's work out of grief and shame, and seeing it again gives him back his life. As an image it is close to the transfer, where what has had a person unseen becomes something they can see, hold and test; but here others do the uncovering, not the man himself.
 - **A trail of clues across an old mystery.** The drawing, the key, the notebook and a library book lead the children step by step to the truth. That suits a backdrop discovered breadcrumb by breadcrumb, never told.
 
 **Where it clashes:**
 
-- **The machine as bearer of the message.** Hugo hopes the automaton will speak for his dead father. In FringeIsland the guiding voice is the person's own Whisp, and the instrument is only an instrument; the saviour is the human, never the machine.
-- **A key that belongs to someone else.** The machine opens with a key worn by another child. In FringeIsland the ball opens only to its own FIM and works only in its true owner's hands.
+- **The machine as bearer of the message.** Hugo hopes the automaton will speak for his dead father. In FringeIsland the guiding voice is the FIM's own Whisp, and FP-10 holds that the Gimbal never speaks: it is the line and the window, never the voice; the saviour is the human, never the machine.
+- **A key that belongs to someone else.** The machine opens with a key worn by another child. In FringeIsland a Gimbal works only with its owner's orb, through the hard link, which ties each orb to its owner, and in anyone else's hands it shows only noise (FP-13).
 - **A real man's life as the mystery.** The secret at the heart of the book is a real person's history, partly invented. FringeIsland's backdrop is its own fiction and should not lean on real lives.
 
-**My suggestion:** Leave the frame, a real film-maker's rediscovery in a Paris station, and take two strands from the book rather than the film, since the book's mix of drawings and words shows how a mystery can be told largely without telling. The first is the rescued and rebuilt machine whose maker is unknown to its restorer, a picture that could enrich the finder's story and the sealed facility, provided the Gimbal stays an instrument and never becomes the voice. The second is the form itself: long wordless sequences that let the reader discover rather than be told, a model for breadcrumbs. The book's ending, where its own machine turns out to have made it, is a neat private reminder of authorship and needs no borrowing. The caveats: Georges Méliès and Jehanne d'Alcy were real people, the book changes their story, and nothing should borrow their names or lives; the automaton, the heart-shaped key and the moon drawing are Selznick's and well known through the film. The book sits beside `film--hugo-2011`, its adaptation. Neither the book nor Méliès appears in the research reports or the discovery file.
+**My suggestion:** Leave the frame, a real film-maker's rediscovery in a Paris station, and take two strands from the book rather than the film, since the book's mix of drawings and words shows how a mystery can be told largely without telling. The first is the rescued and rebuilt machine whose maker is unknown to its restorer, a picture that could enrich the upgrader's story, the closed archive and the workshop with its notebook (rows 5.3 to 5.6), provided the Gimbal stays an instrument and never becomes the voice (FP-10), and nothing in the notebook points to who the upgrader is, which is a secret of the blueprint (row 5.4). The second is the form itself: long wordless sequences that let the reader discover rather than be told, a model for breadcrumbs. The book's ending, where its own machine turns out to have made it, is a neat private reminder of authorship and needs no borrowing. The caveats: Georges Méliès and Jehanne d'Alcy were real people, the book changes their story, and nothing should borrow their names or lives; the automaton, the heart-shaped key and the moon drawing are Selznick's and well known through the film. The book sits beside `film--hugo-2011`, its adaptation. Neither the book nor Méliès appears in the research reports or the discovery file.
 
 ## Experience
 

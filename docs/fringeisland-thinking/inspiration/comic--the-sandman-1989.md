@@ -6,17 +6,17 @@ year: "1989-1996"
 creator: "Neil Gaiman (writer), with Sam Kieth, Mike Dringenberg and many other artists (DC Comics, later Vertigo)"
 origin: "United Kingdom; United States"
 uniqueness: 4
-relevance: 2
+relevance: 3
 one_liner: "The ruler of every dreamer's realm is one of a family of beings who simply are the basic facts of conscious life, and his story is about an ancient being for whom change comes too hard and too late."
 tags: [dreams, dream-realm, personification, change-or-die, mythic-pastiche]
-touches: [older-mythology, mara, transfer]
+touches: [older-mythology, mara, transfer, sleepers, second-era]
 roots: []
 related: [idea--lucid-dreaming, film--inception-2010, tv--the-sandman-2022]
 status: new
 promoted_to: ""
 notes: "The series ran 75 issues; the first is cover-dated January 1989 and went on sale late in 1988, which is why Goodreads gives 1988 for the first collection. The queue hook is right in outline. Spin-offs and the 2013-2015 prequel Overture are not rated here. The Netflix series is a separate entry (tv--the-sandman-2022)."
 analysed: 2026-12-13
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_Sandman_(comic_book)
   - https://en.wikipedia.org/wiki/Dream_(character)
@@ -58,22 +58,22 @@ Dream, also called Morpheus, rules the Dreaming, the shifting realm of dreams, n
 
 Almost every part has an ancestor. The sand-throwing bringer of sleep comes from Germanic and Scandinavian folklore, made sinister by E. T. A. Hoffmann in 1816 and gentle by Hans Christian Andersen in his Ole Lukøje tale; Morpheus is the Greek dream god; and the series began as DC's request to revive its 1974 Jack Kirby and Joe Simon Sandman, keeping only the name. For its first eight issues, Tim Callahan argues in a reread for Tor's Reactor, it is still working in Alan Moore's shadow: he finds "the Alan Moore influence is strong", with Moore's Swamp Thing as the model the opening arc copies, and dates the series' own voice to issue 8. Once it found that voice, reviewers praised what Wikipedia credits to Gaiman: the Endless as a family (Destiny alone predates the series) and a new tone, which the comics historian Les Daniels, quoted there, judged a mix "such as comic books had never seen before". Issue 19 won the 1991 World Fantasy Award for short fiction, and Gizmodo's io9 wrote at its twentieth anniversary that Fables, Y: The Last Man and The Invisibles might not exist without it; it repeats Norman Mailer's phrase "comic strip for intellectuals". Readers still rate the first volume about 4.25 of 5 from some 279,000 Goodreads ratings. A series whose family of living concepts and shape of story were hailed as new and widely followed: a 4, short of 5 because critics found its opening derivative and its dream lord a figure readers already knew.
 
-## Relevance to FringeIsland: 2/5
+## Relevance to FringeIsland: 3/5
 
 **Where it fits:**
 
-- **A realm reached through dreaming.** In the series all dreams, nightmares and imaginings make up one separate realm, which dreamers enter by dreaming. In the older mythology the old travellers also went out through dreams, harnessing lucid dreaming and out-of-body experience, and found places with no earthly coordinates as a side effect. The likeness is the dream as a way out of the waking world; it belongs to the lore of the first opening, not to how a FIM enters today.
-- **A self that cannot change.** Dream's arc is a long refusal to change by a being who knows he should, ending when a new form of him takes over. Immunity to Change, the substrate beneath Mara and the transfer, describes the same knot: a hidden self-protection that keeps a person safe by keeping them the same. The comic shows the cost of the knot not being undone; FringeIsland is about undoing it, so this is a story parallel, not a model.
-
-There is no third strand: the Endless, the realm's king and its made nightmares all belong to the frame that clashes.
+- **People who cannot be woken.** In the first issue an occult order captures the lord of dreams in 1916, hoping to bind Death for its own gain, and across the world people fall into a sleep no one can wake them from; one young woman sleeps in care for decades. That is close to the sleepers of the second era (rows 2.1 to 2.4): a project in the 1900s run by people who chose only for their own sake (row 1.2), and bodies left in dreaming sleep in ordinary care while the world forgets why.
+- **A realm reached through dreaming.** In the series all dreams make up one separate realm, which dreamers enter by dreaming. The second era's travellers also went out of body, at earthly coordinates with an overlay of dreams upon them, which is the Shimmer and the near sides (§5.10). The likeness is the dream as a way out of the waking world; it belongs to the lore of the second era, never to how a FIM enters today.
+- **A self that cannot change.** Dream's arc is a long refusal to change by a being who knows he should, ending when a new form of him takes over. Immunity to Change, the substrate beneath Mara and the transfer, describes the same knot, and row 1.3 puts it plainly: Mara treats every change as a possible danger. The comic shows the cost of the knot not being undone; FringeIsland is about undoing it, so this is a story parallel, not a model.
 
 **Where it clashes:**
 
-- **The realm belongs to a god.** The Dreaming is Dream's kingdom and dreamers are guests in it. In FringeIsland the worlds resonate with the person's own voices, Nalome with the Whisp and Marath with Mara, and Mara is not a separate being.
-- **Entry by sleep.** Dreamers come to the Dreaming by sleeping, not by choice. In FringeIsland entry today is not through altered states: a FIM enters by choosing and seeding, through the Gimbal and the ball, and nothing ever asks a FIM to induce an altered state.
-- **Nightmares made by someone else.** The Corinthian and the other escaped nightmares are Dream's creations, loose in the world. Marath's Shadow is one FIM's own Mara made visible, or the shared Mara of a pair or a community, and it is always met through the Whisp.
+- **The realm belongs to a god.** The Dreaming is Dream's kingdom and dreamers are guests in it. In FringeIsland the worlds are the two futures (row 1.1), and Mara is always the person's own voice, never a separate being (FP-3).
+- **Entry by sleep.** Dreamers come to the Dreaming by sleeping, not by choice. A FIM enters by choosing and seeding, her Whisp travels while she stays awake (row 2.3), and nothing ever asks a FIM to induce an altered state.
+- **Nightmares made by someone else.** The Corinthian and the other escaped nightmares are Dream's creations, loose in the world. Marath's Shadow is one FIM's own Mara made visible (FP-3), and what in Marath wants out into our time is never shown whole or named (the open rule of FP-8).
+- **A real epidemic under the sleep.** The comic ties its sleeping sickness to the real epidemic of sleepy sickness after the First World War. The rules for telling Cornerstone 2 keep every sleeper, hospital and family fictional, and never let Marath explain a real illness.
 
-**My suggestion:** Take little from the work itself. The picture of one dream realm shared by every dreamer may help writers imagine the old travellers setting out through their dreams; that belongs to the older mythology and is always framed as fiction. Dream's failure to change is worth knowing as the dark mirror of the transfer, but FringeIsland should take its account of change from Immunity to Change, where it already does, not from the comic. Caveats: the names Morpheus, the Dreaming and the Endless are DC's and very recognisable, and none should appear; the dream god and the sandman come from Greek myth and European folklore, which are free to draw on directly. Since 2024 Gaiman has faced allegations of sexual misconduct from several women; he denies them, and drawing on his work publicly may carry that weight. The research reports mention Gaiman only for Coraline and Neverwhere, in the portal-fantasy report (research--worlds--portal-fantasy.md), and the discovery file does not mention The Sandman.
+**My suggestion:** Take more than before, and still none of the frame. The first issue's prologue is the strongest strand: a group in the early 1900s works an old secret for its own gain, and ordinary people are left asleep and unwakeable, cared for by families who never learn why. That is a picture of what the second era left behind, and it can help the writers of a mythology arc feel the weight of the sleepers and of those who still tend them (row 5.7). Dream's refusal to change stays a dark mirror of the transfer, and FringeIsland should take its account of change from Immunity to Change, where it already does. The shared dream realm may help writers imagine how the second era's travellers saw the near sides with dreams laid over them, always framed as fiction. Leave the Endless, the Dreaming and the escaped nightmares. Caveats: the names Morpheus, the Dreaming and the Endless are DC's and very recognisable, and none should appear; the dream god and the sandman come from Greek myth and European folklore, which are free to draw on directly. The sleeping sickness echoes a real epidemic with real victims, and the sleeping woman's story includes abuse while she sleeps, so nothing should be lifted from it. Since 2024 Gaiman has faced allegations of sexual misconduct from several women; he denies them, and drawing on his work publicly may carry that weight. The research reports mention Gaiman only for Coraline and Neverwhere, in the portal-fantasy report (research--worlds--portal-fantasy.md), and the discovery file does not mention The Sandman.
 
 ## Experience
 

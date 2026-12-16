@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "Someone raised in a sealed shelter is sent out into the ruined world to save it, finds that every problem outside can be solved by talking, sneaking or fighting, and comes home changed to a door that will not open."
 tags: [post-apocalypse, sealed-place, leaving-home, moral-ambiguity, many-solutions, satire, return-refused]
-touches: [zones, home, marath, dark-future, older-mythology, finder, npcs]
+touches: [zones, home, marath, dark-future, older-mythology, upgrader, npcs]
 roots: [game--wasteland-1988, film--a-boy-and-his-dog-1975]
 related: [tv--fallout-2024, tv--pluribus-2025, novel--roadside-picnic-1972, game--wasteland-1988, film--a-boy-and-his-dog-1975, story--a-boy-and-his-dog-1969]
 status: new
 promoted_to: ""
 notes: "Full title: Fallout: A Post Nuclear Role Playing Game. Root of tv--fallout-2024 (I0087). Roots: Wasteland (1988), the game it was made to succeed, and the film A Boy and His Dog (1975), which Wikipedia gives as an influence on the vaults. Named by the designers as sources of look and tone only, and so not roots: the films Mad Max (1979) and Mad Max 2 (1981), Forbidden Planet (1956) and The City of Lost Children (1995), the novel A Canticle for Leibowitz (1959), and the atomic-age media of the 1950s. One point differs from I0087's notes: the Wikipedia article on this first game does not mention the Vaults as secret experiments; the earliest mention found is in the article on Fallout 2 (1998). The game names real countries and a nuclear war; see the caveat. Not in the research reports."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Fallout_(video_game)
   - https://en.wikipedia.org/wiki/Fallout_(franchise)
@@ -67,12 +67,12 @@ The makers named their sources freely. By Wikipedia's account the publisher saw 
 - **Leaving the shelter.** The Vault is safe, orderly and all its people have ever known, and the story starts only when someone has to walk out of it. FringeIsland feels growth as zones, from comfort through fear to learning and growth, and the Vault is a strong picture of the first of them.
 - **No preferred answer.** The designers gave their tasks no right solution so that players would choose for themselves. In FringeIsland the human decides, and the Whisp has no preferred answer.
 - **The enemy who can be reasoned with.** The Master believes he is saving humanity, and a player who brings him the truth can end the threat without a blow. Marath is evil at first sight but not at last sight, and the Whisp tells the truth, even when the truth hurts.
-- **Old machines in sealed places.** The wasteland lives off the technology of a lost age, and one order exists to find and restore it. FringeIsland's finder reverse-engineered a centuries-old device found in a sealed facility.
+- **Old machines in sealed places.** The wasteland lives off the technology of a lost age, and one order exists to find and restore it. FringeIsland's upgrader took an old hand-held gimbal and the research from the second era's hidden facilities, and rebuilt it with a battery, a signal processor and an AI (row 5.3).
 
 **Where it clashes:**
 
 - **A clock that threatens.** The first task must be done in 150 game days or the Vault dies and the game ends. FringeIsland rules out every mechanic that motivates by threat, and rest is legitimate.
-- **A world that is already lost.** The war has happened and cannot be undone. In FringeIsland a future is possible, never fixed, and the dark future is a stake, never a whip.
+- **A world that is already lost.** The war has happened and cannot be undone, and the wasteland is the only future. In FringeIsland Marath and Nalome are never final, every place in them can still turn (the open rule of FP-1 and FP-2), and the dark future is a stake, never a whip.
 - **Violence as an everyday tool.** Fighting is one of the three normal ways through, and the first release was held back in Europe because the player could kill children. In FringeIsland the human is never the thing at risk and harm is told in story terms.
 - **Home refuses the one who grew.** The reward for saving the Vault is exile. By the research principle (from the Foundational Mission, not yet in the bible) the saga ends in rest and arrival, and Nalome's far side holds the FIMs' homes.
 

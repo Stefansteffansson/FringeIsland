@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 3
 one_liner: "A boy who will not grow up flies children from their nursery to an island shaped like a child's own mind, where they start to forget their home, and the girl who leads them chooses to go back and grow up, which he takes as betrayal."
 tags: [growing-up, childhood, other-world, forgetting, way-home, eternal-youth, portals]
-touches: [graduation, cord, ordinary-world, marath, nalome, portals]
+touches: [graduation, cord, ordinary-world, marath, nalome, portals, taken]
 roots: []
 related: [tv--alien-earth-2025, novel--the-chronicles-of-narnia-1950, film--howls-moving-castle-2004]
 status: new
 promoted_to: ""
 notes: "Often published simply as Peter Pan. Barrie's novel of his own play Peter Pan, or The Boy Who Wouldn't Grow Up (1904); the character first appeared in his adult novel The Little White Bird (1902). The entry rates the novel, which is the version Noah Hawley read for I0322 Alien: Earth, and treats the play and The Little White Bird as the same author's earlier forms of one story, not as separate roots; the uniqueness paragraph counts them. Barrie's 1908 epilogue, When Wendy Grew Up, is the novel's last chapter. Studied in research--worlds--portal-fantasy.md (book 8, and play 1 in the stage section) as a loose portal: a direction through the sky, not an object."
 analysed: 2026-12-12
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Peter_and_Wendy
   - https://en.wikipedia.org/wiki/Neverland
@@ -60,8 +60,8 @@ The island adventure had long owners, and Barrie loved them as a boy: Defoe's Ro
 **Where it fits:**
 
 - **A world shaped by what is inside.** The Neverland is a different island for each child, drawn from that child's own mind, with a family likeness between them all. Marath is Mara made into a place, and Nalome resonates with the Whisp: two worlds that answer to what a person carries inside, though in FringeIsland they are shared worlds and not private dreams.
-- **The danger of forgetting home.** In the Neverland the children lose their parents from memory. FringeIsland's arrangement sits on the other side of that danger: the body stays in the Ordinary World and the Whisp walks the Fringe on the cord, the lifeline that is never severed, so the way home is never lost, even if the bible does not make the cord a keeper of memory.
-- **Growing up as a choice.** Wendy goes home of her own will and grows up, and the book honours her for it while Peter calls it betrayal. FringeIsland is built to graduate, not to retain, and graduation has no gate: leaving well is the good ending.
+- **The danger of forgetting home.** In the Neverland the children lose their parents from memory. FringeIsland's arrangement sits on the other side of that danger: the body stays in the Ordinary World and the Whisp walks the Fringe on the cord, the lifeline that is never severed, so the way home is never lost (FP-7), even if the bible does not make the cord a keeper of memory. The danger itself belongs to the taken: the second era's travellers went themselves, with no cord, lost sight of the portal back, and now remember their lives only in pieces (rows 2.3, 2.5).
+- **Growing up as a choice.** Wendy goes home of her own will and grows up, and the book honours her for it while Peter calls it betrayal. FringeIsland is built to graduate, not to retain, and graduation has no gate: leaving well is the good ending. Wendy's turn also has the shape of a homecoming for the taken, who get home only by choosing themselves to go, knowingly and with others in mind (row 2.6).
 
 **Where it clashes:**
 
@@ -69,7 +69,7 @@ The island adventure had long owners, and Barrie loved them as a boy: Defoe's Ro
 - **Bodies in the other world.** The children fly away in body and their parents grieve an empty nursery. A FIM's body always stays in the Ordinary World, and the human is never the thing at risk.
 - **War as play.** The island's games end in killing: most of the pirates and much of the tribe die. In FringeIsland it is gardening, not guarding, and nothing is permanently destroyed.
 
-**My suggestion:** Take three things from Barrie's novel itself, whose UK copyright ran out at the end of 2007. First, the image of an inner landscape that differs from person to person yet keeps a family likeness, as one more way to think about how Marath and Nalome meet each FIM; the bible already makes Marath's beyond relative to the FIM, and the image fits there best. Second, the forgetting of home as the danger that the cord answers, a story strand for an episode. Third, Wendy's choice, which is the shape of a good graduation, told from the side of the one who leaves. Leave the island built to keep children, the body that goes, and the violence. The portal-fantasy report already holds the way there, a direction rather than an object; in FringeIsland the ball opens portals, so the direction is only an image. Caveats: the book's tribe is a caricature of Native Americans, with broken speech and a name that is itself a slur, and it is now widely called racist; nothing of it should come across; the characters and phrases are too recognisable to borrow; in the UK, Great Ormond Street Hospital holds a perpetual right to royalties on the play and its adaptations; and the story grew from Barrie's friendship with the real Llewelyn Davies family and the early death of his own brother, so biographical readings touch real people and their grief and should be handled with care.
+**My suggestion:** Take three things from Barrie's novel itself, whose UK copyright ran out at the end of 2007. First, the image of an inner landscape that differs from person to person yet keeps a family likeness, as one more way to think about how Marath and Nalome meet each FIM; the bible already makes Marath's beyond relative to the FIM, and the image fits there best. Second, the forgetting of home as the danger that the cord answers, a story strand for an episode, and a picture of what befell the taken, who had no cord. Third, Wendy's choice, which is the shape of a good graduation, told from the side of the one who leaves. Leave the island built to keep children, the body that goes, and the violence. The portal-fantasy report already holds the way there, a direction rather than an object; in FringeIsland the orb opens portals, so the direction is only an image. Caveats: the book's tribe is a caricature of Native Americans, with broken speech and a name that is itself a slur, and it is now widely called racist; nothing of it should come across; the characters and phrases are too recognisable to borrow; in the UK, Great Ormond Street Hospital holds a perpetual right to royalties on the play and its adaptations; and the story grew from Barrie's friendship with the real Llewelyn Davies family and the early death of his own brother, so biographical readings touch real people and their grief and should be handled with care.
 
 ## Experience
 

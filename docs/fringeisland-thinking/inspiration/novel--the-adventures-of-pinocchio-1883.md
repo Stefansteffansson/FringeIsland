@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 2
 one_liner: "A wooden puppet, alive and unruly from the moment he is carved, stumbles through temptation, punishment and a voice of conscience he first kills, until learning to care for others turns him into a real boy."
 tags: [made-beings, coming-of-age, inner-voice, fairy-tale, temptation, transformation, moral-tale, death-and-return]
-touches: [whisp, mara, transfer, birth, marath, zones]
+touches: [whisp, mara, transfer, birth, marath, zones, taken]
 roots: []
 related: [film--a-i-artificial-intelligence-2001, tv--visionquest-2026]
 status: new
 promoted_to: ""
 notes: "One of the two roots of I0141 A.I. Artificial Intelligence (2001); agrees with that entry (book form 1883). Original title Le avventure di Pinocchio. Storia di un burattino. Dates confirmed: serialised in the Giornale per i bambini from 7 July 1881 to 25 January 1883 (Wikipedia; Alison Lurie gives eight parts in 1881 and eleven more from February 1882), book in February 1883. The first run stopped with Pinocchio hanged (chapter 15); Collodi resumed it at readers' and the editor's request. Rated as a book on its own reception, not on the Disney film's (1940). No root named: Wikipedia relates its structure to folk tales of naive peasants abroad in the world and notes fairy-tale elements, but names no single source. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_Adventures_of_Pinocchio
   - https://www.nybooks.com/articles/2004/06/24/the-good-bad-boy/
@@ -62,7 +62,7 @@ The made thing that comes to life is very old: in Ovid's Metamorphoses (8 CE) th
 
 - **A voice of conscience, ignored and returning.** The Talking Cricket warns Pinocchio, is killed for it, and comes back as a ghost to warn him again. That faintly echoes the Whisp, the person's own inner dialogue oriented toward growth, though the Cricket is a separate creature, scolds and steers, and the Whisp never judges and never steers.
 - **Becoming real through growth.** Pinocchio becomes human only when he has grown, through caring for his father. That echoes FringeIsland's arc toward wholeness, and the birth, where the drip is born and the Whisp is delivered with a face once the founding questions are complete.
-- **Descent and return.** Swallowed by the great fish, Pinocchio finds his father in the dark and brings him out. That faintly echoes Marath, evil at first sight but not at last sight: the monster's belly turns out to hold the person he was looking for.
+- **Descent and return.** Swallowed by the great fish, Pinocchio finds his father in the dark and brings him out. That faintly echoes Marath, evil at first sight but not at last sight: the monster's belly turns out to hold the person he was looking for. It now also echoes the taken (rows 2.5 to 2.7), people held in a dark place who cannot come home alone, though there the one held must overcome her own Mara herself and the helper only goes beside her (row 2.6), while Geppetto is simply carried out.
 
 **Where it clashes:**
 
@@ -70,7 +70,7 @@ The made thing that comes to life is very old: in Ovid's Metamorphoses (8 CE) th
 - **Punishment as teacher.** Pinocchio is hanged, trapped and chained up as a watchdog, and turned into a donkey along the way, and the book presents each blow as the price of disobedience. FringeIsland's story rule allows the Whisp to be put in a hard place but never uses fear or guilt to push the FIM on.
 - **The made being.** Pinocchio is a carved thing made alive by forces outside him. The Whisp is the person's own inner voice, never a made companion.
 
-**My suggestion:** Drop the frame, a puppet that must earn being human by good behaviour, because it runs on deficiency. Keep two strands, taken from Collodi's own book rather than from Disney. The first is the voice of conscience that is rejected, even struck down, and keeps returning; it shows how a guiding voice outlasts being ignored, though in FringeIsland that voice is the person's own, never scolds and never steers. The second is the descent into the belly of the fish and the return carrying someone loved, a picture of finding what was lost in the dark. The cricket, the long nose, the Blue Fairy and the donkey ears are among the most recognisable images in children's literature and should not be copied. The book is long out of copyright in its Italian original, but well-known adaptations, Disney's above all, are not. The book is not in the research reports or the discovery file.
+**My suggestion:** Drop the frame, a puppet that must earn being human by good behaviour, because it runs on deficiency. Keep two strands, taken from Collodi's own book rather than from Disney. The first is the voice of conscience that is rejected, even struck down, and keeps returning; it shows how a guiding voice outlasts being ignored, though in FringeIsland that voice is the person's own, never scolds and never steers (the open rule of FP-9). The second is the descent into the belly of the fish and the return carrying someone loved, a picture of finding what was lost in the dark. The cricket, the long nose, the Blue Fairy and the donkey ears are among the most recognisable images in children's literature and should not be copied. The book is long out of copyright in its Italian original, but well-known adaptations, Disney's above all, are not. The book is not in the research reports or the discovery file.
 
 ## Experience
 

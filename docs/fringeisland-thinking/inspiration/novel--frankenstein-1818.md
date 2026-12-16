@@ -6,17 +6,17 @@ year: 1818
 creator: "Mary Shelley (published anonymously in London, 1818; revised edition under her name, 1831)"
 origin: "United Kingdom"
 uniqueness: 5
-relevance: 2
+relevance: 3
 one_liner: "A young scientist gives life to a body he has built and runs from it at its first breath, and the being he abandoned teaches itself to speak and comes back to ask its maker what it is owed."
 tags: [made-beings, experiment, monsters, tender-monster, loneliness, double, cautionary-tale]
-touches: [older-mythology, finder, marath, shadow, mara, backdrop]
+touches: [older-mythology, upgrader, marath, shadow, mara, backdrop, second-era, fixed-points]
 roots: []
 related: [film--splice-2009, film--ex-machina-2014, film--blade-runner-1982, film--the-spirit-of-the-beehive-1973, film--frankenstein-1931, comic--vision-2015, film--prometheus-2012, film--alien-covenant-2017, myth--prometheus-greek]
 status: new
 promoted_to: ""
 notes: "The root of I0220 Splice (2009), whose roots also name the 1931 film (film--frankenstein-1931, not in the library). No single documented source for the key idea: Wikipedia records that it came to Shelley at the Villa Diodati in 1816 as a waking image of a scientist horrified by what he had made, and lists literary influences (her father William Godwin's novels, Madame de Genlis's Pygmalion et Galatée, Paradise Lost) and the subtitle's Prometheus myth, so these go in the text, not in roots. The stitched-together body and the electric spark come from James Whale's 1931 film, not from the novel. The novel is not named in the research reports or the discovery file. No Goodreads figure: the page did not load."
 analysed: 2026-12-08
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Frankenstein
   - https://sf-encyclopedia.com/entry/shelley_mary_wollstonecraft
@@ -52,21 +52,22 @@ Victor Frankenstein, a student at Ingolstadt, finds a way to give life to dead m
 
 Made beings were old by 1818: the subtitle points to the Titan Prometheus, who shaped humans, and Wikipedia lists among Shelley's influences Madame de Genlis's play on Pygmalion, her father William Godwin's novels and Milton's Paradise Lost, while the Encyclopedia of Science Fiction names a very partial forerunner in François-Félix Nogaret. Brian Aldiss argued in Billion Year Spree (1973) that the book was the first true science fiction, because where earlier marvels simply befell their heroes, Victor sets out on purpose and gets his result by experiment; the Encyclopedia of Science Fiction thinks the claim overstated as genre history but grants him the book's "Promethean newness". Early reviews split: Walter Scott admired the unknown author's imaginative power, while John Wilson Croker in the Quarterly Review dismissed it as "a tissue of horrible and disgusting absurdity", and later critics such as Germaine Greer have faulted its three narrators for sounding alike. Since the mid-twentieth century, Wikipedia records, critics have held it in high regard, and today it is counted among the greatest Romantic and Gothic novels. Its descendants are past counting, from the first stage play in 1823 to the made beings of Blade Runner, Ex Machina and Splice in this library, and the Encyclopedia of Science Fiction describes the monster spreading through culture like a meme. A story whose parts were old but whose maker, method and abandoned speaking creature set the pattern for two centuries of later works, which is a 5.
 
-## Relevance to FringeIsland: 2/5
+## Relevance to FringeIsland: 3/5
 
 **Where it fits:**
 
-- **A door that was not shut.** The Encyclopedia of Science Fiction reads the ending as a box opened and never closed. That echoes the older mythology, where the knowledge of how to close the door to Marath was lost and the door is a wound, perhaps never closed.
-- **More than the maker meant.** Victor wanted to master life and made something he could neither face nor control. That echoes the reopening, where the Gimbal opened Marath as well as Nalome, which was never the intention.
-- **Monstrous at first sight, not at last.** The creature is driven off for his face, yet his own account shows a being who wanted kindness first. That fits Marath, evil at first sight but not at last sight.
+- **More than the maker meant.** Victor wanted to master life and made something he could neither face nor control. That echoes the third era, where the upgrader's Gimbal opened Marath as well as Nalome, which was never the intention (§5.10), and the second era, whose researchers sensed something behind the portals and pushed on until something in Marath wanted out (row 2.2).
+- **A lone maker, a room and the notes left behind.** Victor works alone and in secret in a small room, and the creature later learns what was done from the journal he finds in the coat he took from it. The upgrader also worked alone, for a long time, in a small, ordinary room, and left tools and notes that say what was built and never why the work stopped (rows 5.3, 5.6). The likeness is in the room and the notes; Victor flees his work, while the upgrader chose knowingly, with others in mind, and made the Gimbal safe with the hard link, which ties each orb to its owner.
+- **A made being whose course depends on how it is met.** The creature wants kindness first and turns to revenge only after everyone rejects him. That is close to FP-12 at a story's scale: what a made thing becomes depends on how people treat and use it, and it is not evil by nature.
+- **Monstrous at first sight, not at last.** The creature is driven off for his face, yet his own account shows a being who wanted kindness first. That fits Marath, evil at first sight but not at last sight, and FP-5: no one is one kind of person all through.
 
 **Where it clashes:**
 
-- **The made being at the centre.** The story turns on a creature built by another, while in FringeIsland the Whisp and Mara are the person's own voices, never made beings.
+- **The made being at the centre.** The story turns on a creature built by another, while in FringeIsland the Whisp and Mara are the person's own voices, never made beings (FP-3, FP-9).
 - **Destruction without return.** Victor tears up the half-made companion, the creature kills a child and a bride, an innocent servant is executed for his crime, and both end in death. That pulls against gardening, not guarding, where nothing is permanently destroyed.
-- **Judged by his look, with no way back.** Everyone the creature meets rejects him on sight, and the story gives him no path but revenge and death. In FringeIsland the Whisp never judges the person, and gardening, not guarding means the worst case is "not yet grown".
+- **Judged by his look, with no way back.** Everyone the creature meets rejects him on sight, and the story gives him no path but revenge and death. In FringeIsland the Whisp never judges the person, gardening, not guarding means the worst case is "not yet grown", and no one is beyond turning (row 1.2).
 
-**My suggestion:** Splice took the novel's frame and added genetics and a family drama in which the mother builds the creature from her own cells; the novel's own idea, before any of that, is the abandoned made being who educates himself and comes back to question his maker. That frame does not fit FringeIsland. For the backdrop lab, one strand could be a backdrop truth, and the canon already leans that way: a reach past known limits that opens something its maker cannot close, which is what the older mythology says of the door to Marath. A second strand could serve stories rather than the backdrop: what is shunned for its look is not what it seems, which suits Marath and the Shadow. Everything else belongs only to the work: the body assembled from the dead, the companion destroyed, the murders and the Arctic chase. The stitched-together look and the electric spark are not Shelley's but come from James Whale's 1931 film, so any echo should take nothing from the film's look. Several of its deaths fall on innocents and one is a child; if FringeIsland ever echoes the book, harm stays in story terms, as the canon requires.
+**My suggestion:** Splice took the novel's frame and added genetics and a family drama in which the mother builds the creature from her own cells; the novel's own idea, before any of that, is the abandoned made being who educates himself and comes back to question his maker. That frame does not fit FringeIsland as it stands, but more of its strands now fit the blueprint. The first is a reach past known limits that opens something its maker cannot close, which is what the blueprint says of the second era and of the Gimbal opening Marath. The second is the lone maker's room and the notes found in it, as a contrast for the upgrader's workshop (rows 5.3 to 5.6): the same solitary craft, but a maker who stayed careful and made the thing safe for others, and whose notes never say why the work stopped. The third is the creature as a made being whose course depends on how it is met, a story-sized picture of FP-12 that stays clear of making any AI a monster or a saviour. A fourth could serve stories rather than the backdrop: what is shunned for its look is not what it seems, which suits Marath and the Shadow. The rating rises to 3 for these strands; the frame, a made being at the centre, still does not carry over. Everything else belongs only to the work: the body assembled from the dead, the companion destroyed, the murders and the Arctic chase. The stitched-together look and the electric spark are not Shelley's but come from James Whale's 1931 film, so any echo should take nothing from the film's look. Several of its deaths fall on innocents and one is a child; if FringeIsland ever echoes the book, harm stays in story terms, as the canon requires.
 
 ## Experience
 

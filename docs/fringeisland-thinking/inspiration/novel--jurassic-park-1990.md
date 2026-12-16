@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "A park of dinosaurs rebuilt from ancient blood in amber-trapped insects is run as a closed system of fences, sterile animals and computer counts, and a mathematician of chaos explains, step by step, why such a system must fail."
 tags: [de-extinction, cloning, theme-park, containment, hubris, creatures, system-failure, cautionary-tale]
-touches: [seeds, backdrop, dark-future]
+touches: [seeds, backdrop, dark-future, fixed-points]
 roots: [film--westworld-1973, idea--dinosaur-capsule-1985]
 related: [film--jurassic-park-1993, film--westworld-1973, novel--frankenstein-1818, film--the-andromeda-strain-1971, novel--the-andromeda-strain-1969, idea--dinosaur-capsule-1985]
 status: new
 promoted_to: ""
 notes: "Published by Alfred A. Knopf in October 1990. Begun in 1981 and first written in 1983 as a screenplay about a graduate student who recreates a pterosaur, per Wikipedia. Sequel: The Lost World (1995). The 1993 film (I0218) adapts it and keeps the premise; this entry holds what the novel has that the film cut: the long passages on chaos theory and the science, the census that counts only the animals it expects, Hammond's death, the escape of animals to the mainland and the burning of the island. Priority for the amber-DNA idea is disputed between the entomologist George Poinar (a 1982 study) and the writer Charles Pellegrino (a 1985 essay in Omni); different editions of the novel thank each, per Smithsonian. Not in the research reports or the discovery file."
 analysed: 2026-12-08
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Jurassic_Park_(novel)
   - https://www.smithsonianmag.com/science-nature/jurassic-park-reveals-delicate-interplay-between-science-and-science-fiction-180969331
@@ -111,7 +111,7 @@ The frame had precedents that the author knew well: Crichton put the park idea a
 **Where it fits:**
 
 - **A system that counts only what it expects.** The computer census stops at the expected number of animals, so the new life it was built to watch goes unseen. That sharpens the film's contrast with gardening, not guarding: a world held in place by fences and counts misses the growth inside it, while in FringeIsland seeds protect a place by growing it.
-- **A future that cannot be fixed.** Malcolm's case is that a complex living system cannot be predicted or controlled in detail. That echoes the backdrop's view that a future is possible, never fixed, and could be one piece of the science beneath it, under the rule informed by, never equal to.
+- **A future that cannot be fixed.** Malcolm's case is that a complex living system cannot be predicted or controlled in detail. That echoes the blueprint's rule that both futures are possible and neither is fixed (FP-2, row 1.4), and that the future is a continuum, never a switch (row 3.4), and could be one piece of the science beneath it, under the rule informed by, never equal to.
 
 **Where it clashes:**
 

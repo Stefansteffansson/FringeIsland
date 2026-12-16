@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 2
 one_liner: "The walking dead become the running living: a virus of pure rage, shot on cheap digital video through a London emptied of people, turns the zombie into a contagion of human fury and makes the soldiers who promise safety the worst threat of all."
 tags: [zombies, contagion, rage, collapse, false-sanctuary, waking]
-touches: [mara, marath, dark-future, mist, community, whisp, shadow]
+touches: [mara, marath, dark-future, mist, community, whisp, shadow, fixed-points]
 roots: [film--night-of-the-living-dead-1968, film--dawn-of-the-dead-1978, novel--the-day-of-the-triffids-1951]
 related: [film--28-years-later-the-bone-temple-2026, film--night-of-the-living-dead-1968, tv--the-walking-dead-2010, novel--i-am-legend-1954, film--dawn-of-the-dead-1978, comic--the-walking-dead-2003, novel--the-day-of-the-triffids-1951, film--28-years-later-2025]
 status: new
 promoted_to: ""
 notes: "Released in Britain on 1 November 2002; the American cinema release later added an alternative ending after the credits. The first film of a series, continued by 28 Weeks Later (2007) and 28 Years Later (2025); 28 Years Later: The Bone Temple is drafted separately. Rated on its own reviews. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/28_Days_Later
   - https://www.bfi.org.uk/sight-and-sound/reviews/piece-punk-rock-movie-making-28-days-later-reviewed-2002
@@ -64,10 +64,10 @@ The parts are borrowed, and openly: Wikipedia names George A. Romero's Dead film
 
 **Where it clashes:**
 
-- **The human is the thing at risk.** One drop of blood ends a person, and the dread is of being caught and changed. In FringeIsland the human is never the thing at risk; only the Whisp walks the world and can be hurt.
+- **The human is the thing at risk.** One drop of blood ends a person, and the dread is of being caught and changed. In FringeIsland the human is never the thing at risk; only the Whisp walks the world and can be hurt (FP-7: no FIM can ever be trapped, lost or taken).
 - **Fear aimed at the viewer.** Shock and pursuit drive the film. A FringeIsland story may make a FIM afraid for their Whisp, never for themselves, and never uses fear to push them on (§5.3).
-- **Rage as pure loss.** The infected cannot be reached or brought back; they simply starve. Mara is emptied by the transfer and internalised, never destroyed, and in FringeIsland nothing is permanently destroyed.
-- **The monster is other people.** The infected and the soldiers are both others who threaten the hero. Mara is the person's own voice, and the Shadow is met through the Whisp.
+- **Rage as pure loss.** The infected cannot be reached or brought back; they simply starve, a people labelled by what they have become, against FP-5 (no one is one kind of person all through). Mara is emptied by the transfer and internalised, never destroyed, and in FringeIsland nothing is permanently destroyed.
+- **The monster is other people.** The infected and the soldiers are both others who threaten the hero. Mara is the person's own voice, never an outside invader (FP-3), and the Shadow is met through the Whisp.
 
 **My suggestion:** Leave the frame and take one idea from the makers' intent: a destructive force that is not alien but a magnified part of ordinary people. It supports the bible's reading of Marath as Mara made into a place, but in FringeIsland that force is quiet and self-protective rather than a frenzy, so the strand needs real reworking. The false broadcast is also worth keeping as a warning for how the Whisp is written. Leave the infection, the collapse and the siege at the mansion. Caveats: the film is graphic and in copyright; its opening, by Wikipedia's account, is linked to a real research laboratory and touches on real animal-rights protest, both of which should be left alone; its third act turns on a threat of sexual violence and its middle on the suicide of Jim's parents, which should never be borrowed lightly; real epidemics have real victims, and rule 7 applies to any story that draws on them; and FringeIsland's own fiction never names a real agency, country or war.
 

@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 3
 one_liner: "If the future can reach the past, a thing, a piece of knowledge or a person can exist with no origin at all, each turn of the loop caused by the one before it and nothing outside the loop causing any of it."
 tags: [time-travel, loops, future-reaching-back, fate, free-will, contested-science]
-touches: [whisp, backdrop, portals, dark-future]
+touches: [whisp, backdrop, portals, dark-future, contact-across-time, second-era, fixed-points]
 roots: []
 related: [tv--dark-2017, film--terminator-2-judgment-day-1991, film--looper-2012, film--tenet-2020, film--12-monkeys-1995, idea--grandfather-paradox, film--la-jetee-1962, film--deja-vu-2006, film--the-lake-house-2006, tv--bodies-2023]
 status: new
 promoted_to: ""
 notes: "The root of tv--dark-2017 (I0088). Also called the causal loop, the information loop or the ontological paradox. The usual answer, that idea and name come from Heinlein's By His Bootstraps (1941), holds only in part: the Encyclopedia of Science Fiction lists closed-loop stories from 1940 and earlier in 1941, and Wikipedia traces 'bootstrapping' to the old idiom, not to the story's title. Wikipedia dates All You Zombies to 1958, as the Dark entry does; the Encyclopedia of Science Fiction gives its magazine appearance as March 1959. Not in the research reports; the discovery file uses 'bootstrap' once, in an unrelated sense. Year: the earliest closed time loop the SF Encyclopedia gives, a May 1940 Amazing Stories contest (set 2026-12-08)."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Temporal_paradox
   - https://plato.stanford.edu/entries/time-travel/
@@ -62,17 +62,17 @@ The idea has no single author. The Encyclopedia of Science Fiction calls the clo
 
 **Where it fits:**
 
-- **A future self that reaches back.** In the deep backdrop the Whisp is the person's own future, whole self reaching back. That has the shape of the knowledge loop: a later self helps an earlier self become the one who can help.
+- **A future self that reaches back.** The Whisp is the FIM's own possible future self reaching back (FP-9). That has the shape of the knowledge loop: a later self helps an earlier self become the one who can help.
 - **Wisdom with no first owner.** The Whisp starts empty of content and full of wisdom. The paradox gives a ready picture of where such wisdom could come from, and of the question a thoughtful FIM might ask at the personal reveal, whose design is open (Open S-11).
-- **Portals to another time.** Canon holds that portals to another time exist, while what a time portal is and how time is travelled are open (Open W-10). Any answer will have to say whether loops can form, so the idea belongs on the table when that box is opened.
+- **A past that always held the sign.** Row 4.3 rules that what a contact with the past does "has always been part of history": the name a Whisp says in a 1974 corridor is already in the researcher's log in today's archive (row 4.4). That is the self-consistent loop on the past side, and FP-14 keeps it from ever changing what happened. Whether the sleepers' warning was itself a contact from the present is open (Open S-18), the plainest bootstrap question the blueprint holds.
 
 **Where it clashes:**
 
-- **A closed loop is a fixed future.** In a loop everything that will happen has already happened. In FringeIsland a future is possible, never fixed, and Nalome and Marath are two poles of a continuum, not a script.
+- **A closed loop is a fixed future.** In a loop everything that will happen has already happened. In FringeIsland neither future is fixed (FP-2 and its open rule), Marath and Nalome are the two futures with the world always somewhere between them, and the time loop does not close by itself: the FIM closes it by growing (§5.7). The blueprint takes the loop for the past only; on the future side it clashes.
 - **The choice stays with the human.** The Stanford Encyclopedia's third example is a man who strikes his younger self because he remembers being struck. The Whisp never steers and has no preferred answer, and a loop makes the later self the author of the earlier one.
 - **Growth that is earned.** If the wisdom comes from nowhere, nobody ever grew into it. FringeIsland rests on lived experience, not instruction, and on the transfer, in which the Whisp fills as the person grows.
 
-**My suggestion:** Take the figure and loosen it. What is worth having is the half-loop: a possible later self reaching back so that the earlier self has a better chance of becoming it. Keep it open at one end, so that the future the Whisp speaks from is one the FIM may or may not reach, and so that what the Whisp carries is something the FIM still has to earn by living it. That keeps the wonder of the paradox, a voice whose source is oneself later on, without the closed circle that would make the future fixed and the human a passenger. Take it from the philosophical account in the Stanford Encyclopedia, not from any one story, and treat the stories as examples of the closed form to avoid. Two cautions. Whether time travel or causal loops are physically possible is contested, so this is a figure for the story, not science to lean on. And how time is travelled in FringeIsland is open (Open W-10), so nothing here should be read as settling it.
+**My suggestion:** Take the figure and loosen it. What is worth having is the half-loop: a possible later self reaching back so that the earlier self has a better chance of becoming it. Keep it open at one end, so that the future the Whisp speaks from is one the FIM may or may not reach, and so that what the Whisp carries is something the FIM still has to earn by living it. That keeps the wonder of the paradox, a voice whose source is oneself later on, without the closed circle that would make the future fixed and the human a passenger. Take it from the philosophical account in the Stanford Encyclopedia, not from any one story, and treat the stories as examples of the closed form to avoid. For the past side Cornerstone 4 already holds the closed form: a sign left in a chronicle's past was always there, so authors can use the loop for breadcrumbs, signs and the open question of the sleepers' warning (Open S-18), and never to rewrite or prevent (FP-14). Two cautions. Whether time travel or causal loops are physically possible is contested, so this is a figure for the story, not science to lean on. And Cornerstone 4 rules how contact across time works in FringeIsland, so the paradox is a lens on it, never a rule beside it.
 
 ## Experience
 

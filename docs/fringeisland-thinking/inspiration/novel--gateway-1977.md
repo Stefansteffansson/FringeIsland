@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 2
 one_liner: "Ships left by a vanished alien people fly to destinations no one can read, so every voyage is a lottery of riches or death, and the story of one lucky survivor is told from a machine analyst's couch as he slowly lets himself remember what his luck cost."
 tags: [left-behind-things, the-unknowable, guilt, memory, therapy, machine-analyst, lottery]
-touches: [portals, older-mythology, finder, transfer, mara]
+touches: [portals, older-mythology, upgrader, transfer, mara, sleepers]
 roots: []
 related: [novel--leviathan-wakes-2011, novel--roadside-picnic-1972, game--halo-2001, game--eve-frontier-2024, novel--ringworld-1970]
 status: new
 promoted_to: ""
 notes: "The root of novel--leviathan-wakes-2011 (I0123): Wikipedia's Expanse series page reports the authors naming Gateway and the other Heechee books as an inspiration. First of the Heechee saga (five novels). Serialised in Galaxy from November 1976, published as a book in April 1977. A 2015 television plan for Syfy came to nothing. Not in the research reports, the discovery file or the bible. No documented source for the key idea was found, so roots is empty; the Strugatskys' Roadside Picnic (1972) is a precedent for alien leftovers that draw risk-takers, not a named source. The 2019 Tor.com essay on the book refused an automated fetch, so it is not used."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Gateway_(novel)
   - https://www.kirkusreviews.com/book-reviews/a/frederik-pohl-5/gateway-21/
@@ -84,18 +84,18 @@ Leftover alien things that draw people into deadly danger for profit were not ne
 
 **Where it fits:**
 
-- **A way left by others that no one understands.** The Heechee ships work, but no one knows how or why, and taking one apart has only ever ended in disaster. The older mythology leaves FringeIsland with a device from a project shut down for a cause no one knows, and with records that tell what was found but never how it ended.
+- **A way left by others that no one understands.** The Heechee ships work, but no one knows how or why, and taking one apart has only ever ended in disaster. In the blueprint the upgrader rebuilt an old gimbal from the second era's hidden facilities and opened a channel without knowing what answered (row 5.3), and the notes left in the workshop say what was built and never why the work stopped (row 5.6).
 - **The thing that runs you unseen.** Broadhead is miserable for reasons he cannot name until the buried memory surfaces and he can look at it. That is close to the transfer, in which what has had a person unseen becomes something they can see, hold and test.
-- **Not dead, only not yet.** The crewmates near the black hole are caught in slowed time, still alive and not yet lost. It is a distant echo of gardening, not guarding, where the worst case is "not yet grown".
+- **Not dead, only not yet.** The crewmates near the black hole are caught in slowed time, still alive and not yet lost, and out of reach. That echoes the sleepers, alive in dreaming sleep while stuck in Marath, carrying the time in them (rows 2.4 and 2.5), and gardening, not guarding, where the worst case is "not yet grown".
 
 **Where it clashes:**
 
 - **A lottery of death for money.** The whole frame is a gamble paid in bonuses and bodies, and it drives people by fear and greed. FringeIsland runs on growth, not deficiency, rules out threat as a motive, and holds that the human is never the thing at risk.
-- **The machine as healer.** Broadhead is brought to his memory by a computer analyst. In FringeIsland the saviour is the human, never the machine, the Whisp is the person's own inner dialogue and not a companion, and FringeIsland is never a therapy service.
+- **The machine as healer.** Broadhead is brought to his memory by a computer analyst. In FringeIsland the saviour is the human, never the machine (FP-12), the Gimbal never speaks (FP-10), the Whisp is the person's own inner dialogue and not a companion, and FringeIsland is never a therapy service.
 - **Counting and scoring.** The corporation sets the awards for each find and circulates mission reports, most of them listing the dead. FringeIsland never ranks or counts FIMs against each other.
 - **The body goes out.** Prospectors ride the ships themselves and die in them. A FIM's body always stays in the Ordinary World, and the Whisp travels on the cord.
 
-**My suggestion:** Leave the frame of a deadly lottery and take two strands, from the book itself since it has no earlier source for them. The first is the stance toward a found thing that works but cannot be understood: Gateway's prospectors use what they cannot read and fail every time they try to take it apart, a useful contrast for the finder, who in canon did reverse-engineer an old device. How much the finder understood, and what the finder's history is beyond the bible's outline, is open (Open S-13, the older mythology's open parts). The second is the novel's shape: a present-day conversation that circles a buried memory while the past story moves toward it, so the reader learns what happened at the same pace as the one who lived it. That shape could serve a season about the transfer, as long as the voice that listens is the FIM's own Whisp and never a machine, and as long as nothing is framed as therapy. Caveats: the book's frame turns on cannibalism, suicide and a beating told without much comment, none of which belongs in FringeIsland; and its premise is well known in the genre and sits under The Expanse, so a close likeness would read as borrowing.
+**My suggestion:** Leave the frame of a deadly lottery and take two strands and a smaller third, from the book itself since it has no earlier source for them. The first is the stance toward a found thing that works but cannot be understood: Gateway's prospectors use what they cannot read and fail every time they try to take it apart, a useful contrast for the upgrader, who in canon did reverse-engineer an old device but did not know what answered when the channel opened (row 5.3). Who the upgrader is and what became of the upgrader are secrets of the blueprint (row 5.4). The crewmates held in slowed time are a third, smaller picture, for the sleepers who are alive and out of reach. The second is the novel's shape: a present-day conversation that circles a buried memory while the past story moves toward it, so the reader learns what happened at the same pace as the one who lived it. That shape could serve a season about the transfer, as long as the voice that listens is the FIM's own Whisp and never a machine, and as long as nothing is framed as therapy. Caveats: the book's frame turns on cannibalism, suicide and a beating told without much comment, none of which belongs in FringeIsland; and its premise is well known in the genre and sits under The Expanse, so a close likeness would read as borrowing.
 
 ## Experience
 

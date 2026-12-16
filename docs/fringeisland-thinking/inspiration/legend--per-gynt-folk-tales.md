@@ -9,14 +9,14 @@ uniqueness: 2
 relevance: 2
 one_liner: "A hunter alone in the dark finds something cold and huge coiled around and inside his hut, asks it again and again who it is, follows it to its head and deals with it there."
 tags: [folk-tale, trolls, shapeless-obstacle, tall-tales, hunter, living-tradition]
-touches: [mara, shadow, marath, transfer, lines]
+touches: [mara, shadow, marath, transfer, lines, fixed-points]
 roots: []
 related: [novel--peer-gynt-1867]
 status: new
 promoted_to: ""
 notes: "Norwegian: Per Gynt; the creature is Bøygen, 'the crooked one', called the great Bøyg of Etnedal. Root of novel--peer-gynt-1867 (I0031). Dates: Store norske leksikon says Asbjørnsen first took the tales down in Sel in 1842 and printed them in 'Reensdyrjagt ved Ronderne' in the second collection of Norske Huldre-Eventyr og Folkesagn (1848); English Wikipedia, and the published Peer Gynt entry after it, give 1845, the year of the first collection. The queue row said 1840s. The queue hook says Per outwits the Bøyg: in the tale he shoots it. Project Gutenberg was down for maintenance, so the English text of the tale (Stroebe's Norwegian Fairy Book, translated by Frederick H. Martens) was read in the Internet Archive's copy. Not in the research reports."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://snl.no/Per_Gynt
   - https://snl.no/b%C3%B8ygen
@@ -61,13 +61,13 @@ Much of this is common stock, and the Christmas episode is a known tale told els
 **Where it fits:**
 
 - **Asking it who it is.** The folk Per does not go round the crooked one. He asks its name, gets no real answer, asks again, and follows it by hand to its head. Mara does not need to be discovered to be obeyed; it needs to be discovered to be seen, and the transfer begins when what has had a person unseen becomes something they can see, hold and test.
-- **Outside and inside at once.** Per finds the thing round the hut and then in the room with him, wherever he sets his foot. That is a plain picture of Mara, which is the person's own voice and not a separate being, and of Marath as Mara made into a place.
+- **Outside and inside at once.** Per finds the thing round the hut and then in the room with him, wherever he sets his foot. That is a plain picture of Mara, which is the person's own voice and not a separate being (FP-3): in Marath it can be met as a figure, but what that figure says is the person's own fear speaking.
 - **A man who tells others' stories as his own.** The Per of tradition claims adventures that were not his. Ibsen's Peer, in the library's entry on the play, ends as a self made of roles; the folk tales show where that trait began.
 
 **Where it clashes:**
 
-- **The gun.** Per ends the meeting by shooting the Bøyg and dragging it out. In FringeIsland nothing is permanently destroyed, the way of working is gardening, not guarding, and the end is Mara internalised and not Mara defeated.
-- **Trolls as enemies.** Every tale is a contest that the hunter wins by force or trick, to the laughter of the hills. Marath is evil at first sight but not at last sight, and a FIM's task there is to find a cause and stop it, not to win.
+- **The gun.** Per ends the meeting by shooting the Bøyg and dragging it out. In FringeIsland nothing is permanently destroyed, the way of working is gardening, not guarding, and the end is Mara internalised and not Mara defeated. A story never defeats Mara by force, by magic or by someone else's word; it loses its power when its warning does not come true (FP-4).
+- **Trolls as enemies.** Every tale is a contest that the hunter wins by force or trick, to the laughter of the hills. No story labels a character as simply an enemy (FP-5), every place in Marath can still turn (the open rule of FP-1 and FP-2), and a FIM's task there, when she takes one, is to help, as with the taken (row 2.6), not to win.
 - **No one changes.** Per learns nothing and needs nothing; he is the same in the last tale as in the first. FringeIsland is built on three questions a person asks of their own life.
 - **Alone by choice.** The hunter has no bond with anyone but his dogs. FringeIsland draws lines between FIMs and holds a village at Nalome's far side.
 

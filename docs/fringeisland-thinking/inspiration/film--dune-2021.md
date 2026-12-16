@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "A blockbuster whose chosen one is the product of a prophecy planted centuries earlier, and whose victory is the start of the catastrophe he foresaw."
 tags: [engineered-myth, a-lie-obeyed, fate, future-at-stake, empire, coming-of-age, adaptation]
-touches: [mara, shadow, transfer, dark-future, backdrop]
+touches: [mara, shadow, transfer, dark-future, backdrop, ways-of-choosing]
 roots: [novel--dune-1965]
 related: [idea--heros-journey, tv--foundation-2021, novel--dune-1965]
 status: new
 promoted_to: ""
 notes: "One entry for Denis Villeneuve's two films, as Stefan's brief asks: Dune (first shown 3 September 2021, Venice) and Dune: Part Two (first shown 6 February 2024, Mexico City). A third film, Dune: Part Three, is due on 18 December 2026 and is not covered. Scores read on 2026-12-03; the first film's Metascore is taken from Wikipedia because the Metacritic address tried returned 404."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Dune_(2021_film)
   - https://en.wikipedia.org/wiki/Dune:_Part_Two
@@ -62,14 +62,14 @@ The two films adapt Frank Herbert's novel Dune (1965), named here as the root, a
 
 **Where it fits:**
 
-- **A story planted long ago and lived as one's own.** The Fremen follow a prophecy that outsiders put among them centuries before, and they take it for their own deepest belief; Chani is the one who sees it for what it is. That is close to Mara, full of what was written in as limits and obeyed without noticing, and to the transfer, in which what has had a person unseen becomes something they can see, hold and test. Here it works on a whole people, which touches the shared Shadow of a community; whether Marath has a collective layer is open (Open W-03).
-- **A dark future seen ahead.** Paul sees the holy war long before it comes and spends two films trying not to walk into it. In the deep backdrop a possible future is at stake, and Marath is the dark future, one pole of a continuum.
+- **A story planted long ago and lived as one's own.** The Fremen follow a prophecy that outsiders put among them centuries before, and they take it for their own deepest belief; Chani is the one who sees it for what it is. That is close to Mara, full of what was written in as limits and obeyed without noticing, and to the transfer, in which what has had a person unseen becomes something they can see, hold and test. In the blueprint's terms it is row 1.2's second way, choosing without knowing why, where an old rule decides, at the size of a society; Chani's noticing is seeing why, the one change row 1.5 gives that way. The sisterhood that planted it is the few who steer because the many let them (row 1.5).
+- **A dark future seen ahead.** Paul sees the holy war long before it comes and spends two films trying not to walk into it. In the deep backdrop a possible future is at stake: Marath and Nalome are the two futures (row 1.1), the two poles of a continuum.
 
 **Where it clashes:**
 
-- **A chosen one.** Everything turns on one bred and foretold person whom millions follow. FringeIsland never ranks or counts FIMs against each other, and on the Tree every ball glows equal.
+- **A chosen one.** Everything turns on one bred and foretold person whom millions follow. FringeIsland never ranks or counts FIMs against each other, and the Tree holds a drip for every person, so a drip ranks no one (row 2.8).
 - **Peoples steered by design.** The sisterhood breeds families and plants religions to move whole worlds where it wants them. In FringeIsland the human decides, the Whisp never steers and has no preferred answer, and voluntariness sets the ceiling.
-- **A future that closes.** Paul's sight shows him one narrow path, and the ending is a triumph that is also the disaster. In FringeIsland a future is possible and never fixed, the dark future is a stake and never a whip, and by the research principle (the Foundational Mission, not yet stated in the bible) the saga ends in rest and arrival, not triumph.
+- **A future that closes.** Paul's sight shows him one narrow path, and the ending is a triumph that is also the disaster. In FringeIsland a future is possible and never fixed (FP-2), the dark future is a stake and never a whip, and by the research principle (the Foundational Mission, not yet stated in the bible) the saga ends in rest and arrival, not triumph.
 - **An altered state as the door.** Paul's visions come through spice and the Water of Life, a poison he must survive. Altered states belong only to the older mythology, and nothing in FringeIsland ever asks a FIM to induce one.
 
 **My suggestion:** Take one strand and leave the frame. The planted prophecy is a strong picture of how a story from outside can be lived as one's own, and of the one person in the room who notices; it could inform how a shared Shadow is imagined for a community, though who may face a shared Shadow and what its members see of it is open (Open B-15). Take it from Herbert's novel, named as the root, where the planting of beliefs is laid out more fully than the films have room for. Leave the chosen one, the empire, the war and the spice. There are three caveats. The Fremen rest on Arab and Islamic sources, as the critic Justin Chang notes in Wikipedia's account, and several critics fault the films for how they handle that; these are living traditions and deserve respect, so nothing of that dress should be borrowed. The holy war at the story's centre touches a living religion in the same way and should be left alone. And the sandworms, the spice and the names are among the most recognisable in science fiction, with an active franchise behind them. The entry sits near `idea--heros-journey`, which these films follow and then turn over, and `tv--foundation-2021`, another recent screen version of a classic about empire and foresight. It does not appear in the research reports.

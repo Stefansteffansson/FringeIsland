@@ -9,14 +9,14 @@ uniqueness: 5
 relevance: 2
 one_liner: "Superheroes are set loose in a realistic Cold War history, where the one true superhuman sees past, present and future at once, takes it all as already settled, and drifts away from the people he can no longer feel for."
 tags: [alternate-history, satire, fate, time, deep-time, conspiracy, moral-ambiguity, nested-stories]
-touches: [backdrop, whisp]
+touches: [backdrop, whisp, chronicles, contact-across-time, fixed-points]
 roots: []
 related: []
 status: new
 promoted_to: ""
 notes: "Twelve issues, September 1986 to October 1987, collected in 1987. Moore first proposed the story with superheroes DC had bought from Charlton Comics; editor Dick Giordano had him invent new ones, so Doctor Manhattan is only partly based on Charlton's Captain Atom. That is the origin of the cast, not of the key ideas, so roots stays empty. Kurt Vonnegut's Tralfamadorians (Slaughterhouse-Five, 1969), who see all moments of time at once, are a precedent for Manhattan's way of seeing time; Wikipedia records no claim that Moore drew on them. The 2019 HBO series is a sequel and is not analysed here. Not in the research reports or the discovery file."
 analysed: 2026-12-13
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Watchmen
   - https://en.wikipedia.org/wiki/Doctor_Manhattan
@@ -62,14 +62,14 @@ Watchmen grew out of existing material: Moore first pitched it with heroes DC ha
 
 **Where it fits:**
 
-- **All of time laid together.** Doctor Manhattan lives his past, present and future at once, and the story itself at times skips through time. In FringeIsland's cosmology time is an axis too, and its three tenses may lie over one another; the bible itself likens this to the near sides laid over the Ordinary World. How time is travelled is left open (Open W-10). Manhattan is a vivid picture of what living inside that overlay might feel like.
+- **All of time laid together.** Doctor Manhattan lives his past, present and future at once, and the story itself at times skips through time. In the blueprint every time exists at once in a chronicle: past, present and both futures (row 4.1), and what has happened stays happened (FP-14). Manhattan is a vivid picture of what living inside that overlay might feel like.
 
 There is no second strand: the rest of the work, from the alternate Cold War to the staged massacre, is political satire about superheroes and does not touch FringeIsland's worlds, beings or growth.
 
 **Where it clashes:**
 
-- **Seeing everything as fate.** For Manhattan the overlay means everything is already settled, and that belief hollows him out. The bible states the opposite: the future reaching back through the Whisp is possible, not fixed, and "overlay never reads as fate".
-- **A future self that leaves.** Manhattan, the one who sees across time, grows away from humanity and finally leaves Earth. FringeIsland's being who reaches across time is the Whisp, the person's own whole future self, which always wants its human well and stays theirs.
+- **Seeing everything as fate.** For Manhattan the overlay means everything is already settled, the future included, and that belief hollows him out. The blueprint fixes only the past (FP-14); the futures have happened but are not locked, and neither Marath nor Nalome is fixed (row 4.3, FP-2).
+- **A future self that leaves.** Manhattan, the one who sees across time, grows away from humanity and finally leaves Earth. FringeIsland's being who reaches across time is the Whisp, the FIM's own possible future self (FP-9), which always wants its human well and stays theirs.
 
 **My suggestion:** Take one picture only: Manhattan's experience of a life in which all moments lie together, as an illustration for authors of what FringeIsland's overlaid time could feel like from the inside, and as a warning of the reading canon rules out, overlay taken as fate. For the idea itself, Vonnegut's Tralfamadorians are the older and plainer picture, and they share Manhattan's fatalism, so the same warning applies. Everything else belongs only to the work: the heroes, the alternate history, the squid and the conspiracy. Caveats: Watchmen and its characters are DC property and very recognisable; the story contains an attempted rape and a city-wide massacre; and its alternate history names real countries, a real war and a real president, which FringeIsland's fiction never does.
 

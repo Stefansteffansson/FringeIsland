@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "Released 19 September 2019 on Apple Arcade, PC and PlayStation 4; later on Switch and Xbox One. The makers describe its structure as inspired by soap operas."
 analysed: 2026-12-02
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Mutazione
   - https://www.rockpapershotgun.com/mutazione-review
@@ -63,7 +63,7 @@ Its parts are familiar. The makers say the structure was inspired by soap operas
 **Where it fits:**
 
 - **Gardening as the way a world is cared for.** Kai mends nothing by force; she plants, and waits, and listens. FringeIsland's rule is gardening, not guarding, and seeds, budded from a FIM's ball, both protect and grow the world when placed.
-- **A village round a tree.** The town lives around one great tree that the whole place depends on. Nalome's far side holds the village and its one Tree.
+- **A village round a tree.** The town lives around one great tree that the whole place depends on. Nalome's far side holds the village and its one Tree, which holds a drip for every person (row 2.8).
 - **The world and its people ail together.** The island's ecological trouble and the villagers' unspoken hurts are nearly the same thing. In FringeIsland every wound in Nalome has a cause in Marath, and Nalome can be tended and wounded.
 - **Slow, and never preaching.** The makers set the story in a small town so that its ideas about community would not feel like a lecture, and they wanted to respect the player's time. That is "stories first, themes invisible", and it treats rest as a legitimate part of the way.
 

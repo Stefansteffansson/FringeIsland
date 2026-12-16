@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "Third film of the Avatar series, released in the United States on 2025-12-19. Rated on its own reviews; only what is new against the earlier films is weighed for relevance."
 analysed: 2026-12-12
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Avatar:_Fire_and_Ash
   - https://www.rottentomatoes.com/m/avatar_fire_and_ash
@@ -64,8 +64,8 @@ The film's other new elements, the Mangkwan as an enemy clan, Kiri's powers, Spi
 
 **Where it clashes:**
 
-- **An outside people, not an inner voice.** The Mangkwan are a separate clan, fought as enemies in battle. Marath is not an enemy people but Mara, the person's own negative inner voice, met through the Whisp; a hostile tribe cannot stand in for it.
-- **A real people behind the villains.** Cameron says the Mangkwan were modelled on a real people of Papua New Guinea, and a critic quoted on Rotten Tomatoes, Tim Cogshell, objected that the film still reduces native people to a type. FringeIsland tells harm in terms that are never stigmatising, and anything drawn from a living tradition must be handled with respect, so the villain clan cannot be echoed.
+- **An outside people, not an inner voice.** The Mangkwan are a separate clan, fought as enemies in battle. What a Whisp meets as hostile in Marath is Mara, the person's own inner voice, never an outside enemy (FP-3); the people who do live in Marath, the taken, are not part of its hostility (row 2.5). A hostile tribe cannot stand in for either.
+- **A real people behind the villains.** Cameron says the Mangkwan were modelled on a real people of Papua New Guinea, and a critic quoted on Rotten Tomatoes, Tim Cogshell, objected that the film still reduces native people to a type. FringeIsland tells harm in terms that are never stigmatising, no story labels a character or a people as simply evil (FP-5), and anything drawn from a living tradition must be handled with respect, so the villain clan cannot be echoed.
 - **Victory by killing.** The war ends with the planet's creatures slaughtering the invaders and its main villain leaping from a floating rock. That pulls against gardening, not guarding, where nothing is permanently destroyed and the worst case is "not yet grown".
 
 **My suggestion:** Take only the framing image, and take it from Cameron's own words rather than from the film: anger as fire and grief as ash, and a people whose old pain has turned into hostility. Storytellers can use it as a lens for Marath, a hostile place that is not evil at last sight, as long as what is met there stays the FIM's own Mara and never becomes a tribe to defeat. Leave the Mangkwan, Kiri's powers, Spider's change and the war. Caveats: the Mangkwan are modelled on the Baining people of Papua New Guinea, a living people, and a critic found the portrayal of native people reductive, so nothing should echo them; the names, creatures and look are under copyright.

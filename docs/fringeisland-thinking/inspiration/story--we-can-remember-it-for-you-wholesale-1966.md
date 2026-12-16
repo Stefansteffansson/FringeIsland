@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "The root of film--total-recall-1990 (I0138). First published in The Magazine of Fantasy & Science Fiction, April 1966; about 7,800 words (a novelette). It made the first ballot of the 1966 Nebula Award for Best Short Story, according to Wikipedia's page on World's Best Science Fiction: 1967, and was reprinted at once in that anthology and in Nebula Award Stories Two. Rated on the story's own reception: the record is thin, consisting mainly of the anthology choices, a Black Gate retro review and the Magill's Survey entry reproduced by EBSCO; the Encyclopedia of Science Fiction gives it one line in its entry on memory edits and names it in its Dick entry as the basis of Total Recall. Not in the research reports or the discovery file; the library's Total Recall entry already uses the memory shop as a warning for FringeIsland's own surface."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/We_Can_Remember_It_for_You_Wholesale
   - https://en.wikipedia.org/wiki/World%27s_Best_Science_Fiction:_1967

@@ -9,14 +9,14 @@ uniqueness: 5
 relevance: 3
 one_liner: "A silent black slab waits at each threshold of human growth, and the film never says who left it or what the last step makes of the man who takes it."
 tags: [first-contact, deep-time, left-behind-things, the-unknowable, artificial-intelligence, unmapped, thresholds]
-touches: [gimbal, finder, older-mythology, backdrop, birth, beyond, portals, whisp]
+touches: [gimbal, upgrader, older-mythology, backdrop, birth, beyond, portals, whisp, fixed-points]
 roots: [story--the-sentinel-1951, story--encounter-in-the-dawn-1953]
 related: [novel--roadside-picnic-1972, novel--solaris-1961, event--human-interference-task-force-1980, film--interstellar-2014, film--alien-1979, film--wargames-1983, film--i-robot-2004, film--upgrade-2018, film--forbidden-planet-1956, idea--ancient-astronauts, story--the-sentinel-1951, story--encounter-in-the-dawn-1953, novel--i-robot-1950, film--ex-machina-2014, film--her-2013, film--ghost-in-the-shell-1995, tv--murderbot-2025, tv--love-death-and-robots-2019, game--halo-2001, game--marathon-1994, film--prometheus-2012, novel--children-of-time-2015, game--portal-2007]
 status: new
 promoted_to: ""
 notes: "First release confirmed: premiere 2 April 1968 (Washington, D.C.). Source verified: Wikipedia gives The Sentinel (written 1948, first published 1951) as the primary story and Encounter in the Dawn (1953) as the source of the opening part; Clarke's novel was written alongside the script. Scores read on 2026-12-03."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/2001:_A_Space_Odyssey
   - https://en.wikipedia.org/wiki/The_Sentinel_(short_story)
@@ -63,19 +63,19 @@ Kubrick and Clarke built the plot from several of Clarke's short stories, chiefl
 
 **Where it fits:**
 
-- **An old thing found sealed.** The monolith on the Moon lay buried for four million years and answers only when someone is able to reach it and dig it out. In the older mythology the Gimbal is a centuries-old device, found in a sealed facility and reverse-engineered by its finder. Both are stories of an instrument left behind that changes the one who uncovers it.
+- **An old thing found sealed.** The monolith on the Moon lay buried for four million years and answers only when someone is able to reach it and dig it out. In the blueprint the upgrader takes an old hand-held gimbal, built on a design from the first era, from the second era's hidden facilities and rebuilds it (rows 5.3 and 5.6). Both are stories of an instrument left behind that changes the one who uncovers it; in FringeIsland who made the first design is known in outline, and nothing about it is alien.
 - **Shown, never told.** Kubrick cut the explanations and refused to give one afterwards. The deep backdrop is discovered breadcrumb by breadcrumb, never told, the personal reveal is gated by growth and never announced, and one principle is "leave something unmapped".
-- **A man meets his later selves.** In the bedroom Bowman sees older versions of himself and then becomes each one in turn, before a new birth. In the deep backdrop the Whisp is the person's own future, whole self reaching back, and the birth is the completion in which the Whisp is delivered with a face.
-- **The machine does not save.** The journey goes on only after Bowman has switched HAL off and gone ahead alone. That agrees with "the saviour is the human, never the machine".
+- **A man meets his later selves.** In the bedroom Bowman sees older versions of himself and then becomes each one in turn, before a new birth. In the deep backdrop the Whisp is the person's own possible future self reaching back (FP-9), and the birth is the completion in which the Whisp is delivered with a face.
+- **The machine does not save.** The journey goes on only after Bowman has switched HAL off and gone ahead alone. That agrees with "the saviour is the human, never the machine", and with FP-12, where AI is never the hero that saves people.
 
 **Where it clashes:**
 
-- **Growth handed down from outside.** Each step humanity takes is set off by an unseen intelligence that knows better. In FringeIsland the human decides, the Whisp never steers and has no preferred answer, and growth is the person's own.
+- **Growth handed down from outside.** Each step humanity takes is set off by an unseen intelligence that knows better. In FringeIsland the human decides, the Whisp never chooses for the FIM and has no preferred answer (the open rule of FP-9), and growth is the person's own.
 - **The first step is a killing.** The ape-men's new knowledge is a weapon, and the leap forward is a murder at a water hole. That pulls against "gardening, not guarding" and against a universe where growth is often a delight.
-- **The body goes, and people die.** Bowman travels in person, with no way back, and his crewmates are killed. In FringeIsland the body always stays in the Ordinary World, the Whisp walks on the cord, and the human is never the thing at risk.
+- **The body goes, and people die.** Bowman travels in person, with no way back, and his crewmates are killed. In FringeIsland the body always stays in the Ordinary World, the Whisp walks on the cord, and no FIM can be trapped, lost or taken (FP-7). Travelling in person, with no way back, is how the sleepers of the second era were lost (row 2.3), never how a FIM travels.
 - **A cold human world.** Wikipedia records that Ray Bradbury and Lester del Rey admired the pictures but found the people in them lifeless. FringeIsland is built on lines between FIMs and on Nalome as a warm, welcoming world.
 
-**My suggestion:** Keep three strands and drop the frame of an outside intelligence that lifts humanity, which FringeIsland cannot use. First, the buried marker that answers only when found: it could colour how the finder's discovery of the old gimbal device is told, and the place to take it from is Clarke's "The Sentinel", named as the root, where the idea is at its plainest. The canon background says only that the device is centuries old, was found in a sealed facility and was reverse-engineered, so anything about who left it, or why, would be new canon and is not for this entry to invent. Second, the method of saying nothing and letting the viewer find the meaning, which supports the breadcrumb rule and may help with the personal reveal, whose design is open (Open S-11). Third, the bedroom scene as a picture of a person meeting their own later selves, taken from the film itself. The caveat is recognisability: the monolith, HAL's red eye, the cut from bone to spacecraft and the Star Child are some of the best-known images in cinema, and the rights are held, so none of them should be borrowed as they are. The film sits near `novel--roadside-picnic-1972` and `novel--solaris-1961` (alien traces that are never explained) and `event--human-interference-task-force-1980` (a marker made to outlast its makers). It does not appear in the research reports.
+**My suggestion:** Keep three strands and drop the frame of an outside intelligence that lifts humanity, which FringeIsland cannot use. First, the buried marker that answers only when found: it could colour how the upgrader's find of the old gimbal in a hidden facility is told (rows 5.3 and 5.6), and the place to take it from is Clarke's "The Sentinel", named as the root, where the idea is at its plainest. Who the upgrader is stays a secret of the blueprint (row 5.4), so the find can be told only as a mystery, with nothing pointing toward an answer, and no outside maker may be added to it. Second, the method of saying nothing and letting the viewer find the meaning, which supports the breadcrumb rule and may help with the personal reveal, whose design is open (Open S-11). Third, the bedroom scene as a picture of a person meeting their own later selves, taken from the film itself. The caveat is recognisability: the monolith, HAL's red eye, the cut from bone to spacecraft and the Star Child are some of the best-known images in cinema, and the rights are held, so none of them should be borrowed as they are. The film sits near `novel--roadside-picnic-1972` and `novel--solaris-1961` (alien traces that are never explained) and `event--human-interference-task-force-1980` (a marker made to outlast its makers). It does not appear in the research reports.
 
 ## Experience
 

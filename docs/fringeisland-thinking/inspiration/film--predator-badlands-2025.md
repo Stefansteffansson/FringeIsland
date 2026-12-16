@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "The franchise's monster becomes the hero: a young Predator whose father ordered him killed as too weak survives a death world with a half-wrecked android, and comes home having traded his clan's creed of needing no one for a clan of his own choosing."
 tags: [tender-monster, outcast, found-family, coming-of-age, made-beings, father-and-son, survival]
-touches: [mara, transfer]
+touches: [mara, transfer, fixed-points]
 roots: [film--predator-1987]
 related: [film--prey-2022, tv--alien-earth-2025, film--predator-1987]
 status: new
 promoted_to: ""
 notes: "Seventh film in the Predator franchise, released in November 2025; about half its dialogue is in the invented Yautja language. Rated on its own reviews and only on what is new against the original, film--predator-1987 (I0323), named in roots. The queue hook is right in outline; two additions: Dek's father orders his brother to kill him, and Thia is an android of the Weyland-Yutani Corporation, which ties the film to the Alien franchise (see tv--alien-earth-2025). Trachtenberg names his aims (a Predator who wins, and the creatures and robots that audiences love as side characters, with Chewbacca carrying C-3PO as an image), but these are aims and an image, not a source of the key idea. Not in the research reports or the discovery file."
 analysed: 2026-12-12
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Predator:_Badlands
   - https://www.rottentomatoes.com/m/predator_badlands
@@ -58,14 +58,14 @@ The original Predator (1987), named in roots, gave the hunter; what this film ad
 
 **Where it fits:**
 
-- **A creed that rules out weakness.** Dek has taken in his clan's code, that a Predator needs no friend and the weak have no place, and the film is his slow discovery that it is a limit rather than a truth; he keeps the hunter's skill and drops the creed. That echoes Mara, full of what experience wrote in as limits, and the transfer, in which such a voice's authority empties while the knowledge is kept.
+- **A creed that rules out weakness.** Dek has taken in his clan's code, that a Predator needs no friend and the weak have no place, and the film is his slow discovery that it is a limit rather than a truth; he keeps the hunter's skill and drops the creed. A clan's creed of that kind is a group's rule in row 1.3 ("That's not how we do things here"). That echoes Mara, full of what experience wrote in as limits, and the transfer, in which such a voice's authority empties while the knowledge is kept.
 
 The film's other new elements, the android companion, the corporate villain and the return home to kill the father, pull against the canon, as below.
 
 **Where it clashes:**
 
-- **The father as the enemy to defeat.** Dek's arc ends with his father beaten in a duel and killed in front of him. In FringeIsland, Mara is the person's own voice, not a separate being, and the transfer empties its authority from within rather than slaying an outside foe.
-- **A made mind as an equal companion.** Thia, a company's android, becomes Dek's partner and clan. FringeIsland puts humans first, with AI as an extension of human capability, and its Whisp is the person's own voice, not a companion.
+- **The father as the enemy to defeat.** Dek's arc ends with his father beaten in a duel and killed in front of him. In FringeIsland, Mara is the person's own voice, not a separate being (FP-3), and the transfer empties its authority from within rather than slaying an outside foe; a story never defeats Mara by force (FP-4).
+- **A made mind as an equal companion.** Thia, a company's android, becomes Dek's partner and clan. FringeIsland puts humans first, with AI as an extension of human capability, and its Whisp is the person's own voice, not a companion. Under FP-12 AI in a story is never the hero that saves people, and a made mind that becomes family leans that way.
 
 **My suggestion:** Take only the outline of Dek's change, a creed of needing no one replaced by chosen bonds while the skill it trained is kept, as one more picture of how the transfer can look in a story; Zuko's arc in Avatar: The Last Airbender (2005-2008) tells the same change more gently and without a killing. Leave the rest: the violence of the ending, the android partner and the franchise's look are all far from the canon, and the Predator design and the Weyland-Yutani name are owned by the studio and instantly recognisable.
 

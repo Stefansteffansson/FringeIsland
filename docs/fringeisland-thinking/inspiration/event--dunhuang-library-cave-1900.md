@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 3
 one_liner: "A small cave packed to the ceiling with some fifty thousand manuscripts was walled up about a thousand years ago for a reason still argued over, and was found by one caretaker nine centuries later."
 tags: [sealed-place, lost-archive, unknown-cause, finder, deep-time]
-touches: [older-mythology, finder, gimbal, backdrop]
+touches: [older-mythology, upgrader, gimbal, backdrop, second-era, hard-link]
 roots: []
 related: [event--british-premonitions-bureau-1967, tv--silo-2023]
 status: new
 promoted_to: ""
 notes: "Cave 17 of the Mogao Caves. The sealing is usually dated to the early eleventh century (1002 to 1035 in the main theories); one scholar has argued for the thirteenth. The scout's hook holds, with one change: the reason is not simply unknown, there are several competing theories. The removal of most of the manuscripts abroad from 1907 is contested and is treated in the caveat."
 analysed: 2026-12-02
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Mogao_Caves
   - https://en.wikipedia.org/wiki/Dunhuang_manuscripts
@@ -61,17 +61,17 @@ Great manuscript finds have happened elsewhere, and two make fair comparisons of
 
 **Where it fits:**
 
-- **A sealed room and a finder.** The cave is the real-world shape of a scene FringeIsland's fiction already has: the Gimbal is a centuries-old device found in a sealed facility by its finder. Wang is a useful model of a finder: a caretaker, not a scholar, who did not know what he had.
-- **Closed for a cause no one knows.** The older mythology says the old project was shut down for a cause no one knows, so fast that the door may never have been closed properly. Dunhuang shows how such a gap behaves over time: it fills with rival theories, each drawn from the same few clues, and none can be proved.
-- **What the room says by how it was left.** Scholars read the sealing from what is missing and from the order of the bundles, and the argument turns on whether the room was packed with care or in haste. That is a pattern for a backdrop discovered breadcrumb by breadcrumb and never told.
+- **A sealed room and a finder.** The cave is the real-world shape of a scene the blueprint already has: the upgrader took the research and an old hand-held gimbal from the second era's hidden facilities, and behind a door marked as a closed archive the old frame still lies (rows 5.3, 2.4). Wang is a useful model for a story character who stumbles on such a room: a caretaker, not a scholar, who did not know what he had. He is not a model for the upgrader, who was self-taught and knew what was being built (row 5.6).
+- **A closing no one explains, and rival theories.** The second era's project was shut down suddenly, hidden away and made to look like an ordinary closure (row 2.2), and who the upgrader is stays a secret of the blueprint (row 5.4). Until the canon keepers set an answer, a story may only show that it is unknown: characters wonder, guess and disagree. Dunhuang shows how such a gap behaves over time: it fills with rival theories, each drawn from the same few clues, and none can be proved.
+- **What the room says by how it was left.** Scholars read the sealing from what is missing and from the order of the bundles, and the argument turns on whether the room was packed with care or in haste. That is a pattern for the upgrader's workshop, where the tools and notes are left and the notes never say why the work stopped (row 5.6), and for a backdrop discovered breadcrumb by breadcrumb and never told (§5.9).
 
 **Where it clashes:**
 
 - **Nothing inward.** This is a story about objects and history. FringeIsland's centre is a person's inner dialogue, the Whisp and Mara, and the three founding questions.
-- **Found, then taken.** The find ended in sale and dispersal. FringeIsland works by gardening, not guarding, and its key cannot be taken: the ball glows and works only in its true owner's hands.
-- **A real place and a living faith.** The cave is a real site in a real country and its contents are sacred texts of living religions. FringeIsland's fiction names no real country, and the older mythology is always framed as fiction.
+- **Found, then taken.** The find ended in sale and dispersal. FringeIsland works by gardening, not guarding, and its key cannot be taken: a Gimbal works only with its owner's orb, and anyone else sees only noise (FP-13); only versions with the hard link, which ties each orb to its owner, ever left the workshop (row 5.6).
+- **A real place and a living faith.** The cave is a real site in a real country and its contents are sacred texts of living religions. FringeIsland's fiction names no real country, every facility and the workshop's town are invented (row 5.6), and the older mythology is always framed as fiction.
 
-**My suggestion:** Take the shape for the older mythology's sealed facility: a room closed on purpose, a date that can only be guessed from the last thing put inside, a finder who is a caretaker and not an expert, and several explanations that all fit the clues. The best single lesson is that the mystery lasted because the first people in disturbed the room; a story can use that, with later visitors arguing over what the finder moved. Who the finder is and what the old project left behind are open (Open S-13), so offer this to that session. Do not take the place, the texts or the people. The removal of the manuscripts is contested: Wikipedia records that some scholars call it plunder and that the Chinese government has called for their return, while the holding libraries now work together, with Chinese institutions, to conserve and digitise them through the International Dunhuang Programme. An entry that used the cave as colour would be taking a side without meaning to. The manuscripts are Buddhist and other scriptures still in religious use, and Wang Yuanlu and the explorers were real people whose conduct is still judged; none of them belongs in FringeIsland's fiction.
+**My suggestion:** Take the shape for the second era's closed archives and the upgrader's workshop (rows 2.4, 5.3, 5.6): a room closed on purpose, a date that can only be guessed from the last thing put inside, a caretaker who finds it and is not an expert, and several explanations that all fit the clues. The best single lesson is that the mystery lasted because the first people in disturbed the room; a story can use that, with later visitors arguing over what the upgrader took, as the two last researchers in row 5.4 already do. Who the upgrader is and what became of the upgrader are secrets of the blueprint (row 5.4): a story may show rival theories, but no clue may point toward an answer before the canon keepers write it in the breadcrumb register. Do not take the place, the texts or the people. The removal of the manuscripts is contested: Wikipedia records that some scholars call it plunder and that the Chinese government has called for their return, while the holding libraries now work together, with Chinese institutions, to conserve and digitise them through the International Dunhuang Programme. An entry that used the cave as colour would be taking a side without meaning to. The manuscripts are Buddhist and other scriptures still in religious use, and Wang Yuanlu and the explorers were real people whose conduct is still judged; none of them belongs in FringeIsland's fiction.
 
 ## Experience
 

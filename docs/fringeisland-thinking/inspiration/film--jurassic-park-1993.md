@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "Premiered on 9 June 1993 and released in the United States on 11 June 1993. Adapts Michael Crichton's novel Jurassic Park (1990). The first film of a long franchise; rated on its own reviews. Not in the research reports or the discovery file."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Jurassic_Park_(film)
   - https://www.slashfilm.com/1942759/steven-spielberg-jurassic-park-fixed-70s-sci-fi-western-westworld

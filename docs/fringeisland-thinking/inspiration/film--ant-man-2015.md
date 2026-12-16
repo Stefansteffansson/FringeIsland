@@ -9,14 +9,14 @@ uniqueness: 2
 relevance: 2
 one_liner: "A divorced ex-convict is tricked into stealing an old inventor's shrinking suit, then trained to use it in a heist, so that the superhero origin plays as a small-scale caper about two fathers trying to win back their daughters."
 tags: [heist, shrinking, hidden-layer, lost-travellers, fathers-and-daughters, adaptation]
-touches: [older-mythology, beyond, gimbal, ball, ordinary-world]
+touches: [older-mythology, beyond, gimbal, ball, ordinary-world, sleepers, second-era, hard-link]
 roots: [comic--ant-man-1962]
 related: []
 status: new
 promoted_to: ""
 notes: "Part of the Marvel Cinematic Universe; rated on its own reviews. Root: the Marvel Comics character Ant-Man, first seen as Hank Pym in Tales to Astonish #27 (January 1962), by Stan Lee, Larry Lieber and Jack Kirby; the Scott Lang version was created by John Byrne and David Michelinie in 1979. Empire's review says The Incredible Shrinking Man (1957) inspired the first comic story; that film is a precedent, not a root of this film. Not in the research reports; the discovery file outside the Candidate AB section has no mention. Calibration anchor work: rated from the evidence with its own anchor cells treated as blank."
 analysed: 2026-12-13
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Ant-Man_(film)
   - https://en.wikipedia.org/wiki/Ant-Man
@@ -60,16 +60,16 @@ Shrinking people were an old film spectacle long before this: Kim Newman's Empir
 
 **Where it fits:**
 
-- **The one who went too far and did not come back.** Janet shrank past every limit and was lost in the Quantum Realm, and Pym warns Lang that the same can happen to him. That echoes the older mythology, where some travellers were said to have disappeared, a breadcrumb toward the beyond.
+- **The one who went too far and did not come back.** Janet shrank past every limit and was lost in the Quantum Realm, and Pym warns Lang that the same can happen to him. That echoes the second era, where travellers who went too far into Marath lost sight of the portal back and got stuck, the sleepers (rows 2.1, 2.3), and the researcher who pulled the emergency brake knowing it shut a loved one in (row 2.2).
 
 There is no second strand: the rest of the film is a heist built on a suit that changes the body, and nothing else in it meets a FringeIsland element.
 
 **Where it clashes:**
 
-- **The body goes.** Lang's whole body shrinks into the small world. In FringeIsland the body always stays in the Ordinary World, and only the Whisp travels.
-- **Power from a suit anyone can wear.** Lang's power comes from a piece of technology that works for whoever puts it on, and Cross can build another. In FringeIsland anyone can build the instrument, the Gimbal, but what opens a portal is the FIM's own ball, which works only for its owner.
+- **The body goes.** Lang's whole body shrinks into the small world. In FringeIsland the FIM stays in the Ordinary World and only the Whisp travels, so no FIM can ever be trapped, lost or taken (FP-7); being lost belongs only to the second era's travellers, who are NPCs today.
+- **Power from a suit anyone can wear.** Lang's power comes from a piece of technology that works for whoever puts it on, and Cross can build another. In FringeIsland anyone can build the Gimbal, but it works only with its owner's orb, through the hard link, which ties each orb to its owner (FP-13).
 
-**My suggestion:** Take little. The film's frame, a worn suit that shrinks the body for a caper, does not fit a universe where the body stays home and the key is personal. The one strand worth keeping is the traveller lost by going too far into a world below the everyday, which the older mythology already holds; Ant-Man adds only that someone left behind keeps wondering whether the lost one lives. The image is not Marvel's alone, since the shrinking-film tradition Empire traces runs back to 1936, so it need not be drawn from this film. Caveats: the Quantum Realm, the suit and the characters are Marvel and Disney property and too recognisable to borrow in visible form, and Janet's lost mission names a real former state, which FringeIsland's fiction would never do.
+**My suggestion:** Take little. The film's frame, a worn suit that shrinks the body for a caper, does not fit a universe where the body stays home and the key is personal. The one strand worth keeping is the traveller lost by going too far into a world below the everyday, which the second era already holds in the sleepers; Ant-Man adds only that someone left behind keeps wondering whether the lost one lives, which the blueprint already gives the families and the old man with flowers on the long-term ward (rows 2.4, 5.7). The image is not Marvel's alone, since the shrinking-film tradition Empire traces runs back to 1936, so it need not be drawn from this film. Caveats: the Quantum Realm, the suit and the characters are Marvel and Disney property and too recognisable to borrow in visible form, and Janet's lost mission names a real former state, which FringeIsland's fiction would never do.
 
 ## Experience
 

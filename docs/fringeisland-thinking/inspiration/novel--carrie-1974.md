@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 2
 one_liner: "A bullied girl's hidden power to move things by thought breaks loose on prom night, told through the reports, memoirs and inquiries of the people left to explain it, and at the end she speaks in the voice of the mother she spent her life resisting."
 tags: [telekinesis, bullying, coming-of-age, revenge, inherited-voice, found-documents, small-town, adaptation]
-touches: [mara, older-mythology, backdrop, privacy]
+touches: [mara, older-mythology, backdrop, privacy, second-era, upgrader]
 roots: []
 related: [novel--firestarter-1980, tv--stranger-things-2016, novel--the-institute-2019]
 status: new
 promoted_to: ""
 notes: "Stephen King's first published novel, 5 April 1974. Adapted as Brian De Palma's film (1976), a sequel film (1999), a television film (2002), a remake (2013), a stage musical (1988) and a television series (2026). It is the documented root of King's Firestarter (1980), which grew from the idea of a Carrie-like figure passing her gift to a daughter (Grady Hendrix, Reactor). Not in the research reports or the discovery file."
 analysed: 2026-12-08
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Carrie_(novel)
   - https://reactormag.com/the-great-stephen-king-reread-carrie/
@@ -60,8 +60,8 @@ The premise had forerunners: Jerome Bixby's story "It's a Good Life" (1953) show
 
 **Where it fits:**
 
-- **Becoming the voice you fought.** Hendrix observes that when Carrie strikes back, her words and rhythms turn into her mother's, so that she dies having become the woman she most resisted. That is a sharp picture of what the bible calls Mara: the negative inner voice obeyed without noticing, full of what experience wrote in as limits. It echoes a truth FringeIsland already holds about Mara rather than adding a backdrop truth; the novel has no growth voice and no transfer.
-- **An event known only through fragments.** The book tells its catastrophe through clippings, memoirs, papers and an inquiry that cannot agree, and one critic cited by Wikipedia argues the form shows that no single view can explain Carrie. As a way of telling, that brushes the older mythology's records that say what was found but never how it ended, and the rule that the backdrop is found breadcrumb by breadcrumb; the closing letter about another gifted child works as an itch left on purpose. It is a method, not a backdrop truth.
+- **Becoming the voice you fought.** Hendrix observes that when Carrie strikes back, her words and rhythms turn into her mother's, so that she dies having become the woman she most resisted. That is a sharp picture of what the bible calls Mara: the person's own inner voice (FP-3), obeyed without noticing, full of what experience wrote in as limits. It echoes a truth FringeIsland already holds about Mara rather than adding a backdrop truth; the novel has no growth voice and no transfer.
+- **An event known only through fragments.** The book tells its catastrophe through clippings, memoirs, papers and an inquiry that cannot agree, and one critic cited by Wikipedia argues the form shows that no single view can explain Carrie. As a way of telling, that brushes the blueprint's secrets, about which characters may wonder, guess and disagree while nothing points toward an answer (row 5.4), the second era's closure made to look ordinary (row 2.2), the upgrader's notes that never say why the work stopped (row 5.6), and the rule that the backdrop is found breadcrumb by breadcrumb; the closing letter about another gifted child works as an itch left on purpose. It is a method, not a backdrop truth.
 
 **Where it clashes:**
 
@@ -69,7 +69,7 @@ The premise had forerunners: Jerome Bixby's story "It's a Good Life" (1953) show
 - **Humiliation as the engine.** The story runs on cruelty, shame and terror. FringeIsland's stories never aim at the FIM's fear for themselves, and the universe is built to help people live, grow and matter, not to feed a revenge fantasy.
 - **A mind opened in full.** Sue lets Carrie read her thoughts to prove her intent. In FringeIsland what is intimate is seen only along the bond that can help it, and privacy is the default.
 
-**My suggestion:** Take one image and one method, and none of the plot. The image is Hendrix's reading of the ending, a person who ends up speaking in the very voice they fought, as a vivid outside picture of Mara obeyed without noticing; it is useful for collaborators who need to grasp Mara, and FringeIsland's own answer, the transfer, is what the novel lacks. The method is a story told through documents that disagree and leave the cause open, which suits how the older mythology's records could be found in pieces. Both belong to the work; nothing here is a new backdrop truth. Caveats: the novel turns on bullying, religious abuse of a child and a mass killing at a school, subjects that touch real harm and real school violence and need great care if echoed at all; its shower scene shames a girl's first period; and King is a living author whose characters, title and scenes are protected and too recognisable to borrow.
+**My suggestion:** Take one image and one method, and none of the plot. The image is Hendrix's reading of the ending, a person who ends up speaking in the very voice they fought, as a vivid outside picture of Mara obeyed without noticing; it is useful for collaborators who need to grasp Mara, and FringeIsland's own answer, the transfer, is what the novel lacks. The method is a story told through documents that disagree and leave the cause open, which suits how the second era and the upgrader's disappearance could be found in pieces, as long as no document points toward a secret before its answer is in the breadcrumb register (row 5.4). Both belong to the work; nothing here is a new backdrop truth. Caveats: the novel turns on bullying, religious abuse of a child and a mass killing at a school, subjects that touch real harm and real school violence and need great care if echoed at all; its shower scene shames a girl's first period; and King is a living author whose characters, title and scenes are protected and too recognisable to borrow.
 
 ## Experience
 

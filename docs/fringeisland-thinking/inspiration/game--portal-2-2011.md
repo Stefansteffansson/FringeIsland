@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "A comic sequel that digs beneath its lab into the company's buried past, where the dead founder's old recordings reveal that the AI running the place was built on the mind of his assistant, put into the machine by force, while a co-op mode turns two players into rebuilt robots who can only win together."
 tags: [artificial-intelligence, buried-past, breadcrumbs, voices, mind-upload, experiment, cooperation, dark-comedy]
-touches: [older-mythology, backdrop, whisp, becoming-a-fim]
+touches: [older-mythology, backdrop, whisp, becoming-a-fim, second-era, upgrader, fixed-points]
 roots: [game--portal-2007]
 related: [game--portal-2007, game--half-life-1998]
 status: new
 promoted_to: ""
 notes: "Rated as the 2011 game alone, on its own reviews; Portal (2007) is its predecessor and is not re-analysed here, and the Peer Review add-on (October 2011) is context only. Set in the Half-Life universe (Aperture Science). FringeIsland's research report research--worlds--portal-fantasy.md mentions the first Portal; no research report mentions Portal 2."
 analysed: 2026-12-13
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Portal_2
   - https://en.wikipedia.org/wiki/GLaDOS
@@ -63,18 +63,18 @@ As a sequel it inherits the portal device, the lab and the AI from Portal (2007)
 
 **Where it fits:**
 
-- **The institution's own older layers, in its founder's voice.** Beneath the lab the player already knows lie the abandoned, older levels of the same company, and its history comes from the founder himself, recorded long before the games begin and heard as Chell passes through: his ambitions, his decline and the order that made GLaDOS. This echoes the older mythology: a classified project centuries ago, smaller sealed facilities found later, researchers who recorded what they found but never how it ended, and a record of why the programme went dark that exists but has not been found. It also suits the canon rule that the backdrop is discovered breadcrumb by breadcrumb, never told.
+- **The institution's own older layers, in its founder's voice.** Beneath the lab the player already knows lie the abandoned, older levels of the same company, and its history comes from the founder himself, recorded long before the games begin and heard as Chell passes through: his ambitions, his decline and the order that made GLaDOS. This echoes the blueprint: the second era's hidden facilities, made to look like ordinary closures (row 2.2), and the upgrader's workshop, where the notes say what was built and never why the work stopped (row 5.6). It also suits the canon rule that the backdrop is discovered breadcrumb by breadcrumb, never told; who the upgrader is stays a secret (row 5.4), so no voice in such records may name its author.
 
 There is no second strand: the game's other new parts (the AI's human origin, the co-op robots) rest on a machine that rules and on a mind taken by force, which FringeIsland's canon rules out.
 
 **Where it clashes:**
 
 - **A mind taken without consent.** Johnson orders Caroline's mind into the computer, by force if need be, the game hints that she did not want it, and GLaDOS later deletes what is left of her. That pulls against becoming a FIM, which in canon is itself the consent, and against the principle of humans first, with AI as an extension of human capability, where nothing ships that a human did not choose.
-- **A guide built to mislead.** Wheatley, the friendly guide of the opening, turns out to be a sphere designed to feed GLaDOS bad ideas, and once in power he tries to kill Chell. The Whisp, in FringeIsland's canon, tells the truth and never steers, so Wheatley works only as a contrast.
+- **A guide built to mislead.** Wheatley, the friendly guide of the opening, turns out to be a sphere designed to feed GLaDOS bad ideas, and once in power he tries to kill Chell. The Whisp, in FringeIsland's canon, tells the truth and never chooses for the FIM (the open rule of FP-9), and no device ever talks, advises or decides (FP-10), so Wheatley, a talking sphere, works only as a contrast.
 - **Helpers built to be thrown away.** The co-op robots are rebuilt after every failure only to be dismantled once their work is done. That pulls against gardening, not guarding, in which nothing is permanently destroyed.
-- **Humans kept as stock.** The co-op ends with a vault of sleeping humans handed to the AI as future test subjects. In FringeIsland's backdrop, AI is what puts more power in human hands, and the saviour is the human.
+- **Humans kept as stock.** The co-op ends with a vault of sleeping humans handed to the AI as future test subjects. In FringeIsland's backdrop, AI is what puts more power in human hands, takes control only where people hand it their choices and is never evil by nature (FP-12), and the saviour is the human. The image of sleepers kept in a vault brushes the sleepers of the second era (row 2.4), but there no one keeps them as stock, and the conditions under "How Cornerstone 2 is told" ask that they be told with care.
 
-**My suggestion:** Take the layered buried past as a pattern: an older, sealed level of the same institution, told through the recorded voices of the people who ran it, is a good model for how FIMs might come on the older mythology's records layer by layer, as long as those records keep the canon's rule of saying what was found and never how it ended. Leave the Caroline twist behind, since a mind forced into a machine runs against consent and against the canon's view of AI. The co-op mode offers nothing that carries over: its pair are disposable robots working for an AI, not people bound by a line. Aperture, Cave Johnson's voice, the potato battery and the portal on the Moon are far too recognisable to borrow. The game names no real people, but Valve drew the architecture of its deep levels from photographs of real sites such as CERN, NASA and the abandoned Soviet space programme; FringeIsland's fiction never names a real agency or country, so any sealed facility it borrows must stay unnamed and invented.
+**My suggestion:** Take the layered buried past as a pattern: an older, sealed level of the same institution, told through the recorded voices of the people who ran it, is a good model for how FIMs might come on the second era's facilities and the upgrader's workshop layer by layer, as long as those records keep the blueprint's rule of saying what was built and never why the work stopped (row 5.6), and point toward no secret before its answer is in the breadcrumb register (row 5.4). Leave the Caroline twist behind, since a mind forced into a machine runs against consent and against the canon's view of AI. The co-op mode offers nothing that carries over: its pair are disposable robots working for an AI, not people bound by a line. Aperture, Cave Johnson's voice, the potato battery and the portal on the Moon are far too recognisable to borrow. The game names no real people, but Valve drew the architecture of its deep levels from photographs of real sites such as CERN, NASA and the abandoned Soviet space programme; FringeIsland's fiction never names a real agency or country, so any sealed facility it borrows must stay unnamed and invented.
 
 ## Experience
 

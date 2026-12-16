@@ -6,17 +6,17 @@ year: "2020-2021"
 creator: "Christian Ditter (creator, writer and director); Claussen+Putz Filmproduktion for Netflix"
 origin: "Germany"
 uniqueness: 2
-relevance: 1
+relevance: 2
 one_liner: "A medical student goes undercover in a star professor's gene lab to avenge her brother, and learns that the study her brother died in also changed her own genes as a child."
 tags: [biohacking, genetic-engineering, revenge, experiment, conspiracy, student-life, memory]
-touches: [transfer, whisp, lines]
+touches: [transfer, whisp, lines, second-era]
 roots: []
 related: []
 status: new
 promoted_to: ""
 notes: "Original German title: Biohackers. Two seasons of six episodes each (20 August 2020 and 9 July 2021). The release was moved back from April 2020 so that its opening train scene would not stir up fears about science."
 analysed: 2026-12-03
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Biohackers
   - https://www.rottentomatoes.com/tv/biohackers/s01
@@ -54,10 +54,11 @@ Mia Akerlund starts medical school at the University of Freiburg, sharing a flat
 
 The frame is a familiar one: Beth Elderkin of io9 likened it to the TV series Revenge (2011) and to Alexandre Dumas's The Count of Monte Cristo (1844), and Elsa Sotiriadis, a synthetic biologist reviewing it for Singularity Hub, filed it with Michael Crichton-style science thrillers and pointed fans to the Canadian series ReGenesis. What reviewers found fresh was the setting rather than the story: Sotiriadis praised its grounded picture of home gene-editing and of experiments that take many steps and sometimes fail, but called the revenge plot rushed and the characters thin. The critical record is small: the first season shows 100% on Rotten Tomatoes, but from only five reviews, and their praise is mild; Decider's Joel Keller gave it a "marginal recommendation" on the strength of its cast, and Ready Steady Cut only a cautious one. The second season drew no counted critic reviews there, and its audience score fell from 78% to 62%. Nothing suggests later works borrowed from it. A known revenge-and-conspiracy shape with a few fresh details of real lab culture.
 
-## Relevance to FringeIsland: 1/5
+## Relevance to FringeIsland: 2/5
 
 **Where it fits:**
 
+- **A hidden study, found by a family member.** Mia learns that the study her brother died in was run on children who could not choose, hidden from the families, by a researcher who chose for her own gain. That is close to the second era (rows 2.1, 2.2): a project with a clear purpose, run by people who chose only for their own sake, in which some went by choice, some were deceived and some could not choose at all, later hidden away and made to look like an ordinary closure; and to row 2.4, where a family buries a man and no one ever told them about the facility. A relative who uncovers the old work is a way into a mythology arc.
 - **A wound that left a strength.** What was done to Mia as a child killed her brother and left her with a gift she never knew she had. In the transfer, what has had a person unseen becomes something they can see and test, and its authority empties while the knowledge is kept; the image of finding a strength inside an old harm is close to that, though the series never treats it as growth.
 - **Friends who carry you through.** Mia starts out alone with her secret, but when the train's passengers are dying she turns to her flatmates for help, and in the second season they spy for her while her memory and health fail. The canon's lines are bonds between FIMs, seen only by those who share them; the series shows, in a plain way, what such bonds are for when one person cannot manage alone.
 
@@ -67,7 +68,7 @@ The frame is a familiar one: Beth Elderkin of io9 likened it to the TV series Re
 - **Improving people.** Homo Deus sets out to make better humans by changing children's genes. That is the opposite of growth, not deficiency, where nothing runs on "you are not good enough".
 - **Children as test subjects, strangers as targets.** The plot rests on experiments on children and an attack on a train. The human is never the thing at risk, and harm is told in story terms.
 
-**My suggestion:** Take nothing from the frame: a revenge thriller about genetic experiments on children clashes with the canon's core. If anything is kept, it is the small image of an old harm that turns out to hold a hidden strength, which could colour a story about the transfer, told in story terms and without bodies or genes. The image is common, so it needs no credit to this series. Caveats: experiments on children without consent echo real abuses in medical history, which had real victims, so rule 7 applies to any use; and the attack on the train, released during the COVID-19 pandemic, touches real fears of engineered disease.
+**My suggestion:** Take nothing from the frame: a revenge thriller about genetic experiments on children clashes with the canon's core. The blueprint gives one strand new weight: a relative who finds that a hidden study touched her own family, which could shape how a character in a chronicle comes upon the second era's work, told without genes, without revenge, and under the "How Cornerstone 2 is told" conditions (invented facilities, no real programme, no real person in care implied). The other small image is an old harm that turns out to hold a hidden strength, which could colour a story about the transfer, told in story terms and without bodies or genes. The image is common, so it needs no credit to this series. Caveats: experiments on children without consent echo real abuses in medical history, which had real victims, so rule 7 applies to any use; and the attack on the train, released during the COVID-19 pandemic, touches real fears of engineered disease.
 
 ## Experience
 

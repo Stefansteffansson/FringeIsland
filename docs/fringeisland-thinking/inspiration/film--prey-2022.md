@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "Prequel to Predator (1987), set in 1719; rated on its own reviews and only on what is new against Predator. First shown at San Diego Comic-Con on 21 July 2022; released on Hulu on 5 August 2022. The first film fully dubbed in the Comanche language, made with Comanche producer Jhane Myers and Comanche consultants. Rotten Tomatoes' own page showed 94% of 289 reviews and a 74% audience score when read; Wikipedia records 94% of 291. The World Literature Today essay by the consultant Dustin Tahmahkera is behind a subscriber wall; only its public introduction was read. Not in the research reports or the discovery file."
 analysed: 2026-12-12
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Prey_(2022_film)
   - https://www.rottentomatoes.com/m/prey_2022

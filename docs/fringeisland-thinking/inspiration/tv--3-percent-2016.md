@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "A dystopia whose poor long to sit the very test that keeps them poor, and whose rebel heroine, given a commune of her own, ends up running a selection too."
 tags: [dystopia, test, judgement, resistance, a-lie-obeyed, breaking-cycles, coming-of-age]
-touches: [marath, mara, shadow, transfer, community, dark-future, village-tree-drips]
+touches: [marath, mara, shadow, transfer, community, dark-future, village-tree-drips, ways-of-choosing, fixed-points]
 roots: []
 related: [film--gattaca-1997, tv--alice-in-borderland-2020]
 status: new
 promoted_to: ""
 notes: "Portuguese title also 3% (Três por cento). Developed from an independent pilot: Wikipedia dates it 2009, Den of Geek 2011."
 analysed: 2026-12-13
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/3%25
   - https://en.wikipedia.org/wiki/List_of_3%25_episodes
@@ -63,16 +63,16 @@ The selection dystopia had a famous neighbour: The Hunger Games novel (2008) cam
 
 **Where it fits:**
 
-- **A creed obeyed by those it fails.** The Process rests on the claim that each candidate earns their own place, and the Inland largely believes it, with Fernando's father preaching it as a faith. As shape this echoes Mara at the size of a community: limits written in by experience and obeyed without noticing, which the canon's deep backdrop scales up into a collective immunity to change. The show's creed is imposed by rulers, while Mara is each person's own voice, and whether Marath has a collective layer is still open (Open W-03).
+- **A creed obeyed by those it fails.** The Process rests on the claim that each candidate earns their own place, and the Inland largely believes it, with Fernando's father preaching it as a faith. As shape this echoes Mara at the size of a community: limits written in by experience and obeyed without noticing, which the canon's deep backdrop scales up into a collective immunity to change. The show's creed is imposed by rulers, while Mara is each person's own voice; the blueprint now holds the collective scale, a group's rule such as "That's not how we do things here" (rows 1.2, 1.3), and row 1.5 adds that the few can steer only because the many let them.
 - **The rebel who rebuilds the sorting.** When the Shell runs short, Michele devises the very kind of test she fought. That is the shape of what the transfer works on, a commitment once made to protect something that quietly brings back what it meant to leave behind, and it could serve as setting material for Marath: a cold place where each new order rebuilds the old sorting.
 
 **Where it clashes:**
 
-- **Worth decided by a test.** The whole frame ranks people and leaves 97 per cent behind. FringeIsland never ranks or counts FIMs against each other, every ball on the Tree glows equal, and nothing runs on "you are not good enough" (Growth, not deficiency).
+- **Worth decided by a test.** The whole frame ranks people and leaves 97 per cent behind. FringeIsland never ranks or counts FIMs against each other, every ball on the Tree glows equal, a drip ranks no one (row 2.8), no story reads a person to sort or profile them (FP-11), and nothing runs on "you are not good enough" (Growth, not deficiency).
 - **Breaking people on purpose.** A failed candidate kills himself in the first episode, and the tests are built to push young people to breaking point. FringeIsland never aims at a FIM's fear for themselves, and in genuine distress the game stops (§5.3).
 - **Change by force.** The Cause works through infiltration, a planned bombing and blackmail, and the last season turns on a hostage and a power struggle. The canon's Marath is evil at first sight but not at last sight, and gardening, not guarding holds that nothing is permanently destroyed.
 
-**My suggestion:** Leave the frame, which is a machine for ranking human worth, and take two shapes from the series itself. The creed obeyed by those it fails could help picture how a community's shared Shadow might look in Marath, though that rests on Open W-03. The rebel who rebuilds the sorting she fought is a story beat about how old limits return in new clothes, a fit for the transfer rather than for any villain. No root is recorded: the makers name no source beyond Aguilera's own pilot, and The Hunger Games is a precedent critics raised, not a documented source. Caveats: the series depicts suicide and the deliberate breaking of young people, which must not be borrowed as spectacle; its sterilisation policy echoes real forced-sterilisation programmes that had real victims; critics read it as a picture of real inequality in Brazil, and FringeIsland's fiction never names a real country; and its look and premise are recognisable.
+**My suggestion:** Leave the frame, which is a machine for ranking human worth, and take two shapes from the series itself. The creed obeyed by those it fails could help picture how a community's shared Mara might look in Marath, now that the blueprint holds the collective scale (rows 1.2, 1.3, 1.5). The rebel who rebuilds the sorting she fought is a story beat about how old limits return in new clothes, a fit for the transfer rather than for any villain. No root is recorded: the makers name no source beyond Aguilera's own pilot, and The Hunger Games is a precedent critics raised, not a documented source. Caveats: the series depicts suicide and the deliberate breaking of young people, which must not be borrowed as spectacle; its sterilisation policy echoes real forced-sterilisation programmes that had real victims; critics read it as a picture of real inequality in Brazil, and FringeIsland's fiction never names a real country; and its look and premise are recognisable.
 
 ## Experience
 

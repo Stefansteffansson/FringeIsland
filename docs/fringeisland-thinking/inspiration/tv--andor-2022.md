@@ -6,17 +6,17 @@ year: "2022-2025"
 creator: "Tony Gilroy (Lucasfilm; Disney+)"
 origin: "United States"
 uniqueness: 3
-relevance: 2
+relevance: 3
 one_liner: "A space-fantasy saga is retold from the ground with the magic left out: a revolution is made by ordinary, frightened people, one small decision at a time, and the tyranny they face is an office with files."
 tags: [resistance, tyranny, ordinary-hero, bureaucracy, sacrifice, community, prequel]
-touches: [mara, transfer, marath, community, stories-seasons-episodes]
+touches: [mara, transfer, marath, community, stories-seasons-episodes, ways-of-choosing, fixed-points]
 roots: [film--rogue-one-2016]
 related: [film--rogue-one-2016, film--star-wars-1977]
 status: new
 promoted_to: ""
 notes: "Full title: Andor, also billed as Star Wars: Andor and, for the second season, Andor: A Star Wars Story. Two seasons, 24 episodes; a prequel to the film Rogue One (2016), which supplies the hero and his end. The setting is that of Star Wars (1977), a source of the world and not a root of the key idea. The resistance films critics and Gilroy name (Army of Shadows, The Battle of Algiers) are sources of manner, not roots."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Andor_(TV_series)
   - https://newrepublic.com/article/194191/andor-best-star-wars-will-ever-see
@@ -53,22 +53,23 @@ Andor is set in the Star Wars galaxy, five years before the film Rogue One, unde
 
 The parts are borrowed and openly so. The world is that of Star Wars and the hero comes from Rogue One (2016), to which the series is a prequel; its manner comes from older resistance and spy cinema, and The New Republic's reviewer names Melville's Army of Shadows (1969) as the chief model, with Pontecorvo's The Battle of Algiers (1966) and the le Carré adaptations beside it. Tony Gilroy told Time Out that the Russian and French revolutions were a private study of many years for which he had never had an outlet, and that he took the job because it was "a story about revolution, and the making of a revolutionary". What reviewers credit as fresh is the joining: by Wikipedia's account critics liked the first season most for being unlike the franchise's other series, serious about politics and seen from street level, and The New Republic adds that magic and the Force play next to no part in it. So the newness is inside the franchise; as a resistance drama it follows its models closely. The reception rose over time: Wikipedia gives Rotten Tomatoes approval of 96% and then 97%, a Metacritic score that climbed from 74 to 92, five Emmy awards for the second season and two Peabody awards. In short, borrowed parts in a combination nobody had tried in this setting, carried out very well.
 
-## Relevance to FringeIsland: 2/5
+## Relevance to FringeIsland: 3/5
 
 **Where it fits:**
 
-- **A prison held shut by a belief.** The inmates guard themselves because they believe that obeying earns release, and the walls give way the moment they see that it does not. That is close to Mara, obeyed without noticing, and to the transfer: what has had a person unseen becomes something they can see, and its authority empties.
-- **Change by lived experience.** Nobody lectures Cassian into commitment. A robbery, an unjust sentence and a death at home do it, over a year. That matches "lived experience, not instruction" and a universe built on the question "What do I want?".
-- **No chosen one.** There is no magic and no destined hero; the work is spread over many people, most of whom will never be known. That sits well with a village where every ball glows equal and with a community that acts together.
+- **A prison held shut by a belief.** The inmates guard themselves because they believe that obeying earns release, and the walls give way the moment they see that it does not. That is close to Mara, obeyed without noticing, and to the transfer: what has had a person unseen becomes something they can see, and its authority empties (row 1.3). It is also the blueprint's group rule, "That's not how we do things here", and the escape is the snowball of row 1.6: no one wants to be first, and once enough move together, the rest follow.
+- **Change by lived experience.** Nobody lectures Cassian into commitment. He begins choosing only for his own sake, and a robbery, an unjust sentence and a death at home change what matters to him, over a year. That is row 1.5 almost exactly: the one who chooses only for himself does not change by seeing, but when something happens to him or he meets those who pay the price. It also matches "lived experience, not instruction" and the question "What do I want?".
+- **The many who let the few steer.** The series shows a tyranny kept going less by its officers than by the many who look away, until enough stop. That is row 1.5's second answer: those who do not choose are the most, and the few can steer only because the many let them.
+- **No chosen one, and no one simply good or evil.** There is no magic and no destined hero; the work is spread over many people, most of whom will never be known, and the officers and rebels alike are drawn with other sides. That sits well with a village where every ball glows equal and with FP-5: no one is one kind of person all through.
 
 **Where it clashes:**
 
-- **The enemy is outside.** The Empire is a real power that jails and kills. Marath is Mara made into a place, and Mara is the person's own voice, so the fight in FringeIsland is not against a regime.
+- **The enemy is outside.** The Empire is a real power that jails and kills. Marath is the dark future that how people choose leads toward (row 1.1), and Mara is the person's own voice (FP-3), so the fight in FringeIsland is not against a regime.
 - **People are the ones at risk.** The story runs on arrest, torture and death. In FringeIsland the human is never the thing at risk; the Whisp can be hurt and try again, and the body stays safe.
 - **It ends in sacrifice.** The hero's road leads to giving his life for a victory he will not see. The research behind FringeIsland holds that the saga ends in rest and arrival, not triumph, and its way of working is gardening, not guarding.
 - **Pushed by threat.** People act because the pressure on them becomes unbearable. FringeIsland rules out every mechanic that motivates by threat, guilt or comparison: growth, not deficiency.
 
-**My suggestion:** Take two strands and leave the frame. The first is the prison: a place where the inmates do the guarding because of something they believe, and which opens when the belief is seen for what it is. It is one of the clearest pictures on offer of how Mara works and of what the transfer feels like, and it could shape a story set in Marath, with the Whisp and not the FIM inside the walls. The second is the method: a person changes through a run of small, lived moments, never through a speech aimed at them. Take both from the series itself, which added them; neither comes from the older films. Leave the revolution, the Empire and the war: a political uprising against an outside tyrant is not what FringeIsland is about, and the names, places and look belong to Lucasfilm and Disney and are among the most recognisable in the world. The series is also widely read as a comment on real politics and draws on real resistance movements with real victims, so keep any borrowing in story terms; FringeIsland's fiction never names a real agency, country or war.
+**My suggestion:** Leave the frame of war, and take its inner logic with real adaptation: how a society moves from not choosing toward choosing together, one person and one small decision at a time, is the blueprint's own story of rows 1.5 and 1.6 and could ground a chronicle's season. The first strand is the prison: a place where the inmates do the guarding because of something they believe, and which opens when the belief is seen for what it is. It is one of the clearest pictures on offer of how Mara works and of what the transfer feels like, and it could shape a story set in Marath, with the Whisp and not the FIM inside the walls. The second is the method: a person changes through a run of small, lived moments, never through a speech aimed at them. Take both from the series itself, which added them; neither comes from the older films. Leave the revolution, the Empire and the war: a political uprising against an outside tyrant is not what FringeIsland is about, and the names, places and look belong to Lucasfilm and Disney and are among the most recognisable in the world. The series is also widely read as a comment on real politics and draws on real resistance movements with real victims, so keep any borrowing in story terms; FringeIsland's fiction never names a real agency, country or war.
 
 ## Experience
 

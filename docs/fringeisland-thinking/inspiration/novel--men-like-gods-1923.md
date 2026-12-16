@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 3
 one_liner: "A handful of ordinary English people slip by accident into a parallel Earth that shares our past but went on three thousand years past it into a world without government, money or creed, and the one who understands it is sent home to serve it by working for the same future on Earth."
 tags: [utopia, parallel-worlds, ideal-life, future-at-stake, telepathy, satire, return-home]
-touches: [nalome, fringe, dark-future, backdrop, ordinary-world, portals]
+touches: [nalome, fringe, dark-future, backdrop, ordinary-world, portals, ways-of-choosing, fixed-points]
 roots: []
 related: [novel--brave-new-world-1932, legend--peach-blossom-spring-chinese]
 status: new
 promoted_to: ""
 notes: "Serialised in Hearst's International from November 1922 to June 1923 (SFE); book edition 1923 (Cassell in the UK, Macmillan in the US); the year follows the book, as the queue row and slug do. Root of novel--brave-new-world-1932 (I0241): Wikipedia reports that Huxley began Brave New World as a parody of it. No root in roots: the novel continues Wells's own A Modern Utopia (1905), a precedent by the same author rather than an outside source; earlier utopias (More, Bellamy, Morris) are named in the text. Not named in the research reports or the discovery file. No Goodreads figure checked."
 analysed: 2026-12-08
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Men_Like_Gods
   - https://sf-encyclopedia.com/entry/wells_h_g
@@ -58,17 +58,17 @@ The good society seen by a visitor is an old form, from Thomas More's Utopia onw
 
 **Where it fits:**
 
-- **Our own history, gone on.** Utopia shares Earth's past and only diverged from it, so it is a picture of where our world could go. That is close to the deep backdrop, where Nalome is the good future and Marath the dark future, two poles of a future that is possible, never fixed.
-- **Sent home to matter.** Barnstaple serves the better world by returning to his own and working there, not by staying. That echoes FringeIsland's mission, built to graduate rather than to retain; it differs in that Barnstaple crosses in body, while a FIM's body always stays in the Ordinary World.
+- **Our own history, gone on.** Utopia shares Earth's past and only diverged from it, so it is a picture of where our world could go. That is close to row 1.1: Marath and Nalome are the two futures, and Nalome is the future where more and more people chose knowingly, with others in mind, and the problems were turned; on its far side that future has come.
+- **Sent home to matter.** Barnstaple serves the better world by returning to his own and working there, not by staying. That echoes FringeIsland's mission, built to graduate rather than to retain; it differs in that Barnstaple crosses in body, while a FIM's body always stays in the Ordinary World and only a Whisp travels in time (FP-14).
 - **A world lifted by curiosity.** In the passage the SFE singles out, a Utopian explains that what raised his world from its old disorder was a hunger to learn and to play that never ended with childhood. That sits well with the Whisp's growth toward wisdom and with "Live, Grow, Matter", and the novel's claim that education does the work of government fits FringeIsland as a place to grow.
 
 **Where it clashes:**
 
-- **A finished, perfect world.** Utopia is complete and runs by reason; nothing in it is still being grown. Nalome is warm and flourishing but not a comfort zone: only each FIM's own ball in it is inviolable, everything else can be tended and wounded, and every wound in Nalome has a cause in Marath.
-- **Eugenics.** The SFE notes that the Utopians manage their numbers by eugenics, an idea it says Wells only later grew wary of. Breeding people to a standard pulls against "every ball glows equal" and the rule that FringeIsland never ranks FIMs against each other.
+- **A finished, perfect world.** Utopia is complete and runs by reason; nothing in it is still being grown. The open rule of FP-1 and FP-2 says Marath and Nalome are never final, and no story shows either as settled for good. Nalome is warm and flourishing but not a comfort zone: only each FIM's own ball in it is inviolable, everything else can be tended and wounded, and every wound in Nalome has a cause in Marath.
+- **Eugenics.** The SFE notes that the Utopians manage their numbers by eugenics, an idea it says Wells only later grew wary of. Breeding people to a standard pulls against the Tree, which holds a drip for every person so that a drip ranks no one (row 2.8), against FP-11 (nothing reads a person to rank or sort them), and against the rule that FringeIsland never ranks FIMs against each other.
 - **One right answer.** Utopia is built on a single correct way of living, and Barnstaple goes home a convert to a revolution meant to unite the world on its pattern. The Whisp never steers and has no preferred answer; the choice stays with the human.
 
-**My suggestion:** One strand could be a backdrop truth, and the canon already holds half of it: a better world beside ours that is our own history carried forward, which is close to Nalome as the good future. The other half, a visitor who comes back to work toward that future at home, is a proposal the canon does not state, though it suits a FIM who matters in the Ordinary World; take the shape, and leave the finished utopia behind, since Nalome is a world still being grown and wounded. A second strand belongs to the craft, not the backdrop: curiosity and play as the force that lifts a world, which suits "Live, Grow, Matter". Everything else belongs only to the work: the motor cars, the telepathic speech, the plot to conquer Utopia, the satire of 1920s politicians and the creedless Utopian society. Caveats: the novel's eugenics is part of a strand of Wells's thought that the SFE calls increasingly toxic, so borrow nothing of its biology; its satire of Churchill and other public figures of the day ties it to real people; and FringeIsland's fiction never names a real agency, country or war. Read it beside Brave New World, the library's entry on the dystopia written against it.
+**My suggestion:** One strand could be a backdrop truth, and the canon already holds half of it: a better world beside ours that is our own history carried forward, which is close to Nalome as the good future. The other half, a visitor who comes back to work toward that future at home, now has a ground in row 1.2: only choosing knowingly, with others in mind, leads toward Nalome, and that choosing happens in the Ordinary World; the canon still does not say a FIM is sent home to do it, and the Whisp never chooses for her; take the shape, and leave the finished utopia behind, since Nalome is a world still being grown and wounded. A second strand belongs to the craft, not the backdrop: curiosity and play as the force that lifts a world, which suits "Live, Grow, Matter". Everything else belongs only to the work: the motor cars, the telepathic speech, the plot to conquer Utopia, the satire of 1920s politicians and the creedless Utopian society. Caveats: the novel's eugenics is part of a strand of Wells's thought that the SFE calls increasingly toxic, so borrow nothing of its biology; its satire of Churchill and other public figures of the day ties it to real people; and FringeIsland's fiction never names a real agency, country or war. Read it beside Brave New World, the library's entry on the dystopia written against it.
 
 ## Experience
 

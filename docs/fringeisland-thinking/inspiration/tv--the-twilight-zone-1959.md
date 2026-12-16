@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 3
 one_liner: "Every week a different ordinary person slips out of daily life into one named in-between place, where a fear or a fault is given outward shape and turned back on them, and a narrator steps in to say what it meant."
 tags: [anthology, in-between-world, thresholds, moral-tale, twist, allegory, inner-material-made-visible]
-touches: [ordinary-world, shimmer, fringe, marath, mara, shadow, stories-seasons-episodes]
+touches: [ordinary-world, shimmer, fringe, marath, mara, shadow, stories-seasons-episodes, chronicles, fixed-points]
 roots: []
 related: [tv--mushishi-2005, legend--the-backrooms, idea--imaginal-world, tv--the-x-files-1993, tv--star-trek-1966, tv--kolchak-the-night-stalker-1974, film--forbidden-planet-1956, tv--love-death-and-robots-2019, tv--the-outer-limits-the-borderland-1963]
 status: new
 promoted_to: ""
 notes: "The original series only: five seasons and 156 episodes on CBS, 2 October 1959 to 19 June 1964; not the later revivals. No root: the fantasy anthology was an existing radio and television form, and the pilot idea was Serling's own play The Time Element (1958). An anthology has no single plot, so the idea rated here is the frame. No review-site scores are given for a 1959 series; the rating rests on critics' rankings and on its recorded influence. Named as an inspiration by the maker of Pluribus (Q086 in this batch)."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series)
   - https://en.wikipedia.org/wiki/The_Twilight_Zone_(franchise)
@@ -64,13 +64,13 @@ The form was inherited. Wikipedia places the series in a line of earlier fantasy
 **Where it fits:**
 
 - **A place laid beside daily life.** The Zone has no address; people are in the Ordinary World one moment and across the next. That echoes the Fringe, laid over daily life and parted from it by the Shimmer, the one membrane.
-- **Inner things given outer form.** Often a character meets their own fear, vanity or prejudice as an event in the world. That is close to Marath, which is Mara made into a place, and to the Shadow as one person's Mara made visible.
+- **Inner things given outer form.** Often a character meets their own fear, vanity or prejudice as an event in the world. That is close to Marath, which is Mara made into a place, and to the Shadow as one person's Mara made visible; FP-3 holds that such a figure speaks the person's own fear, never an outside being's.
 - **Stories first, themes invisible.** Serling hid his subjects inside tales so that they could be felt before they were argued with. The canon principle is the same, though his reason was censorship and FringeIsland's is that lived experience works better than instruction.
-- **Separate stories, one world.** Self-contained episodes held together by a place and a voice show one way to build stories, seasons and episodes without a single running plot.
+- **Separate stories, one world.** Self-contained episodes held together by a place and a voice show one way to build stories, seasons and episodes without a single running plot; in the blueprint a single episode may stand outside a chronicle, though every season rests on one (§5.13).
 
 **Where it clashes:**
 
-- **Judgement.** The typical ending is poetic justice: the flawed are punished by an ironic turn. The Whisp never judges the person, and nothing in FringeIsland runs on "you are not good enough".
+- **Judgement.** The typical ending is poetic justice: the flawed are punished by an ironic turn, as if a person were their one fault. The Whisp never judges the person, nothing in FringeIsland runs on "you are not good enough", and FP-5 holds that no one is one kind of person all through.
 - **The moral is announced.** The narrator closes each story by stating its meaning. Canon wants lived experience, not instruction, and a backdrop that is discovered, never told.
 - **Nobody chooses to enter.** People fall into the Zone without knowing or agreeing. A FIM enters by choosing and seeding, through the Gimbal and the ball, can always reel in, and the Whisp never refuses a retreat.
 - **Fate without care.** The series' world is indifferent to its people, and its endings are often harsh. Canon's worst case is "not yet grown": gardening, not guarding.

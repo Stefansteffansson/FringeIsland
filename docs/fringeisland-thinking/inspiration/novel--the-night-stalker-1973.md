@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "A reporter's own notes, passed on by an editor who adds his research, tell how a vampire was hunted through a modern casino city and how its officials, guarding the tourist trade, buried the truth and drove the reporter out."
 tags: [lone-witness, disbelief, conspiracy, detective, vampires, city, found-manuscript, satire]
-touches: [ordinary-world, near-side, older-mythology, backdrop]
+touches: [ordinary-world, near-side, older-mythology, backdrop, second-era, sleepers]
 roots: []
 related: [film--the-night-stalker-1972, tv--kolchak-the-night-stalker-1974, novel--i-am-legend-1954, tv--the-x-files-1993]
 status: new
 promoted_to: ""
 notes: "Written as The Kolchak Papers (also called The Kolchak Tapes) and finished in 1970; still unpublished when it was adapted as the 1972 television film; published by Pocket Books in 1973 under the film's title, per the SF Encyclopedia and Wikipedia. Rice's novelization of the second film, The Night Strangler (1974), followed. Reissued by Cinemaker Press (1993) and Moonstone (2007, with The Night Strangler). The root of I0162 (the 1972 film); facts agree with that entry. Not in the research reports or the discovery file."
 analysed: 2026-12-08
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://www.sf-encyclopedia.com/entry/rice_jeff
   - https://en.wikipedia.org/wiki/The_Night_Stalker_(1972_film)
@@ -59,17 +59,17 @@ Skulls in the Stars calls it one of the first vampire stories set in its own pre
 
 **Where it fits:**
 
-- **Papers passed on by someone else.** The story reaches the reader as a witness's notes relayed and annotated by a second hand. That echoes the older mythology, whose fragments record what was found and are pieced together by the FIM, never told outright.
+- **Papers passed on by someone else.** The story reaches the reader as a witness's notes relayed and annotated by a second hand. That echoes how the mythology is held: the back story is prose kept by the canon keepers, passages reach an author only by commission, and what a FIM finds are breadcrumbs, never the whole told outright (§5.9).
 - **A hidden predator inside an ordinary city.** The killer moves through the everyday life of a busy modern city that refuses to see it. That faintly echoes the near side, laid over the Ordinary World's coordinates and seen only through the Shimmer.
-- **A truth buried by those in charge.** The officials hide what happened to protect business. That loosely echoes a backdrop that is discovered breadcrumb by breadcrumb, though in canon the older project was shut down for a cause no one knows, not covered up for profit.
+- **A truth buried by those in charge.** The officials hide what happened to protect business. That echoes the second era more closely than before: the project was shut down suddenly and hidden away, made to look like an ordinary closure, and the sleepers lie as patients no one connects with it (rows 2.2, 2.4, 5.8). But in canon the hiding followed a warning and a closing, not a wish to protect a trade.
 
 **Where it clashes:**
 
 - **A monster destroyed.** The story ends with the creature killed. FringeIsland gardens rather than guards: nothing is permanently destroyed, and Marath is evil at first sight but not at last sight.
 - **Fear for one's own life.** The book draws its power from a killer loose among real people. In FringeIsland the world contains threat but the experience does not, and the human is never the thing at risk.
-- **A real city.** The story is rooted in Las Vegas by name, street by street. FringeIsland's fiction never names a real country, agency or war, and a city this recognisable would pull the same way.
+- **A real city.** The story is rooted in Las Vegas by name, street by street. FringeIsland's fiction never names a real country, agency or war, every hospital, care home and workshop town in the blueprint is invented (How Cornerstone 2 is told, row 5.6), and a city this recognisable would pull the same way.
 
-**My suggestion:** Drop the frame and keep one strand, the form rather than the content: a witness's papers that reach the reader only through someone else who gathered them and added notes. For the backdrop lab this is a telling device, not a backdrop truth. Canon already holds that the older mythology survives in fragments that record what was found; how a given season hands such fragments to the FIM (an editor's file, annotated notes) belongs to the stories, and the novel can serve as a model there. The vampire, the stake, the casino city and the officials' cover-up belong only to the work, and the cover-up for profit would contradict canon's unknown cause for the shutdown. The rumpled reporter is too recognisably Kolchak to borrow. The victims are young women, introduced by the book in close physical detail, and the hero's girlfriend is a sex worker in the book, as Skulls in the Stars notes; none of that should be carried over. The 1972 film is in the library as I0162; the book adds the editor's frame and the satirical aim at Las Vegas, while the film adds the tape-recorder telling and the screen staging. Not in the research reports or the discovery file.
+**My suggestion:** Drop the frame and keep one strand, the form rather than the content: a witness's papers that reach the reader only through someone else who gathered them and added notes. For the backdrop lab this is a telling device, not a backdrop truth. How a mythology arc hands breadcrumbs to the FIM (an editor's file, annotated notes, a log in an archive) belongs to the stories, and the novel can serve as a model there; every such hint goes into the breadcrumb register (§5.9). The vampire, the stake, the casino city and the officials' cover-up belong only to the work; the second era was hidden too, but after a warning and a closing (row 2.2), so a cover-up for profit would misdescribe it. The rumpled reporter is too recognisably Kolchak to borrow. The victims are young women, introduced by the book in close physical detail, and the hero's girlfriend is a sex worker in the book, as Skulls in the Stars notes; none of that should be carried over. The 1972 film is in the library as I0162; the book adds the editor's frame and the satirical aim at Las Vegas, while the film adds the tape-recorder telling and the screen staging. Not in the research reports or the discovery file.
 
 ## Experience
 

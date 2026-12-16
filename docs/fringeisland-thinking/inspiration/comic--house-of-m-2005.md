@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "A grieving woman who can rewrite reality remakes the whole world so that everyone has their heart's desire, and the few who remember the true world must wake the others from a paradise that is false."
 tags: [grief, false-paradise, rewritten-reality, memory, awakening, mental-distress, superheroes, crossover]
-touches: [transfer, nalome, ball, village-tree-drips, becoming-a-fim]
+touches: [transfer, nalome, ball, village-tree-drips, becoming-a-fim, ways-of-choosing]
 roots: [comic--avengers-disassembled-2004]
 related: [tv--wandavision-2021, comic--avengers-disassembled-2004]
 status: new
 promoted_to: ""
 notes: "An eight-issue limited series, June to November 2005, marketed as a crossover between New Avengers and Astonishing X-Men, with many tie-ins. A follow-up to the Avengers Disassembled storyline (2004), named in roots as the earlier work it continues. Root of WandaVision (I0243): Kevin Feige pitched that series as a blend of Tom King's Vision and House of M. Marvel's Age of Apocalypse (1995-96), an earlier replaced reality, is a precedent named in the text, not a root. Not in the research reports or the discovery file."
 analysed: 2026-12-08
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/House_of_M
   - https://www.cbr.com/flashback-how-marvels-house-of-m-changed-an-industry-and-a-universe
@@ -69,7 +69,7 @@ Replacing Marvel's whole world with another was not new: CBR's Marc Buxton recal
 
 **Where it clashes:**
 
-- **One person decides for everyone.** Wanda rewrites the world without asking anyone, and the remade people cannot choose. In FringeIsland the human decides, everything the Whisp offers is voluntary, and becoming a FIM is itself a consent.
+- **One person decides for everyone, and history is rewritten.** Wanda rewrites the world and its past without asking anyone, and the remade people cannot choose. In FringeIsland the human decides, a life decided by others is the first way toward Marath, not choosing (row 1.2), and what has happened stays happened: no story rewrites it (FP-14).
 - **A ranked world.** The new order puts mutants above ordinary humans. In FringeIsland's village every ball on the Tree glows equal.
 - **An ending that takes away.** The story closes with nearly all mutants stripped of their powers in one stroke. FringeIsland's world runs on gardening, not guarding: nothing is permanently destroyed, and the worst case is "not yet grown".
 - **Grief and mental illness as the engine.** The plot rests on a woman's breakdown turned into a world-scale danger, and ComicBook.com notes how hard Marvel found it to recover her. The bible's "How it is told" rules (§5.10) tell harm in story terms, and in clinical terms where appropriate, always accurate and never stigmatising.

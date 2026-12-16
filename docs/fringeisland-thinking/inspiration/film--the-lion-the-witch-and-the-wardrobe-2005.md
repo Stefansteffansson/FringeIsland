@@ -9,14 +9,14 @@ uniqueness: 2
 relevance: 3
 one_liner: "A faithful, large-scale screen version of Lewis's wardrobe story, whose youngest actor met the snowy wood and the faun on camera for the first time, so that the child's first sight of the other world is a real first reaction."
 tags: [otherworld, portals, thresholds, time-crossing, winter, sacrifice, christian-allegory, adaptation]
-touches: [portals, gimbal, nalome, marath, ordinary-world, whisp]
+touches: [portals, gimbal, nalome, marath, ordinary-world, whisp, chronicles, contact-across-time]
 roots: [novel--the-chronicles-of-narnia-1950]
 related: [novel--the-chronicles-of-narnia-1950, novel--the-magicians-nephew-1955]
 status: new
 promoted_to: ""
 notes: "Adapts the first Narnia book, The Lion, the Witch and the Wardrobe (1950), which the library rates within I0319 (the seven-book series); rated here on the film's own reviews. Followed by Prince Caspian (2008) and The Voyage of the Dawn Treader (2010). Origin: a US studio production (Disney and Walden Media) of a British novel, with a British cast, filmed mainly in New Zealand. FringeIsland has touched Narnia already (research--worlds--parallel-worlds.md; the discovery file names it as the model for the sound of a world name), but not this film. Calibration anchor work: rated from the evidence with its own anchor cells treated as blank."
 analysed: 2026-12-13
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/The_Chronicles_of_Narnia:_The_Lion,_the_Witch_and_the_Wardrobe
   - https://www.rottentomatoes.com/m/chronicles_of_narnia_lion_witch_wardrobe
@@ -56,14 +56,14 @@ The film arrived in a rush of fantasy adaptations: Dais Johnston's 2025 retrospe
 
 **Where it fits:**
 
-- **Years there, no time here.** The children grow up and reign in Narnia for fifteen years, then step back through the wardrobe as children on the same day. FringeIsland makes time an axis of the cosmology, with portals to another time; how a FIM crosses to another time is open (Open W-10), and the bible does not say whether a far side keeps a clock of its own.
-- **A warm land held in winter by a cold power.** Narnia is a living land frozen by the Witch's rule, and it thaws as her power weakens; the creatures she turned to stone are woken, not lost. That echoes Nalome and Marath, where every wound in Nalome has a cause in Marath, and FringeIsland's own rule that nothing is permanently destroyed.
+- **Years there, no time here.** The children grow up and reign in Narnia for fifteen years, then step back through the wardrobe as children on the same day. In the blueprint all times of a chronicle exist at once and a Whisp can reach a chronicle's past through portals on the near side (rows 4.1 and 4.4), but the universe's present moves with the calendar, and time passes in it as it passes for the FIMs (row 5.2); the wardrobe's two clocks are a strand for a chronicle's own past, not for the present.
+- **A frozen land that thaws.** Narnia is a living land frozen by the Witch's rule, and it thaws as her power weakens; the creatures she turned to stone are woken, not lost. That echoes the open rule of FP-1 and FP-2, that no place in Marath or Nalome is final: a street in Marath dark for years begins to light up when its people choose differently. In FringeIsland the thaw comes from how people choose (row 1.2), never from one cold power's fall.
 - **The way in is an ordinary thing at home.** Lucy finds Narnia through a wardrobe in a game of hide-and-seek. In FringeIsland the instrument that opens the Shimmer is, on the platform, the FIM's own phone, the Gimbal, and the ball opens portals.
 
 **Where it clashes:**
 
 - **The body goes through.** The children cross bodily and fight a real battle. In FringeIsland a FIM's body always stays in the Ordinary World, and only the Whisp crosses.
-- **A saviour from outside.** Aslan, a divine king, dies for Edmund, returns and wins the war; the children follow him. The Whisp is the person's own inner voice and never steers; the choice stays with the human.
+- **A saviour from outside.** Aslan, a divine king, dies for Edmund, returns and wins the war; the children follow him. The Whisp is the person's own inner voice and never steers; the choice stays with the human (the open rule of FP-9). The Witch, simply evil, also pulls against FP-5: no character is labelled as simply good or bad.
 - **Chosen by prophecy.** The children matter because a prophecy names them as Narnia's rulers. FringeIsland never ranks FIMs, and every ball glows equal.
 
 **My suggestion:** Take the strands, not the frame. The two clocks and the frozen land that thaws are both in Lewis's book first, and the library holds them in I0319, so take them from the book; what the film adds is the pictures, above all a child's first sight of snow inside a wardrobe, which is too famous to borrow. The frame of a separate world reached bodily, ruled by a divine lion and won in battle does not fit and should stay behind. Caveats: the film opens in the London Blitz, and FringeIsland's fiction never names a real war; the story is a Christian work by design, Inverse calls Aslan a Christ symbol, and recent viewers recommend it for its Christian values, so nothing should carry its theology in by accident or use it as a foil; and Netflix is adapting the books again, with Greta Gerwig writing and directing.

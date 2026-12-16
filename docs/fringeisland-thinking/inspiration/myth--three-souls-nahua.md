@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "A person is held to carry three life forces, in the head, the heart and the liver, and the one in the head can leave the body and must be brought back."
 tags: [soul, many-selves, wandering-soul, body, fate, living-tradition, contested-scholarship]
-touches: [whisp, cord]
+touches: [whisp, cord, sleepers, hard-link]
 roots: []
 related: [myth--the-fylgja-norse]
 status: new
 promoted_to: ""
 notes: "The three-part scheme is a modern scholar's model built from early colonial texts and later ethnography, not a doctrine the sources state. Year is the century of the earliest written sources. The queue dates López Austin's book to 1980; the pages read cite its 1984 second edition and the 1988 English translation, so 1980 is unconfirmed here. Queue hook checked: 'one of them can wander' holds for the tonalli."
 analysed: 2026-12-02
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://www.cambridge.org/core/journals/ancient-mesoamerica/article/an-animating-principle-in-confrontation-with-christianity-dereconstructing-the-nahua-soul/9151B77ACEBDAFDF779D42B50876FCCD
   - https://en.wikipedia.org/wiki/Tonalli
@@ -59,14 +59,14 @@ The scheme of three is López Austin's, set out in his book Cuerpo humano e ideo
 
 - **A part of the person that can travel.** In López Austin's words, as Olko and Madajczak quote them, the entities are "structured units with the capacity of independence" from their place in the body. The Whisp is the person's avatar in the Fringe and walks there on the cord while the body stays.
 - **Growth as warmth.** The tonalli is the force that gives vigour and growth, and it is felt as warmth. The Whisp is the person's own inner dialogue oriented toward growth; the picture of growth as heat is one a writer could use.
-- **It must come back.** A tonalli that has left has to be restored. In the canon the Whisp walks on the cord, the lifeline, never severed.
+- **It must come back.** A tonalli that has left has to be restored. In the canon the second era's travellers went out of body with no cord, and some could not find the way back and became the sleepers (rows 2.1, 2.3); today the Whisp goes out on a cord from the orb, and if the cord is damaged it falls back to the last seed or to the orb.
 
 **Where it clashes:**
 
-- **Loss of the soul is illness and death.** A departed tonalli leaves the body cold and fading, and death follows if it stays away. In FringeIsland the cord is never severed, the human is never the thing at risk, and FringeIsland is never a therapy service.
+- **Loss of the soul is illness and death.** A departed tonalli leaves the body cold and fading, and death follows if it stays away. In FringeIsland no FIM can ever be trapped or harmed (FP-7), FringeIsland is never a therapy service, and the universe never lets Marath explain a real illness (how Cornerstone 2 is told).
 - **A fate fixed at birth.** The tonalli carries the day sign and with it a destiny. In the canon a future is possible, never fixed, and the human decides.
 - **Three forces, not two voices.** The model divides a person into three powers seated in organs. The canon has one human with two voices, the Whisp and Mara, and neither is an organ or a substance.
-- **Taken from others.** By Wikipedia's account the tonalli of captives was sought in war and sacrifice to add to one's own. In FringeIsland the ball glows and works only in its true owner's hands.
+- **Taken from others.** By Wikipedia's account the tonalli of captives was sought in war and sacrifice to add to one's own. In FringeIsland the orb glows and works only in its owner's hands, through the hard link, which ties each orb to its owner (FP-13).
 
 **My suggestion:** Take very little, and take it as a shape, not as a belief: a part of a person that can go out and has to find its way back, and growth felt as warmth. Both are already in the canon in other words (the Whisp on the cord; the Whisp's orientation toward growth), so this entry is a parallel to know about more than a source to draw on. Leave the three-part scheme, the organs, the day signs and every Nahuatl name out of the universe. Caveats, and they are heavy. First, the scheme is a scholar's reconstruction: López Austin built it by joining early colonial texts to much later ethnography from several peoples, and Olko and Madajczak argue that one of its three terms is a colonial Christian coinage, so "the three souls of the Nahua" should never be presented as what the Nahua believed. Second, the Nahua are a living people; the tonalli is part of belief and healing in their communities today, and Wikipedia's article notes that modern Nahua name its departure as a cause of illness. FringeIsland should not borrow from that, name it, or dress its own ideas in it. Third, the older sources are bound up with war and human sacrifice, which has no place in FringeIsland's fiction. This draft rests on one scholarly article read in full and two Wikipedia articles; neither López Austin's book nor a Nahua-authored account was read for it. It relates to `myth--the-fylgja-norse`, another tradition in which part of a person can be met apart from the body. The research reports and the discovery file do not mention it.
 

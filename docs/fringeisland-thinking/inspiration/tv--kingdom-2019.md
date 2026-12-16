@@ -9,14 +9,14 @@ uniqueness: 3
 relevance: 2
 one_liner: "A zombie plague that begins when the powerful refuse to let a dead king stay dead, and spreads first among the starving, set in a Joseon kingdom still reeling from war."
 tags: [monsters, post-apocalypse, hunger, tyranny, genre-mix, adaptation, unseen-cause]
-touches: [marath, nalome, shadow]
+touches: [marath, nalome, shadow, ways-of-choosing, fixed-points]
 roots: [comic--the-kingdom-of-the-gods-2014]
 related: [film--train-to-busan-2016, comic--the-kingdom-of-the-gods-2014]
 status: new
 promoted_to: ""
 notes: "Korean title 킹덤 (Kingdeom)."
 analysed: 2026-12-03
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Kingdom_(South_Korean_TV_series)
   - https://www.rottentomatoes.com/tv/kingdom_2019/s02
@@ -60,13 +60,13 @@ It came late to a crowded genre: Kim Eun-hee struggled to fund a period piece, a
 **Where it fits:**
 
 - **The cause at the centre, the wound at the edge.** The plague is made in the palace and suffered in the poorest villages; that geography echoes the bible's rule that every wound in Nalome has a cause in Marath. In Kingdom both ends sit in one world, so only the shape carries over.
-- **Refusing to let something end.** The court keeps a dead king walking rather than lose its hold, and the harm grows from that refusal. As a picture of a rule a whole court lives by past its time, it brushes a community's shared Mara, a hidden rule that holds them all back; in the bible that Mara's form, the shared Shadow, is met in Marath through the Whisp by those who share it. Who may face it, and what its members see of it beyond form and force, is open (Open B-15).
+- **Refusing to let something end.** The court keeps a dead king walking rather than lose its hold, and the harm grows from that refusal. As a picture of a rule a whole court lives by past its time, it brushes a community's shared Mara, a hidden rule that holds them all back (row 1.3, a group's rule), kept in place by the few who choose only for their own sake and steer because the many let them (row 1.5); in the bible that Mara's form, the shared Shadow, is met in Marath through the Whisp by those who share it. Who may face it, and what its members see of it beyond form and force, is open (Open B-15).
 - **Hunger as the engine.** The plague spreads because people are starving, not because a monster is clever. Marath as Mara made into a place could use a danger that feeds on a lack, so long as the lack is never pinned on the FIM.
 
 **Where it clashes:**
 
 - **Mass death as the stake.** The series puts whole villages at risk of being eaten; in FringeIsland the human is never the thing at risk, and a story may endanger only the Whisp (§5.3).
-- **Evil by design.** The Cho clan's schemes and the monsters they breed are evil at first and last sight, while the bible makes Marath evil at first sight but not at last sight, and holds that nothing is permanently destroyed.
+- **Evil by design.** The Cho clan's schemes and the monsters they breed are evil at first and last sight, while the bible makes Marath evil at first sight but not at last sight, and holds that nothing is permanently destroyed. FP-5 adds that no story labels a character as simply bad, and row 1.2 that those who choose only for their own sake can turn.
 - **War and real history.** Its drama grows from the aftermath of a named, real war and a real dynasty; FringeIsland's own fiction never names a real country or war.
 
 **My suggestion:** Take the shape, not the setting: a harm whose cause is hidden at the centre while its wound shows at the edges, and a refusal to let something finished be finished. Both could seed a breadcrumb about why some wounds in Nalome trace back to a single knot in Marath, without any plague or horde. The webcomic Kim Eun-hee made with the illustrator Yang Kyung-il, The Kingdom of the Gods (2014), is the series' source and shares little beyond the basic idea; it is named in `roots`. Caveats: the series draws on real Joseon history and the aftermath of the Imjin War, which cost many real lives, and its hunger theme sits close to real famine; the special, Ashin of the North, is built on the Korean idea of han, a living cultural concept of collective trauma, grief and resentment; all of these need respect and cannot be borrowed as setting. Its violence and cannibal opening are graphic, and its look is too recognisable to copy.

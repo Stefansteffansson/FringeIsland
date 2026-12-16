@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 2
 one_liner: "Goblins carry a sour gravedigger down beneath his own churchyard and reform him with blows and pictures of other lives, in a tale his town half believes and half explains away."
 tags: [goblins, underworld, transformation, conversion, visions, disappearance, told-as-true]
-touches: [older-mythology, backdrop, whisp, npcs]
+touches: [older-mythology, backdrop, whisp, npcs, ways-of-choosing, second-era, fixed-points]
 roots: [story--rip-van-winkle-1819]
 related: [novel--a-christmas-carol-1843, story--rip-van-winkle-1819]
 status: new
 promoted_to: ""
 notes: "An inset tale, told by Mr Wardle at Dingley Dell, in chapter 29 of The Posthumous Papers of the Pickwick Club. It came out in the tenth monthly part, issued on 31 December 1836 and dated January 1837; some sources therefore give 1837."
 analysed: 2026-12-10
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://standardebooks.org/ebooks/charles-dickens/the-pickwick-papers/text/chapter-29
   - https://victorianweb.org/authors/dickens/xmas/pva13.html
@@ -66,20 +66,20 @@ The frame has an older shape: in Washington Irving's "Rip Van Winkle" (1819), it
 
 ## Relevance to FringeIsland: 2/5
 
-FringeIsland has not studied this tale; its successor, *A Christmas Carol*, is in the library as `novel--a-christmas-carol-1843` and is used in Candidate X of the discovery file. The tale's frame, outside beings who seize a man and correct him by blows and shows, clashes with the universe's core; two strands are worth keeping.
+FringeIsland has not studied this tale; its successor, *A Christmas Carol*, is in the library as `novel--a-christmas-carol-1843`, and its Scrooge is now named in the blueprint as the example of a man who changes because what matters to him changes (row 1.5). The tale's frame, outside beings who seize a man and correct him by blows and shows, clashes with the universe's core; two strands are worth keeping.
 
 **Where it fits:**
 
-- **A disappearance told two ways.** Grub vanishes, the town says goblins took him, and once he is back and has spoken to the clergyman and the mayor, his version hardens over the years into the town's record, while the doubters say he drank and slept on the tombstone. This echoes the older mythology, where some old travellers were said to have disappeared and the researchers recorded what they found, never how it ended; a breadcrumb that reaches FIMs as rival versions, neither confirmed, suits a backdrop that is discovered and never told.
-- **The verdict he reaches himself.** After the pictures, Grub weighs the good of the world against the bad and concludes that it is "a very decent and respectable sort of world after all", and the goblins fade the moment he has formed that thought. The verdict is his own, which echoes FringeIsland's principle that the human decides: what he is shown does not change him until he has weighed it and chosen a conclusion himself.
+- **A disappearance told two ways.** Grub vanishes, the town says goblins took him, and once he is back and has spoken to the clergyman and the mayor, his version hardens over the years into the town's record, while the doubters say he drank and slept on the tombstone. This echoes the second era, whose travellers vanished into a sleep no one connects with the old work, and whose families were never told about the facility (rows 2.4, 5.8); and the rule for the blueprint's secrets, where characters may wonder, guess and disagree until the canon keepers set an answer (row 5.4). A breadcrumb that reaches FIMs as rival versions, neither confirmed, suits a backdrop that is discovered and never told.
+- **The verdict he reaches himself.** After the pictures, Grub weighs the good of the world against the bad and concludes that it is "a very decent and respectable sort of world after all", and the goblins fade the moment he has formed that thought. The verdict is his own, which echoes FringeIsland's principle that the human decides: what he is shown does not change him until he has weighed it and chosen a conclusion himself. It also echoes row 1.5: to see is not the same as to care, and a man changes when something happens that changes what matters to him.
 
 **Where it clashes:**
 
-- **Taken as a prize.** The goblins claim Grub against his will and carry him off. In FringeIsland becoming a FIM is consent, everything the Whisp offers is voluntary, and the human is never the thing at risk.
+- **Taken as a prize.** The goblins claim Grub against his will and carry him off. In FringeIsland becoming a FIM is consent, everything the Whisp offers is voluntary, no FIM can be taken (FP-7), and the universe never brings a crisis on a FIM to change them (row 1.5).
 - **Kicks and contempt as the teacher.** The goblin king scorns Grub as a miserable man and has him kicked after each scene. The Whisp never judges the person and never steers, and FringeIsland rules out every lever of threat or shame (growth, not deficiency).
 - **A moral paid in pain.** Wardle's closing moral is that a man who sulks and drinks alone at Christmas will suffer for it, and Grub keeps the goblins' rheumatism to the end of his days. FringeIsland's principle of growth, not deficiency, rules out change driven by punishment or by the fear of it.
 
-**My suggestion:** Take the tale's ending, not its goblins: a man returns after ten years with a story some accept as history and others explain away, which is a good model for how a single traveller's fate might surface as a breadcrumb in the older mythology, in rival versions and never resolved. How the taken come home is a thread in the discovery file (Candidate Y, row Y-7), not canon, and Stefan has parked it; the tale offers a texture for it rather than an answer. A Grub-like figure, whose change of heart a FIM witnesses rather than undergoes, would suit an authored NPC. Take this from Dickens's own text, which is in the public domain; the reformation-by-visions frame is better known through the *Carol*, so borrowing it would read as a Christmas pastiche. One caveat: the tale is a Christian Christmas story, and Grub is named for the archangel Gabriel, so any borrowing should stay secular and respectful.
+**My suggestion:** Take the tale's ending, not its goblins: a man returns after ten years with a story some accept as history and others explain away, which is a good model for how a single traveller's fate might surface as a breadcrumb about the second era, in rival versions and never resolved, within the rules of row 5.4 and the breadcrumb register (§5.9). How the taken come home is now canon (row 2.6), and no one has come home yet; the tale's return after many years could lend texture to the first homecoming, a mythology arc, but never its mechanism, which is the one in row 2.6. A Grub-like figure, whose change of heart a FIM witnesses rather than undergoes, would suit an authored NPC. Take this from Dickens's own text, which is in the public domain; the reformation-by-visions frame is better known through the *Carol*, so borrowing it would read as a Christmas pastiche. One caveat: the tale is a Christian Christmas story, and Grub is named for the archangel Gabriel, so any borrowing should stay secular and respectful.
 
 ## Experience
 

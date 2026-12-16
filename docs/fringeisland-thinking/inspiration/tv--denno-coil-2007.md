@@ -9,14 +9,14 @@ uniqueness: 4
 relevance: 4
 one_liner: "A digital layer is laid over an ordinary town and seen through glasses, and its forgotten, out-of-date corners become the haunted places where children's ghost stories turn out to be true."
 tags: [unseen-layer, thresholds, forbidden-zone, coming-of-age, memory, urban-legends, grief]
-touches: [ordinary-world, shimmer, near-side, far-side, portals, gimbal, seeds, fringe, community, backdrop]
+touches: [ordinary-world, shimmer, near-side, far-side, portals, gimbal, seeds, fringe, community, backdrop, sleepers, hard-link, fixed-points]
 roots: []
 related: [film--wings-of-desire-1987, novel--the-city-and-the-city-2009, tv--serial-experiments-lain-1998, tv--black-mirror-2011]
 status: new
 promoted_to: ""
 notes: "Original title: 電脳コイル (Dennō Koiru, 'Cyber Coil'); also written Den-noh Coil or Dennou Coil. Set in 2026."
 analysed: 2026-12-02
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Denn%C5%8D_Coil
   - https://sf-encyclopedia.com/entry/denno_coil
@@ -60,17 +60,17 @@ Virtual worlds were old ground by 2007: Neal Stephenson's *Snow Crash* (1992) ha
 
 **Where it fits:**
 
-- **A layer over real streets.** The children see a second world laid over their own town, at the same coordinates, through an everyday instrument. That is the near side, laid over the Ordinary World and seen through the Shimmer, with the Gimbal as the instrument: on the platform it is the FIM's phone.
+- **A layer over real streets.** The children see a second world laid over their own town, at the same coordinates, through an everyday instrument. That is the near side, laid over the Ordinary World and seen through the Shimmer, with the Gimbal as the instrument: on the platform it is the FIM's phone. The blueprint adds that anyone can build or get a Gimbal, and passers-by take it for one more app (rows 5.6 and 5.8), much as the town takes the glasses for granted.
 - **A further side with no address.** Past the visible layer lies "the other side", reached only through rare openings, where the mind goes while the body stays behind. FringeIsland has the far side, with no earthly coordinates, reached through a portal while the body stays.
 - **Things placed in the world.** The children change the layer by setting down charms and chalk marks at real spots. Seeds, budded from a FIM's ball and placed to protect and grow the world, work in a similar way.
 - **Told by rumour.** Nobody explains the layer's secret; it reaches the children as schoolyard legends that prove true piece by piece. FringeIsland's backdrop is discovered breadcrumb by breadcrumb, never told, and the series shows how a small community of peers can carry that.
 
 **Where it clashes:**
 
-- **The child is at risk.** Children's minds can be lost on the other side, and one child has died. In FringeIsland the cord is never severed, the FIM can always reel in, and the human is never the thing at risk.
+- **The child is at risk.** Children's minds can be lost on the other side, and one child has died. In FringeIsland no FIM can be trapped, lost or taken (FP-7): the cord is never severed, and the human is never the thing at risk. Minds lost while the body stays behind do have a place in the blueprint, but only as the sleepers of the second era, who went with no Whisp and no cord (rows 2.3 and 2.4), never as FIMs, and never as real children.
 - **Delete, don't tend.** The authorities' answer to old or damaged space is to erase it. FringeIsland's rule is gardening, not guarding: nothing is permanently destroyed, and the worst case is "not yet grown".
-- **The machine is the cause.** The mystery comes from a company's system and its hidden flaws, and the story is about a technology. FringeIsland puts humans first, with AI as an extension of human capability, and its worlds answer to the person, not to an operator.
-- **Anyone's layer.** The glasses give everyone the same layer, and a skilled child can force a way to the other side. In FringeIsland the near side is open to see, even to a Mist, but no one gets through without their own ball, and what is intimate is seen only along the bond that can help it.
+- **The machine is the cause.** The mystery comes from a company's system and its hidden flaws, and the story is about a technology. FringeIsland puts humans first, with AI as an extension of human capability (FP-12), and its worlds answer to the person, not to an operator.
+- **Anyone's layer.** The glasses give everyone the same layer, and a skilled child can force a way to the other side. In FringeIsland the near side is open to see, even to a Mist, but no one gets through without their own orb: the hard link, which ties each orb to its owner, means a Gimbal works only with its owner's orb (FP-13), and what is intimate is seen only along the bond that can help it.
 
 **My suggestion:** Take the texture, not the plot. No work in the library so far shows as well what it feels like to live with a second layer over ordinary streets: the everyday uses, the corners that nobody maintains, the things friends leave for each other at real places, and the stories children tell about what is out there. That is direct material for the near side and for how a community of FIMs might talk about it. The idea that the oldest, least-tended places hold the deepest things is also worth taking, with the sign reversed: in FringeIsland they would be tended, not deleted. Take these from the series itself; nothing here depends on an older source. Leave out the lost children and the grief plot as mechanics: FringeIsland is never a therapy service and never aims at a FIM's fear for themselves. Caveats: the series is in copyright, and its look (glasses, patrol programs, talisman-like tags) is distinctive, so borrow the feel and not the furniture. The talismans and the shrine and temple settings draw on living religious practice in Japan and should not be copied as decoration. The plot summary here stops short of the ending, which the sources give only in outline. Dennō Coil does not appear in the research reports or the discovery file.
 

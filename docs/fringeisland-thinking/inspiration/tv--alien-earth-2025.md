@@ -16,7 +16,7 @@ status: new
 promoted_to: ""
 notes: "The first television series of the Alien franchise, set two years before Alien (1979). Season 1 (eight episodes) ran from 12 August to 23 September 2025; FX renewed it for a second season on 11 November 2025, so the rating covers season 1 only. Roots: Hawley named J. M. Barrie's Peter Pan, which he re-read as a horror story, as the frame for the hybrids, Neverland and Boy Kavalier; the slug assumes the 1911 novel (Peter and Wendy), since Hawley speaks of re-reading the book, and the lead may prefer the 1904 play. Rotten Tomatoes' own page showed 94% of 201 critics' reviews and a 65% audience score when read; Wikipedia records 94% of 200. NPR's review could not be fetched, so it was not used. Not in the research reports or the discovery file."
 analysed: 2026-12-12
-checked: 2026-12-14
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Alien:_Earth
   - https://www.rottentomatoes.com/tv/alien_earth/s01

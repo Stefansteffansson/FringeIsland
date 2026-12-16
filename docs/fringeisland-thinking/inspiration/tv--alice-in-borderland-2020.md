@@ -6,17 +6,17 @@ year: "2020-2025"
 creator: "Shinsuke Sato (director and co-writer, with Yoshiki Watabe and Yasuko Kuramitsu; Netflix), from the manga by Haro Aso"
 origin: "Japan"
 uniqueness: 2
-relevance: 2
+relevance: 3
 one_liner: "An emptied Tokyo runs deadly games in which a playing card names each trial, the number its difficulty and the suit its kind, while an expiring visa forces everyone stranded there to keep playing."
 tags: [death-games, empty-city, in-between-world, thresholds, near-death]
-touches: [near-side, ordinary-world, cord, respawn, older-mythology]
+touches: [near-side, ordinary-world, cord, respawn, older-mythology, taken, sleepers]
 roots: [comic--alice-in-borderland-2010]
 related: [tv--lost-2004, film--after-life-1998, tv--3-percent-2016, tv--the-society-2019, comic--alice-in-borderland-2010]
 status: new
 promoted_to: ""
 notes: "Japanese title: Imawa no Kuni no Arisu. Three seasons (2020, 2022, 2025); Netflix has said the third was the last."
 analysed: 2026-12-13
-checked: 2026-12-13
+checked: 2026-12-16
 sources:
   - https://en.wikipedia.org/wiki/Alice_in_Borderland_(TV_series)
   - https://en.wikipedia.org/wiki/Alice_in_Borderland
@@ -62,20 +62,22 @@ Arisu, an unemployed gamer in his twenties, ducks into a Shibuya station toilet 
 
 The death game had a long line before this series: Dazed names Richard Connell's story "The Most Dangerous Game" (1924) and the film Battle Royale (2000) as the models for the genre, and Hiroya Oku's manga Gantz (2000–2013) already sent the newly dead out from a Tokyo flat on lethal, scored missions. Reviewers of the series placed it in that line: Jonathon Wilson at Ready Steady Cut set it beside Battle Royale and Saw and judged that it "splices together familiar genres", and Jennifer Ouellette at Ars Technica counted Cube, Ready Player One and Lord of the Flies among its ingredients, though she still called it "very much an original vision". What critics praised was craft rather than concept: the opening that skips exposition, the staging of the games, and, for Melanie McFarland at Salon, short glimpses of each player's past that serve the action instead of stalling it. The Encyclopedia of Science Fiction, as Wikipedia reports it, found the link to Lewis Carroll's Alice mostly a matter of character names. The second season rose to 91% on Rotten Tomatoes, but its reveal of what the Borderland is split viewers, and Yuen Lynette at The Vibes dismissed it as the overused "it was all a dream" closure; the third season (2025) fell to 63%, and Collider's reviewer judged it below both earlier seasons. The verdict is a known premise with a few fresh parts, chiefly the card-suit code and the emptied city, enjoyed more for its execution than for a new idea.
 
-## Relevance to FringeIsland: 2/5
+## Relevance to FringeIsland: 3/5
 
 **Where it fits:**
 
 - **An emptied double of the city.** The Borderland keeps Tokyo's streets and buildings in place and takes the people out, so the players walk a world laid over the one they knew. That echoes the near sides of Nalome and Marath, laid over the Ordinary World's coordinates; the hush of an abandoned crossing could lend a look to a near side of Marath.
-- **The body left behind.** The finale shows the players' bodies lying in hospital while they themselves have been living through the games somewhere else. In FringeIsland the body always stays in the Ordinary World while the Whisp travels; the image of a still body and a self acting far away is the shared part, though in the series the body is dying, while in canon it stays safe.
+- **Bodies in hospital, selves stranded elsewhere.** The finale shows the players' bodies lying in hospital while they themselves have been living through the games somewhere else. That is close to the sleepers and the taken of Cornerstone 2: bodies in dreaming sleep in ordinary hospitals, while the people are stuck in Marath (rows 2.1, 2.4, 2.5). For a FIM the body always stays in the Ordinary World while the Whisp travels, and in canon it stays safe.
+- **Dying on both sides.** A player killed in the Borderland dies in the real world too. The blueprint holds the same for the taken, though not for a FIM: one who dies in Marath dies in the Ordinary World too, and each year some are lost, told with care and never as a countdown (row 2.5).
+- **Strangers searching for the way back.** The players band together, map their world and look for a way home. The taken do the same: alone or in groups they search for the way home, which exists and is not yet known (rows 2.5, 2.6).
 
 **Where it clashes:**
 
-- **Play or die.** The games are forced on the players by lasers and expiring visas, and losing kills. FringeIsland rules out stories and mechanics that push people on by fear (growth, not deficiency), and its worlds are built so that nothing is permanently destroyed.
-- **Death that is final.** A player killed in the Borderland dies in the real world too, and memory is wiped on return. FringeIsland's rule for its members is that the cord is never severed and the Whisp can die and try again (respawn); and in the transfer, Mara's authority empties while the knowledge is kept.
-- **Crossing by near-death.** In the third season, characters are sent back by a drug that stops the heart, or by a controlled near-death experience. Today a FIM enters by choosing and seeding, through the Gimbal and the ball; altered states belong to the older mythology only, and nothing ever asks a FIM to induce one.
+- **Play or die.** The games are forced on the players by lasers and expiring visas, and losing kills. FringeIsland rules out stories and mechanics that push people on by fear (growth, not deficiency), its worlds are built so that nothing is permanently destroyed, and the dark future is never a whip.
+- **Death that is final, for the one who plays.** In the series the stake falls on whoever enters. FringeIsland's rule for its members is that no FIM can ever be trapped, lost or taken (FP-7): the cord is never severed and the Whisp can die and try again (respawn); and in the transfer, Mara's authority empties while the knowledge is kept. Memory wiped on return also pulls against the taken's homecoming, in which she sees her body and knows it is herself (row 2.6).
+- **Crossing by near-death.** In the third season, characters are sent back by a drug that stops the heart, or by a controlled near-death experience. Today a FIM enters by choosing and seeding, through the Gimbal and the orb; altered states belong to the older mythology only, and nothing ever asks a FIM to induce one (§5.10, How Cornerstone 2 is told).
 
-**My suggestion:** Take only the image of an emptied city laid over the real one, from the series itself, as a mood reference for how a near side of Marath might look and sound when a FIM first sees it through the Gimbal. Leave the death games, the visa clock and the near-death crossing behind; they run on coercion and lethal stakes that FringeIsland rules out. The card-suit code and the empty Shibuya crossing are too recognisable to borrow as they are. The series rests on a mass-casualty disaster and, in its last season, on deliberately induced cardiac arrest; neither should be echoed, and any threshold between life and death in FringeIsland's fiction would need great care for people who have lived through a near-death experience or lost someone. FringeIsland's fiction would not name a real city or country, so the Tokyo setting would not carry over.
+**My suggestion:** Take the outline of the frame for the taken and leave the games: people stranded in a dark double of the world, their bodies in hospital beds at home, searching together for a way back, and dying on both sides if they die there. That is a ready mood reference for the taken's side of Cornerstone 2, as long as the stranded are NPCs and never FIMs (FP-7), every hospital is invented, and no real person in coma or care is implied. Take also the image of an emptied city laid over the real one, from the series itself, as a mood reference for how a near side of Marath might look and sound when a FIM first sees it through the Gimbal. Leave the death games, the visa clock and the near-death crossing behind; they run on coercion and lethal stakes that FringeIsland rules out. The card-suit code and the empty Shibuya crossing are too recognisable to borrow as they are. The series rests on a mass-casualty disaster and, in its last season, on deliberately induced cardiac arrest; neither should be echoed, and any threshold between life and death in FringeIsland's fiction would need great care for people who have lived through a near-death experience or lost someone. FringeIsland's fiction would not name a real city or country, so the Tokyo setting would not carry over.
 
 ## Experience
 
