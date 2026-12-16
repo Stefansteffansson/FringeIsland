@@ -7906,3 +7906,18 @@ Replaces part of point A. In §5.13's "The fixed points", keep the introductory 
 **Statement (Stefan, 2026-12-16, translated from Swedish):** "The orb's signature, not mark." *Original:* "Orb's signature inte mark"
 
 **Held (interpretation check):** in S329, FP-11 says "signature" where it said "mark", as the bible does (row 3.2, the glossary); "Signature" is added to the words for authors ("the key in every orb that belongs to its owner alone; it opens the way between the Gimbal and her Whisp"). To keep "mark" from meaning two things, FP-14's signs become "words, symbols, dreams" and its example "a sign on a stone". The addendum of S329 carries these as they now stand.
+
+#### 331. After the sweep: two clarifications of Session 13
+
+**Statement (Stefan, 2026-12-16):** Claude Code's report on the sweep (commits 6bc61a39 and 2b7081cf; the bible's sha256 begins `063e3041275c`), relayed by Stefan, with two points to settle.
+
+**Held (interpretation check):** both follow from what Session 13 ruled (S328), so Claude settles them without a new question:
+- **§5.9:** the sentence "A story that only keeps an open fixed point is not a mythology arc." is part of the rule, not an explanation; it goes into §5.9 right after the sentence on what a mythology arc is.
+- **Open S-12:** its "*Waits for:*" no longer names Stefan for the fixed-point list, which is done; it reads "the Council and the Dreamineers", like its row in chapter 8.
+
+#### Second addendum to Session 13's Baked into the bible (2026-12-16, after the sweep)
+
+For Claude Code, after commit 2b7081cf (the bible's sha256 begins `063e3041275c`); match on the quoted text.
+
+1. **§5.9.** After the sentence that ends "…is a **mythology arc**, a *mytharc* for short; it passes through the canon keepers and is commissioned through the canon function." add: "A story that only keeps an open fixed point is not a mythology arc."
+2. **Open S-12.** "*Waits for:* Stefan for the fixed-point list; the Council and the Dreamineers for the rest." becomes "*Waits for:* the Council and the Dreamineers."
