@@ -33,6 +33,7 @@ One home per kind of finding, written once. The bible changes only through a ses
 | What was found | Where it goes | Who writes it |
 |---|---|---|
 | A fact about the universe, concluded in a discovery session | The bible — a true sentence, an answered box, a glossary entry — via the session's "Baked into the bible" list | Claude Code at the session's close, with the [discovery queue](../planning/universe-discovery-queue.md) updated in the same change |
+| The mythology told as story | `mythology--the-back-story.md`, one chapter at a time | Claude.ai, in a session, after Stefan's approval |
 | A universe idea not yet ruled on | The discovery file: a candidate in Part 2, or a statement in the running session in Part 3 | Claude.ai, in the session |
 | A research finding: a thinker, a study, a work, a model | The Addenda of the matching `research--` report, dated and with its source; a new `research--<area>--<topic>.md` only when no report fits. If it bears on the universe, a Part 2 candidate points at it | Claude.ai, when Stefan gives the finding or asks for it |
 | A business, product or technical question | The questions register, as a new CQ | Claude.ai or Claude Code |
@@ -47,15 +48,16 @@ One home per kind of finding, written once. The bible changes only through a ses
 
 ```
 <register>--<area>--<topic>.ext    research
-<register>--<topic>.ext            bible, discovery, questions, quotes (one file each)
+<register>--<topic>.ext            bible, discovery, mythology, questions, quotes (one file each)
 ```
 
-The first token says **what kind of thing this is**. The second token is **what you would scan for inside that register** — the area for research; for the bible, discovery, questions and quotes the name itself says what the file holds. Sorted alphabetically, any file lister groups by register, then by area.
+The first token says **what kind of thing this is**. The second token is **what you would scan for inside that register** — the area for research; for the bible, discovery, mythology, questions and quotes the name itself says what the file holds. Sorted alphabetically, any file lister groups by register, then by area.
 
 | Register | Meaning | How it changes |
 |---|---|---|
 | `bible--` | **The Universe Bible** — the single truth about what the universe **is** and how it works, present tense, one file, nine chapters. The vocabulary authority is its glossary. | Through a discovery session, then Claude Code bakes the session's statements into it. Never edited ad hoc. |
 | `discovery--` | One file: where the discovery work stands, the ideas on the table, and the sessions record. Working notes, **never truth** on their own; the workshop where new thinking happens before it is baked into the bible. Part 3 (the sessions) is append-only and is never rewritten. | A session is appended to Part 3; its "Baked into the bible" list is carried into the bible. |
+| `mythology--` | **The back story** — the mythology told as story, from the first era to today; deep-bible tier, held by the canon keepers; prose, never truth on its own: the blueprint wins, and a new fact becomes true only through a session. | Written chapter by chapter in a discovery session, each chapter after Stefan's approval; Claude.ai writes it. |
 | `research--` | Reports and studies — what we learned from studying something. Areas: `growth` (human development, flourishing, facilitation, the thinkers behind the Whisp), `worlds` (portals, parallel worlds), `method` (how a solo developer runs an ecosystem), `engineering`. **Core origin material: rename and rearrange if necessary, never delete.** | Grows by dated addenda at the end of each report, newest last, each with its source; the body above them is never rewritten. Informs the bible, ADRs and specs; the bible cites it and never absorbs it. |
 | `questions--` | The ecosystem open-questions (CQ) register: business, product and technical questions. Universe questions live in the bible's Open boxes and chapter 8; the register points at them. | Resolved questions move to the register's Resolved section; strategic direction → `../ecosystem/strategy/`; constitutional change → `VISION.md` / `MANIFESTO.md`. |
 | `quotes--` | Quotes, sayings and lines kept for later — Whisp lines, breadcrumbs, seeds for seasons and episodes. Stored as they are, never analysed here. | Add at the end; never renumber. |
@@ -79,6 +81,14 @@ One file, three parts. Content here is not truth until it is baked into the bibl
 | File | What it is | Status |
 |---|---|---|
 | [`discovery--the-universe-in-the-making.md`](discovery--the-universe-in-the-making.md) | **Part 1 — where things stand:** the session log, the discovery backlog (topics awaiting a session that the bible does not already carry as an Open box), the sounding-board notes. **Part 2 — ideas on the table:** the ten portal types generated against the cosmology (2026-05-28) and the Gimbal's origin, the ball as key and the three altered states (2026-07-24) — all ruled on in Session 05; the surviving ideas are Open boxes in the bible. **Part 3 — the sessions:** Stefan's statements verbatim, S001 onward, with Claude's held interpretations; Sessions 01–05 are the source the bible was written from. | Live — Part 1 is read by the dashboard; Part 3 is append-only |
+
+---
+
+## mythology-- — the back story
+
+| File | What it is | Status |
+|---|---|---|
+| `mythology--the-back-story.md` | **The back story** — the mythology told as story, from the first era to today. Deep-bible tier, held by the canon keepers; the blueprint (the bible's §5.13) wins where they differ, and the answers to the blueprint's secrets are never written in it (§5.9). | Not yet written — Claude.ai writes it chapter by chapter in Session 14, each chapter after Stefan's approval |
 
 ---
 
